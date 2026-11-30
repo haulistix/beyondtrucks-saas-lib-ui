@@ -9,10 +9,11 @@ export type IUseFormItemInputCommonProps = {
     label?: string | number | boolean | Record<string, any>;
     ariaLabel?: string | number | boolean | Record<string, any>;
 };
-export declare const useFormItemInputId: (props: Partial<IUseFormItemInputCommonProps>, { formItemContext, disableIdGeneration, disableIdManagement, }: {
+export declare const useFormItemInputId: (props: Partial<IUseFormItemInputCommonProps>, { formItemContext, disableIdGeneration, disableIdManagement, inputDisabled, }: {
     formItemContext?: FormItemContext;
     disableIdGeneration?: ComputedRef<boolean> | Ref<boolean>;
     disableIdManagement?: ComputedRef<boolean> | Ref<boolean>;
+    inputDisabled?: Ref<boolean>;
 }) => {
     isLabeledByFormItem: ComputedRef<boolean>;
     inputId: Ref<string | undefined>;

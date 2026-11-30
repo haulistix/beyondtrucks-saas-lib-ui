@@ -12924,7 +12924,8 @@
   const useFormItemInputId = (props, {
     formItemContext,
     disableIdGeneration,
-    disableIdManagement
+    disableIdManagement,
+    inputDisabled
   }) => {
     if (!disableIdGeneration) {
       disableIdGeneration = vue.ref(false);
@@ -12948,11 +12949,16 @@
     };
     const inputId = vue.ref();
     let idUnwatch = void 0;
+    let removeInputDisabled;
     const isLabeledByFormItem = vue.computed(() => {
       var _a;
       return !!(!(props.label || props.ariaLabel) && formItemContext && formItemContext.inputIds && ((_a = formItemContext.inputIds) == null ? void 0 : _a.length) <= 1);
     });
     vue.onMounted(() => {
+      var _a;
+      if (inputDisabled) {
+        removeInputDisabled = (_a = formItemContext == null ? void 0 : formItemContext.addInputDisabled) == null ? void 0 : _a.call(formItemContext, inputDisabled);
+      }
       idUnwatch = vue.watch([vue.toRef(props, "id"), disableIdGeneration], ([id, disableIdGeneration2]) => {
         const newId = id != null ? id : !disableIdGeneration2 ? useId().value : void 0;
         if (newId !== inputId.value) {
@@ -12967,6 +12973,7 @@
       }, { immediate: true });
     });
     vue.onUnmounted(() => {
+      removeInputDisabled == null ? void 0 : removeInputDisabled();
       idUnwatch && idUnwatch();
       if (formItemContext == null ? void 0 : formItemContext.removeInputId) {
         inputId.value && formItemContext.removeInputId(inputId.value);
@@ -14418,6 +14425,7 @@
       const ns = useNamespace("form-item");
       const labelId = useId().value;
       const inputIds = vue.ref([]);
+      const inputDisabledStates = vue.shallowReactive(/* @__PURE__ */ new Set());
       const validateState = vue.ref("");
       const validateStateDebounced = refDebounced(validateState, 100);
       const validateMessage = vue.ref("");
@@ -14425,6 +14433,7 @@
       const formItemContent = vue.ref();
       let initialValue = void 0;
       let isResettingField = false;
+      let disabledValidationVersion = 0;
       const labelPosition = vue.computed(() => props.labelPosition || (formContext == null ? void 0 : formContext.labelPosition));
       const labelStyle = vue.computed(() => {
         if (labelPosition.value === "top") {
@@ -14483,11 +14492,7 @@
       const isGroup = vue.computed(() => {
         return !labelFor.value && hasLabel.value;
       });
-      const isDisabled = vue.computed(() => {
-        var _a;
-        const ele = (_a = formItemContent.value) == null ? void 0 : _a.querySelector(".is-disabled");
-        return !!ele;
-      });
+      const isDisabled = vue.computed(() => (formContext == null ? void 0 : formContext.disabled) || inputDisabledStates.size > 0 && Array.from(inputDisabledStates).every((disabled) => disabled.value));
       const isNested = !!parentFormItemContext;
       const fieldValue = vue.computed(() => {
         const model = formContext == null ? void 0 : formContext.model;
@@ -14560,14 +14565,19 @@
         formContext == null ? void 0 : formContext.emit("validate", props.prop, true, "");
       };
       const doValidate = async (rules) => {
+        const version = disabledValidationVersion;
         const modelName = propString.value;
         const validator = new Schema({
           [modelName]: rules
         });
         return validator.validate({ [modelName]: fieldValue.value }, { firstFields: true }).then(() => {
+          if (isDisabled.value || version !== disabledValidationVersion)
+            return true;
           onValidationSucceeded();
           return true;
         }).catch((err) => {
+          if (isDisabled.value || version !== disabledValidationVersion)
+            return true;
           onValidationFailed(err);
           return Promise.reject(err);
         });
@@ -14575,6 +14585,11 @@
       const validate = async (trigger, callback) => {
         if (isResettingField || !props.prop) {
           return false;
+        }
+        if (isDisabled.value) {
+          clearValidate();
+          callback == null ? void 0 : callback(true);
+          return true;
         }
         const hasCallback = isFunction$1(callback);
         if (!validateEnabled.value) {
@@ -14601,6 +14616,12 @@
         validateMessage.value = "";
         isResettingField = false;
       };
+      vue.watch(isDisabled, (disabled) => {
+        if (disabled) {
+          disabledValidationVersion++;
+          clearValidate();
+        }
+      }, { flush: "sync" });
       const resetField = async () => {
         const model = formContext == null ? void 0 : formContext.model;
         if (!model || !props.prop)
@@ -14620,6 +14641,10 @@
       const removeInputId = (id) => {
         inputIds.value = inputIds.value.filter((listId) => listId !== id);
       };
+      const addInputDisabled = (disabled) => {
+        inputDisabledStates.add(disabled);
+        return () => inputDisabledStates.delete(disabled);
+      };
       vue.watch(() => props.error, (val) => {
         validateMessage.value = val || "";
         setValidationState(val ? "error" : "");
@@ -14638,6 +14663,7 @@
         fieldValue,
         addInputId,
         removeInputId,
+        addInputDisabled,
         resetField,
         clearValidate,
         validate,
@@ -16827,11 +16853,12 @@
         nsInput.is("focus", isFocused.value)
       ]);
       const { form: elForm, formItem: elFormItem } = useFormItem();
+      const inputDisabled = useFormDisabled();
       const { inputId } = useFormItemInputId(props, {
-        formItemContext: elFormItem
+        formItemContext: elFormItem,
+        inputDisabled
       });
       const inputSize = useFormSize();
-      const inputDisabled = useFormDisabled();
       const nsInput = useNamespace("input");
       const nsTextarea = useNamespace("textarea");
       const input = vue.shallowRef();
@@ -41147,8 +41174,10 @@
     const nsSelect = useNamespace("select");
     const nsInput = useNamespace("input");
     const { form: elForm, formItem: elFormItem } = useFormItem();
+    const selectDisabled = vue.computed(() => props.disabled || !!(elForm == null ? void 0 : elForm.disabled));
     const { inputId } = useFormItemInputId(props, {
-      formItemContext: elFormItem
+      formItemContext: elFormItem,
+      inputDisabled: selectDisabled
     });
     const { aliasProps, getLabel, getValue, getDisabled, getOptions } = useProps(props);
     const { valueOnClear, isEmptyValue } = useEmptyValues(props);
@@ -41186,7 +41215,6 @@
     } = useComposition({
       afterComposition: (e) => onInput(e)
     });
-    const selectDisabled = vue.computed(() => props.disabled || !!(elForm == null ? void 0 : elForm.disabled));
     const { wrapperRef, isFocused, handleBlur } = useFocusController(inputRef, {
       disabled: selectDisabled,
       afterFocus() {
@@ -45836,8 +45864,10 @@
     const hoverOption = vue.ref();
     const debouncing = vue.ref(false);
     const { form, formItem } = useFormItem();
+    const selectDisabled = vue.computed(() => props.disabled || !!(form == null ? void 0 : form.disabled));
     const { inputId } = useFormItemInputId(props, {
-      formItemContext: formItem
+      formItemContext: formItem,
+      inputDisabled: selectDisabled
     });
     const { valueOnClear, isEmptyValue } = useEmptyValues(props);
     const {
@@ -45848,7 +45878,6 @@
     } = useComposition({
       afterComposition: (e) => onInput(e)
     });
-    const selectDisabled = vue.computed(() => props.disabled || !!(form == null ? void 0 : form.disabled));
     const { wrapperRef, isFocused, handleBlur } = useFocusController(inputRef, {
       disabled: selectDisabled,
       afterFocus() {

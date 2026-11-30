@@ -13,7 +13,8 @@ const useFormItem = () => {
 const useFormItemInputId = (props, {
   formItemContext,
   disableIdGeneration,
-  disableIdManagement
+  disableIdManagement,
+  inputDisabled
 }) => {
   if (!disableIdGeneration) {
     disableIdGeneration = ref(false);
@@ -37,11 +38,16 @@ const useFormItemInputId = (props, {
   };
   const inputId = ref();
   let idUnwatch = void 0;
+  let removeInputDisabled;
   const isLabeledByFormItem = computed(() => {
     var _a;
     return !!(!(props.label || props.ariaLabel) && formItemContext && formItemContext.inputIds && ((_a = formItemContext.inputIds) == null ? void 0 : _a.length) <= 1);
   });
   onMounted(() => {
+    var _a;
+    if (inputDisabled) {
+      removeInputDisabled = (_a = formItemContext == null ? void 0 : formItemContext.addInputDisabled) == null ? void 0 : _a.call(formItemContext, inputDisabled);
+    }
     idUnwatch = watch([toRef(props, "id"), disableIdGeneration], ([id, disableIdGeneration2]) => {
       const newId = id != null ? id : !disableIdGeneration2 ? useId().value : void 0;
       if (newId !== inputId.value) {
@@ -56,6 +62,7 @@ const useFormItemInputId = (props, {
     }, { immediate: true });
   });
   onUnmounted(() => {
+    removeInputDisabled == null ? void 0 : removeInputDisabled();
     idUnwatch && idUnwatch();
     if (formItemContext == null ? void 0 : formItemContext.removeInputId) {
       inputId.value && formItemContext.removeInputId(inputId.value);

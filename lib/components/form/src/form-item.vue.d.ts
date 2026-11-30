@@ -1,3 +1,4 @@
+import type { Ref } from 'vue';
 import type { Arrayable } from 'element-plus/es/utils';
 import type { FormItemRule } from './types';
 declare function __VLS_template(): {
@@ -51,11 +52,11 @@ declare const __VLS_component: import("vue").DefineComponent<{
     /**
      * @description Validation message.
      */
-    validateMessage: import("vue").Ref<string>;
+    validateMessage: Ref<string>;
     /**
      * @description Validation state.
      */
-    validateState: import("vue").Ref<"" | "error" | "success" | "validating">;
+    validateState: Ref<"" | "error" | "success" | "validating">;
     /**
      * @description Validate form item.
      */

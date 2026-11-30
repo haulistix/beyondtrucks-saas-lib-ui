@@ -1,6 +1,6 @@
 /*! Element Plus v0.0.0-dev.1 */
 
-import { unref, readonly, shallowRef, watchEffect, getCurrentScope, onScopeDispose, computed, isRef, reactive, getCurrentInstance, onMounted, nextTick, ref, watch, defineComponent, openBlock, createElementBlock, createElementVNode, warn, isVNode, Fragment, Comment, onBeforeUnmount, inject, onUnmounted, h as h$1, Teleport as Teleport$1, onBeforeMount, provide, triggerRef, renderSlot, normalizeClass, normalizeStyle, mergeProps, useSlots, toRef, createBlock, Transition, withCtx, withDirectives, createCommentVNode, createTextVNode, toDisplayString, createVNode, vShow, toRefs, onUpdated, resolveDynamicComponent, TransitionGroup, cloneVNode, Text as Text$1, withKeys, onDeactivated, withModifiers, useAttrs as useAttrs$1, createSlots, onActivated, renderList, normalizeProps, guardReactiveProps, toRaw, vModelCheckbox, vModelRadio, onBeforeUpdate, vModelText, toHandlers, resolveDirective, createApp, resolveComponent, markRaw, effectScope, render, toHandlerKey, shallowReactive } from 'vue';
+import { unref, readonly, shallowRef, watchEffect, getCurrentScope, onScopeDispose, computed, isRef, reactive, getCurrentInstance, onMounted, nextTick, ref, watch, defineComponent, openBlock, createElementBlock, createElementVNode, warn, isVNode, Fragment, Comment, onBeforeUnmount, inject, onUnmounted, h as h$1, Teleport as Teleport$1, onBeforeMount, provide, triggerRef, renderSlot, normalizeClass, normalizeStyle, mergeProps, useSlots, toRef, createBlock, Transition, withCtx, withDirectives, createCommentVNode, createTextVNode, toDisplayString, createVNode, vShow, toRefs, onUpdated, shallowReactive, resolveDynamicComponent, TransitionGroup, cloneVNode, Text as Text$1, withKeys, onDeactivated, withModifiers, useAttrs as useAttrs$1, createSlots, onActivated, renderList, normalizeProps, guardReactiveProps, toRaw, vModelCheckbox, vModelRadio, onBeforeUpdate, vModelText, toHandlers, resolveDirective, createApp, resolveComponent, markRaw, effectScope, render, toHandlerKey } from 'vue';
 
 const FOCUSABLE_ELEMENT_SELECTORS = `a[href],button:not([disabled]),button:not([hidden]),:not([tabindex="-1"]),input:not([disabled]),input:not([type="hidden"]),select:not([disabled]),textarea:not([disabled])`;
 const isHTMLElement$2 = (e) => {
@@ -12920,7 +12920,8 @@ const useFormItem = () => {
 const useFormItemInputId = (props, {
   formItemContext,
   disableIdGeneration,
-  disableIdManagement
+  disableIdManagement,
+  inputDisabled
 }) => {
   if (!disableIdGeneration) {
     disableIdGeneration = ref(false);
@@ -12944,11 +12945,16 @@ const useFormItemInputId = (props, {
   };
   const inputId = ref();
   let idUnwatch = void 0;
+  let removeInputDisabled;
   const isLabeledByFormItem = computed(() => {
     var _a;
     return !!(!(props.label || props.ariaLabel) && formItemContext && formItemContext.inputIds && ((_a = formItemContext.inputIds) == null ? void 0 : _a.length) <= 1);
   });
   onMounted(() => {
+    var _a;
+    if (inputDisabled) {
+      removeInputDisabled = (_a = formItemContext == null ? void 0 : formItemContext.addInputDisabled) == null ? void 0 : _a.call(formItemContext, inputDisabled);
+    }
     idUnwatch = watch([toRef(props, "id"), disableIdGeneration], ([id, disableIdGeneration2]) => {
       const newId = id != null ? id : !disableIdGeneration2 ? useId().value : void 0;
       if (newId !== inputId.value) {
@@ -12963,6 +12969,7 @@ const useFormItemInputId = (props, {
     }, { immediate: true });
   });
   onUnmounted(() => {
+    removeInputDisabled == null ? void 0 : removeInputDisabled();
     idUnwatch && idUnwatch();
     if (formItemContext == null ? void 0 : formItemContext.removeInputId) {
       inputId.value && formItemContext.removeInputId(inputId.value);
@@ -14414,6 +14421,7 @@ const _sfc_main$2C = /* @__PURE__ */ defineComponent({
     const ns = useNamespace("form-item");
     const labelId = useId().value;
     const inputIds = ref([]);
+    const inputDisabledStates = shallowReactive(/* @__PURE__ */ new Set());
     const validateState = ref("");
     const validateStateDebounced = refDebounced(validateState, 100);
     const validateMessage = ref("");
@@ -14421,6 +14429,7 @@ const _sfc_main$2C = /* @__PURE__ */ defineComponent({
     const formItemContent = ref();
     let initialValue = void 0;
     let isResettingField = false;
+    let disabledValidationVersion = 0;
     const labelPosition = computed(() => props.labelPosition || (formContext == null ? void 0 : formContext.labelPosition));
     const labelStyle = computed(() => {
       if (labelPosition.value === "top") {
@@ -14479,11 +14488,7 @@ const _sfc_main$2C = /* @__PURE__ */ defineComponent({
     const isGroup = computed(() => {
       return !labelFor.value && hasLabel.value;
     });
-    const isDisabled = computed(() => {
-      var _a;
-      const ele = (_a = formItemContent.value) == null ? void 0 : _a.querySelector(".is-disabled");
-      return !!ele;
-    });
+    const isDisabled = computed(() => (formContext == null ? void 0 : formContext.disabled) || inputDisabledStates.size > 0 && Array.from(inputDisabledStates).every((disabled) => disabled.value));
     const isNested = !!parentFormItemContext;
     const fieldValue = computed(() => {
       const model = formContext == null ? void 0 : formContext.model;
@@ -14556,14 +14561,19 @@ const _sfc_main$2C = /* @__PURE__ */ defineComponent({
       formContext == null ? void 0 : formContext.emit("validate", props.prop, true, "");
     };
     const doValidate = async (rules) => {
+      const version = disabledValidationVersion;
       const modelName = propString.value;
       const validator = new Schema({
         [modelName]: rules
       });
       return validator.validate({ [modelName]: fieldValue.value }, { firstFields: true }).then(() => {
+        if (isDisabled.value || version !== disabledValidationVersion)
+          return true;
         onValidationSucceeded();
         return true;
       }).catch((err) => {
+        if (isDisabled.value || version !== disabledValidationVersion)
+          return true;
         onValidationFailed(err);
         return Promise.reject(err);
       });
@@ -14571,6 +14581,11 @@ const _sfc_main$2C = /* @__PURE__ */ defineComponent({
     const validate = async (trigger, callback) => {
       if (isResettingField || !props.prop) {
         return false;
+      }
+      if (isDisabled.value) {
+        clearValidate();
+        callback == null ? void 0 : callback(true);
+        return true;
       }
       const hasCallback = isFunction$1(callback);
       if (!validateEnabled.value) {
@@ -14597,6 +14612,12 @@ const _sfc_main$2C = /* @__PURE__ */ defineComponent({
       validateMessage.value = "";
       isResettingField = false;
     };
+    watch(isDisabled, (disabled) => {
+      if (disabled) {
+        disabledValidationVersion++;
+        clearValidate();
+      }
+    }, { flush: "sync" });
     const resetField = async () => {
       const model = formContext == null ? void 0 : formContext.model;
       if (!model || !props.prop)
@@ -14616,6 +14637,10 @@ const _sfc_main$2C = /* @__PURE__ */ defineComponent({
     const removeInputId = (id) => {
       inputIds.value = inputIds.value.filter((listId) => listId !== id);
     };
+    const addInputDisabled = (disabled) => {
+      inputDisabledStates.add(disabled);
+      return () => inputDisabledStates.delete(disabled);
+    };
     watch(() => props.error, (val) => {
       validateMessage.value = val || "";
       setValidationState(val ? "error" : "");
@@ -14634,6 +14659,7 @@ const _sfc_main$2C = /* @__PURE__ */ defineComponent({
       fieldValue,
       addInputId,
       removeInputId,
+      addInputDisabled,
       resetField,
       clearValidate,
       validate,
@@ -16823,11 +16849,12 @@ const _sfc_main$2r = /* @__PURE__ */ defineComponent({
       nsInput.is("focus", isFocused.value)
     ]);
     const { form: elForm, formItem: elFormItem } = useFormItem();
+    const inputDisabled = useFormDisabled();
     const { inputId } = useFormItemInputId(props, {
-      formItemContext: elFormItem
+      formItemContext: elFormItem,
+      inputDisabled
     });
     const inputSize = useFormSize();
-    const inputDisabled = useFormDisabled();
     const nsInput = useNamespace("input");
     const nsTextarea = useNamespace("textarea");
     const input = shallowRef();
@@ -41143,8 +41170,10 @@ const useSelect$2 = (props, emit) => {
   const nsSelect = useNamespace("select");
   const nsInput = useNamespace("input");
   const { form: elForm, formItem: elFormItem } = useFormItem();
+  const selectDisabled = computed(() => props.disabled || !!(elForm == null ? void 0 : elForm.disabled));
   const { inputId } = useFormItemInputId(props, {
-    formItemContext: elFormItem
+    formItemContext: elFormItem,
+    inputDisabled: selectDisabled
   });
   const { aliasProps, getLabel, getValue, getDisabled, getOptions } = useProps(props);
   const { valueOnClear, isEmptyValue } = useEmptyValues(props);
@@ -41182,7 +41211,6 @@ const useSelect$2 = (props, emit) => {
   } = useComposition({
     afterComposition: (e) => onInput(e)
   });
-  const selectDisabled = computed(() => props.disabled || !!(elForm == null ? void 0 : elForm.disabled));
   const { wrapperRef, isFocused, handleBlur } = useFocusController(inputRef, {
     disabled: selectDisabled,
     afterFocus() {
@@ -45832,8 +45860,10 @@ const useSelect$1 = (props, emit) => {
   const hoverOption = ref();
   const debouncing = ref(false);
   const { form, formItem } = useFormItem();
+  const selectDisabled = computed(() => props.disabled || !!(form == null ? void 0 : form.disabled));
   const { inputId } = useFormItemInputId(props, {
-    formItemContext: formItem
+    formItemContext: formItem,
+    inputDisabled: selectDisabled
   });
   const { valueOnClear, isEmptyValue } = useEmptyValues(props);
   const {
@@ -45844,7 +45874,6 @@ const useSelect$1 = (props, emit) => {
   } = useComposition({
     afterComposition: (e) => onInput(e)
   });
-  const selectDisabled = computed(() => props.disabled || !!(form == null ? void 0 : form.disabled));
   const { wrapperRef, isFocused, handleBlur } = useFocusController(inputRef, {
     disabled: selectDisabled,
     afterFocus() {

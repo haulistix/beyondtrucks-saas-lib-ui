@@ -73,6 +73,7 @@ declare const __VLS_component: import("vue").DefineComponent<{
         propString: string;
         addInputId: (id: string) => void;
         removeInputId: (id: string) => void;
+        addInputDisabled?: ((disabled: import("vue").Ref<boolean>) => () => void) | undefined;
         validate: (trigger: string, callback?: FormValidateCallback) => FormValidationResult;
         resetField: () => void;
         clearValidate: () => void;

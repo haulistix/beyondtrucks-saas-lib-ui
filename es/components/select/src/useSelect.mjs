@@ -54,8 +54,10 @@ const useSelect = (props, emit) => {
   const hoverOption = ref();
   const debouncing = ref(false);
   const { form, formItem } = useFormItem();
+  const selectDisabled = computed(() => props.disabled || !!(form == null ? void 0 : form.disabled));
   const { inputId } = useFormItemInputId(props, {
-    formItemContext: formItem
+    formItemContext: formItem,
+    inputDisabled: selectDisabled
   });
   const { valueOnClear, isEmptyValue } = useEmptyValues(props);
   const {
@@ -66,7 +68,6 @@ const useSelect = (props, emit) => {
   } = useComposition({
     afterComposition: (e) => onInput(e)
   });
-  const selectDisabled = computed(() => props.disabled || !!(form == null ? void 0 : form.disabled));
   const { wrapperRef, isFocused, handleBlur } = useFocusController(inputRef, {
     disabled: selectDisabled,
     afterFocus() {

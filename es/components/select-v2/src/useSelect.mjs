@@ -1,4 +1,4 @@
-import { reactive, ref, computed, nextTick, watch, watchEffect, onMounted } from 'vue';
+import { computed, reactive, ref, nextTick, watch, watchEffect, onMounted } from 'vue';
 import { get, isEqual, findLastIndex } from 'lodash-unified';
 import { useDebounceFn, useResizeObserver } from '@vueuse/core';
 import { useAllowCreate } from './useAllowCreate.mjs';
@@ -26,8 +26,10 @@ const useSelect = (props, emit) => {
   const nsSelect = useNamespace("select");
   const nsInput = useNamespace("input");
   const { form: elForm, formItem: elFormItem } = useFormItem();
+  const selectDisabled = computed(() => props.disabled || !!(elForm == null ? void 0 : elForm.disabled));
   const { inputId } = useFormItemInputId(props, {
-    formItemContext: elFormItem
+    formItemContext: elFormItem,
+    inputDisabled: selectDisabled
   });
   const { aliasProps, getLabel, getValue, getDisabled, getOptions } = useProps(props);
   const { valueOnClear, isEmptyValue } = useEmptyValues(props);
@@ -65,7 +67,6 @@ const useSelect = (props, emit) => {
   } = useComposition({
     afterComposition: (e) => onInput(e)
   });
-  const selectDisabled = computed(() => props.disabled || !!(elForm == null ? void 0 : elForm.disabled));
   const { wrapperRef, isFocused, handleBlur } = useFocusController(inputRef, {
     disabled: selectDisabled,
     afterFocus() {

@@ -3327,6 +3327,7 @@ declare const __VLS_component_43: DefineComponent<{
         propString: string;
         addInputId: (id: string) => void;
         removeInputId: (id: string) => void;
+        addInputDisabled?: ((disabled: Ref<boolean>) => () => void) | undefined;
         validate: (trigger: string, callback?: FormValidateCallback) => FormValidationResult;
         resetField: () => void;
         clearValidate: () => void;
@@ -23224,6 +23225,7 @@ export declare interface FormItemContext extends FormItemProps {
     propString: string;
     addInputId: (id: string) => void;
     removeInputId: (id: string) => void;
+    addInputDisabled?: (disabled: Ref<boolean>) => () => void;
     validate: (trigger: string, callback?: FormValidateCallback) => FormValidationResult;
     resetField(): void;
     clearValidate(): void;
@@ -31080,10 +31082,11 @@ export declare const useFormItem: () => {
     form: FormContext | undefined;
     formItem: FormItemContext | undefined;
 };
-export declare const useFormItemInputId: (props: Partial<IUseFormItemInputCommonProps>, { formItemContext, disableIdGeneration, disableIdManagement, }: {
+export declare const useFormItemInputId: (props: Partial<IUseFormItemInputCommonProps>, { formItemContext, disableIdGeneration, disableIdManagement, inputDisabled, }: {
     formItemContext?: FormItemContext;
     disableIdGeneration?: ComputedRef<boolean> | Ref<boolean>;
     disableIdManagement?: ComputedRef<boolean> | Ref<boolean>;
+    inputDisabled?: Ref<boolean>;
 }) => {
     isLabeledByFormItem: ComputedRef<boolean>;
     inputId: Ref<string | undefined>;

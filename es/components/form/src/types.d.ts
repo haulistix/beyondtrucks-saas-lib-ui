@@ -1,4 +1,4 @@
-import type { SetupContext, UnwrapRef } from 'vue';
+import type { Ref, SetupContext, UnwrapRef } from 'vue';
 import type { RuleItem, ValidateError, ValidateFieldsError } from 'async-validator';
 import type { ComponentSize } from 'element-plus/es/constants';
 import type { Arrayable, FieldPath } from 'element-plus/es/utils';
@@ -39,6 +39,7 @@ export interface FormItemContext extends FormItemProps {
     propString: string;
     addInputId: (id: string) => void;
     removeInputId: (id: string) => void;
+    addInputDisabled?: (disabled: Ref<boolean>) => () => void;
     validate: (trigger: string, callback?: FormValidateCallback) => FormValidationResult;
     resetField(): void;
     clearValidate(): void;

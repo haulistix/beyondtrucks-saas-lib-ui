@@ -1,6 +1,6 @@
 import { defineComponent, useAttrs, useSlots, computed, shallowRef, ref, nextTick, watch, onMounted, toRef, openBlock, createElementBlock, normalizeClass, unref, normalizeStyle, createCommentVNode, Fragment, renderSlot, createVNode, withCtx, createElementVNode, createBlock, resolveDynamicComponent, mergeProps, createSlots, withModifiers, toDisplayString } from 'vue';
 import { ElIcon } from '../../icon/index.mjs';
-import ElTooltip from '../../tooltip/src/tooltip2.mjs';
+import ElTooltip from '../../tooltip/src/tooltip.mjs';
 import ElFloatLabel from '../../tooltip/src/float-label.mjs';
 import { useResizeObserver, isClient } from '@vueuse/core';
 import { isNil } from 'lodash-unified';
@@ -9,7 +9,7 @@ import { calcTextareaHeight, looseToNumber } from './utils.mjs';
 import _export_sfc from '../../../_virtual/plugin-vue_export-helper.mjs';
 import { useAttrs as useAttrs$1 } from '../../../hooks/use-attrs/index.mjs';
 import { useFormItem, useFormItemInputId } from '../../form/src/hooks/use-form-item.mjs';
-import { useFormSize, useFormDisabled } from '../../form/src/hooks/use-form-common-props.mjs';
+import { useFormDisabled, useFormSize } from '../../form/src/hooks/use-form-common-props.mjs';
 import { useFocusController } from '../../../hooks/use-focus-controller/index.mjs';
 import { ValidateComponentsMap } from '../../../utils/vue/icon.mjs';
 import { useComposition } from '../../../hooks/use-composition/index.mjs';
@@ -63,11 +63,12 @@ const _sfc_main = /* @__PURE__ */ defineComponent({
       nsInput.is("focus", isFocused.value)
     ]);
     const { form: elForm, formItem: elFormItem } = useFormItem();
+    const inputDisabled = useFormDisabled();
     const { inputId } = useFormItemInputId(props, {
-      formItemContext: elFormItem
+      formItemContext: elFormItem,
+      inputDisabled
     });
     const inputSize = useFormSize();
-    const inputDisabled = useFormDisabled();
     const nsInput = useNamespace("input");
     const nsTextarea = useNamespace("textarea");
     const input = shallowRef();

@@ -38096,6 +38096,18 @@
 
   const ElInputDown = withInstall(InputDown);
 
+  function useFloatingSelection(props, {
+    expanded,
+    selectRef
+  }) {
+    const floating = vue.computed(() => props.multiple && expanded.value);
+    const floatingMinHeight = vue.ref();
+    vue.watch(floating, (open) => {
+      floatingMinHeight.value = open && selectRef.value ? `${selectRef.value.offsetHeight}px` : void 0;
+    }, { flush: "sync" });
+    return { floating, floatingMinHeight };
+  }
+
   var safeIsNaN = Number.isNaN || function ponyfill(value) {
     return typeof value === "number" && value !== value;
   };
@@ -42171,6 +42183,7 @@
         ...vue.toRefs(props),
         modelValue
       }), emit);
+      const { floating, floatingMinHeight } = useFloatingSelection(props, API);
       const floatLabelRef = vue.ref();
       const {
         tooltip: selectionTooltip,
@@ -42244,6 +42257,8 @@
       });
       return {
         ...API,
+        floating,
+        floatingMinHeight,
         selectionTooltip,
         floatLabelRef,
         handleSelectionMouseMove,
@@ -42281,12 +42296,14 @@
         _ctx.nsSelect.m(_ctx.selectSize),
         _ctx.nsSelect.m(_ctx.inputType),
         _ctx.nsSelect.is("expanded", _ctx.$props.expand),
+        _ctx.nsSelect.is("floating", _ctx.floating),
         {
           [_ctx.nsSelect.m("inputType")]: !!_ctx.inputType,
-          [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue
-        },
-        _ctx.multiple && _ctx.isFocused ? "multi-select" : ""
+          [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue,
+          "multi-select": _ctx.multiple && _ctx.isFocused
+        }
       ]),
+      style: vue.normalizeStyle({ minHeight: _ctx.floatingMinHeight }),
       onMouseenter: ($event) => _ctx.states.inputHovering = true,
       onMouseleave: ($event) => _ctx.states.inputHovering = false
     }, [
@@ -42758,7 +42775,7 @@
           return (_a = _ctx.floatLabelRef) == null ? void 0 : _a.hide();
         }
       }, null, 8, ["visible", "virtual-ref", "content", "teleported", "append-to", "onBeforeShow"])) : vue.createCommentVNode("v-if", true)
-    ], 42, ["onMouseenter", "onMouseleave"])), [
+    ], 46, ["onMouseenter", "onMouseleave"])), [
       [_directive_click_outside, _ctx.handleSelectClickOutside, _ctx.popperRef]
     ]);
   }
@@ -46954,6 +46971,7 @@
         modelValue
       });
       const API = useSelect$1(_props, emit);
+      const { floating, floatingMinHeight } = useFloatingSelection(props, API);
       const floatLabelRef = vue.ref();
       const {
         tooltip: selectionTooltip,
@@ -47082,6 +47100,8 @@
       });
       return {
         ...API,
+        floating,
+        floatingMinHeight,
         selectionTooltip,
         floatLabelRef,
         handleSelectionMouseMove,
@@ -47128,12 +47148,14 @@
         _ctx.nsSelect.m(_ctx.selectSize),
         _ctx.nsSelect.m(_ctx.inputType),
         _ctx.nsSelect.is("expanded", _ctx.$props.expand),
+        _ctx.nsSelect.is("floating", _ctx.floating),
         {
           [_ctx.nsSelect.m("inputType")]: !!_ctx.inputType,
-          [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue
-        },
-        _ctx.multiple && _ctx.isFocused ? "multi-select" : ""
+          [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue,
+          "multi-select": _ctx.multiple && _ctx.isFocused
+        }
       ]),
+      style: vue.normalizeStyle({ minHeight: _ctx.floatingMinHeight }),
       [vue.toHandlerKey(_ctx.mouseEnterEventName)]: ($event) => _ctx.states.inputHovering = true,
       onMouseleave: ($event) => _ctx.states.inputHovering = false
     }, [

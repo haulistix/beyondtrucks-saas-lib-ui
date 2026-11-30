@@ -17066,6 +17066,8 @@ declare const _default_75: DefineComponent<{
     };
     props: EpPropFinalized<(new (...args: any[]) => Props_2) | (() => Props_2) | ((new (...args: any[]) => Props_2) | (() => Props_2))[], unknown, unknown, () => Required<Props_2>, boolean>;
 }, {
+    floating: ComputedRef<boolean>;
+    floatingMinHeight: Ref<string | undefined>;
     selectionTooltip: {
         visible: boolean;
         content: string;
@@ -17940,6 +17942,8 @@ declare const _default_78: DefineComponent<{
         __epPropKey: true;
     };
 }, {
+    floating: ComputedRef<boolean>;
+    floatingMinHeight: Ref<string | undefined>;
     selectionTooltip: {
         visible: boolean;
         content: string;

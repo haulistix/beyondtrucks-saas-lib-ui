@@ -137,6 +137,8 @@ declare const _default: import("vue").DefineComponent<{
     };
     props: import("element-plus/es/utils").EpPropFinalized<(new (...args: any[]) => import("element-plus/es/components/select-v2/src/useProps").Props) | (() => import("element-plus/es/components/select-v2/src/useProps").Props) | ((new (...args: any[]) => import("element-plus/es/components/select-v2/src/useProps").Props) | (() => import("element-plus/es/components/select-v2/src/useProps").Props))[], unknown, unknown, () => Required<import("element-plus/es/components/select-v2/src/useProps").Props>, boolean>;
 }, {
+    floating: import("vue").ComputedRef<boolean>;
+    floatingMinHeight: import("vue").Ref<string | undefined>;
     selectionTooltip: {
         visible: boolean;
         content: string;

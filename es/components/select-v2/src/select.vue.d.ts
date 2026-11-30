@@ -244,6 +244,8 @@ declare const _default: import("vue").DefineComponent<{
         __epPropKey: true;
     };
 }, {
+    floating: import("vue").ComputedRef<boolean>;
+    floatingMinHeight: import("vue").Ref<string | undefined>;
     selectionTooltip: {
         visible: boolean;
         content: string;

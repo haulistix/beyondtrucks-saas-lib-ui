@@ -38092,6 +38092,18 @@ var InputDown = /* @__PURE__ */ _export_sfc(_sfc_main$1e, [["__file", "input-dow
 
 const ElInputDown = withInstall(InputDown);
 
+function useFloatingSelection(props, {
+  expanded,
+  selectRef
+}) {
+  const floating = computed(() => props.multiple && expanded.value);
+  const floatingMinHeight = ref();
+  watch(floating, (open) => {
+    floatingMinHeight.value = open && selectRef.value ? `${selectRef.value.offsetHeight}px` : void 0;
+  }, { flush: "sync" });
+  return { floating, floatingMinHeight };
+}
+
 var safeIsNaN = Number.isNaN || function ponyfill(value) {
   return typeof value === "number" && value !== value;
 };
@@ -42167,6 +42179,7 @@ const _sfc_main$1b = defineComponent({
       ...toRefs(props),
       modelValue
     }), emit);
+    const { floating, floatingMinHeight } = useFloatingSelection(props, API);
     const floatLabelRef = ref();
     const {
       tooltip: selectionTooltip,
@@ -42240,6 +42253,8 @@ const _sfc_main$1b = defineComponent({
     });
     return {
       ...API,
+      floating,
+      floatingMinHeight,
       selectionTooltip,
       floatLabelRef,
       handleSelectionMouseMove,
@@ -42277,12 +42292,14 @@ function _sfc_render$c(_ctx, _cache, $props, $setup, $data, $options) {
       _ctx.nsSelect.m(_ctx.selectSize),
       _ctx.nsSelect.m(_ctx.inputType),
       _ctx.nsSelect.is("expanded", _ctx.$props.expand),
+      _ctx.nsSelect.is("floating", _ctx.floating),
       {
         [_ctx.nsSelect.m("inputType")]: !!_ctx.inputType,
-        [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue
-      },
-      _ctx.multiple && _ctx.isFocused ? "multi-select" : ""
+        [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue,
+        "multi-select": _ctx.multiple && _ctx.isFocused
+      }
     ]),
+    style: normalizeStyle({ minHeight: _ctx.floatingMinHeight }),
     onMouseenter: ($event) => _ctx.states.inputHovering = true,
     onMouseleave: ($event) => _ctx.states.inputHovering = false
   }, [
@@ -42754,7 +42771,7 @@ function _sfc_render$c(_ctx, _cache, $props, $setup, $data, $options) {
         return (_a = _ctx.floatLabelRef) == null ? void 0 : _a.hide();
       }
     }, null, 8, ["visible", "virtual-ref", "content", "teleported", "append-to", "onBeforeShow"])) : createCommentVNode("v-if", true)
-  ], 42, ["onMouseenter", "onMouseleave"])), [
+  ], 46, ["onMouseenter", "onMouseleave"])), [
     [_directive_click_outside, _ctx.handleSelectClickOutside, _ctx.popperRef]
   ]);
 }
@@ -46950,6 +46967,7 @@ const _sfc_main$Z = defineComponent({
       modelValue
     });
     const API = useSelect$1(_props, emit);
+    const { floating, floatingMinHeight } = useFloatingSelection(props, API);
     const floatLabelRef = ref();
     const {
       tooltip: selectionTooltip,
@@ -47078,6 +47096,8 @@ const _sfc_main$Z = defineComponent({
     });
     return {
       ...API,
+      floating,
+      floatingMinHeight,
       selectionTooltip,
       floatLabelRef,
       handleSelectionMouseMove,
@@ -47124,12 +47144,14 @@ function _sfc_render$8(_ctx, _cache) {
       _ctx.nsSelect.m(_ctx.selectSize),
       _ctx.nsSelect.m(_ctx.inputType),
       _ctx.nsSelect.is("expanded", _ctx.$props.expand),
+      _ctx.nsSelect.is("floating", _ctx.floating),
       {
         [_ctx.nsSelect.m("inputType")]: !!_ctx.inputType,
-        [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue
-      },
-      _ctx.multiple && _ctx.isFocused ? "multi-select" : ""
+        [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue,
+        "multi-select": _ctx.multiple && _ctx.isFocused
+      }
     ]),
+    style: normalizeStyle({ minHeight: _ctx.floatingMinHeight }),
     [toHandlerKey(_ctx.mouseEnterEventName)]: ($event) => _ctx.states.inputHovering = true,
     onMouseleave: ($event) => _ctx.states.inputHovering = false
   }, [

@@ -22,6 +22,19 @@
   vertical-align: middle;
   width: getCssVar('select-width');
 
+  @include when(floating) {
+    z-index: 10;
+
+    > .#{$namespace}-select__container {
+      position: absolute;
+      inset: 0 0 auto;
+    }
+
+    .#{$namespace}-select__selection.is-near {
+      flex-wrap: wrap;
+    }
+  }
+
   @include e(container) {
     display: flex;
     align-items: stretch;
@@ -96,9 +109,6 @@
       border-color: getCssVar('color-primary') !important;
       .select-visible.float-label {
         @include select-float-label
-      }
-      .el-select__selection.is-near {
-        flex-wrap: wrap;
       }
     }
     @include when(value) {

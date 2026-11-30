@@ -1,9 +1,10 @@
-import { defineComponent, computed, reactive, toRefs, ref, watch, provide, resolveComponent, resolveDirective, withDirectives, openBlock, createElementBlock, normalizeClass, createVNode, withCtx, createElementVNode, withModifiers, createBlock, createSlots, renderSlot, createCommentVNode, toDisplayString, Fragment, renderList, normalizeStyle, createTextVNode, withKeys, vModelText, vShow, normalizeProps, guardReactiveProps } from 'vue';
+import { defineComponent, computed, reactive, toRefs, ref, watch, provide, resolveComponent, resolveDirective, withDirectives, openBlock, createElementBlock, normalizeClass, normalizeStyle, createVNode, withCtx, createElementVNode, withModifiers, createBlock, createSlots, renderSlot, createCommentVNode, toDisplayString, Fragment, renderList, createTextVNode, withKeys, vModelText, vShow, normalizeProps, guardReactiveProps } from 'vue';
 import { ElTooltip } from '../../tooltip/index.mjs';
 import ElFloatLabel from '../../tooltip/src/float-label.mjs';
 import { ElTag } from '../../tag/index.mjs';
 import { ElIcon } from '../../icon/index.mjs';
 import { ElCheckbox } from '../../checkbox/index.mjs';
+import { useFloatingSelection } from '../../select/src/useFloatingSelection.mjs';
 import ElSelectMenu from './select-dropdown.mjs';
 import useSelect from './useSelect.mjs';
 import { useSelectionTooltip } from '../../select/src/useSelectionTooltip.mjs';
@@ -42,6 +43,7 @@ const _sfc_main = defineComponent({
       ...toRefs(props),
       modelValue
     }), emit);
+    const { floating, floatingMinHeight } = useFloatingSelection(props, API);
     const floatLabelRef = ref();
     const {
       tooltip: selectionTooltip,
@@ -115,6 +117,8 @@ const _sfc_main = defineComponent({
     });
     return {
       ...API,
+      floating,
+      floatingMinHeight,
       selectionTooltip,
       floatLabelRef,
       handleSelectionMouseMove,
@@ -152,12 +156,14 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
       _ctx.nsSelect.m(_ctx.selectSize),
       _ctx.nsSelect.m(_ctx.inputType),
       _ctx.nsSelect.is("expanded", _ctx.$props.expand),
+      _ctx.nsSelect.is("floating", _ctx.floating),
       {
         [_ctx.nsSelect.m("inputType")]: !!_ctx.inputType,
-        [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue
-      },
-      _ctx.multiple && _ctx.isFocused ? "multi-select" : ""
+        [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue,
+        "multi-select": _ctx.multiple && _ctx.isFocused
+      }
     ]),
+    style: normalizeStyle({ minHeight: _ctx.floatingMinHeight }),
     onMouseenter: ($event) => _ctx.states.inputHovering = true,
     onMouseleave: ($event) => _ctx.states.inputHovering = false
   }, [
@@ -629,7 +635,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
         return (_a = _ctx.floatLabelRef) == null ? void 0 : _a.hide();
       }
     }, null, 8, ["visible", "virtual-ref", "content", "teleported", "append-to", "onBeforeShow"])) : createCommentVNode("v-if", true)
-  ], 42, ["onMouseenter", "onMouseleave"])), [
+  ], 46, ["onMouseenter", "onMouseleave"])), [
     [_directive_click_outside, _ctx.handleSelectClickOutside, _ctx.popperRef]
   ]);
 }

@@ -1,4 +1,4 @@
-import { defineComponent, getCurrentInstance, computed, reactive, toRefs, ref, watch, provide, onBeforeUnmount, resolveComponent, resolveDirective, withDirectives, openBlock, createElementBlock, normalizeClass, toHandlerKey, createVNode, withCtx, createElementVNode, withModifiers, createBlock, createSlots, renderSlot, createCommentVNode, toDisplayString, Fragment, renderList, normalizeStyle, createTextVNode, withKeys, vModelText, mergeProps, normalizeProps, vShow } from 'vue';
+import { defineComponent, getCurrentInstance, computed, reactive, toRefs, ref, watch, provide, onBeforeUnmount, resolveComponent, resolveDirective, withDirectives, openBlock, createElementBlock, normalizeClass, normalizeStyle, toHandlerKey, createVNode, withCtx, createElementVNode, withModifiers, createBlock, createSlots, renderSlot, createCommentVNode, toDisplayString, Fragment, renderList, createTextVNode, withKeys, vModelText, mergeProps, normalizeProps, vShow } from 'vue';
 import { ElTooltip } from '../../tooltip/index.mjs';
 import ElFloatLabel from '../../tooltip/src/float-label.mjs';
 import { ElScrollbar } from '../../scrollbar/index.mjs';
@@ -9,6 +9,7 @@ import { useProps } from '../../select-v2/src/useProps.mjs';
 import Option from './option2.mjs';
 import ElSelectMenu from './select-dropdown.mjs';
 import { useSelect } from './useSelect.mjs';
+import { useFloatingSelection } from './useFloatingSelection.mjs';
 import { useSelectionTooltip } from './useSelectionTooltip.mjs';
 import { selectKey } from './token.mjs';
 import ElOptions from './options.mjs';
@@ -75,6 +76,7 @@ const _sfc_main = defineComponent({
       modelValue
     });
     const API = useSelect(_props, emit);
+    const { floating, floatingMinHeight } = useFloatingSelection(props, API);
     const floatLabelRef = ref();
     const {
       tooltip: selectionTooltip,
@@ -203,6 +205,8 @@ const _sfc_main = defineComponent({
     });
     return {
       ...API,
+      floating,
+      floatingMinHeight,
       selectionTooltip,
       floatLabelRef,
       handleSelectionMouseMove,
@@ -249,12 +253,14 @@ function _sfc_render(_ctx, _cache) {
       _ctx.nsSelect.m(_ctx.selectSize),
       _ctx.nsSelect.m(_ctx.inputType),
       _ctx.nsSelect.is("expanded", _ctx.$props.expand),
+      _ctx.nsSelect.is("floating", _ctx.floating),
       {
         [_ctx.nsSelect.m("inputType")]: !!_ctx.inputType,
-        [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue
-      },
-      _ctx.multiple && _ctx.isFocused ? "multi-select" : ""
+        [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue,
+        "multi-select": _ctx.multiple && _ctx.isFocused
+      }
     ]),
+    style: normalizeStyle({ minHeight: _ctx.floatingMinHeight }),
     [toHandlerKey(_ctx.mouseEnterEventName)]: ($event) => _ctx.states.inputHovering = true,
     onMouseleave: ($event) => _ctx.states.inputHovering = false
   }, [

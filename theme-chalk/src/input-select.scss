@@ -116,7 +116,7 @@
     }
   }
 
-  &:not(.is-expanded) .#{$namespace}-select.multi-select {
+  &:not(.is-expanded) .#{$namespace}-select.is-floating {
     .#{$namespace}-select__container,
     .#{$namespace}-select__wrapper {
       height: auto;

@@ -139,7 +139,9 @@
       }
 
       @include e(selected-item) {
-        color: getCssVar('select-disabled-color');
+        &:not(.is-transparent) {
+          color: getCssVar('select-disabled-color');
+        }
       }
 
       @include e(caret) {

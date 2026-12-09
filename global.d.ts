@@ -16,6 +16,7 @@ declare module 'vue' {
     ElBreadcrumbItem: typeof import('element-plus')['ElBreadcrumbItem']
     ElButton: typeof import('element-plus')['ElButton']
     ElButtonGroup: typeof import('element-plus')['ElButtonGroup']
+    ElButtonSelect: typeof import('element-plus')['ElButtonSelect']
     ElCalendar: typeof import('element-plus')['ElCalendar']
     ElCard: typeof import('element-plus')['ElCard']
     ElCarousel: typeof import('element-plus')['ElCarousel']

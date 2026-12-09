@@ -134,10 +134,10 @@ declare const _default: import("vue").DefineComponent<{
     minWidth: string | number;
     type: string;
     required: boolean;
-    resizable: boolean;
     showOverflowTooltip: boolean | Partial<Pick<import("element-plus").ElTooltipProps, "offset" | "transition" | "placement" | "effect" | "showAfter" | "hideAfter" | "popperOptions" | "enterable" | "popperClass" | "appendTo" | "showArrow">> | undefined;
     sortOrders: (import("../table/defaults").TableSortOrder | null)[];
     sortable: string | boolean;
+    resizable: boolean;
     reserveSelection: boolean;
     showSelectionTooltip: boolean;
     filterMultiple: boolean;

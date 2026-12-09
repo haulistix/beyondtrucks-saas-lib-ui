@@ -10,11 +10,11 @@ import { PICKER_POPPER_OPTIONS_INJECTION_KEY, PICKER_BASE_INJECTION_KEY } from '
 import { commonPickerProps } from './props.mjs';
 import PickerRangeTrigger from './picker-range-trigger.mjs';
 import _export_sfc from '../../../../_virtual/plugin-vue_export-helper.mjs';
-import { useEmptyValues } from '../../../../hooks/use-empty-values/index.mjs';
 import { UPDATE_MODEL_EVENT, CHANGE_EVENT } from '../../../../constants/event.mjs';
 import { useLocale } from '../../../../hooks/use-locale/index.mjs';
 import { useNamespace } from '../../../../hooks/use-namespace/index.mjs';
 import { useFormItem } from '../../../form/src/hooks/use-form-item.mjs';
+import { useEmptyValues } from '../../../../hooks/use-empty-values/index.mjs';
 import { useFocusController } from '../../../../hooks/use-focus-controller/index.mjs';
 import { debugWarn } from '../../../../utils/error.mjs';
 import { isArray, NOOP } from '@vue/shared';

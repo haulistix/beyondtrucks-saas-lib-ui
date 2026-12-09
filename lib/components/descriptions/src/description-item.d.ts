@@ -55,9 +55,9 @@ declare const DescriptionItem: import("vue").DefineComponent<{
     minWidth: import("element-plus/es/utils").EpPropMergeType<(NumberConstructor | StringConstructor)[], unknown, unknown>;
     className: string;
     labelWidth: import("element-plus/es/utils").EpPropMergeType<(NumberConstructor | StringConstructor)[], unknown, unknown>;
+    labelClassName: string;
     align: import("element-plus/es/utils").EpPropMergeType<StringConstructor, "center" | "left" | "right", unknown>;
     rowspan: number;
-    labelClassName: string;
 }>;
 export default DescriptionItem;
 export type DescriptionItemProps = ExtractPropTypes<typeof descriptionItemProps>;

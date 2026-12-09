@@ -6,6 +6,7 @@ export * from './backtop';
 export * from './badge';
 export * from './breadcrumb';
 export * from './button';
+export * from './button-select';
 export * from './calendar';
 export * from './card';
 export * from './carousel';

@@ -68,8 +68,8 @@ declare const __VLS_component: import("vue").DefineComponent<{
     scrollToNode: (key: import("./types").TreeKey, strategy?: import("element-plus/es/components/virtual-list").Alignment) => void;
     scrollTo: (offset: number) => void;
 }, unknown, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {
-    check: (data: import("element-plus").TreeNodeData, checkedInfo: import("./types").CheckedInfo) => void;
     "current-change": (data: import("element-plus").TreeNodeData, node: import("./types").TreeNode) => void;
+    check: (data: import("element-plus").TreeNodeData, checkedInfo: import("./types").CheckedInfo) => void;
     "node-drop": (data: import("element-plus").TreeNodeData, node: import("./types").TreeNode, e: DragEvent) => void;
     "node-expand": (data: import("element-plus").TreeNodeData, node: import("./types").TreeNode) => void;
     "check-change": (data: import("element-plus").TreeNodeData, checked: boolean) => void;
@@ -136,13 +136,13 @@ declare const __VLS_component: import("vue").DefineComponent<{
     readonly data: import("./types").TreeData;
     readonly height: number;
     readonly props: import("./types").TreeOptionProps;
+    readonly perfMode: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly scrollbarAlwaysOn: boolean;
+    readonly itemSize: number;
     readonly checkStrictly: boolean;
     readonly checkOnClickNode: boolean;
     readonly checkOnClickLeaf: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly accordion: boolean;
-    readonly perfMode: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly scrollbarAlwaysOn: boolean;
-    readonly itemSize: number;
     readonly indent: number;
     readonly defaultCheckedKeys: import("./types").TreeKey[];
     readonly defaultExpandedKeys: import("./types").TreeKey[];

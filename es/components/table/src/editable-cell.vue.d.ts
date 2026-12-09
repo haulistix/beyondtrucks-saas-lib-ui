@@ -120,10 +120,10 @@ declare const __VLS_component: import("vue").DefineComponent<{
 }, {
     options: any[];
     clearable: boolean;
+    selectProps: Record<string, any>;
     editor: "input" | "select";
     isNumber: NumericLimit;
     inputProps: Record<string, any>;
-    selectProps: Record<string, any>;
     selectKey: string[];
 }>;
 declare const _default: __VLS_WithTemplateSlots<typeof __VLS_component, ReturnType<typeof __VLS_template>>;

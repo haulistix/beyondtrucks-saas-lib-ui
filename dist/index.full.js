@@ -12588,11 +12588,11 @@
   };
 
   const COMPONENT_NAME$o = "ElAffix";
-  const __default__$1Z = vue.defineComponent({
+  const __default__$1_ = vue.defineComponent({
     name: COMPONENT_NAME$o
   });
-  const _sfc_main$2G = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1Z,
+  const _sfc_main$2H = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1_,
     props: affixProps,
     emits: affixEmits,
     setup(__props, { expose, emit }) {
@@ -12708,7 +12708,7 @@
       };
     }
   });
-  var Affix = /* @__PURE__ */ _export_sfc(_sfc_main$2G, [["__file", "affix.vue"]]);
+  var Affix = /* @__PURE__ */ _export_sfc(_sfc_main$2H, [["__file", "affix.vue"]]);
 
   const ElAffix = withInstall(Affix);
 
@@ -12721,12 +12721,12 @@
     }
   });
 
-  const __default__$1Y = vue.defineComponent({
+  const __default__$1Z = vue.defineComponent({
     name: "ElIcon",
     inheritAttrs: false
   });
-  const _sfc_main$2F = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1Y,
+  const _sfc_main$2G = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1Z,
     props: iconProps,
     setup(__props) {
       const props = __props;
@@ -12755,7 +12755,7 @@
       };
     }
   });
-  var ElIcon$1 = /* @__PURE__ */ _export_sfc(_sfc_main$2F, [["__file", "icon.vue"]]);
+  var ElIcon$1 = /* @__PURE__ */ _export_sfc(_sfc_main$2G, [["__file", "icon.vue"]]);
 
   const ElIcon = withInstall(ElIcon$1);
 
@@ -12797,11 +12797,11 @@
     close: (evt) => isUndefined(evt) || evt instanceof Event
   };
 
-  const __default__$1X = vue.defineComponent({
+  const __default__$1Y = vue.defineComponent({
     name: "ElAlert"
   });
-  const _sfc_main$2E = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1X,
+  const _sfc_main$2F = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1Y,
     props: alertProps,
     emits: alertEmits,
     setup(__props, { emit }) {
@@ -12890,7 +12890,7 @@
       };
     }
   });
-  var Alert = /* @__PURE__ */ _export_sfc(_sfc_main$2E, [["__file", "alert.vue"]]);
+  var Alert = /* @__PURE__ */ _export_sfc(_sfc_main$2F, [["__file", "alert.vue"]]);
 
   const ElAlert = withInstall(Alert);
 
@@ -13078,11 +13078,11 @@
   };
 
   const COMPONENT_NAME$n = "ElForm";
-  const __default__$1W = vue.defineComponent({
+  const __default__$1X = vue.defineComponent({
     name: COMPONENT_NAME$n
   });
-  const _sfc_main$2D = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1W,
+  const _sfc_main$2E = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1X,
     props: formProps,
     emits: formEmits,
     setup(__props, { expose, emit }) {
@@ -13225,7 +13225,7 @@
       };
     }
   });
-  var Form = /* @__PURE__ */ _export_sfc(_sfc_main$2D, [["__file", "form.vue"]]);
+  var Form = /* @__PURE__ */ _export_sfc(_sfc_main$2E, [["__file", "form.vue"]]);
 
   function _extends() {
     _extends = Object.assign ? Object.assign.bind() : function(target) {
@@ -14410,11 +14410,11 @@
     }
   });
 
-  const __default__$1V = vue.defineComponent({
+  const __default__$1W = vue.defineComponent({
     name: "ElFormItem"
   });
-  const _sfc_main$2C = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1V,
+  const _sfc_main$2D = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1W,
     props: formItemProps,
     setup(__props, { expose }) {
       const props = __props;
@@ -14751,7 +14751,7 @@
       };
     }
   });
-  var FormItem = /* @__PURE__ */ _export_sfc(_sfc_main$2C, [["__file", "form-item.vue"]]);
+  var FormItem = /* @__PURE__ */ _export_sfc(_sfc_main$2D, [["__file", "form-item.vue"]]);
 
   const ElForm = withInstall(Form, {
     FormItem
@@ -14784,12 +14784,12 @@
   });
   const usePopperProps = popperProps;
 
-  const __default__$1U = vue.defineComponent({
+  const __default__$1V = vue.defineComponent({
     name: "ElPopper",
     inheritAttrs: false
   });
-  const _sfc_main$2B = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1U,
+  const _sfc_main$2C = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1V,
     props: popperProps,
     setup(__props, { expose }) {
       const props = __props;
@@ -14812,14 +14812,14 @@
       };
     }
   });
-  var Popper = /* @__PURE__ */ _export_sfc(_sfc_main$2B, [["__file", "popper.vue"]]);
+  var Popper = /* @__PURE__ */ _export_sfc(_sfc_main$2C, [["__file", "popper.vue"]]);
 
-  const __default__$1T = vue.defineComponent({
+  const __default__$1U = vue.defineComponent({
     name: "ElPopperArrow",
     inheritAttrs: false
   });
-  const _sfc_main$2A = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1T,
+  const _sfc_main$2B = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1U,
     setup(__props, { expose }) {
       const ns = useNamespace("popper");
       const { arrowRef, arrowStyle } = vue.inject(POPPER_CONTENT_INJECTION_KEY, void 0);
@@ -14840,7 +14840,7 @@
       };
     }
   });
-  var ElPopperArrow = /* @__PURE__ */ _export_sfc(_sfc_main$2A, [["__file", "arrow.vue"]]);
+  var ElPopperArrow = /* @__PURE__ */ _export_sfc(_sfc_main$2B, [["__file", "arrow.vue"]]);
 
   const NAME = "ElOnlyChild";
   const OnlyChild = vue.defineComponent({
@@ -14926,12 +14926,12 @@
   });
   const usePopperTriggerProps = popperTriggerProps;
 
-  const __default__$1S = vue.defineComponent({
+  const __default__$1T = vue.defineComponent({
     name: "ElPopperTrigger",
     inheritAttrs: false
   });
-  const _sfc_main$2z = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1S,
+  const _sfc_main$2A = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1T,
     props: popperTriggerProps,
     setup(__props, { expose }) {
       const props = __props;
@@ -15042,7 +15042,7 @@
       };
     }
   });
-  var ElPopperTrigger = /* @__PURE__ */ _export_sfc(_sfc_main$2z, [["__file", "trigger.vue"]]);
+  var ElPopperTrigger = /* @__PURE__ */ _export_sfc(_sfc_main$2A, [["__file", "trigger.vue"]]);
 
   const FOCUS_AFTER_TRAPPED = "focus-trap.focus-after-trapped";
   const FOCUS_AFTER_RELEASED = "focus-trap.focus-after-released";
@@ -15192,7 +15192,7 @@
     });
   };
 
-  const _sfc_main$2y = vue.defineComponent({
+  const _sfc_main$2z = vue.defineComponent({
     name: "ElFocusTrap",
     inheritAttrs: false,
     props: {
@@ -15440,7 +15440,7 @@
   function _sfc_render$o(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.renderSlot(_ctx.$slots, "default", { handleKeydown: _ctx.onKeydown });
   }
-  var ElFocusTrap = /* @__PURE__ */ _export_sfc(_sfc_main$2y, [["render", _sfc_render$o], ["__file", "focus-trap.vue"]]);
+  var ElFocusTrap = /* @__PURE__ */ _export_sfc(_sfc_main$2z, [["render", _sfc_render$o], ["__file", "focus-trap.vue"]]);
 
   const popperArrowProps = buildProps({
     arrowOffset: {
@@ -15737,11 +15737,11 @@
     };
   };
 
-  const __default__$1R = vue.defineComponent({
+  const __default__$1S = vue.defineComponent({
     name: "ElPopperContent"
   });
-  const _sfc_main$2x = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1R,
+  const _sfc_main$2y = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1S,
     props: popperContentProps,
     emits: popperContentEmits,
     setup(__props, { expose, emit }) {
@@ -15856,7 +15856,7 @@
       };
     }
   });
-  var ElPopperContent = /* @__PURE__ */ _export_sfc(_sfc_main$2x, [["__file", "content.vue"]]);
+  var ElPopperContent = /* @__PURE__ */ _export_sfc(_sfc_main$2y, [["__file", "content.vue"]]);
 
   const ElPopper = withInstall(Popper);
 
@@ -15870,7 +15870,7 @@
     disabled: Boolean
   });
 
-  const _sfc_main$2w = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$2x = /* @__PURE__ */ vue.defineComponent({
     __name: "teleport",
     props: teleportProps,
     setup(__props) {
@@ -15884,7 +15884,7 @@
       };
     }
   });
-  var Teleport = /* @__PURE__ */ _export_sfc(_sfc_main$2w, [["__file", "teleport.vue"]]);
+  var Teleport = /* @__PURE__ */ _export_sfc(_sfc_main$2x, [["__file", "teleport.vue"]]);
 
   const ElTeleport = withInstall(Teleport);
   var ElTeleport$1 = ElTeleport;
@@ -15970,11 +15970,11 @@
     };
   };
 
-  const __default__$1Q = vue.defineComponent({
+  const __default__$1R = vue.defineComponent({
     name: "ElTooltipTrigger"
   });
-  const _sfc_main$2v = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1Q,
+  const _sfc_main$2w = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1R,
     props: useTooltipTriggerProps,
     setup(__props, { expose }) {
       const props = __props;
@@ -16040,7 +16040,7 @@
       };
     }
   });
-  var ElTooltipTrigger = /* @__PURE__ */ _export_sfc(_sfc_main$2v, [["__file", "trigger.vue"]]);
+  var ElTooltipTrigger = /* @__PURE__ */ _export_sfc(_sfc_main$2w, [["__file", "trigger.vue"]]);
 
   const overlayProps = buildProps({
     mask: {
@@ -16099,12 +16099,12 @@
 
   const ElOverlay = Overlay$1;
 
-  const __default__$1P = vue.defineComponent({
+  const __default__$1Q = vue.defineComponent({
     name: "ElTooltipContent",
     inheritAttrs: false
   });
-  const _sfc_main$2u = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1P,
+  const _sfc_main$2v = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1Q,
     props: useTooltipContentProps,
     setup(__props, { expose }) {
       var _a;
@@ -16330,13 +16330,13 @@
       };
     }
   });
-  var ElTooltipContent = /* @__PURE__ */ _export_sfc(_sfc_main$2u, [["__file", "content.vue"]]);
+  var ElTooltipContent = /* @__PURE__ */ _export_sfc(_sfc_main$2v, [["__file", "content.vue"]]);
 
-  const __default__$1O = vue.defineComponent({
+  const __default__$1P = vue.defineComponent({
     name: "ElTooltip"
   });
-  const _sfc_main$2t = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1O,
+  const _sfc_main$2u = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1P,
     props: useTooltipProps,
     emits: tooltipEmits,
     setup(__props, { expose, emit }) {
@@ -16505,14 +16505,14 @@
       };
     }
   });
-  var ElTooltip$1 = /* @__PURE__ */ _export_sfc(_sfc_main$2t, [["__file", "tooltip.vue"]]);
+  var ElTooltip$1 = /* @__PURE__ */ _export_sfc(_sfc_main$2u, [["__file", "tooltip.vue"]]);
 
-  const __default__$1N = vue.defineComponent({
+  const __default__$1O = vue.defineComponent({
     name: "ElFloatLabel",
     inheritAttrs: false
   });
-  const _sfc_main$2s = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1N,
+  const _sfc_main$2t = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1O,
     props: {
       text: null,
       immediate: { type: Boolean }
@@ -16589,7 +16589,7 @@
       };
     }
   });
-  var ElFloatLabel = /* @__PURE__ */ _export_sfc(_sfc_main$2s, [["__file", "float-label.vue"]]);
+  var ElFloatLabel = /* @__PURE__ */ _export_sfc(_sfc_main$2t, [["__file", "float-label.vue"]]);
 
   const inputProps = buildProps({
     isHoverSuffix: Boolean,
@@ -16811,12 +16811,12 @@
   }
 
   const COMPONENT_NAME$l = "ElInput";
-  const __default__$1M = vue.defineComponent({
+  const __default__$1N = vue.defineComponent({
     name: COMPONENT_NAME$l,
     inheritAttrs: false
   });
-  const _sfc_main$2r = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1M,
+  const _sfc_main$2s = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1N,
     props: inputProps,
     emits: inputEmits,
     setup(__props, { expose, emit }) {
@@ -17639,7 +17639,7 @@
       };
     }
   });
-  var Input = /* @__PURE__ */ _export_sfc(_sfc_main$2r, [["__file", "input.vue"]]);
+  var Input = /* @__PURE__ */ _export_sfc(_sfc_main$2s, [["__file", "input.vue"]]);
 
   const ElInput = withInstall(Input);
 
@@ -17689,7 +17689,7 @@
   });
 
   const COMPONENT_NAME$k = "Thumb";
-  const _sfc_main$2q = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$2r = /* @__PURE__ */ vue.defineComponent({
     __name: "thumb",
     props: thumbProps,
     setup(__props) {
@@ -17818,7 +17818,7 @@
       };
     }
   });
-  var Thumb = /* @__PURE__ */ _export_sfc(_sfc_main$2q, [["__file", "thumb.vue"]]);
+  var Thumb = /* @__PURE__ */ _export_sfc(_sfc_main$2r, [["__file", "thumb.vue"]]);
 
   const barProps = buildProps({
     always: {
@@ -17831,7 +17831,7 @@
     }
   });
 
-  const _sfc_main$2p = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$2q = /* @__PURE__ */ vue.defineComponent({
     __name: "bar",
     props: barProps,
     setup(__props, { expose }) {
@@ -17889,7 +17889,7 @@
       };
     }
   });
-  var Bar = /* @__PURE__ */ _export_sfc(_sfc_main$2p, [["__file", "bar.vue"]]);
+  var Bar = /* @__PURE__ */ _export_sfc(_sfc_main$2q, [["__file", "bar.vue"]]);
 
   const scrollbarProps = buildProps({
     distance: {
@@ -17948,11 +17948,11 @@
   };
 
   const COMPONENT_NAME$j = "ElScrollbar";
-  const __default__$1L = vue.defineComponent({
+  const __default__$1M = vue.defineComponent({
     name: COMPONENT_NAME$j
   });
-  const _sfc_main$2o = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1L,
+  const _sfc_main$2p = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1M,
     props: scrollbarProps,
     emits: scrollbarEmits,
     setup(__props, { expose, emit }) {
@@ -18160,7 +18160,7 @@
       };
     }
   });
-  var Scrollbar$1 = /* @__PURE__ */ _export_sfc(_sfc_main$2o, [["__file", "scrollbar.vue"]]);
+  var Scrollbar$1 = /* @__PURE__ */ _export_sfc(_sfc_main$2p, [["__file", "scrollbar.vue"]]);
 
   const ElScrollbar = withInstall(Scrollbar$1);
 
@@ -18240,12 +18240,12 @@
   };
 
   const COMPONENT_NAME$i = "ElAutocomplete";
-  const __default__$1K = vue.defineComponent({
+  const __default__$1L = vue.defineComponent({
     name: COMPONENT_NAME$i,
     inheritAttrs: false
   });
-  const _sfc_main$2n = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1K,
+  const _sfc_main$2o = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1L,
     props: autocompleteProps,
     emits: autocompleteEmits,
     setup(__props, { expose, emit }) {
@@ -18698,7 +18698,7 @@
       };
     }
   });
-  var Autocomplete = /* @__PURE__ */ _export_sfc(_sfc_main$2n, [["__file", "autocomplete.vue"]]);
+  var Autocomplete = /* @__PURE__ */ _export_sfc(_sfc_main$2o, [["__file", "autocomplete.vue"]]);
 
   const ElAutocomplete = withInstall(Autocomplete);
 
@@ -18732,11 +18732,11 @@
     error: (evt) => evt instanceof Event
   };
 
-  const __default__$1J = vue.defineComponent({
+  const __default__$1K = vue.defineComponent({
     name: "ElAvatar"
   });
-  const _sfc_main$2m = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1J,
+  const _sfc_main$2n = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1K,
     props: avatarProps,
     emits: avatarEmits,
     setup(__props, { emit }) {
@@ -18790,7 +18790,7 @@
       };
     }
   });
-  var Avatar = /* @__PURE__ */ _export_sfc(_sfc_main$2m, [["__file", "avatar.vue"]]);
+  var Avatar = /* @__PURE__ */ _export_sfc(_sfc_main$2n, [["__file", "avatar.vue"]]);
 
   const ElAvatar = withInstall(Avatar);
 
@@ -18851,11 +18851,11 @@
   };
 
   const COMPONENT_NAME$h = "ElBacktop";
-  const __default__$1I = vue.defineComponent({
+  const __default__$1J = vue.defineComponent({
     name: COMPONENT_NAME$h
   });
-  const _sfc_main$2l = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1I,
+  const _sfc_main$2m = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1J,
     props: backtopProps,
     emits: backtopEmits,
     setup(__props, { emit }) {
@@ -18894,7 +18894,7 @@
       };
     }
   });
-  var Backtop = /* @__PURE__ */ _export_sfc(_sfc_main$2l, [["__file", "backtop.vue"]]);
+  var Backtop = /* @__PURE__ */ _export_sfc(_sfc_main$2m, [["__file", "backtop.vue"]]);
 
   const ElBacktop = withInstall(Backtop);
 
@@ -18931,11 +18931,11 @@
     }
   });
 
-  const __default__$1H = vue.defineComponent({
+  const __default__$1I = vue.defineComponent({
     name: "ElBadge"
   });
-  const _sfc_main$2k = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1H,
+  const _sfc_main$2l = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1I,
     props: badgeProps,
     setup(__props, { expose }) {
       const props = __props;
@@ -18996,7 +18996,7 @@
       };
     }
   });
-  var Badge = /* @__PURE__ */ _export_sfc(_sfc_main$2k, [["__file", "badge.vue"]]);
+  var Badge = /* @__PURE__ */ _export_sfc(_sfc_main$2l, [["__file", "badge.vue"]]);
 
   const ElBadge = withInstall(Badge);
 
@@ -19012,11 +19012,11 @@
     }
   });
 
-  const __default__$1G = vue.defineComponent({
+  const __default__$1H = vue.defineComponent({
     name: "ElBreadcrumb"
   });
-  const _sfc_main$2j = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1G,
+  const _sfc_main$2k = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1H,
     props: breadcrumbProps,
     setup(__props) {
       const props = __props;
@@ -19043,7 +19043,7 @@
       };
     }
   });
-  var Breadcrumb = /* @__PURE__ */ _export_sfc(_sfc_main$2j, [["__file", "breadcrumb.vue"]]);
+  var Breadcrumb = /* @__PURE__ */ _export_sfc(_sfc_main$2k, [["__file", "breadcrumb.vue"]]);
 
   const breadcrumbItemProps = buildProps({
     to: {
@@ -19053,11 +19053,11 @@
     replace: Boolean
   });
 
-  const __default__$1F = vue.defineComponent({
+  const __default__$1G = vue.defineComponent({
     name: "ElBreadcrumbItem"
   });
-  const _sfc_main$2i = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1F,
+  const _sfc_main$2j = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1G,
     props: breadcrumbItemProps,
     setup(__props) {
       const props = __props;
@@ -19102,7 +19102,7 @@
       };
     }
   });
-  var BreadcrumbItem = /* @__PURE__ */ _export_sfc(_sfc_main$2i, [["__file", "breadcrumb-item.vue"]]);
+  var BreadcrumbItem = /* @__PURE__ */ _export_sfc(_sfc_main$2j, [["__file", "breadcrumb-item.vue"]]);
 
   const ElBreadcrumb = withInstall(Breadcrumb, {
     BreadcrumbItem
@@ -20202,11 +20202,11 @@
     });
   }
 
-  const __default__$1E = vue.defineComponent({
+  const __default__$1F = vue.defineComponent({
     name: "ElButton"
   });
-  const _sfc_main$2h = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1E,
+  const _sfc_main$2i = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1F,
     props: buttonProps,
     emits: buttonEmits,
     setup(__props, { expose, emit }) {
@@ -20283,18 +20283,18 @@
       };
     }
   });
-  var ElButton$1 = /* @__PURE__ */ _export_sfc(_sfc_main$2h, [["__file", "button.vue"]]);
+  var ElButton$1 = /* @__PURE__ */ _export_sfc(_sfc_main$2i, [["__file", "button.vue"]]);
 
   const buttonGroupProps = {
     size: buttonProps.size,
     type: buttonProps.type
   };
 
-  const __default__$1D = vue.defineComponent({
+  const __default__$1E = vue.defineComponent({
     name: "ElButtonGroup"
   });
-  const _sfc_main$2g = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1D,
+  const _sfc_main$2h = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1E,
     props: buttonGroupProps,
     setup(__props) {
       const props = __props;
@@ -20312,12 +20312,3899 @@
       };
     }
   });
-  var ButtonGroup = /* @__PURE__ */ _export_sfc(_sfc_main$2g, [["__file", "button-group.vue"]]);
+  var ButtonGroup = /* @__PURE__ */ _export_sfc(_sfc_main$2h, [["__file", "button-group.vue"]]);
 
   const ElButton = withInstall(ElButton$1, {
     ButtonGroup
   });
   const ElButtonGroup$1 = withNoopInstall(ButtonGroup);
+
+  const nodeList = /* @__PURE__ */ new Map();
+  if (isClient) {
+    let startClick;
+    document.addEventListener("mousedown", (e) => startClick = e);
+    document.addEventListener("mouseup", (e) => {
+      if (startClick) {
+        for (const handlers of nodeList.values()) {
+          for (const { documentHandler } of handlers) {
+            documentHandler(e, startClick);
+          }
+        }
+        startClick = void 0;
+      }
+    });
+  }
+  function createDocumentHandler(el, binding) {
+    let excludes = [];
+    if (isArray$1(binding.arg)) {
+      excludes = binding.arg;
+    } else if (isElement$2(binding.arg)) {
+      excludes.push(binding.arg);
+    }
+    return function(mouseup, mousedown) {
+      const popperRef = binding.instance.popperRef;
+      const mouseUpTarget = mouseup.target;
+      const mouseDownTarget = mousedown == null ? void 0 : mousedown.target;
+      const isBound = !binding || !binding.instance;
+      const isTargetExists = !mouseUpTarget || !mouseDownTarget;
+      const isContainedByEl = el.contains(mouseUpTarget) || el.contains(mouseDownTarget);
+      const isSelf = el === mouseUpTarget;
+      const isTargetExcluded = excludes.length && excludes.some((item) => item == null ? void 0 : item.contains(mouseUpTarget)) || excludes.length && excludes.includes(mouseDownTarget);
+      const isContainedByPopper = popperRef && (popperRef.contains(mouseUpTarget) || popperRef.contains(mouseDownTarget));
+      if (isBound || isTargetExists || isContainedByEl || isSelf || isTargetExcluded || isContainedByPopper) {
+        return;
+      }
+      binding.value(mouseup, mousedown);
+    };
+  }
+  const ClickOutside = {
+    beforeMount(el, binding) {
+      if (!nodeList.has(el)) {
+        nodeList.set(el, []);
+      }
+      nodeList.get(el).push({
+        documentHandler: createDocumentHandler(el, binding),
+        bindingFn: binding.value
+      });
+    },
+    updated(el, binding) {
+      if (!nodeList.has(el)) {
+        nodeList.set(el, []);
+      }
+      const handlers = nodeList.get(el);
+      const oldHandlerIndex = handlers.findIndex((item) => item.bindingFn === binding.oldValue);
+      const newHandler = {
+        documentHandler: createDocumentHandler(el, binding),
+        bindingFn: binding.value
+      };
+      if (oldHandlerIndex >= 0) {
+        handlers.splice(oldHandlerIndex, 1, newHandler);
+      } else {
+        handlers.push(newHandler);
+      }
+    },
+    unmounted(el) {
+      nodeList.delete(el);
+    }
+  };
+
+  const REPEAT_INTERVAL = 100;
+  const REPEAT_DELAY = 600;
+  const SCOPE$4 = "_RepeatClick";
+  const vRepeatClick = {
+    beforeMount(el, binding) {
+      const value = binding.value;
+      const { interval = REPEAT_INTERVAL, delay = REPEAT_DELAY } = isFunction$1(value) ? {} : value;
+      let intervalId;
+      let delayId;
+      const handler = () => isFunction$1(value) ? value() : value.handler();
+      const clear = () => {
+        if (delayId) {
+          clearTimeout(delayId);
+          delayId = void 0;
+        }
+        if (intervalId) {
+          clearInterval(intervalId);
+          intervalId = void 0;
+        }
+      };
+      const start = (evt) => {
+        if (evt.button !== 0)
+          return;
+        clear();
+        handler();
+        document.addEventListener("mouseup", clear, { once: true });
+        delayId = setTimeout(() => {
+          intervalId = setInterval(() => {
+            handler();
+          }, interval);
+        }, delay);
+      };
+      el[SCOPE$4] = { start, clear };
+      el.addEventListener("mousedown", start);
+    },
+    unmounted(el) {
+      if (!el[SCOPE$4])
+        return;
+      const { start, clear } = el[SCOPE$4];
+      if (start) {
+        el.removeEventListener("mousedown", start);
+      }
+      if (clear) {
+        clear();
+        document.removeEventListener("mouseup", clear);
+      }
+      el[SCOPE$4] = null;
+    }
+  };
+
+  const FOCUSABLE_CHILDREN = "_trap-focus-children";
+  const FOCUS_STACK = [];
+  const FOCUS_HANDLER = (e) => {
+    if (FOCUS_STACK.length === 0)
+      return;
+    const code = getEventCode(e);
+    const focusableElement = FOCUS_STACK[FOCUS_STACK.length - 1][FOCUSABLE_CHILDREN];
+    if (focusableElement.length > 0 && code === EVENT_CODE.tab) {
+      if (focusableElement.length === 1) {
+        e.preventDefault();
+        if (document.activeElement !== focusableElement[0]) {
+          focusableElement[0].focus();
+        }
+        return;
+      }
+      const goingBackward = e.shiftKey;
+      const isFirst = e.target === focusableElement[0];
+      const isLast = e.target === focusableElement[focusableElement.length - 1];
+      if (isFirst && goingBackward) {
+        e.preventDefault();
+        focusableElement[focusableElement.length - 1].focus();
+      }
+      if (isLast && !goingBackward) {
+        e.preventDefault();
+        focusableElement[0].focus();
+      }
+    }
+  };
+  const TrapFocus = {
+    beforeMount(el) {
+      el[FOCUSABLE_CHILDREN] = obtainAllFocusableElements$1(el);
+      FOCUS_STACK.push(el);
+      if (FOCUS_STACK.length <= 1) {
+        document.addEventListener("keydown", FOCUS_HANDLER);
+      }
+    },
+    updated(el) {
+      vue.nextTick(() => {
+        el[FOCUSABLE_CHILDREN] = obtainAllFocusableElements$1(el);
+      });
+    },
+    unmounted() {
+      FOCUS_STACK.shift();
+      if (FOCUS_STACK.length === 0) {
+        document.removeEventListener("keydown", FOCUS_HANDLER);
+      }
+    }
+  };
+
+  var v=!1,o,f,s,u,d,N,l,p,m,w,D,x,E,M,F;function a(){if(!v){v=!0;var e=navigator.userAgent,n=/(?:MSIE.(\d+\.\d+))|(?:(?:Firefox|GranParadiso|Iceweasel).(\d+\.\d+))|(?:Opera(?:.+Version.|.)(\d+\.\d+))|(?:AppleWebKit.(\d+(?:\.\d+)?))|(?:Trident\/\d+\.\d+.*rv:(\d+\.\d+))/.exec(e),i=/(Mac OS X)|(Windows)|(Linux)/.exec(e);if(x=/\b(iPhone|iP[ao]d)/.exec(e),E=/\b(iP[ao]d)/.exec(e),w=/Android/i.exec(e),M=/FBAN\/\w+;/i.exec(e),F=/Mobile/i.exec(e),D=!!/Win64/.exec(e),n){o=n[1]?parseFloat(n[1]):n[5]?parseFloat(n[5]):NaN,o&&document&&document.documentMode&&(o=document.documentMode);var r=/(?:Trident\/(\d+.\d+))/.exec(e);N=r?parseFloat(r[1])+4:o,f=n[2]?parseFloat(n[2]):NaN,s=n[3]?parseFloat(n[3]):NaN,u=n[4]?parseFloat(n[4]):NaN,u?(n=/(?:Chrome\/(\d+\.\d+))/.exec(e),d=n&&n[1]?parseFloat(n[1]):NaN):d=NaN;}else o=f=s=d=u=NaN;if(i){if(i[1]){var t=/(?:Mac OS X (\d+(?:[._]\d+)?))/.exec(e);l=t?parseFloat(t[1].replace("_",".")):!0;}else l=!1;p=!!i[2],m=!!i[3];}else l=p=m=!1;}}var _={ie:function(){return a()||o},ieCompatibilityMode:function(){return a()||N>o},ie64:function(){return _.ie()&&D},firefox:function(){return a()||f},opera:function(){return a()||s},webkit:function(){return a()||u},safari:function(){return _.webkit()},chrome:function(){return a()||d},windows:function(){return a()||p},osx:function(){return a()||l},linux:function(){return a()||m},iphone:function(){return a()||x},mobile:function(){return a()||x||E||w||F},nativeApp:function(){return a()||M},android:function(){return a()||w},ipad:function(){return a()||E}},A=_;var c=!!(typeof window<"u"&&window.document&&window.document.createElement),U={canUseDOM:c,canUseWorkers:typeof Worker<"u",canUseEventListeners:c&&!!(window.addEventListener||window.attachEvent),canUseViewport:c&&!!window.screen,isInWorker:!c},h=U;var X;h.canUseDOM&&(X=document.implementation&&document.implementation.hasFeature&&document.implementation.hasFeature("","")!==!0);function S(e,n){if(!h.canUseDOM||n&&!("addEventListener"in document))return !1;var i="on"+e,r=i in document;if(!r){var t=document.createElement("div");t.setAttribute(i,"return;"),r=typeof t[i]=="function";}return !r&&X&&e==="wheel"&&(r=document.implementation.hasFeature("Events.wheel","3.0")),r}var b=S;var O=10,I=40,P=800;function T(e){var n=0,i=0,r=0,t=0;return "detail"in e&&(i=e.detail),"wheelDelta"in e&&(i=-e.wheelDelta/120),"wheelDeltaY"in e&&(i=-e.wheelDeltaY/120),"wheelDeltaX"in e&&(n=-e.wheelDeltaX/120),"axis"in e&&e.axis===e.HORIZONTAL_AXIS&&(n=i,i=0),r=n*O,t=i*O,"deltaY"in e&&(t=e.deltaY),"deltaX"in e&&(r=e.deltaX),(r||t)&&e.deltaMode&&(e.deltaMode==1?(r*=I,t*=I):(r*=P,t*=P)),r&&!n&&(n=r<1?-1:1),t&&!i&&(i=t<1?-1:1),{spinX:n,spinY:i,pixelX:r,pixelY:t}}T.getEventType=function(){return A.firefox()?"DOMMouseScroll":b("wheel")?"wheel":"mousewheel"};var Y=T;/**
+   * Checks if an event is supported in the current execution environment.
+   *
+   * NOTE: This will not work correctly for non-generic events such as `change`,
+   * `reset`, `load`, `error`, and `select`.
+   *
+   * Borrows from Modernizr.
+   *
+   * @param {string} eventNameSuffix Event name, e.g. "click".
+   * @param {?boolean} capture Check if the capture phase is supported.
+   * @return {boolean} True if the event is supported.
+   * @internal
+   * @license Modernizr 3.0.0pre (Custom Build) | MIT
+   */
+
+  const mousewheel = function(element, callback) {
+    if (element && element.addEventListener) {
+      const fn = function(event) {
+        const normalized = Y(event);
+        callback && Reflect.apply(callback, this, [event, normalized]);
+      };
+      element.addEventListener("wheel", fn, { passive: true });
+    }
+  };
+  const Mousewheel = {
+    beforeMount(el, binding) {
+      mousewheel(el, binding.value);
+    }
+  };
+
+  const tagProps = buildProps({
+    type: {
+      type: String,
+      values: [
+        "primary",
+        "success",
+        "info",
+        "warning",
+        "danger",
+        "gray",
+        "blue",
+        "cyan",
+        "green",
+        "orange",
+        "red"
+      ],
+      default: "primary"
+    },
+    closable: Boolean,
+    disableTransitions: Boolean,
+    hit: Boolean,
+    color: String,
+    size: {
+      type: String,
+      values: componentSizes
+    },
+    effect: {
+      type: String,
+      values: ["dark", "light", "plain"],
+      default: "light"
+    },
+    round: Boolean
+  });
+  const tagEmits = {
+    close: (evt) => evt instanceof MouseEvent,
+    click: (evt) => evt instanceof MouseEvent
+  };
+
+  const __default__$1D = vue.defineComponent({
+    name: "ElTag"
+  });
+  const _sfc_main$2g = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1D,
+    props: tagProps,
+    emits: tagEmits,
+    setup(__props, { emit }) {
+      const props = __props;
+      const tagSize = useFormSize();
+      const ns = useNamespace("tag");
+      const containerKls = vue.computed(() => {
+        const { type, hit, effect, closable, round } = props;
+        return [
+          ns.b(),
+          ns.is("closable", closable),
+          ns.m(type || "primary"),
+          ns.m(tagSize.value),
+          ns.m(effect),
+          ns.is("hit", hit),
+          ns.is("round", round)
+        ];
+      });
+      const handleClose = (event) => {
+        emit("close", event);
+      };
+      const handleClick = (event) => {
+        emit("click", event);
+      };
+      const handleVNodeMounted = (vnode) => {
+        var _a, _b, _c;
+        if ((_c = (_b = (_a = vnode == null ? void 0 : vnode.component) == null ? void 0 : _a.subTree) == null ? void 0 : _b.component) == null ? void 0 : _c.bum) {
+          vnode.component.subTree.component.bum = null;
+        }
+      };
+      return (_ctx, _cache) => {
+        return _ctx.disableTransitions ? (vue.openBlock(), vue.createElementBlock("span", {
+          key: 0,
+          class: vue.normalizeClass(vue.unref(containerKls)),
+          style: vue.normalizeStyle({ backgroundColor: _ctx.color }),
+          onClick: handleClick
+        }, [
+          vue.createElementVNode("span", {
+            class: vue.normalizeClass(vue.unref(ns).e("content"))
+          }, [
+            vue.renderSlot(_ctx.$slots, "default")
+          ], 2),
+          _ctx.closable ? (vue.openBlock(), vue.createBlock(vue.unref(ElIcon), {
+            key: 0,
+            class: vue.normalizeClass(vue.unref(ns).e("close")),
+            onClick: vue.withModifiers(handleClose, ["stop"])
+          }, {
+            default: vue.withCtx(() => [
+              (vue.openBlock(), vue.createElementBlock("svg", {
+                xmlns: "http://www.w3.org/2000/svg",
+                width: "12",
+                height: "12",
+                viewBox: "0 0 12 12",
+                fill: "none"
+              }, [
+                vue.createElementVNode("path", {
+                  d: "M9.35349 3.35348L8.64648 2.64648L5.99998 5.29298L3.35348 2.64648L2.64648 3.35348L5.29298 5.99998L2.64648 8.64648L3.35348 9.35349L5.99998 6.70698L8.64648 9.35349L9.35349 8.64648L6.70698 5.99998L9.35349 3.35348Z",
+                  fill: "#2A3F4D"
+                })
+              ]))
+            ]),
+            _: 1
+          }, 8, ["class", "onClick"])) : vue.createCommentVNode("v-if", true)
+        ], 6)) : (vue.openBlock(), vue.createBlock(vue.Transition, {
+          key: 1,
+          name: `${vue.unref(ns).namespace.value}-zoom-in-center`,
+          appear: "",
+          onVnodeMounted: handleVNodeMounted
+        }, {
+          default: vue.withCtx(() => [
+            vue.createElementVNode("span", {
+              class: vue.normalizeClass(vue.unref(containerKls)),
+              style: vue.normalizeStyle({ backgroundColor: _ctx.color }),
+              onClick: handleClick
+            }, [
+              vue.createElementVNode("span", {
+                class: vue.normalizeClass(vue.unref(ns).e("content"))
+              }, [
+                vue.renderSlot(_ctx.$slots, "default")
+              ], 2),
+              _ctx.closable ? (vue.openBlock(), vue.createBlock(vue.unref(ElIcon), {
+                key: 0,
+                class: vue.normalizeClass(vue.unref(ns).e("close")),
+                onClick: vue.withModifiers(handleClose, ["stop"])
+              }, {
+                default: vue.withCtx(() => [
+                  (vue.openBlock(), vue.createElementBlock("svg", {
+                    xmlns: "http://www.w3.org/2000/svg",
+                    width: "12",
+                    height: "12",
+                    viewBox: "0 0 12 12",
+                    fill: "none"
+                  }, [
+                    vue.createElementVNode("path", {
+                      d: "M9.35349 3.35348L8.64648 2.64648L5.99998 5.29298L3.35348 2.64648L2.64648 3.35348L5.29298 5.99998L2.64648 8.64648L3.35348 9.35349L5.99998 6.70698L8.64648 9.35349L9.35349 8.64648L6.70698 5.99998L9.35349 3.35348Z",
+                      fill: "#2A3F4D"
+                    })
+                  ]))
+                ]),
+                _: 1
+              }, 8, ["class", "onClick"])) : vue.createCommentVNode("v-if", true)
+            ], 6)
+          ]),
+          _: 3
+        }, 8, ["name"]));
+      };
+    }
+  });
+  var Tag = /* @__PURE__ */ _export_sfc(_sfc_main$2g, [["__file", "tag.vue"]]);
+
+  const ElTag = withInstall(Tag);
+
+  const checkboxProps = {
+    modelValue: {
+      type: [Number, String, Boolean],
+      default: void 0
+    },
+    label: {
+      type: [String, Boolean, Number, Object],
+      default: void 0
+    },
+    value: {
+      type: [String, Boolean, Number, Object],
+      default: void 0
+    },
+    indeterminate: Boolean,
+    disabled: Boolean,
+    isShow: Boolean,
+    checked: Boolean,
+    name: {
+      type: String,
+      default: void 0
+    },
+    trueValue: {
+      type: [String, Number],
+      default: void 0
+    },
+    falseValue: {
+      type: [String, Number],
+      default: void 0
+    },
+    trueLabel: {
+      type: [String, Number],
+      default: void 0
+    },
+    falseLabel: {
+      type: [String, Number],
+      default: void 0
+    },
+    id: {
+      type: String,
+      default: void 0
+    },
+    border: Boolean,
+    size: useSizeProp,
+    tabindex: [String, Number],
+    validateEvent: {
+      type: Boolean,
+      default: true
+    },
+    ...useAriaProps(["ariaControls"])
+  };
+  const checkboxEmits = {
+    [UPDATE_MODEL_EVENT]: (val) => isString$1(val) || isNumber(val) || isBoolean(val),
+    change: (val) => isString$1(val) || isNumber(val) || isBoolean(val)
+  };
+
+  const checkboxGroupContextKey = Symbol("checkboxGroupContextKey");
+
+  const useCheckboxDisabled = ({
+    model,
+    isChecked
+  }) => {
+    const checkboxGroup = vue.inject(checkboxGroupContextKey, void 0);
+    const isLimitDisabled = vue.computed(() => {
+      var _a, _b;
+      const max = (_a = checkboxGroup == null ? void 0 : checkboxGroup.max) == null ? void 0 : _a.value;
+      const min = (_b = checkboxGroup == null ? void 0 : checkboxGroup.min) == null ? void 0 : _b.value;
+      return !isUndefined(max) && model.value.length >= max && !isChecked.value || !isUndefined(min) && model.value.length <= min && isChecked.value;
+    });
+    const isDisabled = useFormDisabled(vue.computed(() => (checkboxGroup == null ? void 0 : checkboxGroup.disabled.value) || isLimitDisabled.value));
+    return {
+      isDisabled,
+      isLimitDisabled
+    };
+  };
+
+  const useCheckboxEvent = (props, {
+    model,
+    isLimitExceeded,
+    hasOwnLabel,
+    isDisabled,
+    isLabeledByFormItem
+  }) => {
+    const checkboxGroup = vue.inject(checkboxGroupContextKey, void 0);
+    const { formItem } = useFormItem();
+    const { emit } = vue.getCurrentInstance();
+    function getLabeledValue(value) {
+      var _a, _b, _c, _d;
+      return [true, props.trueValue, props.trueLabel].includes(value) ? (_b = (_a = props.trueValue) != null ? _a : props.trueLabel) != null ? _b : true : (_d = (_c = props.falseValue) != null ? _c : props.falseLabel) != null ? _d : false;
+    }
+    function emitChangeEvent(checked, e) {
+      emit(CHANGE_EVENT, getLabeledValue(checked), e);
+    }
+    function handleChange(e) {
+      if (isLimitExceeded.value)
+        return;
+      const target = e.target;
+      emit(CHANGE_EVENT, getLabeledValue(target.checked), e);
+    }
+    async function onClickRoot(e) {
+      if (isLimitExceeded.value)
+        return;
+      if (!hasOwnLabel.value && !isDisabled.value && isLabeledByFormItem.value) {
+        const eventTargets = e.composedPath();
+        const hasLabel = eventTargets.some((item) => item.tagName === "LABEL");
+        if (!hasLabel) {
+          model.value = getLabeledValue([false, props.falseValue, props.falseLabel].includes(model.value));
+          await vue.nextTick();
+          emitChangeEvent(model.value, e);
+        }
+      }
+    }
+    const validateEvent = vue.computed(() => (checkboxGroup == null ? void 0 : checkboxGroup.validateEvent) || props.validateEvent);
+    vue.watch(() => props.modelValue, () => {
+      if (validateEvent.value) {
+        formItem == null ? void 0 : formItem.validate("change").catch((err) => debugWarn());
+      }
+    });
+    return {
+      handleChange,
+      onClickRoot
+    };
+  };
+
+  const useCheckboxModel = (props) => {
+    const selfModel = vue.ref(false);
+    const { emit } = vue.getCurrentInstance();
+    const checkboxGroup = vue.inject(checkboxGroupContextKey, void 0);
+    const isGroup = vue.computed(() => isUndefined(checkboxGroup) === false);
+    const isLimitExceeded = vue.ref(false);
+    const model = vue.computed({
+      get() {
+        var _a, _b;
+        return isGroup.value ? (_a = checkboxGroup == null ? void 0 : checkboxGroup.modelValue) == null ? void 0 : _a.value : (_b = props.modelValue) != null ? _b : selfModel.value;
+      },
+      set(val) {
+        var _a, _b;
+        if (isGroup.value && isArray$1(val)) {
+          isLimitExceeded.value = ((_a = checkboxGroup == null ? void 0 : checkboxGroup.max) == null ? void 0 : _a.value) !== void 0 && val.length > (checkboxGroup == null ? void 0 : checkboxGroup.max.value) && val.length > model.value.length;
+          isLimitExceeded.value === false && ((_b = checkboxGroup == null ? void 0 : checkboxGroup.changeEvent) == null ? void 0 : _b.call(checkboxGroup, val));
+        } else {
+          emit(UPDATE_MODEL_EVENT, val);
+          selfModel.value = val;
+        }
+      }
+    });
+    return {
+      model,
+      isGroup,
+      isLimitExceeded
+    };
+  };
+
+  const useCheckboxStatus = (props, slots, { model }) => {
+    const checkboxGroup = vue.inject(checkboxGroupContextKey, void 0);
+    const isFocused = vue.ref(false);
+    const actualValue = vue.computed(() => {
+      if (!isPropAbsent(props.value)) {
+        return props.value;
+      }
+      return props.label;
+    });
+    const isChecked = vue.computed(() => {
+      const value = model.value;
+      if (isBoolean(value)) {
+        return value;
+      } else if (isArray$1(value)) {
+        if (isObject$1(actualValue.value)) {
+          return value.map(vue.toRaw).some((o) => isEqual$1(o, actualValue.value));
+        } else {
+          return value.map(vue.toRaw).includes(actualValue.value);
+        }
+      } else if (value !== null && value !== void 0) {
+        return value === props.trueValue || value === props.trueLabel;
+      } else {
+        return !!value;
+      }
+    });
+    const checkboxButtonSize = useFormSize(vue.computed(() => {
+      var _a;
+      return (_a = checkboxGroup == null ? void 0 : checkboxGroup.size) == null ? void 0 : _a.value;
+    }), {
+      prop: true
+    });
+    const checkboxSize = useFormSize(vue.computed(() => {
+      var _a;
+      return (_a = checkboxGroup == null ? void 0 : checkboxGroup.size) == null ? void 0 : _a.value;
+    }));
+    const hasOwnLabel = vue.computed(() => {
+      return !!slots.default || !isPropAbsent(actualValue.value);
+    });
+    return {
+      checkboxButtonSize,
+      isChecked,
+      isFocused,
+      checkboxSize,
+      hasOwnLabel,
+      actualValue
+    };
+  };
+
+  const useCheckbox = (props, slots) => {
+    const { formItem: elFormItem } = useFormItem();
+    const { model, isGroup, isLimitExceeded } = useCheckboxModel(props);
+    const {
+      isFocused,
+      isChecked,
+      checkboxButtonSize,
+      checkboxSize,
+      hasOwnLabel,
+      actualValue
+    } = useCheckboxStatus(props, slots, { model });
+    const { isDisabled } = useCheckboxDisabled({ model, isChecked });
+    const { inputId, isLabeledByFormItem } = useFormItemInputId(props, {
+      formItemContext: elFormItem,
+      disableIdGeneration: hasOwnLabel,
+      disableIdManagement: isGroup
+    });
+    const { handleChange, onClickRoot } = useCheckboxEvent(props, {
+      model,
+      isLimitExceeded,
+      hasOwnLabel,
+      isDisabled,
+      isLabeledByFormItem
+    });
+    const setStoreValue = () => {
+      function addToStore() {
+        var _a, _b;
+        if (isArray$1(model.value) && !model.value.includes(actualValue.value)) {
+          model.value.push(actualValue.value);
+        } else {
+          model.value = (_b = (_a = props.trueValue) != null ? _a : props.trueLabel) != null ? _b : true;
+        }
+      }
+      props.checked && addToStore();
+    };
+    setStoreValue();
+    useDeprecated({
+      from: "label act as value",
+      replacement: "value",
+      version: "3.0.0",
+      scope: "el-checkbox",
+      ref: "https://element-plus.org/en-US/component/checkbox.html"
+    }, vue.computed(() => isGroup.value && isPropAbsent(props.value)));
+    useDeprecated({
+      from: "true-label",
+      replacement: "true-value",
+      version: "3.0.0",
+      scope: "el-checkbox",
+      ref: "https://element-plus.org/en-US/component/checkbox.html"
+    }, vue.computed(() => !!props.trueLabel));
+    useDeprecated({
+      from: "false-label",
+      replacement: "false-value",
+      version: "3.0.0",
+      scope: "el-checkbox",
+      ref: "https://element-plus.org/en-US/component/checkbox.html"
+    }, vue.computed(() => !!props.falseLabel));
+    return {
+      inputId,
+      isLabeledByFormItem,
+      isChecked,
+      isDisabled,
+      isFocused,
+      checkboxButtonSize,
+      checkboxSize,
+      hasOwnLabel,
+      model,
+      actualValue,
+      handleChange,
+      onClickRoot
+    };
+  };
+
+  const __default__$1C = vue.defineComponent({
+    name: "ElCheckbox"
+  });
+  const _sfc_main$2f = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1C,
+    props: checkboxProps,
+    emits: checkboxEmits,
+    setup(__props) {
+      const props = __props;
+      const slots = vue.useSlots();
+      const {
+        inputId,
+        isLabeledByFormItem,
+        isChecked,
+        isDisabled,
+        isFocused,
+        checkboxSize,
+        hasOwnLabel,
+        model,
+        actualValue,
+        handleChange,
+        onClickRoot
+      } = useCheckbox(props, slots);
+      const inputBindings = vue.computed(() => {
+        var _a, _b, _c, _d;
+        if (props.trueValue || props.falseValue || props.trueLabel || props.falseLabel) {
+          return {
+            "true-value": (_b = (_a = props.trueValue) != null ? _a : props.trueLabel) != null ? _b : true,
+            "false-value": (_d = (_c = props.falseValue) != null ? _c : props.falseLabel) != null ? _d : false
+          };
+        }
+        return {
+          value: actualValue.value
+        };
+      });
+      const ns = useNamespace("checkbox");
+      const iconColor = vue.computed(() => {
+        return props.isShow ? "#2a3f4d" : isChecked.value ? isDisabled.value ? "#2a3f4d" : "#fff" : "#2a3f4d";
+      });
+      const compKls = vue.computed(() => {
+        return [
+          ns.b(),
+          ns.m(checkboxSize.value),
+          ns.is("disabled", isDisabled.value),
+          ns.is("bordered", props.border),
+          ns.is("show", props.isShow),
+          ns.is("checked", isChecked.value)
+        ];
+      });
+      const spanKls = vue.computed(() => {
+        return [
+          ns.e("input"),
+          ns.is("disabled", isDisabled.value),
+          ns.is("checked", isChecked.value),
+          ns.is("indeterminate", props.indeterminate),
+          ns.is("focus", isFocused.value)
+        ];
+      });
+      return (_ctx, _cache) => {
+        return vue.openBlock(), vue.createBlock(vue.resolveDynamicComponent(!vue.unref(hasOwnLabel) && vue.unref(isLabeledByFormItem) ? "span" : "label"), {
+          class: vue.normalizeClass(vue.unref(compKls)),
+          "aria-controls": _ctx.indeterminate ? _ctx.ariaControls : null,
+          onClick: vue.unref(onClickRoot)
+        }, {
+          default: vue.withCtx(() => [
+            vue.createElementVNode("span", {
+              class: vue.normalizeClass(vue.unref(spanKls))
+            }, [
+              vue.withDirectives(vue.createElementVNode("input", vue.mergeProps({
+                id: vue.unref(inputId),
+                "onUpdate:modelValue": ($event) => vue.isRef(model) ? model.value = $event : null,
+                class: vue.unref(ns).e("original"),
+                type: "checkbox",
+                indeterminate: _ctx.indeterminate,
+                name: _ctx.name,
+                tabindex: _ctx.tabindex,
+                disabled: vue.unref(isDisabled)
+              }, vue.unref(inputBindings), {
+                onChange: vue.unref(handleChange),
+                onFocus: ($event) => isFocused.value = true,
+                onBlur: ($event) => isFocused.value = false,
+                onClick: vue.withModifiers(() => {
+                }, ["stop"])
+              }), null, 16, ["id", "onUpdate:modelValue", "indeterminate", "name", "tabindex", "disabled", "onChange", "onFocus", "onBlur", "onClick"]), [
+                [vue.vModelCheckbox, vue.unref(model)]
+              ]),
+              vue.createElementVNode("span", {
+                class: vue.normalizeClass(vue.unref(ns).e("inner"))
+              }, [
+                vue.createVNode(ElIcon$1, {
+                  color: vue.unref(iconColor),
+                  size: "12px"
+                }, {
+                  default: vue.withCtx(() => [
+                    vue.unref(isChecked) && !_ctx.indeterminate ? (vue.openBlock(), vue.createElementBlock("svg", {
+                      key: 0,
+                      xmlns: "http://www.w3.org/2000/svg",
+                      width: "12",
+                      height: "12",
+                      viewBox: "0 0 12 12"
+                    }, [
+                      vue.createElementVNode("path", { d: "M3.90004 10.7125C3.73287 10.7126 3.56732 10.6796 3.41289 10.6156C3.25845 10.5516 3.11816 10.4578 3.00004 10.3395L0.219543 7.56049L1.28054 6.49999L3.90004 9.11949L10.7195 2.29999L11.7805 3.36049L4.80004 10.3395C4.68193 10.4578 4.54164 10.5516 4.3872 10.6156C4.23276 10.6796 4.06722 10.7126 3.90004 10.7125Z" })
+                    ])) : vue.createCommentVNode("v-if", true)
+                  ]),
+                  _: 1
+                }, 8, ["color"])
+              ], 2)
+            ], 2),
+            vue.unref(hasOwnLabel) ? (vue.openBlock(), vue.createElementBlock("span", {
+              key: 0,
+              class: vue.normalizeClass(vue.unref(ns).e("label"))
+            }, [
+              vue.renderSlot(_ctx.$slots, "default"),
+              !_ctx.$slots.default ? (vue.openBlock(), vue.createElementBlock(vue.Fragment, { key: 0 }, [
+                vue.createTextVNode(vue.toDisplayString(_ctx.label), 1)
+              ], 64)) : vue.createCommentVNode("v-if", true)
+            ], 2)) : vue.createCommentVNode("v-if", true)
+          ]),
+          _: 3
+        }, 8, ["class", "aria-controls", "onClick"]);
+      };
+    }
+  });
+  var Checkbox = /* @__PURE__ */ _export_sfc(_sfc_main$2f, [["__file", "checkbox.vue"]]);
+
+  const __default__$1B = vue.defineComponent({
+    name: "ElCheckboxButton"
+  });
+  const _sfc_main$2e = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1B,
+    props: checkboxProps,
+    emits: checkboxEmits,
+    setup(__props) {
+      const props = __props;
+      const slots = vue.useSlots();
+      const {
+        isFocused,
+        isChecked,
+        isDisabled,
+        checkboxButtonSize,
+        model,
+        actualValue,
+        handleChange
+      } = useCheckbox(props, slots);
+      const inputBindings = vue.computed(() => {
+        var _a, _b, _c, _d;
+        if (props.trueValue || props.falseValue || props.trueLabel || props.falseLabel) {
+          return {
+            "true-value": (_b = (_a = props.trueValue) != null ? _a : props.trueLabel) != null ? _b : true,
+            "false-value": (_d = (_c = props.falseValue) != null ? _c : props.falseLabel) != null ? _d : false
+          };
+        }
+        return {
+          value: actualValue.value
+        };
+      });
+      const checkboxGroup = vue.inject(checkboxGroupContextKey, void 0);
+      const ns = useNamespace("checkbox");
+      const activeStyle = vue.computed(() => {
+        var _a, _b, _c, _d;
+        const fillValue = (_b = (_a = checkboxGroup == null ? void 0 : checkboxGroup.fill) == null ? void 0 : _a.value) != null ? _b : "";
+        return {
+          backgroundColor: fillValue,
+          borderColor: fillValue,
+          color: (_d = (_c = checkboxGroup == null ? void 0 : checkboxGroup.textColor) == null ? void 0 : _c.value) != null ? _d : "",
+          boxShadow: fillValue ? `-1px 0 0 0 ${fillValue}` : void 0
+        };
+      });
+      const labelKls = vue.computed(() => {
+        return [
+          ns.b("button"),
+          ns.bm("button", checkboxButtonSize.value),
+          ns.is("disabled", isDisabled.value),
+          ns.is("checked", isChecked.value),
+          ns.is("focus", isFocused.value)
+        ];
+      });
+      return (_ctx, _cache) => {
+        return vue.openBlock(), vue.createElementBlock("label", {
+          class: vue.normalizeClass(vue.unref(labelKls))
+        }, [
+          vue.withDirectives(vue.createElementVNode("input", vue.mergeProps({
+            "onUpdate:modelValue": ($event) => vue.isRef(model) ? model.value = $event : null,
+            class: vue.unref(ns).be("button", "original"),
+            type: "checkbox",
+            name: _ctx.name,
+            tabindex: _ctx.tabindex,
+            disabled: vue.unref(isDisabled)
+          }, vue.unref(inputBindings), {
+            onChange: vue.unref(handleChange),
+            onFocus: ($event) => isFocused.value = true,
+            onBlur: ($event) => isFocused.value = false,
+            onClick: vue.withModifiers(() => {
+            }, ["stop"])
+          }), null, 16, ["onUpdate:modelValue", "name", "tabindex", "disabled", "onChange", "onFocus", "onBlur", "onClick"]), [
+            [vue.vModelCheckbox, vue.unref(model)]
+          ]),
+          _ctx.$slots.default || _ctx.label ? (vue.openBlock(), vue.createElementBlock("span", {
+            key: 0,
+            class: vue.normalizeClass(vue.unref(ns).be("button", "inner")),
+            style: vue.normalizeStyle(vue.unref(isChecked) ? vue.unref(activeStyle) : void 0)
+          }, [
+            vue.renderSlot(_ctx.$slots, "default", {}, () => [
+              vue.createTextVNode(vue.toDisplayString(_ctx.label), 1)
+            ])
+          ], 6)) : vue.createCommentVNode("v-if", true)
+        ], 2);
+      };
+    }
+  });
+  var CheckboxButton = /* @__PURE__ */ _export_sfc(_sfc_main$2e, [["__file", "checkbox-button.vue"]]);
+
+  const checkboxGroupProps = buildProps({
+    modelValue: {
+      type: definePropType(Array),
+      default: () => []
+    },
+    disabled: Boolean,
+    min: Number,
+    max: Number,
+    size: useSizeProp,
+    fill: String,
+    textColor: String,
+    tag: {
+      type: String,
+      default: "div"
+    },
+    validateEvent: {
+      type: Boolean,
+      default: true
+    },
+    options: {
+      type: definePropType(Array)
+    },
+    props: {
+      type: definePropType(Object),
+      default: () => checkboxDefaultProps
+    },
+    type: {
+      type: String,
+      values: ["checkbox", "button"],
+      default: "checkbox"
+    },
+    ...useAriaProps(["ariaLabel"])
+  });
+  const checkboxGroupEmits = {
+    [UPDATE_MODEL_EVENT]: (val) => isArray$1(val),
+    change: (val) => isArray$1(val)
+  };
+  const checkboxDefaultProps = {
+    label: "label",
+    value: "value",
+    disabled: "disabled"
+  };
+
+  const __default__$1A = vue.defineComponent({
+    name: "ElCheckboxGroup"
+  });
+  const _sfc_main$2d = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1A,
+    props: checkboxGroupProps,
+    emits: checkboxGroupEmits,
+    setup(__props, { emit }) {
+      const props = __props;
+      const ns = useNamespace("checkbox");
+      const { formItem } = useFormItem();
+      const { inputId: groupId, isLabeledByFormItem } = useFormItemInputId(props, {
+        formItemContext: formItem
+      });
+      const changeEvent = async (value) => {
+        emit(UPDATE_MODEL_EVENT, value);
+        await vue.nextTick();
+        emit(CHANGE_EVENT, value);
+      };
+      const modelValue = vue.computed({
+        get() {
+          return props.modelValue;
+        },
+        set(val) {
+          changeEvent(val);
+        }
+      });
+      const aliasProps = vue.computed(() => ({
+        ...checkboxDefaultProps,
+        ...props.props
+      }));
+      const getOptionProps = (option) => {
+        const { label, value, disabled } = aliasProps.value;
+        const base = {
+          label: option[label],
+          value: option[value],
+          disabled: option[disabled]
+        };
+        return { ...omit(option, [label, value, disabled]), ...base };
+      };
+      const optionComponent = vue.computed(() => props.type === "button" ? CheckboxButton : Checkbox);
+      vue.provide(checkboxGroupContextKey, {
+        ...pick(vue.toRefs(props), [
+          "size",
+          "min",
+          "max",
+          "disabled",
+          "validateEvent",
+          "fill",
+          "textColor"
+        ]),
+        modelValue,
+        changeEvent
+      });
+      vue.watch(() => props.modelValue, (newVal, oldValue) => {
+        if (props.validateEvent && !isEqual$1(newVal, oldValue)) {
+          formItem == null ? void 0 : formItem.validate("change").catch((err) => debugWarn());
+        }
+      });
+      return (_ctx, _cache) => {
+        var _a;
+        return vue.openBlock(), vue.createBlock(vue.resolveDynamicComponent(_ctx.tag), {
+          id: vue.unref(groupId),
+          class: vue.normalizeClass(vue.unref(ns).b("group")),
+          role: "group",
+          "aria-label": !vue.unref(isLabeledByFormItem) ? _ctx.ariaLabel || "checkbox-group" : void 0,
+          "aria-labelledby": vue.unref(isLabeledByFormItem) ? (_a = vue.unref(formItem)) == null ? void 0 : _a.labelId : void 0
+        }, {
+          default: vue.withCtx(() => [
+            vue.renderSlot(_ctx.$slots, "default", {}, () => [
+              (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.options, (item, index) => {
+                return vue.openBlock(), vue.createBlock(vue.resolveDynamicComponent(vue.unref(optionComponent)), vue.mergeProps({ key: index }, getOptionProps(item)), null, 16);
+              }), 128))
+            ])
+          ]),
+          _: 3
+        }, 8, ["id", "class", "aria-label", "aria-labelledby"]);
+      };
+    }
+  });
+  var CheckboxGroup = /* @__PURE__ */ _export_sfc(_sfc_main$2d, [["__file", "checkbox-group.vue"]]);
+
+  const ElCheckbox = withInstall(Checkbox, {
+    CheckboxButton,
+    CheckboxGroup
+  });
+  const ElCheckboxButton = withNoopInstall(CheckboxButton);
+  const ElCheckboxGroup$1 = withNoopInstall(CheckboxGroup);
+
+  const defaultProps$5 = {
+    label: "label",
+    value: "value",
+    disabled: "disabled",
+    options: "options",
+    tip: "tip"
+  };
+  function useProps(props) {
+    const aliasProps = vue.computed(() => ({ ...defaultProps$5, ...props.props }));
+    const getLabel = (option) => get(option, aliasProps.value.label);
+    const getValue = (option) => get(option, aliasProps.value.value);
+    const getDisabled = (option) => get(option, aliasProps.value.disabled);
+    const getOptions = (option) => get(option, aliasProps.value.options);
+    const getTip = (option) => get(option, aliasProps.value.tip);
+    return {
+      aliasProps,
+      getLabel,
+      getValue,
+      getDisabled,
+      getOptions,
+      getTip
+    };
+  }
+
+  const selectGroupKey = Symbol("ElSelectGroup");
+  const selectKey = Symbol("ElSelect");
+
+  const COMPONENT_NAME$g = "ElOption";
+  const optionProps = buildProps({
+    value: {
+      type: [String, Number, Boolean, Object],
+      required: true
+    },
+    label: {
+      type: [String, Number]
+    },
+    created: Boolean,
+    showTip: {
+      type: Boolean,
+      default: true
+    },
+    tip: String,
+    placement: {
+      type: definePropType(String),
+      values: Ee,
+      default: "left"
+    },
+    disabled: Boolean,
+    rawOption: {
+      type: definePropType(Object)
+    }
+  });
+
+  function useOption$1(props, states) {
+    const select = vue.inject(selectKey);
+    if (!select) {
+      throwError(COMPONENT_NAME$g, "usage: <el-select><el-option /></el-select/>");
+    }
+    const selectGroup = vue.inject(selectGroupKey, { disabled: false });
+    const itemSelected = vue.computed(() => {
+      return contains(castArray$1(select.props.modelValue), props.value);
+    });
+    const limitReached = vue.computed(() => {
+      var _a;
+      if (select.props.multiple) {
+        const modelValue = castArray$1((_a = select.props.modelValue) != null ? _a : []);
+        return !itemSelected.value && modelValue.length >= select.props.multipleLimit && select.props.multipleLimit > 0;
+      } else {
+        return false;
+      }
+    });
+    const currentLabel = vue.computed(() => {
+      var _a;
+      return (_a = props.label) != null ? _a : isObject$1(props.value) ? "" : props.value;
+    });
+    const currentValue = vue.computed(() => {
+      return props.value || props.label || "";
+    });
+    const isDisabled = vue.computed(() => {
+      return props.disabled || states.groupDisabled || limitReached.value;
+    });
+    const instance = vue.getCurrentInstance();
+    const contains = (arr = [], target) => {
+      if (!isObject$1(props.value)) {
+        return arr && arr.includes(target);
+      } else {
+        const valueKey = select.props.valueKey;
+        return arr && arr.some((item) => {
+          return vue.toRaw(get(item, valueKey)) === get(target, valueKey);
+        });
+      }
+    };
+    const hoverItem = () => {
+      if (isDisabled.value) {
+        select.states.hoveringIndex = -1;
+        return;
+      }
+      select.states.hoveringIndex = select.optionsArray.indexOf(instance.proxy);
+    };
+    const updateOption = (query) => {
+      const regexp = new RegExp(escapeStringRegexp(query), "i");
+      states.visible = regexp.test(String(currentLabel.value)) || props.created;
+    };
+    vue.watch(() => currentLabel.value, () => {
+      if (!props.created && !select.props.remote)
+        select.setSelected();
+    });
+    vue.watch(() => props.value, (val, oldVal) => {
+      const { remote, valueKey } = select.props;
+      const shouldUpdate = remote ? val !== oldVal : !isEqual$1(val, oldVal);
+      if (shouldUpdate) {
+        select.onOptionDestroy(oldVal, instance.proxy);
+        select.onOptionCreate(instance.proxy);
+      }
+      if (!props.created && !remote) {
+        if (valueKey && isObject$1(val) && isObject$1(oldVal) && val[valueKey] === oldVal[valueKey]) {
+          return;
+        }
+        select.setSelected();
+      }
+    });
+    vue.watch(() => selectGroup.disabled, () => {
+      states.groupDisabled = selectGroup.disabled;
+    }, { immediate: true });
+    return {
+      select,
+      currentLabel,
+      currentValue,
+      itemSelected,
+      isDisabled,
+      hoverItem,
+      updateOption
+    };
+  }
+
+  const radioPropsBase = buildProps({
+    modelValue: {
+      type: [String, Number, Boolean],
+      default: void 0
+    },
+    size: useSizeProp,
+    disabled: Boolean,
+    label: {
+      type: [String, Number, Boolean],
+      default: void 0
+    },
+    value: {
+      type: [String, Number, Boolean],
+      default: void 0
+    },
+    name: {
+      type: String,
+      default: void 0
+    }
+  });
+  const radioProps = buildProps({
+    ...radioPropsBase,
+    error: Boolean,
+    border: Boolean
+  });
+  const radioEmits = {
+    [UPDATE_MODEL_EVENT]: (val) => isString$1(val) || isNumber(val) || isBoolean(val),
+    [CHANGE_EVENT]: (val) => isString$1(val) || isNumber(val) || isBoolean(val)
+  };
+
+  const radioGroupKey = Symbol("radioGroupKey");
+
+  const useRadio = (props, emit) => {
+    const radioRef = vue.ref();
+    const radioGroup = vue.inject(radioGroupKey, void 0);
+    const isGroup = vue.computed(() => !!radioGroup);
+    const actualValue = vue.computed(() => {
+      if (!isPropAbsent(props.value)) {
+        return props.value;
+      }
+      return props.label;
+    });
+    const modelValue = vue.computed({
+      get() {
+        return isGroup.value ? radioGroup.modelValue : props.modelValue;
+      },
+      set(val) {
+        if (isGroup.value) {
+          radioGroup.changeEvent(val);
+        } else {
+          emit && emit(UPDATE_MODEL_EVENT, val);
+        }
+        radioRef.value.checked = props.modelValue === actualValue.value;
+      }
+    });
+    const size = useFormSize(vue.computed(() => radioGroup == null ? void 0 : radioGroup.size));
+    const disabled = useFormDisabled(vue.computed(() => radioGroup == null ? void 0 : radioGroup.disabled));
+    const { formItem } = useFormItem();
+    const error = vue.computed(() => "error" in props && props.error || (radioGroup == null ? void 0 : radioGroup.error) || (formItem == null ? void 0 : formItem.validateState) === "error");
+    const focus = vue.ref(false);
+    const tabIndex = vue.computed(() => {
+      return disabled.value || isGroup.value && modelValue.value !== actualValue.value ? -1 : 0;
+    });
+    useDeprecated({
+      from: "label act as value",
+      replacement: "value",
+      version: "3.0.0",
+      scope: "el-radio",
+      ref: "https://element-plus.org/en-US/component/radio.html"
+    }, vue.computed(() => isGroup.value && isPropAbsent(props.value)));
+    return {
+      radioRef,
+      isGroup,
+      radioGroup,
+      focus,
+      size,
+      disabled,
+      error,
+      tabIndex,
+      modelValue,
+      actualValue
+    };
+  };
+
+  const __default__$1z = vue.defineComponent({
+    name: "ElRadio"
+  });
+  const _sfc_main$2c = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1z,
+    props: radioProps,
+    emits: radioEmits,
+    setup(__props, { emit }) {
+      const props = __props;
+      const ns = useNamespace("radio");
+      const {
+        radioRef,
+        radioGroup,
+        focus,
+        size,
+        disabled,
+        error,
+        modelValue,
+        actualValue
+      } = useRadio(props, emit);
+      function handleChange() {
+        vue.nextTick(() => emit(CHANGE_EVENT, modelValue.value));
+      }
+      return (_ctx, _cache) => {
+        var _a;
+        return vue.openBlock(), vue.createElementBlock("label", {
+          class: vue.normalizeClass([
+            vue.unref(ns).b(),
+            vue.unref(ns).is("disabled", vue.unref(disabled)),
+            vue.unref(ns).is("error", vue.unref(error)),
+            vue.unref(ns).is("focus", vue.unref(focus)),
+            vue.unref(ns).is("bordered", _ctx.border),
+            vue.unref(ns).is("checked", vue.unref(modelValue) === vue.unref(actualValue)),
+            vue.unref(ns).m(vue.unref(size))
+          ])
+        }, [
+          vue.createElementVNode("span", {
+            class: vue.normalizeClass([
+              vue.unref(ns).e("input"),
+              vue.unref(ns).is("disabled", vue.unref(disabled)),
+              vue.unref(ns).is("error", vue.unref(error)),
+              vue.unref(ns).is("checked", vue.unref(modelValue) === vue.unref(actualValue))
+            ])
+          }, [
+            vue.withDirectives(vue.createElementVNode("input", {
+              ref_key: "radioRef",
+              ref: radioRef,
+              "onUpdate:modelValue": ($event) => vue.isRef(modelValue) ? modelValue.value = $event : null,
+              class: vue.normalizeClass(vue.unref(ns).e("original")),
+              value: vue.unref(actualValue),
+              name: _ctx.name || ((_a = vue.unref(radioGroup)) == null ? void 0 : _a.name),
+              disabled: vue.unref(disabled),
+              checked: vue.unref(modelValue) === vue.unref(actualValue),
+              type: "radio",
+              onFocus: ($event) => focus.value = true,
+              onBlur: ($event) => focus.value = false,
+              onChange: handleChange,
+              onClick: vue.withModifiers(() => {
+              }, ["stop"])
+            }, null, 42, ["onUpdate:modelValue", "value", "name", "disabled", "checked", "onFocus", "onBlur", "onClick"]), [
+              [vue.vModelRadio, vue.unref(modelValue)]
+            ]),
+            vue.createElementVNode("span", {
+              class: vue.normalizeClass(vue.unref(ns).e("inner"))
+            }, [
+              vue.unref(modelValue) === vue.unref(actualValue) ? (vue.openBlock(), vue.createElementBlock("svg", {
+                key: 0,
+                class: vue.normalizeClass(vue.unref(ns).e("check")),
+                viewBox: "0 0 10.5 10.5",
+                "aria-hidden": "true"
+              }, [
+                vue.createElementVNode("path", { d: "M3.41254 9.37345C3.26626 9.37351 3.12141 9.34471 2.98628 9.28871C2.85114 9.2327 2.72839 9.15059 2.62504 9.04707L0.192101 6.61545L1.12048 5.68751L3.41254 7.97957L9.3796 2.01251L10.308 2.94045L4.20004 9.04707C4.09669 9.15059 3.97393 9.2327 3.8388 9.28871C3.70367 9.34471 3.55882 9.37351 3.41254 9.37345Z" })
+              ], 2)) : vue.createCommentVNode("v-if", true)
+            ], 2)
+          ], 2),
+          _ctx.$slots.default || _ctx.label !== void 0 && _ctx.label !== null && _ctx.label !== "" ? (vue.openBlock(), vue.createElementBlock("span", {
+            key: 0,
+            class: vue.normalizeClass(vue.unref(ns).e("label")),
+            onKeydown: vue.withModifiers(() => {
+            }, ["stop"])
+          }, [
+            vue.renderSlot(_ctx.$slots, "default", {}, () => [
+              vue.createTextVNode(vue.toDisplayString(_ctx.label), 1)
+            ])
+          ], 42, ["onKeydown"])) : vue.createCommentVNode("v-if", true)
+        ], 2);
+      };
+    }
+  });
+  var Radio = /* @__PURE__ */ _export_sfc(_sfc_main$2c, [["__file", "radio.vue"]]);
+
+  const radioButtonProps = buildProps({
+    ...radioPropsBase
+  });
+
+  const __default__$1y = vue.defineComponent({
+    name: "ElRadioButton"
+  });
+  const _sfc_main$2b = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1y,
+    props: radioButtonProps,
+    setup(__props) {
+      const props = __props;
+      const ns = useNamespace("radio");
+      const { radioRef, focus, size, disabled, modelValue, radioGroup, actualValue } = useRadio(props);
+      const activeStyle = vue.computed(() => {
+        return {
+          backgroundColor: (radioGroup == null ? void 0 : radioGroup.fill) || "",
+          borderColor: (radioGroup == null ? void 0 : radioGroup.fill) || "",
+          boxShadow: (radioGroup == null ? void 0 : radioGroup.fill) ? `-1px 0 0 0 ${radioGroup.fill}` : "",
+          color: (radioGroup == null ? void 0 : radioGroup.textColor) || ""
+        };
+      });
+      return (_ctx, _cache) => {
+        var _a;
+        return vue.openBlock(), vue.createElementBlock("label", {
+          class: vue.normalizeClass([
+            vue.unref(ns).b("button"),
+            vue.unref(ns).is("active", vue.unref(modelValue) === vue.unref(actualValue)),
+            vue.unref(ns).is("disabled", vue.unref(disabled)),
+            vue.unref(ns).is("focus", vue.unref(focus)),
+            vue.unref(ns).bm("button", vue.unref(size))
+          ])
+        }, [
+          vue.withDirectives(vue.createElementVNode("input", {
+            ref_key: "radioRef",
+            ref: radioRef,
+            "onUpdate:modelValue": ($event) => vue.isRef(modelValue) ? modelValue.value = $event : null,
+            class: vue.normalizeClass(vue.unref(ns).be("button", "original-radio")),
+            value: vue.unref(actualValue),
+            type: "radio",
+            name: _ctx.name || ((_a = vue.unref(radioGroup)) == null ? void 0 : _a.name),
+            disabled: vue.unref(disabled),
+            onFocus: ($event) => focus.value = true,
+            onBlur: ($event) => focus.value = false,
+            onClick: vue.withModifiers(() => {
+            }, ["stop"])
+          }, null, 42, ["onUpdate:modelValue", "value", "name", "disabled", "onFocus", "onBlur", "onClick"]), [
+            [vue.vModelRadio, vue.unref(modelValue)]
+          ]),
+          vue.createElementVNode("span", {
+            class: vue.normalizeClass(vue.unref(ns).be("button", "inner")),
+            style: vue.normalizeStyle(vue.unref(modelValue) === vue.unref(actualValue) ? vue.unref(activeStyle) : {}),
+            onKeydown: vue.withModifiers(() => {
+            }, ["stop"])
+          }, [
+            vue.renderSlot(_ctx.$slots, "default", {}, () => [
+              vue.createTextVNode(vue.toDisplayString(_ctx.label), 1)
+            ])
+          ], 46, ["onKeydown"])
+        ], 2);
+      };
+    }
+  });
+  var RadioButton = /* @__PURE__ */ _export_sfc(_sfc_main$2b, [["__file", "radio-button.vue"]]);
+
+  const radioGroupProps = buildProps({
+    id: {
+      type: String,
+      default: void 0
+    },
+    size: useSizeProp,
+    disabled: Boolean,
+    error: Boolean,
+    modelValue: {
+      type: [String, Number, Boolean],
+      default: void 0
+    },
+    fill: {
+      type: String,
+      default: ""
+    },
+    textColor: {
+      type: String,
+      default: ""
+    },
+    name: {
+      type: String,
+      default: void 0
+    },
+    validateEvent: {
+      type: Boolean,
+      default: true
+    },
+    options: {
+      type: definePropType(Array)
+    },
+    props: {
+      type: definePropType(Object),
+      default: () => radioDefaultProps
+    },
+    type: {
+      type: String,
+      values: ["radio", "button"],
+      default: "radio"
+    },
+    ...useAriaProps(["ariaLabel"])
+  });
+  const radioGroupEmits = radioEmits;
+  const radioDefaultProps = {
+    label: "label",
+    value: "value",
+    disabled: "disabled"
+  };
+
+  const __default__$1x = vue.defineComponent({
+    name: "ElRadioGroup"
+  });
+  const _sfc_main$2a = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1x,
+    props: radioGroupProps,
+    emits: radioGroupEmits,
+    setup(__props, { emit }) {
+      const props = __props;
+      const ns = useNamespace("radio");
+      const radioId = useId();
+      const radioGroupRef = vue.ref();
+      const { formItem } = useFormItem();
+      const isError = vue.computed(() => props.error || (formItem == null ? void 0 : formItem.validateState) === "error");
+      const { inputId: groupId, isLabeledByFormItem } = useFormItemInputId(props, {
+        formItemContext: formItem
+      });
+      const changeEvent = (value) => {
+        emit(UPDATE_MODEL_EVENT, value);
+        vue.nextTick(() => emit(CHANGE_EVENT, value));
+      };
+      vue.onMounted(() => {
+        const radios = radioGroupRef.value.querySelectorAll("[type=radio]");
+        const firstLabel = radios[0];
+        if (!Array.from(radios).some((radio) => radio.checked) && firstLabel) {
+          firstLabel.tabIndex = 0;
+        }
+      });
+      const name = vue.computed(() => {
+        return props.name || radioId.value;
+      });
+      const aliasProps = vue.computed(() => ({
+        ...radioDefaultProps,
+        ...props.props
+      }));
+      const getOptionProps = (option) => {
+        const { label, value, disabled } = aliasProps.value;
+        const base = {
+          label: option[label],
+          value: option[value],
+          disabled: option[disabled]
+        };
+        return { ...omit(option, [label, value, disabled]), ...base };
+      };
+      const optionComponent = vue.computed(() => props.type === "button" ? RadioButton : Radio);
+      vue.provide(radioGroupKey, vue.reactive({
+        ...vue.toRefs(props),
+        changeEvent,
+        name
+      }));
+      vue.watch(() => props.modelValue, (newVal, oldValue) => {
+        if (props.validateEvent && !isEqual$1(newVal, oldValue)) {
+          formItem == null ? void 0 : formItem.validate("change").catch((err) => debugWarn());
+        }
+      });
+      return (_ctx, _cache) => {
+        return vue.openBlock(), vue.createElementBlock("div", {
+          id: vue.unref(groupId),
+          ref_key: "radioGroupRef",
+          ref: radioGroupRef,
+          class: vue.normalizeClass([vue.unref(ns).b("group"), vue.unref(ns).is("error", vue.unref(isError))]),
+          role: "radiogroup",
+          "aria-label": !vue.unref(isLabeledByFormItem) ? _ctx.ariaLabel || "radio-group" : void 0,
+          "aria-labelledby": vue.unref(isLabeledByFormItem) ? vue.unref(formItem).labelId : void 0
+        }, [
+          vue.renderSlot(_ctx.$slots, "default", {}, () => [
+            (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.options, (item, index) => {
+              return vue.openBlock(), vue.createBlock(vue.resolveDynamicComponent(vue.unref(optionComponent)), vue.mergeProps({ key: index }, getOptionProps(item)), null, 16);
+            }), 128))
+          ])
+        ], 10, ["id", "aria-label", "aria-labelledby"]);
+      };
+    }
+  });
+  var RadioGroup = /* @__PURE__ */ _export_sfc(_sfc_main$2a, [["__file", "radio-group.vue"]]);
+
+  const ElRadio = withInstall(Radio, {
+    RadioButton,
+    RadioGroup
+  });
+  const ElRadioGroup = withNoopInstall(RadioGroup);
+  const ElRadioButton = withNoopInstall(RadioButton);
+
+  const _sfc_main$29 = vue.defineComponent({
+    name: COMPONENT_NAME$g,
+    componentName: COMPONENT_NAME$g,
+    components: {
+      ElCheckbox,
+      ElRadio,
+      ElTooltip
+    },
+    props: optionProps,
+    setup(props, { slots }) {
+      const ns = useNamespace("select");
+      const id = useId();
+      const isTextOverflowing = vue.ref(false);
+      const hasDefaultSlot = vue.computed(() => {
+        var _a, _b;
+        return ((_b = (_a = slots.default) == null ? void 0 : _a.call(slots)) != null ? _b : []).some((node) => {
+          var _a2;
+          if (node.type === vue.Comment)
+            return false;
+          if (node.type === vue.Text) {
+            return Boolean(String((_a2 = node.children) != null ? _a2 : "").trim());
+          }
+          return true;
+        });
+      });
+      const containerKls = vue.computed(() => [
+        ns.be("dropdown", "item"),
+        ns.is("disabled", vue.unref(isDisabled)),
+        ns.is("selected", vue.unref(itemSelected)),
+        ns.is("hovering", vue.unref(hover))
+      ]);
+      const states = vue.reactive({
+        index: -1,
+        groupDisabled: false,
+        visible: true,
+        hover: false
+      });
+      const {
+        currentLabel,
+        itemSelected,
+        isDisabled,
+        select,
+        hoverItem,
+        updateOption
+      } = useOption$1(props, states);
+      const { visible, hover } = vue.toRefs(states);
+      const vm = vue.getCurrentInstance().proxy;
+      select.onOptionCreate(vm);
+      const multiple = vue.computed(() => select.props.multiple);
+      const getGroupElement = (option = vm) => {
+        var _a, _b;
+        return (_b = (_a = option.$el) == null ? void 0 : _a.closest) == null ? void 0 : _b.call(_a, `.${ns.b("group")}`);
+      };
+      const isGroupOption = () => Boolean(getGroupElement());
+      const optionStyle = vue.computed(() => ({
+        order: itemSelected.value ? 1 : 3
+      }));
+      vue.onBeforeUnmount(() => {
+        const key = vm.value;
+        vue.nextTick(() => {
+          const { selected: selectedOptions } = select.states;
+          const doesSelected = selectedOptions.some((item) => {
+            return item.value === vm.value;
+          });
+          if (select.states.cachedOptions.get(key) === vm && !doesSelected) {
+            select.states.cachedOptions.delete(key);
+          }
+        });
+        select.onOptionDestroy(key, vm);
+      });
+      function selectOptionClick() {
+        if (!isDisabled.value) {
+          select.handleOptionSelect(vm);
+        }
+      }
+      function handleGroupCheckboxClick(event) {
+        if (isGroupOption()) {
+          event.stopPropagation();
+        }
+      }
+      function handleGroupCheckboxChange() {
+        if (isGroupOption()) {
+          selectOptionClick();
+        }
+      }
+      function isGreaterThan(a, b, epsilon = 0.03) {
+        return a - b > epsilon;
+      }
+      const getPadding = (el) => {
+        const style = window.getComputedStyle(el, null);
+        const paddingLeft = Number.parseInt(style.paddingLeft, 10) || 0;
+        const paddingRight = Number.parseInt(style.paddingRight, 10) || 0;
+        const paddingTop = Number.parseInt(style.paddingTop, 10) || 0;
+        const paddingBottom = Number.parseInt(style.paddingBottom, 10) || 0;
+        return {
+          left: paddingLeft,
+          right: paddingRight,
+          top: paddingTop,
+          bottom: paddingBottom
+        };
+      };
+      const handleCellMouseEnter = (event) => {
+        const cellChild = event.target.querySelector(".option-wrap-content");
+        if (!cellChild)
+          return;
+        if (cellChild && !(cellChild == null ? void 0 : cellChild.childNodes.length)) {
+          isTextOverflowing.value = false;
+          return;
+        }
+        const range = document.createRange();
+        range.setStart(cellChild, 0);
+        range.setEnd(cellChild, cellChild.childNodes.length);
+        const { width: rangeWidth, height: rangeHeight } = range.getBoundingClientRect();
+        const { width: cellChildWidth, height: cellChildHeight } = cellChild.getBoundingClientRect();
+        const { top, left, right, bottom } = getPadding(cellChild);
+        const horizontalPadding = left + right;
+        const verticalPadding = top + bottom;
+        isTextOverflowing.value = isGreaterThan(rangeWidth + horizontalPadding, cellChildWidth) || isGreaterThan(rangeHeight + verticalPadding, cellChildHeight) || isGreaterThan(cellChild.scrollWidth, cellChildWidth);
+      };
+      return {
+        multiple,
+        ns,
+        id,
+        hasDefaultSlot,
+        containerKls,
+        rawOption: props.rawOption,
+        currentLabel,
+        itemSelected,
+        isDisabled,
+        select,
+        visible,
+        hover,
+        states,
+        isTextOverflowing,
+        showTip: props.showTip,
+        tip: vue.computed(() => props.tip),
+        placement: props.placement,
+        optionStyle,
+        handleCellMouseEnter,
+        hoverItem,
+        updateOption,
+        selectOptionClick,
+        handleGroupCheckboxClick,
+        handleGroupCheckboxChange
+      };
+    }
+  });
+  function _sfc_render$n(_ctx, _cache) {
+    const _component_el_radio = vue.resolveComponent("el-radio");
+    const _component_el_checkbox = vue.resolveComponent("el-checkbox");
+    const _component_el_tooltip = vue.resolveComponent("el-tooltip");
+    return vue.withDirectives((vue.openBlock(), vue.createElementBlock("li", {
+      id: _ctx.id,
+      class: vue.normalizeClass([_ctx.containerKls, _ctx.ns.is("multiple", _ctx.multiple)]),
+      style: vue.normalizeStyle(_ctx.optionStyle),
+      role: "option",
+      "aria-disabled": _ctx.isDisabled || void 0,
+      "aria-selected": _ctx.itemSelected,
+      onMousemove: _ctx.hoverItem,
+      onClick: vue.withModifiers(_ctx.selectOptionClick, ["stop"]),
+      onMouseenter: _ctx.handleCellMouseEnter
+    }, [
+      vue.createElementVNode("div", { class: "option-wrap" }, [
+        !_ctx.multiple ? (vue.openBlock(), vue.createBlock(_component_el_radio, {
+          key: 0,
+          "model-value": _ctx.itemSelected,
+          value: true,
+          disabled: _ctx.isDisabled,
+          onClick: vue.withModifiers(() => {
+          }, ["stop"]),
+          onChange: _ctx.selectOptionClick
+        }, null, 8, ["model-value", "disabled", "onClick", "onChange"])) : vue.createCommentVNode("v-if", true),
+        _ctx.multiple ? (vue.openBlock(), vue.createBlock(_component_el_checkbox, {
+          key: 1,
+          modelValue: _ctx.itemSelected,
+          "onUpdate:modelValue": ($event) => _ctx.itemSelected = $event,
+          disabled: _ctx.isDisabled,
+          onChange: _ctx.handleGroupCheckboxChange,
+          onClick: _ctx.handleGroupCheckboxClick
+        }, null, 8, ["modelValue", "onUpdate:modelValue", "disabled", "onChange", "onClick"])) : vue.createCommentVNode("v-if", true),
+        _ctx.hasDefaultSlot ? (vue.openBlock(), vue.createElementBlock("div", {
+          key: 2,
+          class: "option-wrap-custom-content"
+        }, [
+          vue.renderSlot(_ctx.$slots, "default")
+        ])) : (vue.openBlock(), vue.createBlock(_component_el_tooltip, {
+          key: 3,
+          ref: "tooltipRef",
+          effect: "light",
+          "show-after": 0,
+          "hide-after": 0,
+          transition: "none",
+          disabled: !_ctx.select.props.showOptionTooltip || !_ctx.showTip || !_ctx.isTextOverflowing && !_ctx.tip,
+          placement: _ctx.placement,
+          "popper-class": "optionPopperClass"
+        }, {
+          content: vue.withCtx(() => [
+            _ctx.isTextOverflowing ? (vue.openBlock(), vue.createElementBlock("div", { key: 0 }, vue.toDisplayString(_ctx.currentLabel), 1)) : vue.createCommentVNode("v-if", true),
+            _ctx.tip ? (vue.openBlock(), vue.createElementBlock("div", { key: 1 }, vue.toDisplayString(_ctx.tip), 1)) : vue.createCommentVNode("v-if", true)
+          ]),
+          default: vue.withCtx(() => {
+            var _a;
+            return [
+              vue.createElementVNode("div", { class: "option-wrap-content" }, [
+                vue.renderSlot(_ctx.$slots, "optionIcon", {
+                  item: _ctx.rawOption,
+                  value: _ctx.select.props.modelValue
+                }),
+                vue.createElementVNode("span", {
+                  class: vue.normalizeClass(["select-label", { "select-margin": (_a = _ctx.$slots) == null ? void 0 : _a.optionIcon }])
+                }, vue.toDisplayString(_ctx.currentLabel), 3)
+              ])
+            ];
+          }),
+          _: 3
+        }, 8, ["disabled", "placement"]))
+      ])
+    ], 46, ["id", "aria-disabled", "aria-selected", "onMousemove", "onClick", "onMouseenter"])), [
+      [vue.vShow, _ctx.visible]
+    ]);
+  }
+  var Option = /* @__PURE__ */ _export_sfc(_sfc_main$29, [["render", _sfc_render$n], ["__file", "option.vue"]]);
+
+  const _sfc_main$28 = vue.defineComponent({
+    name: "ElSelectDropdown",
+    componentName: "ElSelectDropdown",
+    setup() {
+      const select = vue.inject(selectKey);
+      const ns = useNamespace("select");
+      const popperClass = vue.computed(() => select.props.popperClass);
+      const isMultiple = vue.computed(() => select.props.multiple);
+      const isFitInputWidth = vue.computed(() => select.props.fitInputWidth);
+      const optionWidth = vue.computed(() => addUnit(select.props.optionWidth));
+      const minWidth = vue.ref("");
+      const dropdownStyle = vue.computed(() => {
+        if (!isFitInputWidth.value && optionWidth.value) {
+          return {
+            width: optionWidth.value,
+            minWidth: isMultiple.value ? void 0 : `${240 - BORDER_HORIZONTAL_WIDTH}px`
+          };
+        }
+        const width = isMultiple.value ? minWidth.value : `${Math.max(Number.parseFloat(minWidth.value) || 0, 240 - BORDER_HORIZONTAL_WIDTH)}px`;
+        return {
+          [isFitInputWidth.value ? "width" : "minWidth"]: width
+        };
+      });
+      function updateMinWidth() {
+        var _a;
+        const offsetWidth = (_a = select.selectRef) == null ? void 0 : _a.offsetWidth;
+        if (offsetWidth) {
+          minWidth.value = `${offsetWidth - BORDER_HORIZONTAL_WIDTH}px`;
+        } else {
+          minWidth.value = "";
+        }
+      }
+      vue.onMounted(() => {
+        updateMinWidth();
+        useResizeObserver(select.selectRef, updateMinWidth);
+      });
+      return {
+        ns,
+        minWidth,
+        dropdownStyle,
+        popperClass,
+        isMultiple,
+        isFitInputWidth
+      };
+    }
+  });
+  function _sfc_render$m(_ctx, _cache, $props, $setup, $data, $options) {
+    return vue.openBlock(), vue.createElementBlock("div", {
+      class: vue.normalizeClass([_ctx.ns.b("dropdown"), _ctx.ns.is("multiple", _ctx.isMultiple), _ctx.popperClass]),
+      style: vue.normalizeStyle(_ctx.dropdownStyle)
+    }, [
+      _ctx.$slots.header ? (vue.openBlock(), vue.createElementBlock("div", {
+        key: 0,
+        class: vue.normalizeClass(_ctx.ns.be("dropdown", "header"))
+      }, [
+        vue.renderSlot(_ctx.$slots, "header")
+      ], 2)) : vue.createCommentVNode("v-if", true),
+      vue.renderSlot(_ctx.$slots, "default"),
+      _ctx.$slots.footer ? (vue.openBlock(), vue.createElementBlock("div", {
+        key: 1,
+        class: vue.normalizeClass(_ctx.ns.be("dropdown", "footer"))
+      }, [
+        vue.renderSlot(_ctx.$slots, "footer")
+      ], 2)) : vue.createCommentVNode("v-if", true)
+    ], 6);
+  }
+  var ElSelectMenu$1 = /* @__PURE__ */ _export_sfc(_sfc_main$28, [["render", _sfc_render$m], ["__file", "select-dropdown.vue"]]);
+
+  const useSelect$3 = (props, emit) => {
+    const { t } = useLocale();
+    const contentId = useId();
+    const nsSelect = useNamespace("select");
+    const nsInput = useNamespace("input");
+    const states = vue.reactive({
+      inputValue: "",
+      options: /* @__PURE__ */ new Map(),
+      cachedOptions: /* @__PURE__ */ new Map(),
+      optionValues: [],
+      selected: [],
+      selectionWidth: 0,
+      collapseItemWidth: 0,
+      selectedLabel: "",
+      hoveringIndex: -1,
+      previousQuery: null,
+      inputHovering: false,
+      menuVisibleOnFocus: false,
+      isBeforeHide: false
+    });
+    const selectRef = vue.ref();
+    const selectionRef = vue.ref();
+    const tooltipRef = vue.ref();
+    const tagTooltipRef = vue.ref();
+    const inputRef = vue.ref();
+    const prefixRef = vue.ref();
+    const suffixRef = vue.ref();
+    const menuRef = vue.ref();
+    const tagMenuRef = vue.ref();
+    const collapseItemRef = vue.ref();
+    const scrollbarRef = vue.ref();
+    const expanded = vue.ref(false);
+    const hoverOption = vue.ref();
+    const debouncing = vue.ref(false);
+    const { form, formItem } = useFormItem();
+    const selectDisabled = vue.computed(() => props.disabled || !!(form == null ? void 0 : form.disabled));
+    const { inputId } = useFormItemInputId(props, {
+      formItemContext: formItem,
+      inputDisabled: selectDisabled
+    });
+    const { valueOnClear, isEmptyValue } = useEmptyValues(props);
+    const {
+      isComposing,
+      handleCompositionStart,
+      handleCompositionUpdate,
+      handleCompositionEnd
+    } = useComposition({
+      afterComposition: (e) => onInput(e)
+    });
+    const { wrapperRef, isFocused, handleBlur } = useFocusController(inputRef, {
+      disabled: selectDisabled,
+      afterFocus() {
+        if (props.automaticDropdown && !expanded.value) {
+          expanded.value = true;
+          states.menuVisibleOnFocus = true;
+        }
+      },
+      beforeBlur(event) {
+        var _a, _b;
+        return ((_a = tooltipRef.value) == null ? void 0 : _a.isFocusInsideContent(event)) || ((_b = tagTooltipRef.value) == null ? void 0 : _b.isFocusInsideContent(event));
+      },
+      afterBlur() {
+        var _a;
+        expanded.value = false;
+        states.menuVisibleOnFocus = false;
+        if (props.validateEvent) {
+          (_a = formItem == null ? void 0 : formItem.validate) == null ? void 0 : _a.call(formItem, "blur").catch((err) => debugWarn());
+        }
+      }
+    });
+    const hasModelValue = vue.computed(() => {
+      return isArray$1(props.modelValue) ? props.modelValue.length > 0 : !isEmptyValue(props.modelValue);
+    });
+    const needStatusIcon = vue.computed(() => {
+      var _a;
+      return (_a = form == null ? void 0 : form.statusIcon) != null ? _a : false;
+    });
+    const showClearBtn = vue.computed(() => {
+      return props.clearable && !props.multiple && !selectDisabled.value && hasModelValue.value && (isFocused.value || states.inputHovering);
+    });
+    const iconComponent = vue.computed(() => props.remote && props.filterable && !props.remoteShowSuffix ? "" : props.suffixIcon);
+    const iconReverse = vue.computed(() => nsSelect.is("reverse", !!(iconComponent.value && expanded.value)));
+    const validateState = vue.computed(() => (formItem == null ? void 0 : formItem.validateState) || "");
+    const validateMessage = vue.computed(() => (formItem == null ? void 0 : formItem.validateMessage) || "");
+    const validateIcon = vue.computed(() => validateState.value && ValidateComponentsMap[validateState.value]);
+    const debounce = vue.computed(() => props.remote ? props.debounce : 0);
+    const isRemoteSearchEmpty = vue.computed(() => props.remote && !states.inputValue && states.options.size === 0);
+    const emptyText = vue.computed(() => {
+      if (props.loading) {
+        return props.loadingText || t("el.select.loading");
+      } else {
+        if (props.filterable && states.inputValue && states.options.size > 0 && filteredOptionsCount.value === 0) {
+          return props.noMatchText || t("el.select.noData");
+        }
+        if (states.options.size === 0) {
+          return props.noDataText || t("el.select.noData");
+        }
+      }
+      return null;
+    });
+    const filteredOptionsCount = vue.computed(() => optionsArray.value.filter((option) => option.visible).length);
+    const optionsArray = vue.computed(() => {
+      const list = Array.from(states.options.values());
+      const newList = [];
+      states.optionValues.forEach((item) => {
+        const index = list.findIndex((i) => i.value === item);
+        if (index > -1) {
+          newList.push(list[index]);
+        }
+      });
+      const orderedOptions = newList.length >= list.length ? newList : list;
+      return props.multiple ? orderedOptions : orderedOptions.sort((a, b) => Number(vue.unref(b.itemSelected)) - Number(vue.unref(a.itemSelected)));
+    });
+    const cachedOptionsArray = vue.computed(() => Array.from(states.cachedOptions.values()));
+    const showNewOption = vue.computed(() => {
+      const hasExistingOption = optionsArray.value.filter((option) => {
+        return !option.created;
+      }).some((option) => {
+        return option.currentLabel === states.inputValue;
+      });
+      return props.filterable && props.allowCreate && states.inputValue !== "" && !hasExistingOption;
+    });
+    const updateOptions = () => {
+      if (props.filterable && isFunction$1(props.filterMethod))
+        return;
+      if (props.filterable && props.remote && isFunction$1(props.remoteMethod))
+        return;
+      optionsArray.value.forEach((option) => {
+        var _a;
+        (_a = option.updateOption) == null ? void 0 : _a.call(option, states.inputValue);
+      });
+    };
+    const noPendingAutoSelection = Symbol("noPendingAutoSelection");
+    let pendingAutoSelectValue = noPendingAutoSelection;
+    const selectSize = useFormSize();
+    const collapseTagSize = vue.computed(() => ["small"].includes(selectSize.value) ? "small" : "default");
+    const dropdownMenuVisible = vue.computed({
+      get() {
+        return expanded.value && (props.loading || !isRemoteSearchEmpty.value) && (!debouncing.value || !isEmpty(states.previousQuery));
+      },
+      set(val) {
+        expanded.value = val;
+      }
+    });
+    const shouldShowPlaceholder = vue.computed(() => {
+      if (props.multiple && !isUndefined(props.modelValue)) {
+        return castArray$1(props.modelValue).length === 0 && !states.inputValue;
+      }
+      const value = isArray$1(props.modelValue) ? props.modelValue[0] : props.modelValue;
+      return props.filterable || isUndefined(value) ? !states.inputValue : true;
+    });
+    const currentPlaceholder = vue.computed(() => {
+      var _a;
+      const _placeholder = (_a = props.placeholder) != null ? _a : t("el.select.placeholder");
+      return props.multiple || !hasModelValue.value ? _placeholder : states.selectedLabel;
+    });
+    const mouseEnterEventName = vue.computed(() => isIOS ? null : "mouseenter");
+    vue.watch(() => props.modelValue, (val, oldVal) => {
+      if (pendingAutoSelectValue !== noPendingAutoSelection && isEqual$1(val, pendingAutoSelectValue)) {
+        pendingAutoSelectValue = noPendingAutoSelection;
+      }
+      if (props.multiple) {
+        if (props.filterable && !props.reserveKeyword) {
+          states.inputValue = "";
+          handleQueryChange("");
+        }
+      }
+      setSelected();
+      if (!isEqual$1(val, oldVal) && props.validateEvent) {
+        formItem == null ? void 0 : formItem.validate("change").catch((err) => debugWarn());
+      }
+    }, {
+      flush: "post",
+      deep: true
+    });
+    vue.watch(() => expanded.value, (val) => {
+      if (val) {
+        handleQueryChange(states.inputValue);
+      } else {
+        states.inputValue = "";
+        states.previousQuery = null;
+        states.isBeforeHide = true;
+      }
+      emit("visible-change", val);
+    });
+    vue.watch(() => states.options.entries(), () => {
+      if (!isClient)
+        return;
+      setSelected();
+      if (props.defaultFirstOption && (props.filterable || props.remote) && filteredOptionsCount.value) {
+        checkDefaultFirstOption();
+      }
+    }, {
+      flush: "post"
+    });
+    vue.watch([() => states.hoveringIndex, optionsArray], ([val]) => {
+      if (isNumber(val) && val > -1) {
+        hoverOption.value = optionsArray.value[val] || {};
+      } else {
+        hoverOption.value = {};
+      }
+      optionsArray.value.forEach((option) => {
+        option.hover = hoverOption.value === option;
+      });
+    });
+    vue.watchEffect(() => {
+      if (states.isBeforeHide)
+        return;
+      updateOptions();
+    });
+    const handleQueryChange = (val) => {
+      if (states.previousQuery === val || isComposing.value) {
+        return;
+      }
+      states.previousQuery = val;
+      if (props.filterable && isFunction$1(props.filterMethod)) {
+        props.filterMethod(val);
+      } else if (props.filterable && props.remote && isFunction$1(props.remoteMethod)) {
+        props.remoteMethod(val);
+      }
+      if (props.defaultFirstOption && (props.filterable || props.remote) && filteredOptionsCount.value) {
+        vue.nextTick(checkDefaultFirstOption);
+      } else {
+        vue.nextTick(updateHoveringIndex);
+      }
+    };
+    const checkDefaultFirstOption = () => {
+      const optionsInDropdown = optionsArray.value.filter((n) => n.visible && !n.disabled && !n.states.groupDisabled);
+      const userCreatedOption = optionsInDropdown.find((n) => n.created);
+      const firstOriginOption = optionsInDropdown[0];
+      const valueList = optionsArray.value.map((item) => item.value);
+      states.hoveringIndex = getValueIndex(valueList, userCreatedOption || firstOriginOption);
+    };
+    const setSelected = () => {
+      if (!props.multiple) {
+        const value = isArray$1(props.modelValue) ? props.modelValue[0] : props.modelValue;
+        const option = getOption(value);
+        states.selectedLabel = option.currentLabel;
+        states.selected = [option];
+        return;
+      } else {
+        states.selectedLabel = "";
+      }
+      const selectedValues = isUndefined(props.modelValue) ? [] : castArray$1(props.modelValue);
+      const result = [];
+      optionsArray.value.forEach((option) => {
+        if (getValueIndex(selectedValues, option) > -1 && !result.some((selected) => getValueKey(selected) === getValueKey(option))) {
+          result.push(getOption(option.value));
+        }
+      });
+      selectedValues.forEach((value) => {
+        const selectedOption = getOption(value);
+        if (result.some((option) => getValueKey(option) === getValueKey(selectedOption))) {
+          return;
+        }
+        result.push(selectedOption);
+      });
+      states.selected = result;
+    };
+    const findCachedOption = (value) => {
+      const isObjectValue = isPlainObject$1(value);
+      for (let i = states.cachedOptions.size - 1; i >= 0; i--) {
+        const cachedOption = cachedOptionsArray.value[i];
+        const isEqualValue = isObjectValue ? get(cachedOption.value, props.valueKey) === get(value, props.valueKey) : cachedOption.value === value;
+        if (isEqualValue) {
+          return cachedOption;
+        }
+      }
+    };
+    const getOption = (value) => {
+      const isObjectValue = isPlainObject$1(value);
+      const cachedOption = findCachedOption(value);
+      if (cachedOption) {
+        return {
+          index: optionsArray.value.filter((opt) => !opt.created).indexOf(cachedOption),
+          value,
+          currentLabel: cachedOption.currentLabel,
+          get isDisabled() {
+            return cachedOption.isDisabled;
+          }
+        };
+      }
+      const label = isObjectValue ? value.label : value != null ? value : "";
+      return {
+        index: -1,
+        value,
+        currentLabel: label
+      };
+    };
+    const getLabelSlotItem = (item) => {
+      var _a, _b;
+      const cachedOption = findCachedOption(item.value);
+      if (cachedOption) {
+        const optionSource = cachedOption;
+        if (isPlainObject$1(optionSource.rawOption)) {
+          return optionSource.rawOption;
+        }
+        if (isPlainObject$1(optionSource.value)) {
+          return optionSource.value;
+        }
+        const slotItem = {
+          ...(_a = optionSource.$attrs) != null ? _a : {},
+          ...(_b = optionSource.$props) != null ? _b : cachedOption
+        };
+        return Object.keys(slotItem).length ? slotItem : item;
+      }
+      return isPlainObject$1(item.value) ? item.value : item;
+    };
+    const updateHoveringIndex = () => {
+      states.hoveringIndex = optionsArray.value.findIndex((item) => states.selected.some((selected) => getValueKey(selected) === getValueKey(item)));
+    };
+    const resetSelectionWidth = () => {
+      states.selectionWidth = Number.parseFloat(window.getComputedStyle(selectionRef.value).width);
+    };
+    const resetCollapseItemWidth = () => {
+      states.collapseItemWidth = collapseItemRef.value.getBoundingClientRect().width;
+    };
+    const updateTooltip = () => {
+      var _a, _b;
+      (_b = (_a = tooltipRef.value) == null ? void 0 : _a.updatePopper) == null ? void 0 : _b.call(_a);
+    };
+    const updateTagTooltip = () => {
+      var _a, _b;
+      (_b = (_a = tagTooltipRef.value) == null ? void 0 : _a.updatePopper) == null ? void 0 : _b.call(_a);
+    };
+    const onInputChange = () => {
+      if (states.inputValue.length > 0 && !expanded.value) {
+        expanded.value = true;
+      }
+      handleQueryChange(states.inputValue);
+    };
+    const onInput = (event) => {
+      states.inputValue = event.target.value;
+      if (props.remote) {
+        debouncing.value = true;
+        debouncedOnInputChange();
+      } else {
+        return onInputChange();
+      }
+    };
+    const debouncedOnInputChange = useDebounceFn(() => {
+      onInputChange();
+      debouncing.value = false;
+    }, debounce);
+    const emitChange = (val) => {
+      if (!isEqual$1(props.modelValue, val)) {
+        emit(CHANGE_EVENT, val);
+      }
+    };
+    const checkBeforeChange = async (value, oldValue) => {
+      if (isEqual$1(value, oldValue) || !props.beforeChange)
+        return true;
+      const shouldChange = props.beforeChange(value, oldValue);
+      const isPromiseOrBool = [
+        isPromise(shouldChange),
+        isBoolean(shouldChange)
+      ].includes(true);
+      if (!isPromiseOrBool) {
+        throwError("ElSelect", "beforeChange must return type `Promise<boolean>` or `boolean`");
+      }
+      if (isPromise(shouldChange)) {
+        try {
+          return !!await shouldChange;
+        } catch (error) {
+          return false;
+        }
+      }
+      return shouldChange;
+    };
+    const getLastNotDisabledIndex = (value) => findLastIndex(value, (it) => {
+      const option = states.cachedOptions.get(it);
+      return option && !option.disabled && !option.states.groupDisabled;
+    });
+    const deletePrevTag = (e) => {
+      const code = getEventCode(e);
+      if (!props.multiple)
+        return;
+      if (code === EVENT_CODE.delete)
+        return;
+      if (e.target.value.length <= 0) {
+        const value = castArray$1(props.modelValue).slice();
+        const lastNotDisabledIndex = getLastNotDisabledIndex(value);
+        if (lastNotDisabledIndex < 0)
+          return;
+        const removeTagValue = value[lastNotDisabledIndex];
+        value.splice(lastNotDisabledIndex, 1);
+        emit(UPDATE_MODEL_EVENT, value);
+        emitChange(value);
+        emit("remove-tag", removeTagValue);
+      }
+    };
+    const deleteTag = (event, tag) => {
+      const index = states.selected.indexOf(tag);
+      if (index > -1 && !selectDisabled.value) {
+        const value = castArray$1(props.modelValue).slice();
+        const targetIndex = value.indexOf(tag.value);
+        if (targetIndex >= 0) {
+          value.splice(targetIndex, 1);
+          emit(UPDATE_MODEL_EVENT, value);
+          emitChange(value);
+          emit("remove-tag", tag.value);
+        }
+      }
+      event.stopPropagation();
+      focus();
+    };
+    const deleteSelected = (event) => {
+      event.stopPropagation();
+      const value = props.multiple ? [] : valueOnClear.value;
+      if (props.multiple) {
+        for (const item of states.selected) {
+          if (item.isDisabled)
+            value.push(item.value);
+        }
+      }
+      emit(UPDATE_MODEL_EVENT, value);
+      emitChange(value);
+      states.hoveringIndex = -1;
+      expanded.value = false;
+      emit("clear");
+      focus();
+    };
+    const handleOptionSelect = async (option) => {
+      var _a;
+      if (props.multiple) {
+        const value = castArray$1((_a = props.modelValue) != null ? _a : []).slice();
+        const optionIndex = getValueIndex(value, option);
+        const isSelected = optionIndex > -1;
+        const canSelect = props.multipleLimit <= 0 || value.length < props.multipleLimit;
+        if (optionIndex > -1) {
+          value.splice(optionIndex, 1);
+        } else if (canSelect) {
+          value.push(option.value);
+        }
+        if (!await checkBeforeChange(value, props.modelValue))
+          return;
+        emit(UPDATE_MODEL_EVENT, value);
+        emitChange(value);
+        if (isSelected || canSelect) {
+          emit("option-select", option, value);
+        }
+        if (option.created) {
+          handleQueryChange("");
+        }
+        if (props.filterable && !props.reserveKeyword) {
+          states.inputValue = "";
+        }
+      } else {
+        if (!await checkBeforeChange(option.value, props.modelValue))
+          return;
+        !isEqual$1(props.modelValue, option.value) && emit(UPDATE_MODEL_EVENT, option.value);
+        emitChange(option.value);
+        emit("option-select", option, option.value);
+        expanded.value = false;
+      }
+      focus();
+      if (expanded.value)
+        return;
+      vue.nextTick(() => {
+        scrollToOption(option);
+      });
+    };
+    const getValueIndex = (arr, option) => {
+      if (isUndefined(option))
+        return -1;
+      if (!isObject$1(option.value))
+        return arr.indexOf(option.value);
+      return arr.findIndex((item) => {
+        return isEqual$1(get(item, props.valueKey), getValueKey(option));
+      });
+    };
+    const getOptionValueKey = (value) => isObject$1(value) ? get(value, props.valueKey) : value;
+    const selectAllExcludedValueKeys = vue.computed(() => new Set(props.selectAllExcludedValues.map(getOptionValueKey)));
+    const visibleOptions = vue.computed(() => optionsArray.value.filter((option) => option.visible));
+    const selectableMultipleOptions = vue.computed(() => visibleOptions.value.filter((option) => !option.isDisabled && !selectAllExcludedValueKeys.value.has(getOptionValueKey(option.value))));
+    const isOptionSelected = (option) => getValueIndex(castArray$1(props.modelValue), option) > -1;
+    const hasVisibleSelectedOptions = vue.computed(() => visibleOptions.value.some(isOptionSelected));
+    const hasVisibleUnselectedOptions = vue.computed(() => visibleOptions.value.some((option) => !isOptionSelected(option)));
+    const selectionSectionLabel = vue.computed(() => hasVisibleSelectedOptions.value ? "Selected" : "Unselected");
+    const isAllVisibleOptionsSelected = vue.computed(() => selectableMultipleOptions.value.length > 0 && selectableMultipleOptions.value.every(isOptionSelected));
+    const isSelectAllIndeterminate = vue.computed(() => selectableMultipleOptions.value.some(isOptionSelected) && !isAllVisibleOptionsSelected.value);
+    const selectAllLabel = "Select All";
+    const isSelectAllDisabled = vue.computed(() => selectDisabled.value || selectableMultipleOptions.value.length === 0);
+    const toggleSelectAll = async () => {
+      if (!props.multiple || selectDisabled.value || selectableMultipleOptions.value.length === 0) {
+        return;
+      }
+      let value = castArray$1(props.modelValue).slice();
+      if (isAllVisibleOptionsSelected.value) {
+        value = value.filter((selectedValue) => {
+          const option = optionsArray.value.find((item) => getValueIndex([selectedValue], item) > -1);
+          return selectAllExcludedValueKeys.value.has(getOptionValueKey(selectedValue)) || Boolean(option == null ? void 0 : option.isDisabled);
+        });
+      } else {
+        for (const option of selectableMultipleOptions.value) {
+          if (getValueIndex(value, option) > -1)
+            continue;
+          if (props.multipleLimit > 0 && value.length >= props.multipleLimit) {
+            break;
+          }
+          value.push(option.value);
+        }
+      }
+      if (!await checkBeforeChange(value, props.modelValue))
+        return;
+      emit(UPDATE_MODEL_EVENT, value);
+      emitChange(value);
+      emit("select-all", value);
+      focus();
+    };
+    const scrollToOption = (option) => {
+      var _a, _b, _c, _d, _e;
+      const targetOption = isArray$1(option) ? option[0] : option;
+      let target = null;
+      if (!isNil(targetOption == null ? void 0 : targetOption.value)) {
+        const options = optionsArray.value.filter((item) => item.value === targetOption.value);
+        if (options.length > 0) {
+          target = options[0].$el;
+        }
+      }
+      if (tooltipRef.value && target) {
+        const menu = (_d = (_c = (_b = (_a = tooltipRef.value) == null ? void 0 : _a.popperRef) == null ? void 0 : _b.contentRef) == null ? void 0 : _c.querySelector) == null ? void 0 : _d.call(_c, `.${nsSelect.be("dropdown", "wrap")}`);
+        if (menu) {
+          scrollIntoView(menu, target);
+        }
+      }
+      (_e = scrollbarRef.value) == null ? void 0 : _e.handleScroll();
+    };
+    const onOptionCreate = (vm) => {
+      states.options.set(vm.value, vm);
+      states.cachedOptions.set(vm.value, vm);
+    };
+    const onOptionDestroy = (key, vm) => {
+      if (states.options.get(key) === vm) {
+        states.options.delete(key);
+      }
+    };
+    const popperRef = vue.computed(() => {
+      var _a, _b;
+      return (_b = (_a = tooltipRef.value) == null ? void 0 : _a.popperRef) == null ? void 0 : _b.contentRef;
+    });
+    const handleMenuEnter = () => {
+      states.isBeforeHide = false;
+      vue.nextTick(() => {
+        var _a;
+        (_a = scrollbarRef.value) == null ? void 0 : _a.update();
+        scrollToOption(states.selected);
+      });
+    };
+    const focus = () => {
+      var _a;
+      (_a = inputRef.value) == null ? void 0 : _a.focus();
+    };
+    const blur = () => {
+      var _a;
+      if (expanded.value) {
+        expanded.value = false;
+        vue.nextTick(() => {
+          var _a2;
+          return (_a2 = inputRef.value) == null ? void 0 : _a2.blur();
+        });
+        return;
+      }
+      (_a = inputRef.value) == null ? void 0 : _a.blur();
+    };
+    const handleClearClick = (event) => {
+      deleteSelected(event);
+    };
+    const handleClickOutside = (event) => {
+      expanded.value = false;
+      if (isFocused.value) {
+        const _event = new FocusEvent("blur", event);
+        vue.nextTick(() => handleBlur(_event));
+      }
+    };
+    const handleEsc = () => {
+      if (states.inputValue.length > 0) {
+        states.inputValue = "";
+      } else {
+        expanded.value = false;
+      }
+    };
+    const toggleMenu = () => {
+      if (selectDisabled.value)
+        return;
+      if (isIOS)
+        states.inputHovering = true;
+      if (states.menuVisibleOnFocus) {
+        states.menuVisibleOnFocus = false;
+      } else {
+        expanded.value = !expanded.value;
+      }
+    };
+    const selectOption = () => {
+      if (!expanded.value) {
+        toggleMenu();
+      } else {
+        const option = optionsArray.value[states.hoveringIndex];
+        if (option && !option.isDisabled) {
+          handleOptionSelect(option);
+        }
+      }
+    };
+    const getValueKey = (item) => getOptionValueKey(item.value);
+    const optionsAllDisabled = vue.computed(() => optionsArray.value.filter((option) => option.visible).every((option) => option.isDisabled));
+    const showTagList = vue.computed(() => {
+      if (!props.multiple) {
+        return [];
+      }
+      return props.collapseTags ? states.selected.slice(0, props.maxCollapseTags) : states.selected;
+    });
+    const collapseTagList = vue.computed(() => {
+      if (!props.multiple) {
+        return [];
+      }
+      return props.collapseTags ? states.selected.slice(props.maxCollapseTags) : [];
+    });
+    const navigateOptions = (direction) => {
+      if (!expanded.value) {
+        expanded.value = true;
+        return;
+      }
+      if (states.options.size === 0 || filteredOptionsCount.value === 0 || isComposing.value)
+        return;
+      if (!optionsAllDisabled.value) {
+        if (direction === "next") {
+          states.hoveringIndex++;
+          if (states.hoveringIndex === states.options.size) {
+            states.hoveringIndex = 0;
+          }
+        } else if (direction === "prev") {
+          states.hoveringIndex--;
+          if (states.hoveringIndex < 0) {
+            states.hoveringIndex = states.options.size - 1;
+          }
+        }
+        const option = optionsArray.value[states.hoveringIndex];
+        if (option.isDisabled || !option.visible) {
+          navigateOptions(direction);
+        }
+        vue.nextTick(() => scrollToOption(hoverOption.value));
+      }
+    };
+    const getGapWidth = () => {
+      if (!selectionRef.value)
+        return 0;
+      const style = window.getComputedStyle(selectionRef.value);
+      return Number.parseFloat(style.gap || "6px");
+    };
+    const tagStyle = vue.computed(() => {
+      const gapWidth = getGapWidth();
+      const inputSlotWidth = props.filterable ? gapWidth + MINIMUM_INPUT_WIDTH : 0;
+      const maxWidth = collapseItemRef.value && props.maxCollapseTags === 1 ? states.selectionWidth - states.collapseItemWidth - gapWidth - inputSlotWidth : states.selectionWidth - inputSlotWidth;
+      return { maxWidth: `${maxWidth}px` };
+    });
+    const collapseTagStyle = vue.computed(() => {
+      return { maxWidth: `${states.selectionWidth}px` };
+    });
+    const popupScroll = (data) => {
+      emit("popup-scroll", data);
+    };
+    useResizeObserver(selectionRef, resetSelectionWidth);
+    useResizeObserver(wrapperRef, updateTooltip);
+    useResizeObserver(tagMenuRef, updateTagTooltip);
+    useResizeObserver(collapseItemRef, resetCollapseItemWidth);
+    let stop;
+    vue.watch(() => dropdownMenuVisible.value, (newVal) => {
+      if (newVal) {
+        stop = useResizeObserver(menuRef, updateTooltip).stop;
+      } else {
+        stop == null ? void 0 : stop();
+        stop = void 0;
+      }
+    });
+    vue.onMounted(() => {
+      setSelected();
+    });
+    return {
+      inputId,
+      contentId,
+      nsSelect,
+      nsInput,
+      states,
+      isFocused,
+      expanded,
+      optionsArray,
+      hoverOption,
+      selectSize,
+      filteredOptionsCount,
+      visibleOptions,
+      hasVisibleSelectedOptions,
+      hasVisibleUnselectedOptions,
+      selectionSectionLabel,
+      isAllVisibleOptionsSelected,
+      isSelectAllIndeterminate,
+      selectAllLabel,
+      isSelectAllDisabled,
+      updateTooltip,
+      updateTagTooltip,
+      debouncedOnInputChange,
+      onInput,
+      deletePrevTag,
+      deleteTag,
+      deleteSelected,
+      handleOptionSelect,
+      toggleSelectAll,
+      scrollToOption,
+      hasModelValue,
+      shouldShowPlaceholder,
+      currentPlaceholder,
+      mouseEnterEventName,
+      needStatusIcon,
+      showClearBtn,
+      iconComponent,
+      iconReverse,
+      validateState,
+      validateMessage,
+      validateIcon,
+      showNewOption,
+      updateOptions,
+      collapseTagSize,
+      setSelected,
+      selectDisabled,
+      emptyText,
+      handleCompositionStart,
+      handleCompositionUpdate,
+      handleCompositionEnd,
+      onOptionCreate,
+      onOptionDestroy,
+      handleMenuEnter,
+      focus,
+      blur,
+      handleClearClick,
+      handleClickOutside,
+      handleEsc,
+      toggleMenu,
+      selectOption,
+      getValueKey,
+      getLabelSlotItem,
+      navigateOptions,
+      dropdownMenuVisible,
+      showTagList,
+      collapseTagList,
+      popupScroll,
+      getOption,
+      tagStyle,
+      collapseTagStyle,
+      popperRef,
+      inputRef,
+      tooltipRef,
+      tagTooltipRef,
+      prefixRef,
+      suffixRef,
+      selectRef,
+      wrapperRef,
+      selectionRef,
+      scrollbarRef,
+      menuRef,
+      tagMenuRef,
+      collapseItemRef
+    };
+  };
+
+  function useFloatingSelection(props, {
+    expanded,
+    selectRef
+  }) {
+    const floating = vue.computed(() => props.multiple && expanded.value);
+    const floatingMinHeight = vue.ref();
+    vue.watch(floating, (open) => {
+      floatingMinHeight.value = open && selectRef.value ? `${selectRef.value.offsetHeight}px` : void 0;
+    }, { flush: "sync" });
+    return { floating, floatingMinHeight };
+  }
+
+  const useSelectionTooltip = (selectionRef, collapseItemRef, multiple, hasModelValue) => {
+    const ns = useNamespace("select");
+    const tooltip = vue.reactive({
+      visible: false,
+      content: "",
+      reference: void 0
+    });
+    let hoveredTarget;
+    const hide = () => {
+      hoveredTarget = void 0;
+      tooltip.visible = false;
+    };
+    const update = () => {
+      var _a, _b;
+      const selection = selectionRef.value;
+      if (!hasModelValue.value || !selection || !hoveredTarget || !selection.contains(hoveredTarget)) {
+        hide();
+        return;
+      }
+      let item = null;
+      if (multiple.value) {
+        item = hoveredTarget;
+        while (item !== selection && item.parentElement !== selection) {
+          item = item.parentElement;
+        }
+        if (item === selection || item === collapseItemRef.value || item.classList.contains(ns.e("input-wrapper"))) {
+          tooltip.visible = false;
+          return;
+        }
+      } else {
+        item = selection.querySelector(`.${ns.e("placeholder")}`);
+      }
+      if (!item) {
+        tooltip.visible = false;
+        return;
+      }
+      const overflowing = [item, ...item.querySelectorAll("*")].some((element) => {
+        const style = getComputedStyle(element);
+        return element.clientWidth > 0 && element.scrollWidth > element.clientWidth + 1 && style.overflowX !== "visible" || element.clientHeight > 0 && element.scrollHeight > element.clientHeight + 1 && style.overflowY !== "visible";
+      });
+      const itemRect = item.getBoundingClientRect();
+      const selectionRect = selection.getBoundingClientRect();
+      const selectionStyle = getComputedStyle(selection);
+      const clipped = selectionStyle.overflowX !== "visible" && (itemRect.left < selectionRect.left - 1 || itemRect.right > selectionRect.right + 1) || selectionStyle.overflowY !== "visible" && (itemRect.top < selectionRect.top - 1 || itemRect.bottom > selectionRect.bottom + 1);
+      tooltip.content = (_b = (_a = item.textContent) == null ? void 0 : _a.trim()) != null ? _b : "";
+      tooltip.reference = item;
+      tooltip.visible = !!tooltip.content && (overflowing || clipped);
+    };
+    const handleMouseMove = (event) => {
+      hoveredTarget = event.target;
+      update();
+    };
+    useResizeObserver(selectionRef, update);
+    vue.onUpdated(update);
+    return { tooltip, handleMouseMove, hide };
+  };
+
+  var ElOptions = vue.defineComponent({
+    name: "ElOptions",
+    setup(_, { slots }) {
+      const select = vue.inject(selectKey);
+      let cachedValueList = [];
+      return () => {
+        var _a, _b;
+        const children = (_a = slots.default) == null ? void 0 : _a.call(slots);
+        const valueList = [];
+        function filterOptions(children2) {
+          if (!isArray$1(children2))
+            return;
+          children2.forEach((item) => {
+            var _a2, _b2, _c, _d;
+            const name = (_a2 = (item == null ? void 0 : item.type) || {}) == null ? void 0 : _a2.name;
+            if (name === "ElOptionGroup") {
+              filterOptions(!isString$1(item.children) && !isArray$1(item.children) && isFunction$1((_b2 = item.children) == null ? void 0 : _b2.default) ? (_c = item.children) == null ? void 0 : _c.default() : item.children);
+            } else if (name === "ElOption") {
+              valueList.push((_d = item.props) == null ? void 0 : _d.value);
+            } else if (isArray$1(item.children)) {
+              filterOptions(item.children);
+            }
+          });
+        }
+        if (children.length) {
+          filterOptions((_b = children[0]) == null ? void 0 : _b.children);
+        }
+        if (!isEqual$1(valueList, cachedValueList)) {
+          cachedValueList = valueList;
+          if (select) {
+            select.states.optionValues = valueList;
+          }
+        }
+        return children;
+      };
+    }
+  });
+
+  const selectProps = buildProps({
+    name: String,
+    id: String,
+    modelValue: {
+      type: definePropType([
+        Array,
+        String,
+        Number,
+        Boolean,
+        Object
+      ]),
+      default: void 0
+    },
+    autocomplete: {
+      type: String,
+      default: "off"
+    },
+    automaticDropdown: Boolean,
+    size: useSizeProp,
+    expand: Boolean,
+    effect: {
+      type: definePropType(String),
+      default: "light"
+    },
+    disabled: Boolean,
+    addItem: Boolean,
+    inputType: {
+      type: String,
+      values: ["error", "info", "warning"]
+    },
+    clearable: Boolean,
+    filterable: {
+      type: Boolean,
+      default: true
+    },
+    beforeChange: {
+      type: definePropType(Function)
+    },
+    allowCreate: Boolean,
+    loading: Boolean,
+    popperClass: {
+      type: String,
+      default: ""
+    },
+    popperStyle: {
+      type: definePropType([String, Object])
+    },
+    popperOptions: {
+      type: definePropType(Object),
+      default: () => ({})
+    },
+    remote: Boolean,
+    debounce: {
+      type: Number,
+      default: 300
+    },
+    loadingText: String,
+    noMatchText: String,
+    noDataText: String,
+    remoteMethod: {
+      type: definePropType(Function)
+    },
+    filterMethod: {
+      type: definePropType(Function)
+    },
+    multiple: Boolean,
+    multipleLimit: {
+      type: Number,
+      default: 0
+    },
+    selectAllExcludedValues: {
+      type: definePropType(Array),
+      default: () => []
+    },
+    showSelectAll: {
+      type: Boolean,
+      default: true
+    },
+    filterMaxLength: {
+      type: Number,
+      default: 99
+    },
+    placeholder: {
+      type: String
+    },
+    defaultFirstOption: Boolean,
+    reserveKeyword: {
+      type: Boolean,
+      default: true
+    },
+    floatLabel: {
+      type: Boolean,
+      default: true
+    },
+    addShowTip: String,
+    haveAll: {
+      type: String
+    },
+    valueKey: {
+      type: String,
+      default: "value"
+    },
+    collapseTags: Boolean,
+    collapseTagsTooltip: Boolean,
+    maxCollapseTags: {
+      type: Number,
+      default: 1
+    },
+    teleported: useTooltipContentProps.teleported,
+    persistent: {
+      type: Boolean,
+      default: true
+    },
+    clearIcon: {
+      type: iconPropType,
+      default: circle_close_default
+    },
+    fitInputWidth: {
+      type: Boolean,
+      default: true
+    },
+    optionWidth: {
+      type: [String, Number],
+      default: void 0
+    },
+    showOptionTooltip: {
+      type: Boolean,
+      default: true
+    },
+    suffixIcon: {
+      type: iconPropType,
+      default: arrow_down_default
+    },
+    labelSuffix: {
+      type: String,
+      default: ""
+    },
+    tagType: { ...tagProps.type, default: "info" },
+    tagEffect: { ...tagProps.effect, default: "light" },
+    validateEvent: {
+      type: Boolean,
+      default: true
+    },
+    remoteShowSuffix: Boolean,
+    showArrow: Boolean,
+    offset: {
+      type: Number,
+      default: 4
+    },
+    placement: {
+      type: definePropType(String),
+      values: Ee,
+      default: "bottom-start"
+    },
+    fallbackPlacements: {
+      type: definePropType(Array),
+      default: ["bottom-start", "top-start", "right", "left"]
+    },
+    tabindex: {
+      type: [String, Number],
+      default: 0
+    },
+    appendTo: useTooltipContentProps.appendTo,
+    options: {
+      type: definePropType(Array)
+    },
+    props: {
+      type: definePropType(Object),
+      default: () => defaultProps$5
+    },
+    ...useEmptyValuesProps,
+    ...useAriaProps(["ariaLabel"])
+  });
+  const selectEmits = {
+    [UPDATE_MODEL_EVENT]: (val) => true,
+    [CHANGE_EVENT]: (val) => true,
+    "option-select": (option, val) => true,
+    "select-all": (val) => true,
+    "popup-scroll": scrollbarEmits.scroll,
+    "remove-tag": (val) => true,
+    "visible-change": (visible) => true,
+    focus: (evt) => evt instanceof FocusEvent,
+    blur: (evt) => evt instanceof FocusEvent,
+    clear: () => true
+  };
+
+  const _sfc_main$27 = vue.defineComponent({
+    name: "ElOptionGroup",
+    componentName: "ElOptionGroup",
+    props: {
+      label: String,
+      disabled: Boolean
+    },
+    setup(props) {
+      const select = vue.inject(selectKey);
+      const ns = useNamespace("select");
+      const groupRef = vue.ref();
+      const instance = vue.getCurrentInstance();
+      const children = vue.ref([]);
+      vue.provide(selectGroupKey, vue.reactive({
+        ...vue.toRefs(props)
+      }));
+      const visible = vue.computed(() => children.value.some((option) => option.visible === true));
+      const hasVisibleSelectedOptions = vue.computed(() => children.value.some((option) => option.visible === true && vue.unref(option.itemSelected)));
+      const hasVisibleUnselectedOptions = vue.computed(() => children.value.some((option) => option.visible === true && !vue.unref(option.itemSelected)));
+      const isOption = (node) => {
+        var _a;
+        return node.type.name === "ElOption" && !!((_a = node.component) == null ? void 0 : _a.proxy);
+      };
+      const flattedChildren = (node) => {
+        const nodes = castArray$1(node);
+        const children2 = [];
+        nodes.forEach((child) => {
+          var _a;
+          if (!vue.isVNode(child))
+            return;
+          if (isOption(child)) {
+            children2.push(child.component.proxy);
+          } else if (isArray$1(child.children) && child.children.length) {
+            children2.push(...flattedChildren(child.children));
+          } else if ((_a = child.component) == null ? void 0 : _a.subTree) {
+            children2.push(...flattedChildren(child.component.subTree));
+          }
+        });
+        return children2;
+      };
+      const updateChildren = () => {
+        children.value = flattedChildren(instance.subTree);
+      };
+      vue.onMounted(() => {
+        updateChildren();
+      });
+      useMutationObserver(groupRef, updateChildren, {
+        attributes: true,
+        subtree: true,
+        childList: true
+      });
+      return {
+        groupRef,
+        select,
+        visible,
+        hasVisibleSelectedOptions,
+        hasVisibleUnselectedOptions,
+        ns
+      };
+    }
+  });
+  function _sfc_render$l(_ctx, _cache, $props, $setup, $data, $options) {
+    return vue.withDirectives((vue.openBlock(), vue.createElementBlock("ul", {
+      ref: "groupRef",
+      class: vue.normalizeClass([
+        _ctx.ns.be("group", "wrap"),
+        _ctx.ns.is("multiple", _ctx.select.props.multiple),
+        _ctx.ns.is("selection-group", true)
+      ])
+    }, [
+      _ctx.hasVisibleSelectedOptions ? (vue.openBlock(), vue.createElementBlock("li", {
+        key: 0,
+        class: vue.normalizeClass([_ctx.ns.be("group", "business-title"), _ctx.ns.is("selected-group")])
+      }, vue.toDisplayString(_ctx.label), 3)) : vue.createCommentVNode("v-if", true),
+      _ctx.hasVisibleUnselectedOptions ? (vue.openBlock(), vue.createElementBlock("li", {
+        key: 1,
+        class: vue.normalizeClass([_ctx.ns.be("group", "business-title"), _ctx.ns.is("unselected-group")])
+      }, vue.toDisplayString(_ctx.label), 3)) : vue.createCommentVNode("v-if", true),
+      vue.renderSlot(_ctx.$slots, "default")
+    ], 2)), [
+      [vue.vShow, _ctx.visible]
+    ]);
+  }
+  var OptionGroup = /* @__PURE__ */ _export_sfc(_sfc_main$27, [["render", _sfc_render$l], ["__file", "option-group.vue"]]);
+
+  const COMPONENT_NAME$f = "ElSelect";
+  const _sfc_main$26 = vue.defineComponent({
+    name: COMPONENT_NAME$f,
+    componentName: COMPONENT_NAME$f,
+    components: {
+      ElFloatLabel,
+      ElSelectMenu: ElSelectMenu$1,
+      ElOption: Option,
+      ElOptions,
+      ElOptionGroup: OptionGroup,
+      ElTag,
+      ElScrollbar,
+      ElTooltip,
+      ElIcon,
+      ElCheckbox
+    },
+    directives: { ClickOutside },
+    props: selectProps,
+    emits: [
+      UPDATE_MODEL_EVENT,
+      CHANGE_EVENT,
+      "option-select",
+      "select-all",
+      "remove-tag",
+      "add-item",
+      "clear",
+      "visible-change",
+      "focus",
+      "blur",
+      "popup-scroll"
+    ],
+    setup(props, { emit, slots }) {
+      const instance = vue.getCurrentInstance();
+      const originalWarnHandler = instance.appContext.config.warnHandler;
+      instance.appContext.config.warnHandler = (...args) => {
+        if (!args[0] || args[0].includes('Slot "default" invoked outside of the render function')) {
+          return;
+        }
+        console.warn(...args);
+      };
+      const modelValue = vue.computed(() => {
+        const { modelValue: rawModelValue, multiple } = props;
+        const fallback = multiple ? [] : void 0;
+        if (isArray$1(rawModelValue)) {
+          return multiple ? rawModelValue : fallback;
+        }
+        return multiple ? fallback : rawModelValue;
+      });
+      const _props = vue.reactive({
+        ...vue.toRefs(props),
+        modelValue
+      });
+      const API = useSelect$3(_props, emit);
+      const { floating, floatingMinHeight } = useFloatingSelection(props, API);
+      const floatLabelRef = vue.ref();
+      const {
+        tooltip: selectionTooltip,
+        handleMouseMove: handleSelectionMouseMove,
+        hide: hideSelectionTooltip
+      } = useSelectionTooltip(API.selectionRef, API.collapseItemRef, vue.computed(() => props.multiple), API.hasModelValue);
+      const { calculatorRef, inputStyle } = useCalcInputWidth();
+      const { getLabel, getValue, getOptions, getDisabled, getTip } = useProps(props);
+      const validateError = vue.computed(() => (API == null ? void 0 : API.validateState.value) === "error");
+      const validateMsg = vue.computed(() => {
+        var _a;
+        return String((_a = API == null ? void 0 : API.validateMessage.value) != null ? _a : "");
+      });
+      const showEmptyErrorTooltip = vue.computed(() => props.inputType === "error" && !API.hasModelValue.value);
+      const errorTooltipContent = vue.computed(() => {
+        if (validateError.value && validateMsg.value)
+          return validateMsg.value;
+        if (showEmptyErrorTooltip.value)
+          return "Required";
+        return "";
+      });
+      const errorTooltipDisabled = vue.computed(() => !errorTooltipContent.value);
+      const errorTooltipVisible = vue.ref(false);
+      const dropdownPlacement = vue.ref(props.placement);
+      const dropdownPlacementModifier = {
+        name: "syncErrorTooltipPlacement",
+        enabled: true,
+        phase: "afterWrite",
+        fn: ({ state }) => {
+          dropdownPlacement.value = state.placement;
+        }
+      };
+      const dropdownPopperOptions = vue.computed(() => {
+        var _a;
+        return {
+          ...props.popperOptions,
+          modifiers: [
+            ...(_a = props.popperOptions.modifiers) != null ? _a : [],
+            dropdownPlacementModifier
+          ]
+        };
+      });
+      const errorTooltipPlacement = vue.computed(() => API.dropdownMenuVisible.value && dropdownPlacement.value.startsWith("top") ? "left-start" : "top-start");
+      const handleSelectClick = () => {
+        API.toggleMenu();
+        errorTooltipVisible.value = !errorTooltipDisabled.value;
+      };
+      const handleSelectClickOutside = (event) => {
+        errorTooltipVisible.value = false;
+        API.handleClickOutside(event);
+      };
+      vue.watch([API.isFocused, errorTooltipDisabled], ([focused, disabled]) => {
+        errorTooltipVisible.value = focused && !disabled;
+      });
+      const getOptionProps = (option) => ({
+        label: getLabel(option),
+        value: getValue(option),
+        disabled: getDisabled(option),
+        tip: getTip(option),
+        rawOption: option
+      });
+      const flatTreeSelectData = (data) => {
+        return data.reduce((acc, item) => {
+          acc.push(item);
+          if (item.children && item.children.length > 0) {
+            acc.push(...flatTreeSelectData(item.children));
+          }
+          return acc;
+        }, []);
+      };
+      const handleAddSelect = () => {
+        emit("add-item", API.states.inputValue);
+      };
+      const manuallyRenderSlots = (vnodes) => {
+        const children = flattedChildren(vnodes || []);
+        children.forEach((item) => {
+          var _a;
+          if (isObject$1(item) && (item.type.name === "ElOption" || item.type.name === "ElTree")) {
+            const _name = item.type.name;
+            if (_name === "ElTree") {
+              const treeData = ((_a = item.props) == null ? void 0 : _a.data) || [];
+              const flatData = flatTreeSelectData(treeData);
+              flatData.forEach((treeItem) => {
+                treeItem.rawOption = treeItem;
+                treeItem.currentLabel = treeItem.label || (isObject$1(treeItem.value) ? "" : treeItem.value);
+                API.onOptionCreate(treeItem);
+              });
+            } else if (_name === "ElOption") {
+              const obj = { ...item.props };
+              obj.currentLabel = obj.label || (isObject$1(obj.value) ? "" : obj.value);
+              API.onOptionCreate(obj);
+            }
+          }
+        });
+      };
+      vue.watch(() => {
+        var _a;
+        return [(_a = slots.default) == null ? void 0 : _a.call(slots), modelValue.value];
+      }, () => {
+        var _a;
+        if (props.persistent || API.states.options.size > 0) {
+          return;
+        }
+        manuallyRenderSlots((_a = slots.default) == null ? void 0 : _a.call(slots));
+      }, {
+        immediate: true
+      });
+      vue.provide(selectKey, vue.reactive({
+        props: _props,
+        states: API.states,
+        selectRef: API.selectRef,
+        optionsArray: API.optionsArray,
+        setSelected: API.setSelected,
+        handleOptionSelect: API.handleOptionSelect,
+        onOptionCreate: API.onOptionCreate,
+        onOptionDestroy: API.onOptionDestroy
+      }));
+      const selectedLabel = vue.computed(() => {
+        if (!props.multiple) {
+          return API.states.selectedLabel;
+        }
+        return API.states.selected.map((i) => i.currentLabel);
+      });
+      vue.onBeforeUnmount(() => {
+        instance.appContext.config.warnHandler = originalWarnHandler;
+      });
+      return {
+        ...API,
+        floating,
+        floatingMinHeight,
+        selectionTooltip,
+        floatLabelRef,
+        handleSelectionMouseMove,
+        hideSelectionTooltip,
+        modelValue,
+        selectedLabel,
+        calculatorRef,
+        inputStyle,
+        validateError,
+        validateMsg,
+        errorTooltipContent,
+        errorTooltipDisabled,
+        errorTooltipVisible,
+        errorTooltipPlacement,
+        dropdownPopperOptions,
+        handleSelectClick,
+        handleSelectClickOutside,
+        handleAddSelect,
+        getLabel,
+        isEmpty,
+        getValue,
+        getOptions,
+        getDisabled,
+        getOptionProps
+      };
+    }
+  });
+  function _sfc_render$k(_ctx, _cache) {
+    const _component_el_float_label = vue.resolveComponent("el-float-label");
+    const _component_el_tag = vue.resolveComponent("el-tag");
+    const _component_el_tooltip = vue.resolveComponent("el-tooltip");
+    const _component_el_icon = vue.resolveComponent("el-icon");
+    const _component_el_option = vue.resolveComponent("el-option");
+    const _component_el_option_group = vue.resolveComponent("el-option-group");
+    const _component_el_options = vue.resolveComponent("el-options");
+    const _component_el_scrollbar = vue.resolveComponent("el-scrollbar");
+    const _component_el_checkbox = vue.resolveComponent("el-checkbox");
+    const _component_el_select_menu = vue.resolveComponent("el-select-menu");
+    const _directive_click_outside = vue.resolveDirective("click-outside");
+    return vue.withDirectives((vue.openBlock(), vue.createElementBlock("div", {
+      ref: "selectRef",
+      class: vue.normalizeClass([
+        _ctx.nsSelect.b(),
+        _ctx.nsSelect.m(_ctx.selectSize),
+        _ctx.nsSelect.m(_ctx.inputType),
+        _ctx.nsSelect.is("expanded", _ctx.$props.expand),
+        _ctx.nsSelect.is("floating", _ctx.floating),
+        {
+          [_ctx.nsSelect.m("inputType")]: !!_ctx.inputType,
+          [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue,
+          "multi-select": _ctx.multiple && _ctx.isFocused
+        }
+      ]),
+      style: vue.normalizeStyle({ minHeight: _ctx.floatingMinHeight }),
+      [vue.toHandlerKey(_ctx.mouseEnterEventName)]: ($event) => _ctx.states.inputHovering = true,
+      onMouseleave: ($event) => _ctx.states.inputHovering = false
+    }, [
+      vue.createVNode(_component_el_tooltip, {
+        trigger: "click",
+        effect: "light",
+        placement: _ctx.errorTooltipPlacement,
+        offset: 4,
+        content: _ctx.errorTooltipContent,
+        disabled: _ctx.errorTooltipDisabled,
+        visible: _ctx.errorTooltipVisible,
+        "show-after": 0,
+        "hide-after": 0,
+        transition: "none"
+      }, {
+        default: vue.withCtx(() => [
+          vue.createElementVNode("div", {
+            class: vue.normalizeClass([
+              _ctx.nsSelect.e("container"),
+              _ctx.nsSelect.is("append", !!_ctx.$slots.append),
+              _ctx.nsSelect.is("multiple", _ctx.multiple)
+            ])
+          }, [
+            vue.createVNode(_component_el_tooltip, {
+              ref: "tooltipRef",
+              visible: _ctx.dropdownMenuVisible,
+              placement: _ctx.placement,
+              teleported: _ctx.teleported,
+              "popper-class": [_ctx.nsSelect.e("popper"), _ctx.popperClass],
+              "popper-style": _ctx.popperStyle,
+              "popper-options": _ctx.dropdownPopperOptions,
+              "fallback-placements": _ctx.fallbackPlacements,
+              effect: _ctx.effect,
+              pure: "",
+              trigger: "click",
+              transition: `${_ctx.nsSelect.namespace.value}-zoom-in-top`,
+              "stop-popper-mouse-event": false,
+              "gpu-acceleration": false,
+              persistent: _ctx.persistent,
+              "append-to": _ctx.appendTo,
+              "show-arrow": false,
+              offset: _ctx.offset,
+              onBeforeShow: _ctx.handleMenuEnter,
+              onHide: ($event) => _ctx.states.isBeforeHide = false
+            }, {
+              default: vue.withCtx(() => {
+                var _a;
+                return [
+                  vue.createElementVNode("div", {
+                    ref: "wrapperRef",
+                    class: vue.normalizeClass([
+                      _ctx.nsSelect.e("wrapper"),
+                      _ctx.nsSelect.is("focused", _ctx.isFocused),
+                      _ctx.nsSelect.is("all", !!_ctx.haveAll),
+                      _ctx.nsSelect.is("hovering", _ctx.states.inputHovering),
+                      _ctx.nsSelect.is("filterable", _ctx.filterable),
+                      _ctx.nsSelect.is("disabled", _ctx.selectDisabled),
+                      _ctx.nsSelect.is("value", _ctx.hasModelValue),
+                      _ctx.nsSelect.is("multiple", _ctx.multiple)
+                    ]),
+                    onClick: vue.withModifiers(_ctx.handleSelectClick, ["prevent"]),
+                    onMousemove: _ctx.handleSelectionMouseMove,
+                    onMouseleave: _ctx.hideSelectionTooltip
+                  }, [
+                    _ctx.floatLabel ? (vue.openBlock(), vue.createBlock(_component_el_float_label, {
+                      key: 0,
+                      ref: "floatLabelRef",
+                      immediate: "",
+                      class: vue.normalizeClass(["float-label", {
+                        "prefix-label": _ctx.$slots.prefix,
+                        "select-visible": _ctx.dropdownMenuVisible || !_ctx.isEmpty(_ctx.states.inputValue)
+                      }]),
+                      text: _ctx.placeholder,
+                      onBeforeShow: _ctx.hideSelectionTooltip
+                    }, vue.createSlots({
+                      _: 2
+                    }, [
+                      _ctx.$slots.labelIcon ? {
+                        name: "labelIcon",
+                        fn: vue.withCtx(() => [
+                          vue.renderSlot(_ctx.$slots, "labelIcon")
+                        ])
+                      } : void 0
+                    ]), 1032, ["text", "class", "onBeforeShow"])) : vue.createCommentVNode("v-if", true),
+                    _ctx.$slots.prefix ? (vue.openBlock(), vue.createElementBlock("div", {
+                      key: 1,
+                      ref: "prefixRef",
+                      class: vue.normalizeClass(_ctx.nsSelect.e("prefix"))
+                    }, [
+                      vue.renderSlot(_ctx.$slots, "prefix")
+                    ], 2)) : vue.createCommentVNode("v-if", true),
+                    vue.createElementVNode("div", {
+                      ref: "selectionRef",
+                      class: vue.normalizeClass([
+                        _ctx.nsSelect.e("selection"),
+                        _ctx.nsSelect.is("near", _ctx.multiple && !_ctx.$slots.prefix && !!_ctx.states.selected.length)
+                      ])
+                    }, [
+                      _ctx.multiple ? vue.renderSlot(_ctx.$slots, "tag", {
+                        key: 0,
+                        data: _ctx.states.selected,
+                        deleteTag: _ctx.deleteTag,
+                        selectDisabled: _ctx.selectDisabled
+                      }, () => [
+                        _ctx.haveAll && !_ctx.states.selected.length ? (vue.openBlock(), vue.createElementBlock("span", {
+                          key: 0,
+                          class: "select-all-tag"
+                        }, vue.toDisplayString(_ctx.haveAll), 1)) : vue.createCommentVNode("v-if", true),
+                        (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.showTagList, (item) => {
+                          return vue.openBlock(), vue.createElementBlock("div", {
+                            key: _ctx.getValueKey(item),
+                            class: vue.normalizeClass(_ctx.nsSelect.e("selected-item"))
+                          }, [
+                            vue.createVNode(_component_el_tag, {
+                              closable: false,
+                              size: _ctx.collapseTagSize,
+                              type: _ctx.tagType,
+                              effect: _ctx.tagEffect,
+                              "disable-transitions": "",
+                              style: vue.normalizeStyle(_ctx.tagStyle),
+                              round: ""
+                            }, {
+                              default: vue.withCtx(() => [
+                                vue.createElementVNode("span", {
+                                  class: vue.normalizeClass(_ctx.nsSelect.e("tags-text"))
+                                }, [
+                                  vue.renderSlot(_ctx.$slots, "label", {
+                                    item: _ctx.getLabelSlotItem(item),
+                                    index: item.index,
+                                    label: item.currentLabel,
+                                    value: item.value
+                                  }, () => [
+                                    vue.createTextVNode(vue.toDisplayString(item.currentLabel), 1)
+                                  ])
+                                ], 2)
+                              ]),
+                              _: 2
+                            }, 1032, ["size", "type", "effect", "style"])
+                          ], 2);
+                        }), 128)),
+                        _ctx.collapseTags && _ctx.states.selected.length > _ctx.maxCollapseTags ? (vue.openBlock(), vue.createBlock(_component_el_tooltip, {
+                          key: 1,
+                          ref: "tagTooltipRef",
+                          "show-after": 0,
+                          "hide-after": 0,
+                          transition: "none",
+                          disabled: _ctx.dropdownMenuVisible || !_ctx.collapseTagsTooltip,
+                          "fallback-placements": ["bottom", "top", "right", "left"],
+                          effect: _ctx.effect,
+                          placement: "bottom",
+                          "popper-class": _ctx.popperClass,
+                          "popper-style": _ctx.popperStyle,
+                          teleported: _ctx.teleported
+                        }, {
+                          default: vue.withCtx(() => [
+                            vue.createElementVNode("div", {
+                              ref: "collapseItemRef",
+                              class: vue.normalizeClass(_ctx.nsSelect.e("selected-item"))
+                            }, [
+                              vue.createVNode(_component_el_tag, {
+                                closable: false,
+                                size: _ctx.collapseTagSize,
+                                type: _ctx.tagType,
+                                effect: _ctx.tagEffect,
+                                "disable-transitions": "",
+                                style: vue.normalizeStyle(_ctx.collapseTagStyle),
+                                round: ""
+                              }, {
+                                default: vue.withCtx(() => [
+                                  vue.createElementVNode("span", {
+                                    class: vue.normalizeClass(_ctx.nsSelect.e("tags-text"))
+                                  }, " + " + vue.toDisplayString(_ctx.states.selected.length - _ctx.maxCollapseTags), 3)
+                                ]),
+                                _: 1
+                              }, 8, ["size", "type", "effect", "style"])
+                            ], 2)
+                          ]),
+                          content: vue.withCtx(() => [
+                            vue.createElementVNode("div", {
+                              ref: "tagMenuRef",
+                              class: vue.normalizeClass(_ctx.nsSelect.e("selection"))
+                            }, [
+                              (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.collapseTagList, (item) => {
+                                return vue.openBlock(), vue.createElementBlock("div", {
+                                  key: _ctx.getValueKey(item),
+                                  class: vue.normalizeClass(_ctx.nsSelect.e("selected-item"))
+                                }, [
+                                  vue.createVNode(_component_el_tag, {
+                                    class: "in-tooltip",
+                                    closable: false,
+                                    size: _ctx.collapseTagSize,
+                                    type: _ctx.tagType,
+                                    effect: _ctx.tagEffect,
+                                    "disable-transitions": "",
+                                    round: ""
+                                  }, {
+                                    default: vue.withCtx(() => [
+                                      vue.createElementVNode("span", {
+                                        class: vue.normalizeClass(_ctx.nsSelect.e("tags-text"))
+                                      }, [
+                                        vue.renderSlot(_ctx.$slots, "label", {
+                                          item: _ctx.getLabelSlotItem(item),
+                                          index: item.index,
+                                          label: item.currentLabel,
+                                          value: item.value
+                                        }, () => [
+                                          vue.createTextVNode(vue.toDisplayString(item.currentLabel), 1)
+                                        ])
+                                      ], 2)
+                                    ]),
+                                    _: 2
+                                  }, 1032, ["size", "type", "effect"])
+                                ], 2);
+                              }), 128))
+                            ], 2)
+                          ]),
+                          _: 3
+                        }, 8, ["disabled", "effect", "popper-class", "popper-style", "teleported"])) : vue.createCommentVNode("v-if", true)
+                      ]) : vue.createCommentVNode("v-if", true),
+                      vue.createElementVNode("div", {
+                        class: vue.normalizeClass([
+                          _ctx.nsSelect.e("selected-item"),
+                          _ctx.nsSelect.e("input-wrapper"),
+                          _ctx.nsSelect.is("hidden", !_ctx.filterable)
+                        ])
+                      }, [
+                        vue.withDirectives(vue.createElementVNode("input", {
+                          id: _ctx.inputId,
+                          ref: "inputRef",
+                          "onUpdate:modelValue": ($event) => _ctx.states.inputValue = $event,
+                          type: "text",
+                          name: _ctx.name,
+                          class: vue.normalizeClass([_ctx.nsSelect.e("input"), _ctx.nsSelect.is(_ctx.selectSize)]),
+                          disabled: _ctx.selectDisabled,
+                          autocomplete: _ctx.autocomplete,
+                          maxlength: _ctx.filterMaxLength,
+                          style: vue.normalizeStyle(_ctx.inputStyle),
+                          tabindex: _ctx.tabindex,
+                          role: "combobox",
+                          readonly: !_ctx.filterable,
+                          spellcheck: "false",
+                          "aria-activedescendant": ((_a = _ctx.hoverOption) == null ? void 0 : _a.id) || "",
+                          "aria-controls": _ctx.contentId,
+                          "aria-expanded": _ctx.dropdownMenuVisible,
+                          "aria-label": _ctx.ariaLabel,
+                          "aria-autocomplete": "none",
+                          "aria-haspopup": "listbox",
+                          onKeydown: [
+                            vue.withKeys(vue.withModifiers(($event) => _ctx.navigateOptions("next"), ["stop", "prevent"]), ["down"]),
+                            vue.withKeys(vue.withModifiers(($event) => _ctx.navigateOptions("prev"), ["stop", "prevent"]), ["up"]),
+                            vue.withKeys(vue.withModifiers(_ctx.handleEsc, ["stop", "prevent"]), ["esc"]),
+                            vue.withKeys(vue.withModifiers(_ctx.selectOption, ["stop", "prevent"]), ["enter"]),
+                            vue.withKeys(vue.withModifiers(_ctx.deletePrevTag, ["stop"]), ["delete"])
+                          ],
+                          onCompositionstart: _ctx.handleCompositionStart,
+                          onCompositionupdate: _ctx.handleCompositionUpdate,
+                          onCompositionend: _ctx.handleCompositionEnd,
+                          onInput: _ctx.onInput,
+                          onClick: vue.withModifiers(_ctx.toggleMenu, ["stop"])
+                        }, null, 46, ["id", "onUpdate:modelValue", "name", "disabled", "autocomplete", "maxlength", "tabindex", "readonly", "aria-activedescendant", "aria-controls", "aria-expanded", "aria-label", "onKeydown", "onCompositionstart", "onCompositionupdate", "onCompositionend", "onInput", "onClick"]), [
+                          [vue.vModelText, _ctx.states.inputValue]
+                        ]),
+                        _ctx.filterable ? (vue.openBlock(), vue.createElementBlock("span", {
+                          key: 0,
+                          ref: "calculatorRef",
+                          "aria-hidden": "true",
+                          class: vue.normalizeClass(_ctx.nsSelect.e("input-calculator")),
+                          textContent: vue.toDisplayString(_ctx.states.inputValue)
+                        }, null, 10, ["textContent"])) : vue.createCommentVNode("v-if", true)
+                      ], 2),
+                      !_ctx.floatLabel && !_ctx.states.inputValue || _ctx.shouldShowPlaceholder && _ctx.hasModelValue ? (vue.openBlock(), vue.createElementBlock("div", {
+                        key: 1,
+                        class: vue.normalizeClass([
+                          _ctx.nsSelect.e("selected-item"),
+                          _ctx.nsSelect.e("placeholder"),
+                          _ctx.nsSelect.is("transparent", !_ctx.hasModelValue || _ctx.expanded && !_ctx.states.inputValue)
+                        ])
+                      }, [
+                        vue.renderSlot(_ctx.$slots, "label", {
+                          item: _ctx.getLabelSlotItem(_ctx.getOption(_ctx.modelValue)),
+                          index: _ctx.getOption(_ctx.modelValue).index,
+                          label: _ctx.currentPlaceholder,
+                          value: _ctx.modelValue
+                        }, () => [
+                          _ctx.$slots.itemIcon ? (vue.openBlock(), vue.createElementBlock("div", {
+                            key: 0,
+                            class: "iconItemWrap"
+                          }, [
+                            vue.renderSlot(_ctx.$slots, "itemIcon", {
+                              item: _ctx.getLabelSlotItem(_ctx.getOption(_ctx.modelValue)),
+                              index: _ctx.getOption(_ctx.modelValue).index,
+                              label: _ctx.currentPlaceholder,
+                              value: _ctx.modelValue
+                            }),
+                            vue.createElementVNode("span", { class: "itemPlaceholder" }, vue.toDisplayString(_ctx.currentPlaceholder), 1)
+                          ])) : (vue.openBlock(), vue.createElementBlock("span", { key: 1 }, vue.toDisplayString(_ctx.currentPlaceholder), 1))
+                        ])
+                      ], 2)) : vue.createCommentVNode("v-if", true)
+                    ], 2),
+                    vue.createElementVNode("div", {
+                      ref: "suffixRef",
+                      class: vue.normalizeClass(_ctx.nsSelect.e("suffix"))
+                    }, [
+                      vue.createTextVNode(vue.toDisplayString(_ctx.labelSuffix) + " ", 1),
+                      _ctx.$slots.info ? vue.renderSlot(_ctx.$slots, "info", { key: 0 }) : vue.createCommentVNode("v-if", true),
+                      _ctx.$slots.suffixBeforeIcon ? vue.renderSlot(_ctx.$slots, "suffixBeforeIcon", { key: 1 }) : vue.createCommentVNode("v-if", true),
+                      _ctx.iconComponent && !_ctx.showClearBtn && !_ctx.$slots.info ? (vue.openBlock(), vue.createBlock(_component_el_icon, {
+                        key: 2,
+                        class: vue.normalizeClass([
+                          _ctx.nsSelect.e("caret"),
+                          _ctx.nsSelect.e("icon"),
+                          _ctx.iconReverse
+                        ])
+                      }, {
+                        default: vue.withCtx(() => [
+                          (vue.openBlock(), vue.createElementBlock("svg", {
+                            width: "24",
+                            height: "24",
+                            viewBox: "0 0 24 24",
+                            xmlns: "http://www.w3.org/2000/svg"
+                          }, [
+                            vue.createElementVNode("path", { d: "M5.00012 9H19.0001L12.7071 15.293C12.5196 15.4805 12.2653 15.5858 12.0001 15.5858C11.735 15.5858 11.4806 15.4805 11.2931 15.293L5.00012 9Z" })
+                          ]))
+                        ]),
+                        _: 1
+                      }, 8, ["class"])) : vue.createCommentVNode("v-if", true),
+                      _ctx.showClearBtn && _ctx.clearIcon ? (vue.openBlock(), vue.createBlock(_component_el_icon, {
+                        key: 3,
+                        class: vue.normalizeClass([
+                          _ctx.nsSelect.e("caret"),
+                          _ctx.nsSelect.e("icon"),
+                          _ctx.nsSelect.e("clear")
+                        ]),
+                        onClick: _ctx.handleClearClick
+                      }, {
+                        default: vue.withCtx(() => [
+                          (vue.openBlock(), vue.createElementBlock("svg", {
+                            xmlns: "http://www.w3.org/2000/svg",
+                            width: "12",
+                            height: "12",
+                            viewBox: "0 0 12 12",
+                            fill: "none"
+                          }, [
+                            vue.createElementVNode("path", {
+                              d: "M9.35349 3.35348L8.64648 2.64648L5.99998 5.29298L3.35348 2.64648L2.64648 3.35348L5.29298 5.99998L2.64648 8.64648L3.35348 9.35349L5.99998 6.70698L8.64648 9.35349L9.35349 8.64648L6.70698 5.99998L9.35349 3.35348Z",
+                              fill: "#2A3F4D"
+                            })
+                          ]))
+                        ]),
+                        _: 1
+                      }, 8, ["class", "onClick"])) : vue.createCommentVNode("v-if", true),
+                      _ctx.$slots.suffixAfterIcon ? vue.renderSlot(_ctx.$slots, "suffixAfterIcon", { key: 4 }) : vue.createCommentVNode("v-if", true)
+                    ], 2)
+                  ], 42, ["onClick", "onMousemove", "onMouseleave"])
+                ];
+              }),
+              content: vue.withCtx(() => [
+                vue.createVNode(_component_el_select_menu, { ref: "menuRef" }, {
+                  default: vue.withCtx(() => [
+                    _ctx.$slots.header ? (vue.openBlock(), vue.createElementBlock("div", {
+                      key: 0,
+                      class: vue.normalizeClass(_ctx.nsSelect.be("dropdown", "header")),
+                      onClick: vue.withModifiers(() => {
+                      }, ["stop"])
+                    }, [
+                      vue.renderSlot(_ctx.$slots, "header")
+                    ], 10, ["onClick"])) : vue.createCommentVNode("v-if", true),
+                    vue.withDirectives(vue.createVNode(_component_el_scrollbar, {
+                      id: _ctx.contentId,
+                      ref: "scrollbarRef",
+                      tag: "ul",
+                      "wrap-class": _ctx.nsSelect.be("dropdown", "wrap"),
+                      "view-class": _ctx.nsSelect.be("dropdown", "list"),
+                      class: vue.normalizeClass([_ctx.nsSelect.is("empty", _ctx.filteredOptionsCount === 0)]),
+                      role: "listbox",
+                      "aria-label": _ctx.ariaLabel,
+                      "aria-orientation": "vertical",
+                      onScroll: _ctx.popupScroll
+                    }, {
+                      default: vue.withCtx(() => [
+                        _ctx.visibleOptions.length ? (vue.openBlock(), vue.createElementBlock("div", {
+                          key: 0,
+                          class: vue.normalizeClass([
+                            _ctx.nsSelect.be("dropdown", "section-title"),
+                            _ctx.nsSelect.is("selected-section", _ctx.hasVisibleSelectedOptions)
+                          ])
+                        }, vue.toDisplayString(_ctx.selectionSectionLabel), 3)) : vue.createCommentVNode("v-if", true),
+                        _ctx.hasVisibleSelectedOptions && _ctx.hasVisibleUnselectedOptions ? (vue.openBlock(), vue.createElementBlock("div", {
+                          key: 1,
+                          class: vue.normalizeClass([
+                            _ctx.nsSelect.be("dropdown", "section-title"),
+                            _ctx.nsSelect.is("unselected-section")
+                          ])
+                        }, " Unselected ", 2)) : vue.createCommentVNode("v-if", true),
+                        _ctx.states.selected.length && _ctx.haveAll ? (vue.openBlock(), vue.createElementBlock("div", {
+                          key: 2,
+                          class: "select-all-item"
+                        }, vue.toDisplayString(_ctx.haveAll), 1)) : vue.createCommentVNode("v-if", true),
+                        _ctx.addShowTip && _ctx.filterable ? (vue.openBlock(), vue.createElementBlock("div", {
+                          key: 3,
+                          class: "select-add-tip"
+                        }, vue.toDisplayString(_ctx.addShowTip), 1)) : vue.createCommentVNode("v-if", true),
+                        _ctx.showNewOption ? (vue.openBlock(), vue.createBlock(_component_el_option, {
+                          key: 4,
+                          value: _ctx.states.inputValue,
+                          created: true
+                        }, null, 8, ["value"])) : vue.createCommentVNode("v-if", true),
+                        vue.createVNode(_component_el_options, null, {
+                          default: vue.withCtx(() => [
+                            vue.renderSlot(_ctx.$slots, "default", {}, () => [
+                              (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.options, (option, index) => {
+                                var _a;
+                                return vue.openBlock(), vue.createElementBlock(vue.Fragment, { key: index }, [
+                                  ((_a = _ctx.getOptions(option)) == null ? void 0 : _a.length) ? (vue.openBlock(), vue.createBlock(_component_el_option_group, {
+                                    key: 0,
+                                    label: _ctx.getLabel(option),
+                                    disabled: _ctx.getDisabled(option)
+                                  }, {
+                                    default: vue.withCtx(() => [
+                                      (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.getOptions(option), (item) => {
+                                        return vue.openBlock(), vue.createBlock(_component_el_option, vue.mergeProps({
+                                          key: _ctx.getValue(item)
+                                        }, _ctx.getOptionProps(item)), null, 16);
+                                      }), 128))
+                                    ]),
+                                    _: 2
+                                  }, 1032, ["label", "disabled"])) : (vue.openBlock(), vue.createBlock(_component_el_option, vue.normalizeProps(vue.mergeProps({ key: 1 }, _ctx.getOptionProps(option))), null, 16))
+                                ], 64);
+                              }), 128))
+                            ])
+                          ]),
+                          _: 3
+                        })
+                      ]),
+                      _: 3
+                    }, 8, ["id", "wrap-class", "view-class", "class", "aria-label", "onScroll"]), [
+                      [vue.vShow, (_ctx.states.options.size > 0 || _ctx.addItem) && !_ctx.loading]
+                    ]),
+                    _ctx.$slots.loading && _ctx.loading ? (vue.openBlock(), vue.createElementBlock("div", {
+                      key: 1,
+                      class: vue.normalizeClass(_ctx.nsSelect.be("dropdown", "loading"))
+                    }, [
+                      vue.renderSlot(_ctx.$slots, "loading")
+                    ], 2)) : _ctx.loading || _ctx.filteredOptionsCount === 0 ? (vue.openBlock(), vue.createElementBlock("div", {
+                      key: 2,
+                      class: vue.normalizeClass([
+                        _ctx.nsSelect.be("dropdown", "empty"),
+                        _ctx.nsSelect.is("no-data", !_ctx.loading && !_ctx.$slots.empty && !_ctx.addItem)
+                      ])
+                    }, [
+                      vue.renderSlot(_ctx.$slots, "empty", {}, () => [
+                        !_ctx.addItem ? (vue.openBlock(), vue.createElementBlock("span", { key: 0 }, vue.toDisplayString(_ctx.emptyText), 1)) : (vue.openBlock(), vue.createElementBlock("div", {
+                          key: 1,
+                          class: "el-select-dropdown__item add-item",
+                          onClick: _ctx.handleAddSelect
+                        }, [
+                          vue.createVNode(_component_el_icon, { color: "#4f566" }, {
+                            default: vue.withCtx(() => [
+                              (vue.openBlock(), vue.createElementBlock("svg", {
+                                width: "12",
+                                height: "12",
+                                viewBox: "0 0 12 12",
+                                xmlns: "http://www.w3.org/2000/svg"
+                              }, [
+                                vue.createElementVNode("g", { "clip-path": "url(#clip0_743_39597)" }, [
+                                  vue.createElementVNode("path", { d: "M12 5.25H6.75V0H5.25V5.25H0V6.75H5.25V12H6.75V6.75H12V5.25Z" })
+                                ]),
+                                vue.createElementVNode("defs", null, [
+                                  vue.createElementVNode("clipPath", { id: "clip0_743_39597" }, [
+                                    vue.createElementVNode("rect", {
+                                      width: "12",
+                                      height: "12",
+                                      fill: "white"
+                                    })
+                                  ])
+                                ])
+                              ]))
+                            ]),
+                            _: 1
+                          }),
+                          vue.createElementVNode("span", { class: "tip" }, vue.toDisplayString(_ctx.states.inputValue), 1)
+                        ], 8, ["onClick"]))
+                      ])
+                    ], 2)) : vue.createCommentVNode("v-if", true),
+                    _ctx.showSelectAll && _ctx.multiple && _ctx.visibleOptions.length ? (vue.openBlock(), vue.createElementBlock("div", {
+                      key: 3,
+                      class: vue.normalizeClass(_ctx.nsSelect.be("dropdown", "bulk-action")),
+                      onClick: vue.withModifiers(_ctx.toggleSelectAll, ["stop"])
+                    }, [
+                      vue.createVNode(_component_el_checkbox, {
+                        "model-value": _ctx.isAllVisibleOptionsSelected,
+                        indeterminate: _ctx.isSelectAllIndeterminate,
+                        disabled: _ctx.isSelectAllDisabled,
+                        onClick: vue.withModifiers(() => {
+                        }, ["stop"]),
+                        onChange: _ctx.toggleSelectAll
+                      }, null, 8, ["model-value", "indeterminate", "disabled", "onClick", "onChange"]),
+                      vue.createElementVNode("span", null, vue.toDisplayString(_ctx.selectAllLabel), 1)
+                    ], 10, ["onClick"])) : vue.createCommentVNode("v-if", true),
+                    _ctx.$slots.footer ? (vue.openBlock(), vue.createElementBlock("div", {
+                      key: 4,
+                      class: vue.normalizeClass(_ctx.nsSelect.be("dropdown", "footer")),
+                      onClick: vue.withModifiers(() => {
+                      }, ["stop"])
+                    }, [
+                      vue.renderSlot(_ctx.$slots, "footer")
+                    ], 10, ["onClick"])) : vue.createCommentVNode("v-if", true)
+                  ]),
+                  _: 3
+                }, 512)
+              ]),
+              _: 3
+            }, 8, ["visible", "placement", "teleported", "popper-class", "popper-style", "popper-options", "fallback-placements", "effect", "transition", "persistent", "append-to", "offset", "onBeforeShow", "onHide"]),
+            _ctx.$slots.append ? (vue.openBlock(), vue.createElementBlock("div", {
+              key: 0,
+              class: vue.normalizeClass(_ctx.nsSelect.e("append")),
+              onMousedown: vue.withModifiers(() => {
+              }, ["stop"]),
+              onClick: vue.withModifiers(() => {
+              }, ["stop"])
+            }, [
+              vue.renderSlot(_ctx.$slots, "append")
+            ], 42, ["onMousedown", "onClick"])) : vue.createCommentVNode("v-if", true)
+          ], 2)
+        ]),
+        _: 3
+      }, 8, ["placement", "content", "disabled", "visible"]),
+      _ctx.selectionTooltip.visible ? (vue.openBlock(), vue.createBlock(_component_el_tooltip, {
+        key: 0,
+        visible: _ctx.selectionTooltip.visible,
+        "virtual-ref": _ctx.selectionTooltip.reference,
+        content: _ctx.selectionTooltip.content,
+        "show-after": 0,
+        "hide-after": 0,
+        transition: "none",
+        teleported: _ctx.teleported,
+        "append-to": _ctx.appendTo,
+        enterable: false,
+        "virtual-triggering": "",
+        effect: "light",
+        placement: "top",
+        onBeforeShow: ($event) => {
+          var _a;
+          return (_a = _ctx.floatLabelRef) == null ? void 0 : _a.hide();
+        }
+      }, null, 8, ["visible", "virtual-ref", "content", "teleported", "append-to", "onBeforeShow"])) : vue.createCommentVNode("v-if", true)
+    ], 16, ["onMouseleave"])), [
+      [_directive_click_outside, _ctx.handleSelectClickOutside, _ctx.popperRef]
+    ]);
+  }
+  var Select$1 = /* @__PURE__ */ _export_sfc(_sfc_main$26, [["render", _sfc_render$k], ["__file", "select.vue"]]);
+
+  const ElSelect = withInstall(Select$1, {
+    Option,
+    OptionGroup
+  });
+  const ElOption = withNoopInstall(Option);
+  const ElOptionGroup = withNoopInstall(OptionGroup);
+
+  const buttonSelectProps = buildProps({
+    ...pick(selectProps, [
+      "options",
+      "props",
+      "valueKey",
+      "placeholder",
+      "disabled",
+      "loading",
+      "loadingText",
+      "noDataText",
+      "noMatchText",
+      "showOptionTooltip",
+      "beforeChange",
+      "name",
+      "id",
+      "tabindex",
+      "validateEvent",
+      "emptyValues",
+      "valueOnClear",
+      "placement",
+      "fallbackPlacements",
+      "offset",
+      "teleported",
+      "appendTo",
+      "popperClass",
+      "popperStyle",
+      "popperOptions",
+      "persistent",
+      "optionWidth"
+    ]),
+    modelValue: {
+      type: definePropType([String, Number, Boolean, Object]),
+      default: void 0
+    },
+    prefix: {
+      type: String,
+      default: ""
+    },
+    fitInputWidth: {
+      type: Boolean,
+      default: false
+    }
+  });
+  const buttonSelectEmits = pick(selectEmits, [
+    "update:modelValue",
+    "change",
+    "option-select",
+    "visible-change",
+    "focus",
+    "blur",
+    "popup-scroll"
+  ]);
+
+  const __default__$1w = vue.defineComponent({ name: "ElButtonSelect", inheritAttrs: false });
+  const _sfc_main$25 = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1w,
+    props: buttonSelectProps,
+    emits: buttonSelectEmits,
+    setup(__props, { expose, emit }) {
+      const props = __props;
+      const ns = useNamespace("button-select");
+      const selectRef = vue.ref();
+      const visible = vue.ref(false);
+      const disabled = useFormDisabled();
+      const selectProps = vue.computed(() => omit(props, ["prefix"]));
+      const handleVisibleChange = (value) => {
+        visible.value = value;
+        emit("visible-change", value);
+      };
+      const focus = () => {
+        var _a;
+        return (_a = selectRef.value) == null ? void 0 : _a.focus();
+      };
+      const blur = () => {
+        var _a;
+        return (_a = selectRef.value) == null ? void 0 : _a.blur();
+      };
+      const toggleMenu = () => {
+        var _a;
+        return (_a = selectRef.value) == null ? void 0 : _a.toggleMenu();
+      };
+      expose({ selectRef, focus, blur, toggleMenu });
+      return (_ctx, _cache) => {
+        return vue.openBlock(), vue.createBlock(vue.unref(ElSelect), vue.mergeProps({
+          ref_key: "selectRef",
+          ref: selectRef
+        }, { ...vue.unref(selectProps), ..._ctx.$attrs }, {
+          class: vue.unref(ns).b(),
+          multiple: false,
+          filterable: false,
+          "float-label": false,
+          clearable: false,
+          "onUpdate:modelValue": ($event) => emit("update:modelValue", $event),
+          onChange: ($event) => emit("change", $event),
+          onOptionSelect: (option, value) => emit("option-select", option, value),
+          onVisibleChange: handleVisibleChange,
+          onFocus: ($event) => emit("focus", $event),
+          onBlur: ($event) => emit("blur", $event),
+          onPopupScroll: ($event) => emit("popup-scroll", $event)
+        }), vue.createSlots({
+          label: vue.withCtx((scope) => [
+            vue.createElementVNode("span", {
+              class: vue.normalizeClass(vue.unref(ns).e("content"))
+            }, [
+              vue.renderSlot(_ctx.$slots, "default", {
+                label: scope.label,
+                value: scope.value,
+                option: scope.item,
+                visible: visible.value,
+                disabled: vue.unref(disabled)
+              }, () => [
+                _ctx.prefix || _ctx.$slots.prefix ? (vue.openBlock(), vue.createElementBlock("span", {
+                  key: 0,
+                  class: vue.normalizeClass(vue.unref(ns).e("prefix"))
+                }, [
+                  vue.renderSlot(_ctx.$slots, "prefix", {}, () => [
+                    vue.createTextVNode(vue.toDisplayString(_ctx.prefix), 1)
+                  ])
+                ], 2)) : vue.createCommentVNode("v-if", true),
+                vue.createElementVNode("span", {
+                  class: vue.normalizeClass(vue.unref(ns).e("label"))
+                }, vue.toDisplayString(scope.label), 3)
+              ])
+            ], 2)
+          ]),
+          info: vue.withCtx(() => [
+            vue.createVNode(vue.unref(ElIcon), {
+              class: vue.normalizeClass([vue.unref(ns).e("arrow"), vue.unref(ns).is("expanded", visible.value)]),
+              size: 12,
+              color: "#2a3f4d"
+            }, {
+              default: vue.withCtx(() => [
+                (vue.openBlock(), vue.createElementBlock("svg", {
+                  width: "12",
+                  height: "12",
+                  viewBox: "0 0 12 12",
+                  xmlns: "http://www.w3.org/2000/svg"
+                }, [
+                  vue.createElementVNode("path", {
+                    d: "M2.50008 4.5H9.50008L6.35358 7.6465C6.25981 7.74024 6.13266 7.79289 6.00008 7.79289C5.86749 7.79289 5.74034 7.74024 5.64658 7.6465L2.50008 4.5Z",
+                    fill: "currentColor"
+                  })
+                ]))
+              ]),
+              _: 1
+            }, 8, ["class"])
+          ]),
+          _: 2
+        }, [
+          _ctx.$slots.header ? {
+            name: "header",
+            fn: vue.withCtx(() => [
+              vue.renderSlot(_ctx.$slots, "header")
+            ])
+          } : void 0,
+          _ctx.$slots.footer ? {
+            name: "footer",
+            fn: vue.withCtx(() => [
+              vue.renderSlot(_ctx.$slots, "footer")
+            ])
+          } : void 0,
+          _ctx.$slots.empty ? {
+            name: "empty",
+            fn: vue.withCtx(() => [
+              vue.renderSlot(_ctx.$slots, "empty")
+            ])
+          } : void 0,
+          _ctx.$slots.loading ? {
+            name: "loading",
+            fn: vue.withCtx(() => [
+              vue.renderSlot(_ctx.$slots, "loading")
+            ])
+          } : void 0
+        ]), 1040, ["class", "onUpdate:modelValue", "onChange", "onOptionSelect", "onFocus", "onBlur", "onPopupScroll"]);
+      };
+    }
+  });
+  var ButtonSelect = /* @__PURE__ */ _export_sfc(_sfc_main$25, [["__file", "button-select.vue"]]);
+
+  const ElButtonSelect = withInstall(ButtonSelect);
 
   var commonjsGlobal = typeof globalThis !== 'undefined' ? globalThis : typeof window !== 'undefined' ? window : typeof global !== 'undefined' ? global : typeof self !== 'undefined' ? self : {};
 
@@ -21007,12 +24894,12 @@
   });
   const timePickerRngeTriggerProps = timePickerRangeTriggerProps;
 
-  const __default__$1C = vue.defineComponent({
+  const __default__$1v = vue.defineComponent({
     name: "PickerRangeTrigger",
     inheritAttrs: false
   });
-  const _sfc_main$2f = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1C,
+  const _sfc_main$24 = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1v,
     props: timePickerRangeTriggerProps,
     emits: [
       "mouseenter",
@@ -21128,13 +25015,13 @@
       };
     }
   });
-  var PickerRangeTrigger = /* @__PURE__ */ _export_sfc(_sfc_main$2f, [["__file", "picker-range-trigger.vue"]]);
+  var PickerRangeTrigger = /* @__PURE__ */ _export_sfc(_sfc_main$24, [["__file", "picker-range-trigger.vue"]]);
 
-  const __default__$1B = vue.defineComponent({
+  const __default__$1u = vue.defineComponent({
     name: "Picker"
   });
-  const _sfc_main$2e = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1B,
+  const _sfc_main$23 = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1u,
     props: commonPickerProps,
     emits: [
       UPDATE_MODEL_EVENT,
@@ -21797,7 +25684,7 @@
       };
     }
   });
-  var CommonPicker = /* @__PURE__ */ _export_sfc(_sfc_main$2e, [["__file", "picker.vue"]]);
+  var CommonPicker = /* @__PURE__ */ _export_sfc(_sfc_main$23, [["__file", "picker.vue"]]);
 
   const panelTimePickerProps = buildProps({
     ...timePanelSharedProps,
@@ -21904,204 +25791,6 @@
     return oldValue;
   };
 
-  const nodeList = /* @__PURE__ */ new Map();
-  if (isClient) {
-    let startClick;
-    document.addEventListener("mousedown", (e) => startClick = e);
-    document.addEventListener("mouseup", (e) => {
-      if (startClick) {
-        for (const handlers of nodeList.values()) {
-          for (const { documentHandler } of handlers) {
-            documentHandler(e, startClick);
-          }
-        }
-        startClick = void 0;
-      }
-    });
-  }
-  function createDocumentHandler(el, binding) {
-    let excludes = [];
-    if (isArray$1(binding.arg)) {
-      excludes = binding.arg;
-    } else if (isElement$2(binding.arg)) {
-      excludes.push(binding.arg);
-    }
-    return function(mouseup, mousedown) {
-      const popperRef = binding.instance.popperRef;
-      const mouseUpTarget = mouseup.target;
-      const mouseDownTarget = mousedown == null ? void 0 : mousedown.target;
-      const isBound = !binding || !binding.instance;
-      const isTargetExists = !mouseUpTarget || !mouseDownTarget;
-      const isContainedByEl = el.contains(mouseUpTarget) || el.contains(mouseDownTarget);
-      const isSelf = el === mouseUpTarget;
-      const isTargetExcluded = excludes.length && excludes.some((item) => item == null ? void 0 : item.contains(mouseUpTarget)) || excludes.length && excludes.includes(mouseDownTarget);
-      const isContainedByPopper = popperRef && (popperRef.contains(mouseUpTarget) || popperRef.contains(mouseDownTarget));
-      if (isBound || isTargetExists || isContainedByEl || isSelf || isTargetExcluded || isContainedByPopper) {
-        return;
-      }
-      binding.value(mouseup, mousedown);
-    };
-  }
-  const ClickOutside = {
-    beforeMount(el, binding) {
-      if (!nodeList.has(el)) {
-        nodeList.set(el, []);
-      }
-      nodeList.get(el).push({
-        documentHandler: createDocumentHandler(el, binding),
-        bindingFn: binding.value
-      });
-    },
-    updated(el, binding) {
-      if (!nodeList.has(el)) {
-        nodeList.set(el, []);
-      }
-      const handlers = nodeList.get(el);
-      const oldHandlerIndex = handlers.findIndex((item) => item.bindingFn === binding.oldValue);
-      const newHandler = {
-        documentHandler: createDocumentHandler(el, binding),
-        bindingFn: binding.value
-      };
-      if (oldHandlerIndex >= 0) {
-        handlers.splice(oldHandlerIndex, 1, newHandler);
-      } else {
-        handlers.push(newHandler);
-      }
-    },
-    unmounted(el) {
-      nodeList.delete(el);
-    }
-  };
-
-  const REPEAT_INTERVAL = 100;
-  const REPEAT_DELAY = 600;
-  const SCOPE$4 = "_RepeatClick";
-  const vRepeatClick = {
-    beforeMount(el, binding) {
-      const value = binding.value;
-      const { interval = REPEAT_INTERVAL, delay = REPEAT_DELAY } = isFunction$1(value) ? {} : value;
-      let intervalId;
-      let delayId;
-      const handler = () => isFunction$1(value) ? value() : value.handler();
-      const clear = () => {
-        if (delayId) {
-          clearTimeout(delayId);
-          delayId = void 0;
-        }
-        if (intervalId) {
-          clearInterval(intervalId);
-          intervalId = void 0;
-        }
-      };
-      const start = (evt) => {
-        if (evt.button !== 0)
-          return;
-        clear();
-        handler();
-        document.addEventListener("mouseup", clear, { once: true });
-        delayId = setTimeout(() => {
-          intervalId = setInterval(() => {
-            handler();
-          }, interval);
-        }, delay);
-      };
-      el[SCOPE$4] = { start, clear };
-      el.addEventListener("mousedown", start);
-    },
-    unmounted(el) {
-      if (!el[SCOPE$4])
-        return;
-      const { start, clear } = el[SCOPE$4];
-      if (start) {
-        el.removeEventListener("mousedown", start);
-      }
-      if (clear) {
-        clear();
-        document.removeEventListener("mouseup", clear);
-      }
-      el[SCOPE$4] = null;
-    }
-  };
-
-  const FOCUSABLE_CHILDREN = "_trap-focus-children";
-  const FOCUS_STACK = [];
-  const FOCUS_HANDLER = (e) => {
-    if (FOCUS_STACK.length === 0)
-      return;
-    const code = getEventCode(e);
-    const focusableElement = FOCUS_STACK[FOCUS_STACK.length - 1][FOCUSABLE_CHILDREN];
-    if (focusableElement.length > 0 && code === EVENT_CODE.tab) {
-      if (focusableElement.length === 1) {
-        e.preventDefault();
-        if (document.activeElement !== focusableElement[0]) {
-          focusableElement[0].focus();
-        }
-        return;
-      }
-      const goingBackward = e.shiftKey;
-      const isFirst = e.target === focusableElement[0];
-      const isLast = e.target === focusableElement[focusableElement.length - 1];
-      if (isFirst && goingBackward) {
-        e.preventDefault();
-        focusableElement[focusableElement.length - 1].focus();
-      }
-      if (isLast && !goingBackward) {
-        e.preventDefault();
-        focusableElement[0].focus();
-      }
-    }
-  };
-  const TrapFocus = {
-    beforeMount(el) {
-      el[FOCUSABLE_CHILDREN] = obtainAllFocusableElements$1(el);
-      FOCUS_STACK.push(el);
-      if (FOCUS_STACK.length <= 1) {
-        document.addEventListener("keydown", FOCUS_HANDLER);
-      }
-    },
-    updated(el) {
-      vue.nextTick(() => {
-        el[FOCUSABLE_CHILDREN] = obtainAllFocusableElements$1(el);
-      });
-    },
-    unmounted() {
-      FOCUS_STACK.shift();
-      if (FOCUS_STACK.length === 0) {
-        document.removeEventListener("keydown", FOCUS_HANDLER);
-      }
-    }
-  };
-
-  var v=!1,o,f,s,u,d,N,l,p,m,w,D,x,E,M,F;function a(){if(!v){v=!0;var e=navigator.userAgent,n=/(?:MSIE.(\d+\.\d+))|(?:(?:Firefox|GranParadiso|Iceweasel).(\d+\.\d+))|(?:Opera(?:.+Version.|.)(\d+\.\d+))|(?:AppleWebKit.(\d+(?:\.\d+)?))|(?:Trident\/\d+\.\d+.*rv:(\d+\.\d+))/.exec(e),i=/(Mac OS X)|(Windows)|(Linux)/.exec(e);if(x=/\b(iPhone|iP[ao]d)/.exec(e),E=/\b(iP[ao]d)/.exec(e),w=/Android/i.exec(e),M=/FBAN\/\w+;/i.exec(e),F=/Mobile/i.exec(e),D=!!/Win64/.exec(e),n){o=n[1]?parseFloat(n[1]):n[5]?parseFloat(n[5]):NaN,o&&document&&document.documentMode&&(o=document.documentMode);var r=/(?:Trident\/(\d+.\d+))/.exec(e);N=r?parseFloat(r[1])+4:o,f=n[2]?parseFloat(n[2]):NaN,s=n[3]?parseFloat(n[3]):NaN,u=n[4]?parseFloat(n[4]):NaN,u?(n=/(?:Chrome\/(\d+\.\d+))/.exec(e),d=n&&n[1]?parseFloat(n[1]):NaN):d=NaN;}else o=f=s=d=u=NaN;if(i){if(i[1]){var t=/(?:Mac OS X (\d+(?:[._]\d+)?))/.exec(e);l=t?parseFloat(t[1].replace("_",".")):!0;}else l=!1;p=!!i[2],m=!!i[3];}else l=p=m=!1;}}var _={ie:function(){return a()||o},ieCompatibilityMode:function(){return a()||N>o},ie64:function(){return _.ie()&&D},firefox:function(){return a()||f},opera:function(){return a()||s},webkit:function(){return a()||u},safari:function(){return _.webkit()},chrome:function(){return a()||d},windows:function(){return a()||p},osx:function(){return a()||l},linux:function(){return a()||m},iphone:function(){return a()||x},mobile:function(){return a()||x||E||w||F},nativeApp:function(){return a()||M},android:function(){return a()||w},ipad:function(){return a()||E}},A=_;var c=!!(typeof window<"u"&&window.document&&window.document.createElement),U={canUseDOM:c,canUseWorkers:typeof Worker<"u",canUseEventListeners:c&&!!(window.addEventListener||window.attachEvent),canUseViewport:c&&!!window.screen,isInWorker:!c},h=U;var X;h.canUseDOM&&(X=document.implementation&&document.implementation.hasFeature&&document.implementation.hasFeature("","")!==!0);function S(e,n){if(!h.canUseDOM||n&&!("addEventListener"in document))return !1;var i="on"+e,r=i in document;if(!r){var t=document.createElement("div");t.setAttribute(i,"return;"),r=typeof t[i]=="function";}return !r&&X&&e==="wheel"&&(r=document.implementation.hasFeature("Events.wheel","3.0")),r}var b=S;var O=10,I=40,P=800;function T(e){var n=0,i=0,r=0,t=0;return "detail"in e&&(i=e.detail),"wheelDelta"in e&&(i=-e.wheelDelta/120),"wheelDeltaY"in e&&(i=-e.wheelDeltaY/120),"wheelDeltaX"in e&&(n=-e.wheelDeltaX/120),"axis"in e&&e.axis===e.HORIZONTAL_AXIS&&(n=i,i=0),r=n*O,t=i*O,"deltaY"in e&&(t=e.deltaY),"deltaX"in e&&(r=e.deltaX),(r||t)&&e.deltaMode&&(e.deltaMode==1?(r*=I,t*=I):(r*=P,t*=P)),r&&!n&&(n=r<1?-1:1),t&&!i&&(i=t<1?-1:1),{spinX:n,spinY:i,pixelX:r,pixelY:t}}T.getEventType=function(){return A.firefox()?"DOMMouseScroll":b("wheel")?"wheel":"mousewheel"};var Y=T;/**
-   * Checks if an event is supported in the current execution environment.
-   *
-   * NOTE: This will not work correctly for non-generic events such as `change`,
-   * `reset`, `load`, `error`, and `select`.
-   *
-   * Borrows from Modernizr.
-   *
-   * @param {string} eventNameSuffix Event name, e.g. "click".
-   * @param {?boolean} capture Check if the capture phase is supported.
-   * @return {boolean} True if the event is supported.
-   * @internal
-   * @license Modernizr 3.0.0pre (Custom Build) | MIT
-   */
-
-  const mousewheel = function(element, callback) {
-    if (element && element.addEventListener) {
-      const fn = function(event) {
-        const normalized = Y(event);
-        callback && Reflect.apply(callback, this, [event, normalized]);
-      };
-      element.addEventListener("wheel", fn, { passive: true });
-    }
-  };
-  const Mousewheel = {
-    beforeMount(el, binding) {
-      mousewheel(el, binding.value);
-    }
-  };
-
   const basicTimeSpinnerProps = buildProps({
     role: {
       type: String,
@@ -22123,7 +25812,7 @@
     ...disabledTimeListsProps
   });
 
-  const _sfc_main$2d = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$22 = /* @__PURE__ */ vue.defineComponent({
     __name: "basic-time-spinner",
     props: basicTimeSpinnerProps,
     emits: [CHANGE_EVENT, "select-range", "set-option"],
@@ -22432,9 +26121,9 @@
       };
     }
   });
-  var TimeSpinner = /* @__PURE__ */ _export_sfc(_sfc_main$2d, [["__file", "basic-time-spinner.vue"]]);
+  var TimeSpinner = /* @__PURE__ */ _export_sfc(_sfc_main$22, [["__file", "basic-time-spinner.vue"]]);
 
-  const _sfc_main$2c = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$21 = /* @__PURE__ */ vue.defineComponent({
     __name: "panel-time-pick",
     props: panelTimePickerProps,
     emits: ["pick", "select-range", "set-picker-option"],
@@ -22584,7 +26273,7 @@
       };
     }
   });
-  var TimePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$2c, [["__file", "panel-time-pick.vue"]]);
+  var TimePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$21, [["__file", "panel-time-pick.vue"]]);
 
   const panelTimeRangeProps = buildProps({
     ...timePanelSharedProps,
@@ -22593,7 +26282,7 @@
     }
   });
 
-  const _sfc_main$2b = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$20 = /* @__PURE__ */ vue.defineComponent({
     __name: "panel-time-range",
     props: panelTimeRangeProps,
     emits: ["pick", "select-range", "set-picker-option"],
@@ -22859,7 +26548,7 @@
       };
     }
   });
-  var TimeRangePanel = /* @__PURE__ */ _export_sfc(_sfc_main$2b, [["__file", "panel-time-range.vue"]]);
+  var TimeRangePanel = /* @__PURE__ */ _export_sfc(_sfc_main$20, [["__file", "panel-time-range.vue"]]);
 
   dayjs.extend(customParseFormat);
   var TimePicker = vue.defineComponent({
@@ -23104,11 +26793,11 @@
     };
   };
 
-  const __default__$1A = vue.defineComponent({
+  const __default__$1t = vue.defineComponent({
     name: "DateTable"
   });
-  const _sfc_main$2a = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1A,
+  const _sfc_main$1$ = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1t,
     props: dateTableProps,
     emits: dateTableEmits,
     setup(__props, { expose, emit }) {
@@ -23189,7 +26878,7 @@
       };
     }
   });
-  var DateTable$1 = /* @__PURE__ */ _export_sfc(_sfc_main$2a, [["__file", "date-table.vue"]]);
+  var DateTable$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1$, [["__file", "date-table.vue"]]);
 
   const adjacentMonth = (start, end) => {
     const firstMonthLastDay = start.endOf("month");
@@ -23317,12 +27006,12 @@
     [INPUT_EVENT]: (value) => isDate$1(value)
   };
 
-  const COMPONENT_NAME$g = "ElCalendar";
-  const __default__$1z = vue.defineComponent({
-    name: COMPONENT_NAME$g
+  const COMPONENT_NAME$e = "ElCalendar";
+  const __default__$1s = vue.defineComponent({
+    name: COMPONENT_NAME$e
   });
-  const _sfc_main$29 = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1z,
+  const _sfc_main$1_ = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1s,
     props: calendarProps,
     emits: calendarEmits,
     setup(__props, { expose, emit }) {
@@ -23443,7 +27132,7 @@
       };
     }
   });
-  var Calendar = /* @__PURE__ */ _export_sfc(_sfc_main$29, [["__file", "calendar.vue"]]);
+  var Calendar = /* @__PURE__ */ _export_sfc(_sfc_main$1_, [["__file", "calendar.vue"]]);
 
   const ElCalendar = withInstall(Calendar);
 
@@ -23471,11 +27160,11 @@
   });
   const cardContextKey = Symbol("cardContextKey");
 
-  const __default__$1y = vue.defineComponent({
+  const __default__$1r = vue.defineComponent({
     name: "ElCard"
   });
-  const _sfc_main$28 = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1y,
+  const _sfc_main$1Z = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1r,
     props: cardProps,
     setup(__props) {
       const globalConfig = useGlobalConfig("card");
@@ -23514,7 +27203,7 @@
       };
     }
   });
-  var Card = /* @__PURE__ */ _export_sfc(_sfc_main$28, [["__file", "card.vue"]]);
+  var Card = /* @__PURE__ */ _export_sfc(_sfc_main$1Z, [["__file", "card.vue"]]);
 
   const ElCard = withInstall(Card);
 
@@ -23841,12 +27530,12 @@
     };
   };
 
-  const COMPONENT_NAME$f = "ElCarousel";
-  const __default__$1x = vue.defineComponent({
-    name: COMPONENT_NAME$f
+  const COMPONENT_NAME$d = "ElCarousel";
+  const __default__$1q = vue.defineComponent({
+    name: COMPONENT_NAME$d
   });
-  const _sfc_main$27 = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1x,
+  const _sfc_main$1Y = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1q,
     props: carouselProps,
     emits: carouselEmits,
     setup(__props, { expose, emit }) {
@@ -24044,7 +27733,7 @@
       };
     }
   });
-  var Carousel = /* @__PURE__ */ _export_sfc(_sfc_main$27, [["__file", "carousel.vue"]]);
+  var Carousel = /* @__PURE__ */ _export_sfc(_sfc_main$1Y, [["__file", "carousel.vue"]]);
 
   const carouselItemProps = buildProps({
     name: { type: String, default: "" },
@@ -24165,11 +27854,11 @@
     };
   };
 
-  const __default__$1w = vue.defineComponent({
+  const __default__$1p = vue.defineComponent({
     name: CAROUSEL_ITEM_NAME
   });
-  const _sfc_main$26 = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1w,
+  const _sfc_main$1X = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1p,
     props: carouselItemProps,
     setup(__props) {
       const props = __props;
@@ -24228,1001 +27917,12 @@
       };
     }
   });
-  var CarouselItem = /* @__PURE__ */ _export_sfc(_sfc_main$26, [["__file", "carousel-item.vue"]]);
+  var CarouselItem = /* @__PURE__ */ _export_sfc(_sfc_main$1X, [["__file", "carousel-item.vue"]]);
 
   const ElCarousel = withInstall(Carousel, {
     CarouselItem
   });
   const ElCarouselItem = withNoopInstall(CarouselItem);
-
-  const checkboxProps = {
-    modelValue: {
-      type: [Number, String, Boolean],
-      default: void 0
-    },
-    label: {
-      type: [String, Boolean, Number, Object],
-      default: void 0
-    },
-    value: {
-      type: [String, Boolean, Number, Object],
-      default: void 0
-    },
-    indeterminate: Boolean,
-    disabled: Boolean,
-    isShow: Boolean,
-    checked: Boolean,
-    name: {
-      type: String,
-      default: void 0
-    },
-    trueValue: {
-      type: [String, Number],
-      default: void 0
-    },
-    falseValue: {
-      type: [String, Number],
-      default: void 0
-    },
-    trueLabel: {
-      type: [String, Number],
-      default: void 0
-    },
-    falseLabel: {
-      type: [String, Number],
-      default: void 0
-    },
-    id: {
-      type: String,
-      default: void 0
-    },
-    border: Boolean,
-    size: useSizeProp,
-    tabindex: [String, Number],
-    validateEvent: {
-      type: Boolean,
-      default: true
-    },
-    ...useAriaProps(["ariaControls"])
-  };
-  const checkboxEmits = {
-    [UPDATE_MODEL_EVENT]: (val) => isString$1(val) || isNumber(val) || isBoolean(val),
-    change: (val) => isString$1(val) || isNumber(val) || isBoolean(val)
-  };
-
-  const checkboxGroupContextKey = Symbol("checkboxGroupContextKey");
-
-  const useCheckboxDisabled = ({
-    model,
-    isChecked
-  }) => {
-    const checkboxGroup = vue.inject(checkboxGroupContextKey, void 0);
-    const isLimitDisabled = vue.computed(() => {
-      var _a, _b;
-      const max = (_a = checkboxGroup == null ? void 0 : checkboxGroup.max) == null ? void 0 : _a.value;
-      const min = (_b = checkboxGroup == null ? void 0 : checkboxGroup.min) == null ? void 0 : _b.value;
-      return !isUndefined(max) && model.value.length >= max && !isChecked.value || !isUndefined(min) && model.value.length <= min && isChecked.value;
-    });
-    const isDisabled = useFormDisabled(vue.computed(() => (checkboxGroup == null ? void 0 : checkboxGroup.disabled.value) || isLimitDisabled.value));
-    return {
-      isDisabled,
-      isLimitDisabled
-    };
-  };
-
-  const useCheckboxEvent = (props, {
-    model,
-    isLimitExceeded,
-    hasOwnLabel,
-    isDisabled,
-    isLabeledByFormItem
-  }) => {
-    const checkboxGroup = vue.inject(checkboxGroupContextKey, void 0);
-    const { formItem } = useFormItem();
-    const { emit } = vue.getCurrentInstance();
-    function getLabeledValue(value) {
-      var _a, _b, _c, _d;
-      return [true, props.trueValue, props.trueLabel].includes(value) ? (_b = (_a = props.trueValue) != null ? _a : props.trueLabel) != null ? _b : true : (_d = (_c = props.falseValue) != null ? _c : props.falseLabel) != null ? _d : false;
-    }
-    function emitChangeEvent(checked, e) {
-      emit(CHANGE_EVENT, getLabeledValue(checked), e);
-    }
-    function handleChange(e) {
-      if (isLimitExceeded.value)
-        return;
-      const target = e.target;
-      emit(CHANGE_EVENT, getLabeledValue(target.checked), e);
-    }
-    async function onClickRoot(e) {
-      if (isLimitExceeded.value)
-        return;
-      if (!hasOwnLabel.value && !isDisabled.value && isLabeledByFormItem.value) {
-        const eventTargets = e.composedPath();
-        const hasLabel = eventTargets.some((item) => item.tagName === "LABEL");
-        if (!hasLabel) {
-          model.value = getLabeledValue([false, props.falseValue, props.falseLabel].includes(model.value));
-          await vue.nextTick();
-          emitChangeEvent(model.value, e);
-        }
-      }
-    }
-    const validateEvent = vue.computed(() => (checkboxGroup == null ? void 0 : checkboxGroup.validateEvent) || props.validateEvent);
-    vue.watch(() => props.modelValue, () => {
-      if (validateEvent.value) {
-        formItem == null ? void 0 : formItem.validate("change").catch((err) => debugWarn());
-      }
-    });
-    return {
-      handleChange,
-      onClickRoot
-    };
-  };
-
-  const useCheckboxModel = (props) => {
-    const selfModel = vue.ref(false);
-    const { emit } = vue.getCurrentInstance();
-    const checkboxGroup = vue.inject(checkboxGroupContextKey, void 0);
-    const isGroup = vue.computed(() => isUndefined(checkboxGroup) === false);
-    const isLimitExceeded = vue.ref(false);
-    const model = vue.computed({
-      get() {
-        var _a, _b;
-        return isGroup.value ? (_a = checkboxGroup == null ? void 0 : checkboxGroup.modelValue) == null ? void 0 : _a.value : (_b = props.modelValue) != null ? _b : selfModel.value;
-      },
-      set(val) {
-        var _a, _b;
-        if (isGroup.value && isArray$1(val)) {
-          isLimitExceeded.value = ((_a = checkboxGroup == null ? void 0 : checkboxGroup.max) == null ? void 0 : _a.value) !== void 0 && val.length > (checkboxGroup == null ? void 0 : checkboxGroup.max.value) && val.length > model.value.length;
-          isLimitExceeded.value === false && ((_b = checkboxGroup == null ? void 0 : checkboxGroup.changeEvent) == null ? void 0 : _b.call(checkboxGroup, val));
-        } else {
-          emit(UPDATE_MODEL_EVENT, val);
-          selfModel.value = val;
-        }
-      }
-    });
-    return {
-      model,
-      isGroup,
-      isLimitExceeded
-    };
-  };
-
-  const useCheckboxStatus = (props, slots, { model }) => {
-    const checkboxGroup = vue.inject(checkboxGroupContextKey, void 0);
-    const isFocused = vue.ref(false);
-    const actualValue = vue.computed(() => {
-      if (!isPropAbsent(props.value)) {
-        return props.value;
-      }
-      return props.label;
-    });
-    const isChecked = vue.computed(() => {
-      const value = model.value;
-      if (isBoolean(value)) {
-        return value;
-      } else if (isArray$1(value)) {
-        if (isObject$1(actualValue.value)) {
-          return value.map(vue.toRaw).some((o) => isEqual$1(o, actualValue.value));
-        } else {
-          return value.map(vue.toRaw).includes(actualValue.value);
-        }
-      } else if (value !== null && value !== void 0) {
-        return value === props.trueValue || value === props.trueLabel;
-      } else {
-        return !!value;
-      }
-    });
-    const checkboxButtonSize = useFormSize(vue.computed(() => {
-      var _a;
-      return (_a = checkboxGroup == null ? void 0 : checkboxGroup.size) == null ? void 0 : _a.value;
-    }), {
-      prop: true
-    });
-    const checkboxSize = useFormSize(vue.computed(() => {
-      var _a;
-      return (_a = checkboxGroup == null ? void 0 : checkboxGroup.size) == null ? void 0 : _a.value;
-    }));
-    const hasOwnLabel = vue.computed(() => {
-      return !!slots.default || !isPropAbsent(actualValue.value);
-    });
-    return {
-      checkboxButtonSize,
-      isChecked,
-      isFocused,
-      checkboxSize,
-      hasOwnLabel,
-      actualValue
-    };
-  };
-
-  const useCheckbox = (props, slots) => {
-    const { formItem: elFormItem } = useFormItem();
-    const { model, isGroup, isLimitExceeded } = useCheckboxModel(props);
-    const {
-      isFocused,
-      isChecked,
-      checkboxButtonSize,
-      checkboxSize,
-      hasOwnLabel,
-      actualValue
-    } = useCheckboxStatus(props, slots, { model });
-    const { isDisabled } = useCheckboxDisabled({ model, isChecked });
-    const { inputId, isLabeledByFormItem } = useFormItemInputId(props, {
-      formItemContext: elFormItem,
-      disableIdGeneration: hasOwnLabel,
-      disableIdManagement: isGroup
-    });
-    const { handleChange, onClickRoot } = useCheckboxEvent(props, {
-      model,
-      isLimitExceeded,
-      hasOwnLabel,
-      isDisabled,
-      isLabeledByFormItem
-    });
-    const setStoreValue = () => {
-      function addToStore() {
-        var _a, _b;
-        if (isArray$1(model.value) && !model.value.includes(actualValue.value)) {
-          model.value.push(actualValue.value);
-        } else {
-          model.value = (_b = (_a = props.trueValue) != null ? _a : props.trueLabel) != null ? _b : true;
-        }
-      }
-      props.checked && addToStore();
-    };
-    setStoreValue();
-    useDeprecated({
-      from: "label act as value",
-      replacement: "value",
-      version: "3.0.0",
-      scope: "el-checkbox",
-      ref: "https://element-plus.org/en-US/component/checkbox.html"
-    }, vue.computed(() => isGroup.value && isPropAbsent(props.value)));
-    useDeprecated({
-      from: "true-label",
-      replacement: "true-value",
-      version: "3.0.0",
-      scope: "el-checkbox",
-      ref: "https://element-plus.org/en-US/component/checkbox.html"
-    }, vue.computed(() => !!props.trueLabel));
-    useDeprecated({
-      from: "false-label",
-      replacement: "false-value",
-      version: "3.0.0",
-      scope: "el-checkbox",
-      ref: "https://element-plus.org/en-US/component/checkbox.html"
-    }, vue.computed(() => !!props.falseLabel));
-    return {
-      inputId,
-      isLabeledByFormItem,
-      isChecked,
-      isDisabled,
-      isFocused,
-      checkboxButtonSize,
-      checkboxSize,
-      hasOwnLabel,
-      model,
-      actualValue,
-      handleChange,
-      onClickRoot
-    };
-  };
-
-  const __default__$1v = vue.defineComponent({
-    name: "ElCheckbox"
-  });
-  const _sfc_main$25 = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1v,
-    props: checkboxProps,
-    emits: checkboxEmits,
-    setup(__props) {
-      const props = __props;
-      const slots = vue.useSlots();
-      const {
-        inputId,
-        isLabeledByFormItem,
-        isChecked,
-        isDisabled,
-        isFocused,
-        checkboxSize,
-        hasOwnLabel,
-        model,
-        actualValue,
-        handleChange,
-        onClickRoot
-      } = useCheckbox(props, slots);
-      const inputBindings = vue.computed(() => {
-        var _a, _b, _c, _d;
-        if (props.trueValue || props.falseValue || props.trueLabel || props.falseLabel) {
-          return {
-            "true-value": (_b = (_a = props.trueValue) != null ? _a : props.trueLabel) != null ? _b : true,
-            "false-value": (_d = (_c = props.falseValue) != null ? _c : props.falseLabel) != null ? _d : false
-          };
-        }
-        return {
-          value: actualValue.value
-        };
-      });
-      const ns = useNamespace("checkbox");
-      const iconColor = vue.computed(() => {
-        return props.isShow ? "#2a3f4d" : isChecked.value ? isDisabled.value ? "#2a3f4d" : "#fff" : "#2a3f4d";
-      });
-      const compKls = vue.computed(() => {
-        return [
-          ns.b(),
-          ns.m(checkboxSize.value),
-          ns.is("disabled", isDisabled.value),
-          ns.is("bordered", props.border),
-          ns.is("show", props.isShow),
-          ns.is("checked", isChecked.value)
-        ];
-      });
-      const spanKls = vue.computed(() => {
-        return [
-          ns.e("input"),
-          ns.is("disabled", isDisabled.value),
-          ns.is("checked", isChecked.value),
-          ns.is("indeterminate", props.indeterminate),
-          ns.is("focus", isFocused.value)
-        ];
-      });
-      return (_ctx, _cache) => {
-        return vue.openBlock(), vue.createBlock(vue.resolveDynamicComponent(!vue.unref(hasOwnLabel) && vue.unref(isLabeledByFormItem) ? "span" : "label"), {
-          class: vue.normalizeClass(vue.unref(compKls)),
-          "aria-controls": _ctx.indeterminate ? _ctx.ariaControls : null,
-          onClick: vue.unref(onClickRoot)
-        }, {
-          default: vue.withCtx(() => [
-            vue.createElementVNode("span", {
-              class: vue.normalizeClass(vue.unref(spanKls))
-            }, [
-              vue.withDirectives(vue.createElementVNode("input", vue.mergeProps({
-                id: vue.unref(inputId),
-                "onUpdate:modelValue": ($event) => vue.isRef(model) ? model.value = $event : null,
-                class: vue.unref(ns).e("original"),
-                type: "checkbox",
-                indeterminate: _ctx.indeterminate,
-                name: _ctx.name,
-                tabindex: _ctx.tabindex,
-                disabled: vue.unref(isDisabled)
-              }, vue.unref(inputBindings), {
-                onChange: vue.unref(handleChange),
-                onFocus: ($event) => isFocused.value = true,
-                onBlur: ($event) => isFocused.value = false,
-                onClick: vue.withModifiers(() => {
-                }, ["stop"])
-              }), null, 16, ["id", "onUpdate:modelValue", "indeterminate", "name", "tabindex", "disabled", "onChange", "onFocus", "onBlur", "onClick"]), [
-                [vue.vModelCheckbox, vue.unref(model)]
-              ]),
-              vue.createElementVNode("span", {
-                class: vue.normalizeClass(vue.unref(ns).e("inner"))
-              }, [
-                vue.createVNode(ElIcon$1, {
-                  color: vue.unref(iconColor),
-                  size: "12px"
-                }, {
-                  default: vue.withCtx(() => [
-                    vue.unref(isChecked) && !_ctx.indeterminate ? (vue.openBlock(), vue.createElementBlock("svg", {
-                      key: 0,
-                      xmlns: "http://www.w3.org/2000/svg",
-                      width: "12",
-                      height: "12",
-                      viewBox: "0 0 12 12"
-                    }, [
-                      vue.createElementVNode("path", { d: "M3.90004 10.7125C3.73287 10.7126 3.56732 10.6796 3.41289 10.6156C3.25845 10.5516 3.11816 10.4578 3.00004 10.3395L0.219543 7.56049L1.28054 6.49999L3.90004 9.11949L10.7195 2.29999L11.7805 3.36049L4.80004 10.3395C4.68193 10.4578 4.54164 10.5516 4.3872 10.6156C4.23276 10.6796 4.06722 10.7126 3.90004 10.7125Z" })
-                    ])) : vue.createCommentVNode("v-if", true)
-                  ]),
-                  _: 1
-                }, 8, ["color"])
-              ], 2)
-            ], 2),
-            vue.unref(hasOwnLabel) ? (vue.openBlock(), vue.createElementBlock("span", {
-              key: 0,
-              class: vue.normalizeClass(vue.unref(ns).e("label"))
-            }, [
-              vue.renderSlot(_ctx.$slots, "default"),
-              !_ctx.$slots.default ? (vue.openBlock(), vue.createElementBlock(vue.Fragment, { key: 0 }, [
-                vue.createTextVNode(vue.toDisplayString(_ctx.label), 1)
-              ], 64)) : vue.createCommentVNode("v-if", true)
-            ], 2)) : vue.createCommentVNode("v-if", true)
-          ]),
-          _: 3
-        }, 8, ["class", "aria-controls", "onClick"]);
-      };
-    }
-  });
-  var Checkbox = /* @__PURE__ */ _export_sfc(_sfc_main$25, [["__file", "checkbox.vue"]]);
-
-  const __default__$1u = vue.defineComponent({
-    name: "ElCheckboxButton"
-  });
-  const _sfc_main$24 = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1u,
-    props: checkboxProps,
-    emits: checkboxEmits,
-    setup(__props) {
-      const props = __props;
-      const slots = vue.useSlots();
-      const {
-        isFocused,
-        isChecked,
-        isDisabled,
-        checkboxButtonSize,
-        model,
-        actualValue,
-        handleChange
-      } = useCheckbox(props, slots);
-      const inputBindings = vue.computed(() => {
-        var _a, _b, _c, _d;
-        if (props.trueValue || props.falseValue || props.trueLabel || props.falseLabel) {
-          return {
-            "true-value": (_b = (_a = props.trueValue) != null ? _a : props.trueLabel) != null ? _b : true,
-            "false-value": (_d = (_c = props.falseValue) != null ? _c : props.falseLabel) != null ? _d : false
-          };
-        }
-        return {
-          value: actualValue.value
-        };
-      });
-      const checkboxGroup = vue.inject(checkboxGroupContextKey, void 0);
-      const ns = useNamespace("checkbox");
-      const activeStyle = vue.computed(() => {
-        var _a, _b, _c, _d;
-        const fillValue = (_b = (_a = checkboxGroup == null ? void 0 : checkboxGroup.fill) == null ? void 0 : _a.value) != null ? _b : "";
-        return {
-          backgroundColor: fillValue,
-          borderColor: fillValue,
-          color: (_d = (_c = checkboxGroup == null ? void 0 : checkboxGroup.textColor) == null ? void 0 : _c.value) != null ? _d : "",
-          boxShadow: fillValue ? `-1px 0 0 0 ${fillValue}` : void 0
-        };
-      });
-      const labelKls = vue.computed(() => {
-        return [
-          ns.b("button"),
-          ns.bm("button", checkboxButtonSize.value),
-          ns.is("disabled", isDisabled.value),
-          ns.is("checked", isChecked.value),
-          ns.is("focus", isFocused.value)
-        ];
-      });
-      return (_ctx, _cache) => {
-        return vue.openBlock(), vue.createElementBlock("label", {
-          class: vue.normalizeClass(vue.unref(labelKls))
-        }, [
-          vue.withDirectives(vue.createElementVNode("input", vue.mergeProps({
-            "onUpdate:modelValue": ($event) => vue.isRef(model) ? model.value = $event : null,
-            class: vue.unref(ns).be("button", "original"),
-            type: "checkbox",
-            name: _ctx.name,
-            tabindex: _ctx.tabindex,
-            disabled: vue.unref(isDisabled)
-          }, vue.unref(inputBindings), {
-            onChange: vue.unref(handleChange),
-            onFocus: ($event) => isFocused.value = true,
-            onBlur: ($event) => isFocused.value = false,
-            onClick: vue.withModifiers(() => {
-            }, ["stop"])
-          }), null, 16, ["onUpdate:modelValue", "name", "tabindex", "disabled", "onChange", "onFocus", "onBlur", "onClick"]), [
-            [vue.vModelCheckbox, vue.unref(model)]
-          ]),
-          _ctx.$slots.default || _ctx.label ? (vue.openBlock(), vue.createElementBlock("span", {
-            key: 0,
-            class: vue.normalizeClass(vue.unref(ns).be("button", "inner")),
-            style: vue.normalizeStyle(vue.unref(isChecked) ? vue.unref(activeStyle) : void 0)
-          }, [
-            vue.renderSlot(_ctx.$slots, "default", {}, () => [
-              vue.createTextVNode(vue.toDisplayString(_ctx.label), 1)
-            ])
-          ], 6)) : vue.createCommentVNode("v-if", true)
-        ], 2);
-      };
-    }
-  });
-  var CheckboxButton = /* @__PURE__ */ _export_sfc(_sfc_main$24, [["__file", "checkbox-button.vue"]]);
-
-  const checkboxGroupProps = buildProps({
-    modelValue: {
-      type: definePropType(Array),
-      default: () => []
-    },
-    disabled: Boolean,
-    min: Number,
-    max: Number,
-    size: useSizeProp,
-    fill: String,
-    textColor: String,
-    tag: {
-      type: String,
-      default: "div"
-    },
-    validateEvent: {
-      type: Boolean,
-      default: true
-    },
-    options: {
-      type: definePropType(Array)
-    },
-    props: {
-      type: definePropType(Object),
-      default: () => checkboxDefaultProps
-    },
-    type: {
-      type: String,
-      values: ["checkbox", "button"],
-      default: "checkbox"
-    },
-    ...useAriaProps(["ariaLabel"])
-  });
-  const checkboxGroupEmits = {
-    [UPDATE_MODEL_EVENT]: (val) => isArray$1(val),
-    change: (val) => isArray$1(val)
-  };
-  const checkboxDefaultProps = {
-    label: "label",
-    value: "value",
-    disabled: "disabled"
-  };
-
-  const __default__$1t = vue.defineComponent({
-    name: "ElCheckboxGroup"
-  });
-  const _sfc_main$23 = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1t,
-    props: checkboxGroupProps,
-    emits: checkboxGroupEmits,
-    setup(__props, { emit }) {
-      const props = __props;
-      const ns = useNamespace("checkbox");
-      const { formItem } = useFormItem();
-      const { inputId: groupId, isLabeledByFormItem } = useFormItemInputId(props, {
-        formItemContext: formItem
-      });
-      const changeEvent = async (value) => {
-        emit(UPDATE_MODEL_EVENT, value);
-        await vue.nextTick();
-        emit(CHANGE_EVENT, value);
-      };
-      const modelValue = vue.computed({
-        get() {
-          return props.modelValue;
-        },
-        set(val) {
-          changeEvent(val);
-        }
-      });
-      const aliasProps = vue.computed(() => ({
-        ...checkboxDefaultProps,
-        ...props.props
-      }));
-      const getOptionProps = (option) => {
-        const { label, value, disabled } = aliasProps.value;
-        const base = {
-          label: option[label],
-          value: option[value],
-          disabled: option[disabled]
-        };
-        return { ...omit(option, [label, value, disabled]), ...base };
-      };
-      const optionComponent = vue.computed(() => props.type === "button" ? CheckboxButton : Checkbox);
-      vue.provide(checkboxGroupContextKey, {
-        ...pick(vue.toRefs(props), [
-          "size",
-          "min",
-          "max",
-          "disabled",
-          "validateEvent",
-          "fill",
-          "textColor"
-        ]),
-        modelValue,
-        changeEvent
-      });
-      vue.watch(() => props.modelValue, (newVal, oldValue) => {
-        if (props.validateEvent && !isEqual$1(newVal, oldValue)) {
-          formItem == null ? void 0 : formItem.validate("change").catch((err) => debugWarn());
-        }
-      });
-      return (_ctx, _cache) => {
-        var _a;
-        return vue.openBlock(), vue.createBlock(vue.resolveDynamicComponent(_ctx.tag), {
-          id: vue.unref(groupId),
-          class: vue.normalizeClass(vue.unref(ns).b("group")),
-          role: "group",
-          "aria-label": !vue.unref(isLabeledByFormItem) ? _ctx.ariaLabel || "checkbox-group" : void 0,
-          "aria-labelledby": vue.unref(isLabeledByFormItem) ? (_a = vue.unref(formItem)) == null ? void 0 : _a.labelId : void 0
-        }, {
-          default: vue.withCtx(() => [
-            vue.renderSlot(_ctx.$slots, "default", {}, () => [
-              (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.options, (item, index) => {
-                return vue.openBlock(), vue.createBlock(vue.resolveDynamicComponent(vue.unref(optionComponent)), vue.mergeProps({ key: index }, getOptionProps(item)), null, 16);
-              }), 128))
-            ])
-          ]),
-          _: 3
-        }, 8, ["id", "class", "aria-label", "aria-labelledby"]);
-      };
-    }
-  });
-  var CheckboxGroup = /* @__PURE__ */ _export_sfc(_sfc_main$23, [["__file", "checkbox-group.vue"]]);
-
-  const ElCheckbox = withInstall(Checkbox, {
-    CheckboxButton,
-    CheckboxGroup
-  });
-  const ElCheckboxButton = withNoopInstall(CheckboxButton);
-  const ElCheckboxGroup$1 = withNoopInstall(CheckboxGroup);
-
-  const radioPropsBase = buildProps({
-    modelValue: {
-      type: [String, Number, Boolean],
-      default: void 0
-    },
-    size: useSizeProp,
-    disabled: Boolean,
-    label: {
-      type: [String, Number, Boolean],
-      default: void 0
-    },
-    value: {
-      type: [String, Number, Boolean],
-      default: void 0
-    },
-    name: {
-      type: String,
-      default: void 0
-    }
-  });
-  const radioProps = buildProps({
-    ...radioPropsBase,
-    error: Boolean,
-    border: Boolean
-  });
-  const radioEmits = {
-    [UPDATE_MODEL_EVENT]: (val) => isString$1(val) || isNumber(val) || isBoolean(val),
-    [CHANGE_EVENT]: (val) => isString$1(val) || isNumber(val) || isBoolean(val)
-  };
-
-  const radioGroupKey = Symbol("radioGroupKey");
-
-  const useRadio = (props, emit) => {
-    const radioRef = vue.ref();
-    const radioGroup = vue.inject(radioGroupKey, void 0);
-    const isGroup = vue.computed(() => !!radioGroup);
-    const actualValue = vue.computed(() => {
-      if (!isPropAbsent(props.value)) {
-        return props.value;
-      }
-      return props.label;
-    });
-    const modelValue = vue.computed({
-      get() {
-        return isGroup.value ? radioGroup.modelValue : props.modelValue;
-      },
-      set(val) {
-        if (isGroup.value) {
-          radioGroup.changeEvent(val);
-        } else {
-          emit && emit(UPDATE_MODEL_EVENT, val);
-        }
-        radioRef.value.checked = props.modelValue === actualValue.value;
-      }
-    });
-    const size = useFormSize(vue.computed(() => radioGroup == null ? void 0 : radioGroup.size));
-    const disabled = useFormDisabled(vue.computed(() => radioGroup == null ? void 0 : radioGroup.disabled));
-    const { formItem } = useFormItem();
-    const error = vue.computed(() => "error" in props && props.error || (radioGroup == null ? void 0 : radioGroup.error) || (formItem == null ? void 0 : formItem.validateState) === "error");
-    const focus = vue.ref(false);
-    const tabIndex = vue.computed(() => {
-      return disabled.value || isGroup.value && modelValue.value !== actualValue.value ? -1 : 0;
-    });
-    useDeprecated({
-      from: "label act as value",
-      replacement: "value",
-      version: "3.0.0",
-      scope: "el-radio",
-      ref: "https://element-plus.org/en-US/component/radio.html"
-    }, vue.computed(() => isGroup.value && isPropAbsent(props.value)));
-    return {
-      radioRef,
-      isGroup,
-      radioGroup,
-      focus,
-      size,
-      disabled,
-      error,
-      tabIndex,
-      modelValue,
-      actualValue
-    };
-  };
-
-  const __default__$1s = vue.defineComponent({
-    name: "ElRadio"
-  });
-  const _sfc_main$22 = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1s,
-    props: radioProps,
-    emits: radioEmits,
-    setup(__props, { emit }) {
-      const props = __props;
-      const ns = useNamespace("radio");
-      const {
-        radioRef,
-        radioGroup,
-        focus,
-        size,
-        disabled,
-        error,
-        modelValue,
-        actualValue
-      } = useRadio(props, emit);
-      function handleChange() {
-        vue.nextTick(() => emit(CHANGE_EVENT, modelValue.value));
-      }
-      return (_ctx, _cache) => {
-        var _a;
-        return vue.openBlock(), vue.createElementBlock("label", {
-          class: vue.normalizeClass([
-            vue.unref(ns).b(),
-            vue.unref(ns).is("disabled", vue.unref(disabled)),
-            vue.unref(ns).is("error", vue.unref(error)),
-            vue.unref(ns).is("focus", vue.unref(focus)),
-            vue.unref(ns).is("bordered", _ctx.border),
-            vue.unref(ns).is("checked", vue.unref(modelValue) === vue.unref(actualValue)),
-            vue.unref(ns).m(vue.unref(size))
-          ])
-        }, [
-          vue.createElementVNode("span", {
-            class: vue.normalizeClass([
-              vue.unref(ns).e("input"),
-              vue.unref(ns).is("disabled", vue.unref(disabled)),
-              vue.unref(ns).is("error", vue.unref(error)),
-              vue.unref(ns).is("checked", vue.unref(modelValue) === vue.unref(actualValue))
-            ])
-          }, [
-            vue.withDirectives(vue.createElementVNode("input", {
-              ref_key: "radioRef",
-              ref: radioRef,
-              "onUpdate:modelValue": ($event) => vue.isRef(modelValue) ? modelValue.value = $event : null,
-              class: vue.normalizeClass(vue.unref(ns).e("original")),
-              value: vue.unref(actualValue),
-              name: _ctx.name || ((_a = vue.unref(radioGroup)) == null ? void 0 : _a.name),
-              disabled: vue.unref(disabled),
-              checked: vue.unref(modelValue) === vue.unref(actualValue),
-              type: "radio",
-              onFocus: ($event) => focus.value = true,
-              onBlur: ($event) => focus.value = false,
-              onChange: handleChange,
-              onClick: vue.withModifiers(() => {
-              }, ["stop"])
-            }, null, 42, ["onUpdate:modelValue", "value", "name", "disabled", "checked", "onFocus", "onBlur", "onClick"]), [
-              [vue.vModelRadio, vue.unref(modelValue)]
-            ]),
-            vue.createElementVNode("span", {
-              class: vue.normalizeClass(vue.unref(ns).e("inner"))
-            }, [
-              vue.unref(modelValue) === vue.unref(actualValue) ? (vue.openBlock(), vue.createElementBlock("svg", {
-                key: 0,
-                class: vue.normalizeClass(vue.unref(ns).e("check")),
-                viewBox: "0 0 10.5 10.5",
-                "aria-hidden": "true"
-              }, [
-                vue.createElementVNode("path", { d: "M3.41254 9.37345C3.26626 9.37351 3.12141 9.34471 2.98628 9.28871C2.85114 9.2327 2.72839 9.15059 2.62504 9.04707L0.192101 6.61545L1.12048 5.68751L3.41254 7.97957L9.3796 2.01251L10.308 2.94045L4.20004 9.04707C4.09669 9.15059 3.97393 9.2327 3.8388 9.28871C3.70367 9.34471 3.55882 9.37351 3.41254 9.37345Z" })
-              ], 2)) : vue.createCommentVNode("v-if", true)
-            ], 2)
-          ], 2),
-          _ctx.$slots.default || _ctx.label !== void 0 && _ctx.label !== null && _ctx.label !== "" ? (vue.openBlock(), vue.createElementBlock("span", {
-            key: 0,
-            class: vue.normalizeClass(vue.unref(ns).e("label")),
-            onKeydown: vue.withModifiers(() => {
-            }, ["stop"])
-          }, [
-            vue.renderSlot(_ctx.$slots, "default", {}, () => [
-              vue.createTextVNode(vue.toDisplayString(_ctx.label), 1)
-            ])
-          ], 42, ["onKeydown"])) : vue.createCommentVNode("v-if", true)
-        ], 2);
-      };
-    }
-  });
-  var Radio = /* @__PURE__ */ _export_sfc(_sfc_main$22, [["__file", "radio.vue"]]);
-
-  const radioButtonProps = buildProps({
-    ...radioPropsBase
-  });
-
-  const __default__$1r = vue.defineComponent({
-    name: "ElRadioButton"
-  });
-  const _sfc_main$21 = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1r,
-    props: radioButtonProps,
-    setup(__props) {
-      const props = __props;
-      const ns = useNamespace("radio");
-      const { radioRef, focus, size, disabled, modelValue, radioGroup, actualValue } = useRadio(props);
-      const activeStyle = vue.computed(() => {
-        return {
-          backgroundColor: (radioGroup == null ? void 0 : radioGroup.fill) || "",
-          borderColor: (radioGroup == null ? void 0 : radioGroup.fill) || "",
-          boxShadow: (radioGroup == null ? void 0 : radioGroup.fill) ? `-1px 0 0 0 ${radioGroup.fill}` : "",
-          color: (radioGroup == null ? void 0 : radioGroup.textColor) || ""
-        };
-      });
-      return (_ctx, _cache) => {
-        var _a;
-        return vue.openBlock(), vue.createElementBlock("label", {
-          class: vue.normalizeClass([
-            vue.unref(ns).b("button"),
-            vue.unref(ns).is("active", vue.unref(modelValue) === vue.unref(actualValue)),
-            vue.unref(ns).is("disabled", vue.unref(disabled)),
-            vue.unref(ns).is("focus", vue.unref(focus)),
-            vue.unref(ns).bm("button", vue.unref(size))
-          ])
-        }, [
-          vue.withDirectives(vue.createElementVNode("input", {
-            ref_key: "radioRef",
-            ref: radioRef,
-            "onUpdate:modelValue": ($event) => vue.isRef(modelValue) ? modelValue.value = $event : null,
-            class: vue.normalizeClass(vue.unref(ns).be("button", "original-radio")),
-            value: vue.unref(actualValue),
-            type: "radio",
-            name: _ctx.name || ((_a = vue.unref(radioGroup)) == null ? void 0 : _a.name),
-            disabled: vue.unref(disabled),
-            onFocus: ($event) => focus.value = true,
-            onBlur: ($event) => focus.value = false,
-            onClick: vue.withModifiers(() => {
-            }, ["stop"])
-          }, null, 42, ["onUpdate:modelValue", "value", "name", "disabled", "onFocus", "onBlur", "onClick"]), [
-            [vue.vModelRadio, vue.unref(modelValue)]
-          ]),
-          vue.createElementVNode("span", {
-            class: vue.normalizeClass(vue.unref(ns).be("button", "inner")),
-            style: vue.normalizeStyle(vue.unref(modelValue) === vue.unref(actualValue) ? vue.unref(activeStyle) : {}),
-            onKeydown: vue.withModifiers(() => {
-            }, ["stop"])
-          }, [
-            vue.renderSlot(_ctx.$slots, "default", {}, () => [
-              vue.createTextVNode(vue.toDisplayString(_ctx.label), 1)
-            ])
-          ], 46, ["onKeydown"])
-        ], 2);
-      };
-    }
-  });
-  var RadioButton = /* @__PURE__ */ _export_sfc(_sfc_main$21, [["__file", "radio-button.vue"]]);
-
-  const radioGroupProps = buildProps({
-    id: {
-      type: String,
-      default: void 0
-    },
-    size: useSizeProp,
-    disabled: Boolean,
-    error: Boolean,
-    modelValue: {
-      type: [String, Number, Boolean],
-      default: void 0
-    },
-    fill: {
-      type: String,
-      default: ""
-    },
-    textColor: {
-      type: String,
-      default: ""
-    },
-    name: {
-      type: String,
-      default: void 0
-    },
-    validateEvent: {
-      type: Boolean,
-      default: true
-    },
-    options: {
-      type: definePropType(Array)
-    },
-    props: {
-      type: definePropType(Object),
-      default: () => radioDefaultProps
-    },
-    type: {
-      type: String,
-      values: ["radio", "button"],
-      default: "radio"
-    },
-    ...useAriaProps(["ariaLabel"])
-  });
-  const radioGroupEmits = radioEmits;
-  const radioDefaultProps = {
-    label: "label",
-    value: "value",
-    disabled: "disabled"
-  };
-
-  const __default__$1q = vue.defineComponent({
-    name: "ElRadioGroup"
-  });
-  const _sfc_main$20 = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1q,
-    props: radioGroupProps,
-    emits: radioGroupEmits,
-    setup(__props, { emit }) {
-      const props = __props;
-      const ns = useNamespace("radio");
-      const radioId = useId();
-      const radioGroupRef = vue.ref();
-      const { formItem } = useFormItem();
-      const isError = vue.computed(() => props.error || (formItem == null ? void 0 : formItem.validateState) === "error");
-      const { inputId: groupId, isLabeledByFormItem } = useFormItemInputId(props, {
-        formItemContext: formItem
-      });
-      const changeEvent = (value) => {
-        emit(UPDATE_MODEL_EVENT, value);
-        vue.nextTick(() => emit(CHANGE_EVENT, value));
-      };
-      vue.onMounted(() => {
-        const radios = radioGroupRef.value.querySelectorAll("[type=radio]");
-        const firstLabel = radios[0];
-        if (!Array.from(radios).some((radio) => radio.checked) && firstLabel) {
-          firstLabel.tabIndex = 0;
-        }
-      });
-      const name = vue.computed(() => {
-        return props.name || radioId.value;
-      });
-      const aliasProps = vue.computed(() => ({
-        ...radioDefaultProps,
-        ...props.props
-      }));
-      const getOptionProps = (option) => {
-        const { label, value, disabled } = aliasProps.value;
-        const base = {
-          label: option[label],
-          value: option[value],
-          disabled: option[disabled]
-        };
-        return { ...omit(option, [label, value, disabled]), ...base };
-      };
-      const optionComponent = vue.computed(() => props.type === "button" ? RadioButton : Radio);
-      vue.provide(radioGroupKey, vue.reactive({
-        ...vue.toRefs(props),
-        changeEvent,
-        name
-      }));
-      vue.watch(() => props.modelValue, (newVal, oldValue) => {
-        if (props.validateEvent && !isEqual$1(newVal, oldValue)) {
-          formItem == null ? void 0 : formItem.validate("change").catch((err) => debugWarn());
-        }
-      });
-      return (_ctx, _cache) => {
-        return vue.openBlock(), vue.createElementBlock("div", {
-          id: vue.unref(groupId),
-          ref_key: "radioGroupRef",
-          ref: radioGroupRef,
-          class: vue.normalizeClass([vue.unref(ns).b("group"), vue.unref(ns).is("error", vue.unref(isError))]),
-          role: "radiogroup",
-          "aria-label": !vue.unref(isLabeledByFormItem) ? _ctx.ariaLabel || "radio-group" : void 0,
-          "aria-labelledby": vue.unref(isLabeledByFormItem) ? vue.unref(formItem).labelId : void 0
-        }, [
-          vue.renderSlot(_ctx.$slots, "default", {}, () => [
-            (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.options, (item, index) => {
-              return vue.openBlock(), vue.createBlock(vue.resolveDynamicComponent(vue.unref(optionComponent)), vue.mergeProps({ key: index }, getOptionProps(item)), null, 16);
-            }), 128))
-          ])
-        ], 10, ["id", "aria-label", "aria-labelledby"]);
-      };
-    }
-  });
-  var RadioGroup = /* @__PURE__ */ _export_sfc(_sfc_main$20, [["__file", "radio-group.vue"]]);
-
-  const ElRadio = withInstall(Radio, {
-    RadioButton,
-    RadioGroup
-  });
-  const ElRadioGroup = withNoopInstall(RadioGroup);
-  const ElRadioButton = withNoopInstall(RadioButton);
 
   const CASCADER_PANEL_INJECTION_KEY = Symbol();
 
@@ -25264,11 +27964,11 @@
     }
   });
 
-  const __default__$1p = vue.defineComponent({
+  const __default__$1o = vue.defineComponent({
     name: "ElCascaderNode"
   });
-  const _sfc_main$1$ = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1p,
+  const _sfc_main$1W = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1o,
     props: {
       node: {
         type: Object,
@@ -25433,13 +28133,13 @@
       };
     }
   });
-  var ElCascaderNode = /* @__PURE__ */ _export_sfc(_sfc_main$1$, [["__file", "node.vue"]]);
+  var ElCascaderNode = /* @__PURE__ */ _export_sfc(_sfc_main$1W, [["__file", "node.vue"]]);
 
-  const __default__$1o = vue.defineComponent({
+  const __default__$1n = vue.defineComponent({
     name: "ElCascaderMenu"
   });
-  const _sfc_main$1_ = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1o,
+  const _sfc_main$1V = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1n,
     props: {
       nodes: {
         type: Array,
@@ -25555,7 +28255,7 @@
       };
     }
   });
-  var ElCascaderMenu = /* @__PURE__ */ _export_sfc(_sfc_main$1_, [["__file", "menu.vue"]]);
+  var ElCascaderMenu = /* @__PURE__ */ _export_sfc(_sfc_main$1V, [["__file", "menu.vue"]]);
 
   let uid = 0;
   const calculatePathNodes = (node) => {
@@ -25821,12 +28521,12 @@
     return res;
   };
 
-  const __default__$1n = vue.defineComponent({
+  const __default__$1m = vue.defineComponent({
     name: "ElCascaderPanel",
     inheritAttrs: false
   });
-  const _sfc_main$1Z = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1n,
+  const _sfc_main$1U = /* @__PURE__ */ vue.defineComponent({
+    ...__default__$1m,
     props: cascaderPanelProps,
     emits: cascaderPanelEmits,
     setup(__props, { expose, emit }) {
@@ -26104,164 +28804,9 @@
       };
     }
   });
-  var CascaderPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1Z, [["__file", "index.vue"]]);
+  var CascaderPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1U, [["__file", "index.vue"]]);
 
   const ElCascaderPanel = withInstall(CascaderPanel);
-
-  const tagProps = buildProps({
-    type: {
-      type: String,
-      values: [
-        "primary",
-        "success",
-        "info",
-        "warning",
-        "danger",
-        "gray",
-        "blue",
-        "cyan",
-        "green",
-        "orange",
-        "red"
-      ],
-      default: "primary"
-    },
-    closable: Boolean,
-    disableTransitions: Boolean,
-    hit: Boolean,
-    color: String,
-    size: {
-      type: String,
-      values: componentSizes
-    },
-    effect: {
-      type: String,
-      values: ["dark", "light", "plain"],
-      default: "light"
-    },
-    round: Boolean
-  });
-  const tagEmits = {
-    close: (evt) => evt instanceof MouseEvent,
-    click: (evt) => evt instanceof MouseEvent
-  };
-
-  const __default__$1m = vue.defineComponent({
-    name: "ElTag"
-  });
-  const _sfc_main$1Y = /* @__PURE__ */ vue.defineComponent({
-    ...__default__$1m,
-    props: tagProps,
-    emits: tagEmits,
-    setup(__props, { emit }) {
-      const props = __props;
-      const tagSize = useFormSize();
-      const ns = useNamespace("tag");
-      const containerKls = vue.computed(() => {
-        const { type, hit, effect, closable, round } = props;
-        return [
-          ns.b(),
-          ns.is("closable", closable),
-          ns.m(type || "primary"),
-          ns.m(tagSize.value),
-          ns.m(effect),
-          ns.is("hit", hit),
-          ns.is("round", round)
-        ];
-      });
-      const handleClose = (event) => {
-        emit("close", event);
-      };
-      const handleClick = (event) => {
-        emit("click", event);
-      };
-      const handleVNodeMounted = (vnode) => {
-        var _a, _b, _c;
-        if ((_c = (_b = (_a = vnode == null ? void 0 : vnode.component) == null ? void 0 : _a.subTree) == null ? void 0 : _b.component) == null ? void 0 : _c.bum) {
-          vnode.component.subTree.component.bum = null;
-        }
-      };
-      return (_ctx, _cache) => {
-        return _ctx.disableTransitions ? (vue.openBlock(), vue.createElementBlock("span", {
-          key: 0,
-          class: vue.normalizeClass(vue.unref(containerKls)),
-          style: vue.normalizeStyle({ backgroundColor: _ctx.color }),
-          onClick: handleClick
-        }, [
-          vue.createElementVNode("span", {
-            class: vue.normalizeClass(vue.unref(ns).e("content"))
-          }, [
-            vue.renderSlot(_ctx.$slots, "default")
-          ], 2),
-          _ctx.closable ? (vue.openBlock(), vue.createBlock(vue.unref(ElIcon), {
-            key: 0,
-            class: vue.normalizeClass(vue.unref(ns).e("close")),
-            onClick: vue.withModifiers(handleClose, ["stop"])
-          }, {
-            default: vue.withCtx(() => [
-              (vue.openBlock(), vue.createElementBlock("svg", {
-                xmlns: "http://www.w3.org/2000/svg",
-                width: "12",
-                height: "12",
-                viewBox: "0 0 12 12",
-                fill: "none"
-              }, [
-                vue.createElementVNode("path", {
-                  d: "M9.35349 3.35348L8.64648 2.64648L5.99998 5.29298L3.35348 2.64648L2.64648 3.35348L5.29298 5.99998L2.64648 8.64648L3.35348 9.35349L5.99998 6.70698L8.64648 9.35349L9.35349 8.64648L6.70698 5.99998L9.35349 3.35348Z",
-                  fill: "#2A3F4D"
-                })
-              ]))
-            ]),
-            _: 1
-          }, 8, ["class", "onClick"])) : vue.createCommentVNode("v-if", true)
-        ], 6)) : (vue.openBlock(), vue.createBlock(vue.Transition, {
-          key: 1,
-          name: `${vue.unref(ns).namespace.value}-zoom-in-center`,
-          appear: "",
-          onVnodeMounted: handleVNodeMounted
-        }, {
-          default: vue.withCtx(() => [
-            vue.createElementVNode("span", {
-              class: vue.normalizeClass(vue.unref(containerKls)),
-              style: vue.normalizeStyle({ backgroundColor: _ctx.color }),
-              onClick: handleClick
-            }, [
-              vue.createElementVNode("span", {
-                class: vue.normalizeClass(vue.unref(ns).e("content"))
-              }, [
-                vue.renderSlot(_ctx.$slots, "default")
-              ], 2),
-              _ctx.closable ? (vue.openBlock(), vue.createBlock(vue.unref(ElIcon), {
-                key: 0,
-                class: vue.normalizeClass(vue.unref(ns).e("close")),
-                onClick: vue.withModifiers(handleClose, ["stop"])
-              }, {
-                default: vue.withCtx(() => [
-                  (vue.openBlock(), vue.createElementBlock("svg", {
-                    xmlns: "http://www.w3.org/2000/svg",
-                    width: "12",
-                    height: "12",
-                    viewBox: "0 0 12 12",
-                    fill: "none"
-                  }, [
-                    vue.createElementVNode("path", {
-                      d: "M9.35349 3.35348L8.64648 2.64648L5.99998 5.29298L3.35348 2.64648L2.64648 3.35348L5.29298 5.99998L2.64648 8.64648L3.35348 9.35349L5.99998 6.70698L8.64648 9.35349L9.35349 8.64648L6.70698 5.99998L9.35349 3.35348Z",
-                      fill: "#2A3F4D"
-                    })
-                  ]))
-                ]),
-                _: 1
-              }, 8, ["class", "onClick"])) : vue.createCommentVNode("v-if", true)
-            ], 6)
-          ]),
-          _: 3
-        }, 8, ["name"]));
-      };
-    }
-  });
-  var Tag = /* @__PURE__ */ _export_sfc(_sfc_main$1Y, [["__file", "tag.vue"]]);
-
-  const ElTag = withInstall(Tag);
 
   const cascaderProps = buildProps({
     ...CommonProps,
@@ -26356,7 +28901,7 @@
   const __default__$1l = vue.defineComponent({
     name: "ElCascader"
   });
-  const _sfc_main$1X = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1T = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1l,
     props: cascaderProps,
     emits: cascaderEmits,
@@ -27041,7 +29586,7 @@
       };
     }
   });
-  var Cascader = /* @__PURE__ */ _export_sfc(_sfc_main$1X, [["__file", "cascader.vue"]]);
+  var Cascader = /* @__PURE__ */ _export_sfc(_sfc_main$1T, [["__file", "cascader.vue"]]);
 
   const ElCascader = withInstall(Cascader);
 
@@ -27062,7 +29607,7 @@
   const __default__$1k = vue.defineComponent({
     name: "ElCheckTag"
   });
-  const _sfc_main$1W = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1S = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1k,
     props: checkTagProps,
     emits: checkTagEmits,
@@ -27092,7 +29637,7 @@
       };
     }
   });
-  var CheckTag = /* @__PURE__ */ _export_sfc(_sfc_main$1W, [["__file", "check-tag.vue"]]);
+  var CheckTag = /* @__PURE__ */ _export_sfc(_sfc_main$1S, [["__file", "check-tag.vue"]]);
 
   const ElCheckTag = withInstall(CheckTag);
 
@@ -27130,7 +29675,7 @@
   const __default__$1j = vue.defineComponent({
     name: "ElRow"
   });
-  const _sfc_main$1V = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1R = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1j,
     props: rowProps,
     setup(__props) {
@@ -27166,7 +29711,7 @@
       };
     }
   });
-  var Row$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1V, [["__file", "row.vue"]]);
+  var Row$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1R, [["__file", "row.vue"]]);
 
   const ElRow = withInstall(Row$1);
 
@@ -27216,7 +29761,7 @@
   const __default__$1i = vue.defineComponent({
     name: "ElCol"
   });
-  const _sfc_main$1U = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1Q = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1i,
     props: colProps,
     setup(__props) {
@@ -27270,7 +29815,7 @@
       };
     }
   });
-  var Col = /* @__PURE__ */ _export_sfc(_sfc_main$1U, [["__file", "col.vue"]]);
+  var Col = /* @__PURE__ */ _export_sfc(_sfc_main$1Q, [["__file", "col.vue"]]);
 
   const ElCol = withInstall(Col);
 
@@ -27368,7 +29913,7 @@
   const __default__$1h = vue.defineComponent({
     name: "ElCollapse"
   });
-  const _sfc_main$1T = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1P = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1h,
     props: collapseProps,
     emits: collapseEmits,
@@ -27389,12 +29934,12 @@
       };
     }
   });
-  var Collapse = /* @__PURE__ */ _export_sfc(_sfc_main$1T, [["__file", "collapse.vue"]]);
+  var Collapse = /* @__PURE__ */ _export_sfc(_sfc_main$1P, [["__file", "collapse.vue"]]);
 
   const __default__$1g = vue.defineComponent({
     name: "ElCollapseTransition"
   });
-  const _sfc_main$1S = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1O = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1g,
     setup(__props) {
       const ns = useNamespace("collapse-transition");
@@ -27473,7 +30018,7 @@
       };
     }
   });
-  var CollapseTransition = /* @__PURE__ */ _export_sfc(_sfc_main$1S, [["__file", "collapse-transition.vue"]]);
+  var CollapseTransition = /* @__PURE__ */ _export_sfc(_sfc_main$1O, [["__file", "collapse-transition.vue"]]);
 
   const ElCollapseTransition = withInstall(CollapseTransition);
 
@@ -27576,7 +30121,7 @@
   const __default__$1f = vue.defineComponent({
     name: "ElCollapseItem"
   });
-  const _sfc_main$1R = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1N = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1f,
     props: collapseItemProps,
     setup(__props, { expose }) {
@@ -27661,7 +30206,7 @@
       };
     }
   });
-  var CollapseItem = /* @__PURE__ */ _export_sfc(_sfc_main$1R, [["__file", "collapse-item.vue"]]);
+  var CollapseItem = /* @__PURE__ */ _export_sfc(_sfc_main$1N, [["__file", "collapse-item.vue"]]);
 
   const ElCollapse = withInstall(Collapse, {
     CollapseItem
@@ -27885,7 +30430,7 @@
   const __default__$1e = vue.defineComponent({
     name: "ElColorAlphaSlider"
   });
-  const _sfc_main$1Q = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1M = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1e,
     props: alphaSliderProps,
     setup(__props, { expose }) {
@@ -27950,14 +30495,14 @@
       };
     }
   });
-  var AlphaSlider = /* @__PURE__ */ _export_sfc(_sfc_main$1Q, [["__file", "alpha-slider.vue"]]);
+  var AlphaSlider = /* @__PURE__ */ _export_sfc(_sfc_main$1M, [["__file", "alpha-slider.vue"]]);
 
   const minValue = 0;
   const maxValue = 360;
   const __default__$1d = vue.defineComponent({
     name: "ElColorHueSlider"
   });
-  const _sfc_main$1P = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1L = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1d,
     props: hueSliderProps,
     setup(__props, { expose }) {
@@ -28014,7 +30559,7 @@
       };
     }
   });
-  var HueSlider = /* @__PURE__ */ _export_sfc(_sfc_main$1P, [["__file", "hue-slider.vue"]]);
+  var HueSlider = /* @__PURE__ */ _export_sfc(_sfc_main$1L, [["__file", "hue-slider.vue"]]);
 
   const predefineProps = buildProps({
     colors: {
@@ -28206,7 +30751,7 @@
   const __default__$1c = vue.defineComponent({
     name: "ElColorPredefine"
   });
-  const _sfc_main$1O = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1K = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1c,
     props: predefineProps,
     setup(__props) {
@@ -28243,7 +30788,7 @@
       };
     }
   });
-  var Predefine = /* @__PURE__ */ _export_sfc(_sfc_main$1O, [["__file", "predefine.vue"]]);
+  var Predefine = /* @__PURE__ */ _export_sfc(_sfc_main$1K, [["__file", "predefine.vue"]]);
 
   const svPanelProps = buildProps({
     color: {
@@ -28394,7 +30939,7 @@
   const __default__$1b = vue.defineComponent({
     name: "ElSvPanel"
   });
-  const _sfc_main$1N = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1J = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1b,
     props: svPanelProps,
     setup(__props, { expose }) {
@@ -28452,7 +30997,7 @@
       };
     }
   });
-  var SvPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1N, [["__file", "sv-panel.vue"]]);
+  var SvPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1J, [["__file", "sv-panel.vue"]]);
 
   const useCommonColor = (props, emit) => {
     const color = vue.reactive(new Color({
@@ -28474,7 +31019,7 @@
   const __default__$1a = vue.defineComponent({
     name: "ElColorPickerPanel"
   });
-  const _sfc_main$1M = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1I = /* @__PURE__ */ vue.defineComponent({
     ...__default__$1a,
     props: colorPickerPanelProps,
     emits: colorPickerPanelEmits,
@@ -28590,7 +31135,7 @@
       };
     }
   });
-  var ColorPickerPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1M, [["__file", "color-picker-panel.vue"]]);
+  var ColorPickerPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1I, [["__file", "color-picker-panel.vue"]]);
 
   const ElColorPickerPanel = withInstall(ColorPickerPanel);
 
@@ -28637,7 +31182,7 @@
   const __default__$19 = vue.defineComponent({
     name: "ElColorPicker"
   });
-  const _sfc_main$1L = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1H = /* @__PURE__ */ vue.defineComponent({
     ...__default__$19,
     props: colorPickerProps,
     emits: colorPickerEmits,
@@ -28964,14 +31509,14 @@
       };
     }
   });
-  var ColorPicker = /* @__PURE__ */ _export_sfc(_sfc_main$1L, [["__file", "color-picker.vue"]]);
+  var ColorPicker = /* @__PURE__ */ _export_sfc(_sfc_main$1H, [["__file", "color-picker.vue"]]);
 
   const ElColorPicker = withInstall(ColorPicker);
 
   const __default__$18 = vue.defineComponent({
     name: "ElContainer"
   });
-  const _sfc_main$1K = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1G = /* @__PURE__ */ vue.defineComponent({
     ...__default__$18,
     props: buildProps({
       direction: {
@@ -29008,12 +31553,12 @@
       };
     }
   });
-  var Container = /* @__PURE__ */ _export_sfc(_sfc_main$1K, [["__file", "container.vue"]]);
+  var Container = /* @__PURE__ */ _export_sfc(_sfc_main$1G, [["__file", "container.vue"]]);
 
   const __default__$17 = vue.defineComponent({
     name: "ElAside"
   });
-  const _sfc_main$1J = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1F = /* @__PURE__ */ vue.defineComponent({
     ...__default__$17,
     props: {
       width: {
@@ -29035,12 +31580,12 @@
       };
     }
   });
-  var Aside = /* @__PURE__ */ _export_sfc(_sfc_main$1J, [["__file", "aside.vue"]]);
+  var Aside = /* @__PURE__ */ _export_sfc(_sfc_main$1F, [["__file", "aside.vue"]]);
 
   const __default__$16 = vue.defineComponent({
     name: "ElFooter"
   });
-  const _sfc_main$1I = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1E = /* @__PURE__ */ vue.defineComponent({
     ...__default__$16,
     props: {
       height: {
@@ -29062,12 +31607,12 @@
       };
     }
   });
-  var Footer$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1I, [["__file", "footer.vue"]]);
+  var Footer$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1E, [["__file", "footer.vue"]]);
 
   const __default__$15 = vue.defineComponent({
     name: "ElHeader"
   });
-  const _sfc_main$1H = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1D = /* @__PURE__ */ vue.defineComponent({
     ...__default__$15,
     props: {
       height: {
@@ -29093,12 +31638,12 @@
       };
     }
   });
-  var Header$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1H, [["__file", "header.vue"]]);
+  var Header$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1D, [["__file", "header.vue"]]);
 
   const __default__$14 = vue.defineComponent({
     name: "ElMain"
   });
-  const _sfc_main$1G = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1C = /* @__PURE__ */ vue.defineComponent({
     ...__default__$14,
     setup(__props) {
       const ns = useNamespace("main");
@@ -29111,7 +31656,7 @@
       };
     }
   });
-  var Main = /* @__PURE__ */ _export_sfc(_sfc_main$1G, [["__file", "main.vue"]]);
+  var Main = /* @__PURE__ */ _export_sfc(_sfc_main$1C, [["__file", "main.vue"]]);
 
   const ElContainer = withInstall(Container, {
     Aside,
@@ -29982,7 +32527,7 @@
     }
   });
 
-  const _sfc_main$1F = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1B = /* @__PURE__ */ vue.defineComponent({
     __name: "basic-date-table",
     props: basicDateTableProps,
     emits: basicDateTableEmits,
@@ -30072,14 +32617,14 @@
       };
     }
   });
-  var DateTable = /* @__PURE__ */ _export_sfc(_sfc_main$1F, [["__file", "basic-date-table.vue"]]);
+  var DateTable = /* @__PURE__ */ _export_sfc(_sfc_main$1B, [["__file", "basic-date-table.vue"]]);
 
   const basicMonthTableProps = buildProps({
     ...datePickerSharedProps,
     selectionMode: selectionModeWithDefault("month")
   });
 
-  const _sfc_main$1E = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1A = /* @__PURE__ */ vue.defineComponent({
     __name: "basic-month-table",
     props: basicMonthTableProps,
     emits: ["changerange", "pick", "select"],
@@ -30279,14 +32824,14 @@
       };
     }
   });
-  var MonthTable = /* @__PURE__ */ _export_sfc(_sfc_main$1E, [["__file", "basic-month-table.vue"]]);
+  var MonthTable = /* @__PURE__ */ _export_sfc(_sfc_main$1A, [["__file", "basic-month-table.vue"]]);
 
   const basicYearTableProps = buildProps({
     ...datePickerSharedProps,
     selectionMode: selectionModeWithDefault("year")
   });
 
-  const _sfc_main$1D = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1z = /* @__PURE__ */ vue.defineComponent({
     __name: "basic-year-table",
     props: basicYearTableProps,
     emits: ["changerange", "pick", "select"],
@@ -30482,9 +33027,9 @@
       };
     }
   });
-  var YearTable = /* @__PURE__ */ _export_sfc(_sfc_main$1D, [["__file", "basic-year-table.vue"]]);
+  var YearTable = /* @__PURE__ */ _export_sfc(_sfc_main$1z, [["__file", "basic-year-table.vue"]]);
 
-  const _sfc_main$1C = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1y = /* @__PURE__ */ vue.defineComponent({
     __name: "panel-date-pick",
     props: panelDatePickProps,
     emits: ["pick", "set-picker-option", "panel-change"],
@@ -31242,7 +33787,7 @@
       };
     }
   });
-  var DatePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1C, [["__file", "panel-date-pick.vue"]]);
+  var DatePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1y, [["__file", "panel-date-pick.vue"]]);
 
   const panelDateRangeProps = buildProps({
     ...panelSharedProps,
@@ -31478,7 +34023,7 @@
   };
 
   const unit$4 = "month";
-  const _sfc_main$1B = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1x = /* @__PURE__ */ vue.defineComponent({
     __name: "panel-date-range",
     props: panelDateRangeProps,
     emits: [
@@ -32328,7 +34873,7 @@
       };
     }
   });
-  var DateRangePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1B, [["__file", "panel-date-range.vue"]]);
+  var DateRangePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1x, [["__file", "panel-date-range.vue"]]);
 
   const panelMonthRangeProps = buildProps({
     ...panelRangeSharedProps
@@ -32391,7 +34936,7 @@
   const __default__$13 = vue.defineComponent({
     name: "DatePickerMonthRange"
   });
-  const _sfc_main$1A = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1w = /* @__PURE__ */ vue.defineComponent({
     ...__default__$13,
     props: panelMonthRangeProps,
     emits: panelMonthRangeEmits,
@@ -32683,7 +35228,7 @@
       };
     }
   });
-  var MonthRangePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1A, [["__file", "panel-month-range.vue"]]);
+  var MonthRangePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1w, [["__file", "panel-month-range.vue"]]);
 
   const panelYearRangeProps = buildProps({
     ...panelRangeSharedProps
@@ -32750,7 +35295,7 @@
   const __default__$12 = vue.defineComponent({
     name: "DatePickerYearRange"
   });
-  const _sfc_main$1z = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1v = /* @__PURE__ */ vue.defineComponent({
     ...__default__$12,
     props: panelYearRangeProps,
     emits: panelYearRangeEmits,
@@ -33068,10 +35613,10 @@
       };
     }
   });
-  var YearRangePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1z, [["__file", "panel-year-range.vue"]]);
+  var YearRangePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1v, [["__file", "panel-year-range.vue"]]);
 
   const unit$1 = "month";
-  const _sfc_main$1y = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1u = /* @__PURE__ */ vue.defineComponent({
     __name: "panel-start-range",
     props: panelDateRangeProps,
     emits: [
@@ -33660,10 +36205,10 @@
       };
     }
   });
-  var DateStartRangePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1y, [["__file", "panel-start-range.vue"]]);
+  var DateStartRangePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1u, [["__file", "panel-start-range.vue"]]);
 
   const unit = "month";
-  const _sfc_main$1x = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1t = /* @__PURE__ */ vue.defineComponent({
     __name: "panel-end-range",
     props: panelDateRangeProps,
     emits: [
@@ -34253,7 +36798,7 @@
       };
     }
   });
-  var DateEndRangePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1x, [["__file", "panel-end-range.vue"]]);
+  var DateEndRangePickPanel = /* @__PURE__ */ _export_sfc(_sfc_main$1t, [["__file", "panel-end-range.vue"]]);
 
   const getPanel = function(type) {
     switch (type) {
@@ -34512,7 +37057,7 @@
   const __default__$11 = vue.defineComponent({
     name: "ElDescriptionsRow"
   });
-  const _sfc_main$1w = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1s = /* @__PURE__ */ vue.defineComponent({
     ...__default__$11,
     props: descriptionsRowProps,
     setup(__props) {
@@ -34567,7 +37112,7 @@
       };
     }
   });
-  var ElDescriptionsRow = /* @__PURE__ */ _export_sfc(_sfc_main$1w, [["__file", "descriptions-row.vue"]]);
+  var ElDescriptionsRow = /* @__PURE__ */ _export_sfc(_sfc_main$1s, [["__file", "descriptions-row.vue"]]);
 
   const descriptionProps = buildProps({
     border: Boolean,
@@ -34595,12 +37140,12 @@
     }
   });
 
-  const COMPONENT_NAME$e = "ElDescriptionsItem";
+  const COMPONENT_NAME$c = "ElDescriptionsItem";
 
   const __default__$10 = vue.defineComponent({
     name: "ElDescriptions"
   });
-  const _sfc_main$1v = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1r = /* @__PURE__ */ vue.defineComponent({
     ...__default__$10,
     props: descriptionProps,
     setup(__props) {
@@ -34627,7 +37172,7 @@
           return [];
         const children = flattedChildren(slots.default()).filter((node) => {
           var _a;
-          return ((_a = node == null ? void 0 : node.type) == null ? void 0 : _a.name) === COMPONENT_NAME$e;
+          return ((_a = node == null ? void 0 : node.type) == null ? void 0 : _a.name) === COMPONENT_NAME$c;
         });
         const rows = [];
         let temp = [];
@@ -34715,7 +37260,7 @@
       };
     }
   });
-  var Descriptions = /* @__PURE__ */ _export_sfc(_sfc_main$1v, [["__file", "description.vue"]]);
+  var Descriptions = /* @__PURE__ */ _export_sfc(_sfc_main$1r, [["__file", "description.vue"]]);
 
   const descriptionItemProps = buildProps({
     label: {
@@ -34761,7 +37306,7 @@
     }
   });
   const DescriptionItem = vue.defineComponent({
-    name: COMPONENT_NAME$e,
+    name: COMPONENT_NAME$c,
     props: descriptionItemProps
   });
 
@@ -34825,7 +37370,7 @@
   };
 
   const __default__$$ = vue.defineComponent({ name: "ElDialogContent" });
-  const _sfc_main$1u = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1q = /* @__PURE__ */ vue.defineComponent({
     ...__default__$$,
     props: dialogContentProps,
     emits: dialogContentEmits,
@@ -34947,7 +37492,7 @@
       };
     }
   });
-  var ElDialogContent = /* @__PURE__ */ _export_sfc(_sfc_main$1u, [["__file", "dialog-content.vue"]]);
+  var ElDialogContent = /* @__PURE__ */ _export_sfc(_sfc_main$1q, [["__file", "dialog-content.vue"]]);
 
   const dialogProps = buildProps({
     ...dialogContentProps,
@@ -35262,7 +37807,7 @@
     name: "ElDialog",
     inheritAttrs: false
   });
-  const _sfc_main$1t = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1p = /* @__PURE__ */ vue.defineComponent({
     ...__default__$_,
     props: dialogProps,
     emits: dialogEmits,
@@ -35425,7 +37970,7 @@
       };
     }
   });
-  var Dialog = /* @__PURE__ */ _export_sfc(_sfc_main$1t, [["__file", "dialog.vue"]]);
+  var Dialog = /* @__PURE__ */ _export_sfc(_sfc_main$1p, [["__file", "dialog.vue"]]);
 
   const ElDialog = withInstall(Dialog);
 
@@ -35453,7 +37998,7 @@
   const __default__$Z = vue.defineComponent({
     name: "ElDivider"
   });
-  const _sfc_main$1s = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1o = /* @__PURE__ */ vue.defineComponent({
     ...__default__$Z,
     props: dividerProps,
     setup(__props) {
@@ -35481,7 +38026,7 @@
       };
     }
   });
-  var Divider = /* @__PURE__ */ _export_sfc(_sfc_main$1s, [["__file", "divider.vue"]]);
+  var Divider = /* @__PURE__ */ _export_sfc(_sfc_main$1o, [["__file", "divider.vue"]]);
 
   const ElDivider = withInstall(Divider);
 
@@ -35874,7 +38419,7 @@
     name: "ElDrawer",
     inheritAttrs: false
   });
-  const _sfc_main$1r = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1n = /* @__PURE__ */ vue.defineComponent({
     ...__default__$Y,
     props: drawerProps,
     emits: drawerEmits,
@@ -36070,26 +38615,26 @@
       };
     }
   });
-  var Drawer = /* @__PURE__ */ _export_sfc(_sfc_main$1r, [["__file", "drawer.vue"]]);
+  var Drawer = /* @__PURE__ */ _export_sfc(_sfc_main$1n, [["__file", "drawer.vue"]]);
 
   const ElDrawer = withInstall(Drawer);
 
-  const _sfc_main$1q = vue.defineComponent({
+  const _sfc_main$1m = vue.defineComponent({
     inheritAttrs: false
   });
-  function _sfc_render$n(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$j(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.renderSlot(_ctx.$slots, "default");
   }
-  var Collection = /* @__PURE__ */ _export_sfc(_sfc_main$1q, [["render", _sfc_render$n], ["__file", "collection.vue"]]);
+  var Collection = /* @__PURE__ */ _export_sfc(_sfc_main$1m, [["render", _sfc_render$j], ["__file", "collection.vue"]]);
 
-  const _sfc_main$1p = vue.defineComponent({
+  const _sfc_main$1l = vue.defineComponent({
     name: "ElCollectionItem",
     inheritAttrs: false
   });
-  function _sfc_render$m(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$i(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.renderSlot(_ctx.$slots, "default");
   }
-  var CollectionItem = /* @__PURE__ */ _export_sfc(_sfc_main$1p, [["render", _sfc_render$m], ["__file", "collection-item.vue"]]);
+  var CollectionItem = /* @__PURE__ */ _export_sfc(_sfc_main$1l, [["render", _sfc_render$i], ["__file", "collection-item.vue"]]);
 
   const COLLECTION_ITEM_SIGN = `data-el-collection-item`;
   const createCollectionWithScope = (name) => {
@@ -36227,7 +38772,7 @@
   const CURRENT_TAB_ID_CHANGE_EVT = "currentTabIdChange";
   const ENTRY_FOCUS_EVT = "rovingFocusGroup.entryFocus";
   const EVT_OPTS = { bubbles: false, cancelable: true };
-  const _sfc_main$1o = vue.defineComponent({
+  const _sfc_main$1k = vue.defineComponent({
     name: "ElRovingFocusGroupImpl",
     inheritAttrs: false,
     props: rovingFocusGroupProps,
@@ -36337,19 +38882,19 @@
       useEventListener(rovingFocusGroupRef, ENTRY_FOCUS_EVT, handleEntryFocus);
     }
   });
-  function _sfc_render$l(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$h(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.renderSlot(_ctx.$slots, "default");
   }
-  var ElRovingFocusGroupImpl = /* @__PURE__ */ _export_sfc(_sfc_main$1o, [["render", _sfc_render$l], ["__file", "roving-focus-group-impl.vue"]]);
+  var ElRovingFocusGroupImpl = /* @__PURE__ */ _export_sfc(_sfc_main$1k, [["render", _sfc_render$h], ["__file", "roving-focus-group-impl.vue"]]);
 
-  const _sfc_main$1n = vue.defineComponent({
+  const _sfc_main$1j = vue.defineComponent({
     name: "ElRovingFocusGroup",
     components: {
       ElFocusGroupCollection: ElCollection,
       ElRovingFocusGroupImpl
     }
   });
-  function _sfc_render$k(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$g(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_el_roving_focus_group_impl = vue.resolveComponent("el-roving-focus-group-impl");
     const _component_el_focus_group_collection = vue.resolveComponent("el-focus-group-collection");
     return vue.openBlock(), vue.createBlock(_component_el_focus_group_collection, null, {
@@ -36364,9 +38909,9 @@
       _: 3
     });
   }
-  var ElRovingFocusGroup = /* @__PURE__ */ _export_sfc(_sfc_main$1n, [["render", _sfc_render$k], ["__file", "roving-focus-group.vue"]]);
+  var ElRovingFocusGroup = /* @__PURE__ */ _export_sfc(_sfc_main$1j, [["render", _sfc_render$g], ["__file", "roving-focus-group.vue"]]);
 
-  const _sfc_main$1m = vue.defineComponent({
+  const _sfc_main$1i = vue.defineComponent({
     components: {
       ElRovingFocusCollectionItem: ElCollectionItem
     },
@@ -36425,7 +38970,7 @@
       };
     }
   });
-  function _sfc_render$j(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$f(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_el_roving_focus_collection_item = vue.resolveComponent("el-roving-focus-collection-item");
     return vue.openBlock(), vue.createBlock(_component_el_roving_focus_collection_item, {
       id: _ctx.id,
@@ -36438,7 +38983,7 @@
       _: 3
     }, 8, ["id", "focusable", "active"]);
   }
-  var ElRovingFocusItem = /* @__PURE__ */ _export_sfc(_sfc_main$1m, [["render", _sfc_render$j], ["__file", "roving-focus-item.vue"]]);
+  var ElRovingFocusItem = /* @__PURE__ */ _export_sfc(_sfc_main$1i, [["render", _sfc_render$f], ["__file", "roving-focus-item.vue"]]);
 
   const dropdownProps = buildProps({
     trigger: useTooltipTriggerProps.trigger,
@@ -36546,7 +39091,7 @@
   const DROPDOWN_INSTANCE_INJECTION_KEY = "elDropdown";
 
   const { ButtonGroup: ElButtonGroup } = ElButton;
-  const _sfc_main$1l = vue.defineComponent({
+  const _sfc_main$1h = vue.defineComponent({
     name: "ElDropdown",
     components: {
       ElButton,
@@ -36660,7 +39205,7 @@
       };
     }
   });
-  function _sfc_render$i(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$e(_ctx, _cache, $props, $setup, $data, $options) {
     var _a;
     const _component_el_roving_focus_group = vue.resolveComponent("el-roving-focus-group");
     const _component_el_scrollbar = vue.resolveComponent("el-scrollbar");
@@ -36793,9 +39338,9 @@
       })) : vue.createCommentVNode("v-if", true)
     ], 2);
   }
-  var Dropdown = /* @__PURE__ */ _export_sfc(_sfc_main$1l, [["render", _sfc_render$i], ["__file", "dropdown.vue"]]);
+  var Dropdown = /* @__PURE__ */ _export_sfc(_sfc_main$1h, [["render", _sfc_render$e], ["__file", "dropdown.vue"]]);
 
-  const _sfc_main$1k = vue.defineComponent({
+  const _sfc_main$1g = vue.defineComponent({
     name: "DropdownItemImpl",
     components: {
       ElIcon
@@ -36845,7 +39390,7 @@
       };
     }
   });
-  function _sfc_render$h(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$d(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_el_icon = vue.resolveComponent("el-icon");
     return vue.openBlock(), vue.createElementBlock(vue.Fragment, null, [
       _ctx.divided ? (vue.openBlock(), vue.createElementBlock("li", {
@@ -36875,7 +39420,7 @@
       ], 16, ["aria-disabled", "tabindex", "role", "onClick", "onFocus", "onKeydown", "onMousedown", "onPointermove", "onPointerleave"])
     ], 64);
   }
-  var ElDropdownItemImpl = /* @__PURE__ */ _export_sfc(_sfc_main$1k, [["render", _sfc_render$h], ["__file", "dropdown-item-impl.vue"]]);
+  var ElDropdownItemImpl = /* @__PURE__ */ _export_sfc(_sfc_main$1g, [["render", _sfc_render$d], ["__file", "dropdown-item-impl.vue"]]);
 
   const useDropdown = () => {
     const elDropdown = vue.inject(DROPDOWN_INSTANCE_INJECTION_KEY, {});
@@ -36886,7 +39431,7 @@
     };
   };
 
-  const _sfc_main$1j = vue.defineComponent({
+  const _sfc_main$1f = vue.defineComponent({
     name: "ElDropdownItem",
     components: {
       ElRovingFocusItem,
@@ -36948,7 +39493,7 @@
       };
     }
   });
-  function _sfc_render$g(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$c(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_el_dropdown_item_impl = vue.resolveComponent("el-dropdown-item-impl");
     const _component_el_roving_focus_item = vue.resolveComponent("el-roving-focus-item");
     return vue.openBlock(), vue.createBlock(_component_el_roving_focus_item, {
@@ -36969,9 +39514,9 @@
       _: 3
     }, 8, ["focusable"]);
   }
-  var DropdownItem = /* @__PURE__ */ _export_sfc(_sfc_main$1j, [["render", _sfc_render$g], ["__file", "dropdown-item.vue"]]);
+  var DropdownItem = /* @__PURE__ */ _export_sfc(_sfc_main$1f, [["render", _sfc_render$c], ["__file", "dropdown-item.vue"]]);
 
-  const _sfc_main$1i = vue.defineComponent({
+  const _sfc_main$1e = vue.defineComponent({
     name: "ElDropdownMenu",
     props: dropdownMenuProps,
     setup(props) {
@@ -37021,7 +39566,7 @@
       };
     }
   });
-  function _sfc_render$f(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$b(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock("ul", {
       ref: _ctx.dropdownListWrapperRef,
       class: vue.normalizeClass(_ctx.dropdownKls),
@@ -37037,7 +39582,7 @@
       vue.renderSlot(_ctx.$slots, "default")
     ], 46, ["role", "aria-labelledby", "onFocusin", "onFocusout", "onKeydown", "onMousedown"]);
   }
-  var DropdownMenu = /* @__PURE__ */ _export_sfc(_sfc_main$1i, [["render", _sfc_render$f], ["__file", "dropdown-menu.vue"]]);
+  var DropdownMenu = /* @__PURE__ */ _export_sfc(_sfc_main$1e, [["render", _sfc_render$b], ["__file", "dropdown-menu.vue"]]);
 
   const ElDropdown = withInstall(Dropdown, {
     DropdownItem,
@@ -37061,7 +39606,7 @@
   const __default__$X = vue.defineComponent({
     name: "ElEmpty"
   });
-  const _sfc_main$1h = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1d = /* @__PURE__ */ vue.defineComponent({
     ...__default__$X,
     props: emptyProps,
     setup(__props) {
@@ -37101,7 +39646,7 @@
       };
     }
   });
-  var Empty$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1h, [["__file", "empty.vue"]]);
+  var Empty$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1d, [["__file", "empty.vue"]]);
 
   const ElEmpty = withInstall(Empty$1);
 
@@ -37158,7 +39703,7 @@
   const __default__$W = vue.defineComponent({
     name: "ElImageViewer"
   });
-  const _sfc_main$1g = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1c = /* @__PURE__ */ vue.defineComponent({
     ...__default__$W,
     props: imageViewerProps,
     emits: imageViewerEmits,
@@ -37600,7 +40145,7 @@
       };
     }
   });
-  var ImageViewer = /* @__PURE__ */ _export_sfc(_sfc_main$1g, [["__file", "image-viewer.vue"]]);
+  var ImageViewer = /* @__PURE__ */ _export_sfc(_sfc_main$1c, [["__file", "image-viewer.vue"]]);
 
   const ElImageViewer = withInstall(ImageViewer);
 
@@ -37676,7 +40221,7 @@
     name: "ElImage",
     inheritAttrs: false
   });
-  const _sfc_main$1f = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1b = /* @__PURE__ */ vue.defineComponent({
     ...__default__$V,
     props: imageProps,
     emits: imageEmits,
@@ -37894,7 +40439,7 @@
       };
     }
   });
-  var Image$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1f, [["__file", "image.vue"]]);
+  var Image$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1b, [["__file", "image.vue"]]);
 
   const ElImage = withInstall(Image$1);
 
@@ -37936,7 +40481,7 @@
     name: "ElInputDown",
     inheritAttrs: false
   });
-  const _sfc_main$1e = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$1a = /* @__PURE__ */ vue.defineComponent({
     ...__default__$U,
     props: inputDownProps,
     emits: inputDownEmits,
@@ -38092,21 +40637,9 @@
       };
     }
   });
-  var InputDown = /* @__PURE__ */ _export_sfc(_sfc_main$1e, [["__file", "input-down.vue"]]);
+  var InputDown = /* @__PURE__ */ _export_sfc(_sfc_main$1a, [["__file", "input-down.vue"]]);
 
   const ElInputDown = withInstall(InputDown);
-
-  function useFloatingSelection(props, {
-    expanded,
-    selectRef
-  }) {
-    const floating = vue.computed(() => props.multiple && expanded.value);
-    const floatingMinHeight = vue.ref();
-    vue.watch(floating, (open) => {
-      floatingMinHeight.value = open && selectRef.value ? `${selectRef.value.offsetHeight}px` : void 0;
-    }, { flush: "sync" });
-    return { floating, floatingMinHeight };
-  }
 
   var safeIsNaN = Number.isNaN || function ponyfill(value) {
     return typeof value === "number" && value !== value;
@@ -39921,7 +42454,7 @@
   });
   var DynamicSizeGrid$1 = DynamicSizeGrid;
 
-  const _sfc_main$1d = vue.defineComponent({
+  const _sfc_main$19 = vue.defineComponent({
     components: {
       ElDivider
     },
@@ -39954,7 +42487,7 @@
       };
     }
   });
-  function _sfc_render$e(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$a(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_el_divider = vue.resolveComponent("el-divider");
     return vue.openBlock(), vue.createElementBlock("div", {
       class: vue.normalizeClass([
@@ -39973,7 +42506,7 @@
       }, vue.toDisplayString(_ctx.item.label), 3)
     ], 6);
   }
-  var GroupItem = /* @__PURE__ */ _export_sfc(_sfc_main$1d, [["render", _sfc_render$e], ["__file", "group-item.vue"]]);
+  var GroupItem = /* @__PURE__ */ _export_sfc(_sfc_main$19, [["render", _sfc_render$a], ["__file", "group-item.vue"]]);
 
   const getCell = function(event) {
     var _a;
@@ -40436,7 +42969,7 @@
     }
   };
 
-  function useOption$1(props, { emit }) {
+  function useOption(props, { emit }) {
     return {
       hoverItem: () => {
         emit("hover", props.disabled ? -1 : props.index);
@@ -40446,30 +42979,6 @@
           emit("select", props.item, props.index);
         }
       }
-    };
-  }
-
-  const defaultProps$5 = {
-    label: "label",
-    value: "value",
-    disabled: "disabled",
-    options: "options",
-    tip: "tip"
-  };
-  function useProps(props) {
-    const aliasProps = vue.computed(() => ({ ...defaultProps$5, ...props.props }));
-    const getLabel = (option) => get(option, aliasProps.value.label);
-    const getValue = (option) => get(option, aliasProps.value.value);
-    const getDisabled = (option) => get(option, aliasProps.value.disabled);
-    const getOptions = (option) => get(option, aliasProps.value.options);
-    const getTip = (option) => get(option, aliasProps.value.tip);
-    return {
-      aliasProps,
-      getLabel,
-      getValue,
-      getDisabled,
-      getOptions,
-      getTip
     };
   }
 
@@ -40693,7 +43202,7 @@
     }
     return true;
   };
-  const _sfc_main$1c = vue.defineComponent({
+  const _sfc_main$18 = vue.defineComponent({
     components: { ElCheckbox, ElRadio, ElTooltip },
     props: optionV2Props,
     emits: optionV2Emits,
@@ -40702,7 +43211,7 @@
       const isTextOverflowing = vue.ref(false);
       const ns = useNamespace("select");
       const multiple = vue.computed(() => select.props.multiple);
-      const { hoverItem, selectOptionClick } = useOption$1(props, { emit });
+      const { hoverItem, selectOptionClick } = useOption(props, { emit });
       const { getLabel, getTip } = useProps(select.props);
       const currentTip = vue.computed(() => getTip(props.item));
       const hasDefaultSlot = vue.computed(() => {
@@ -40756,7 +43265,7 @@
       };
     }
   });
-  function _sfc_render$d(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$9(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_el_radio = vue.resolveComponent("el-radio");
     const _component_el_checkbox = vue.resolveComponent("el-checkbox");
     const _component_el_tooltip = vue.resolveComponent("el-tooltip");
@@ -40841,7 +43350,7 @@
       ])
     ], 46, ["id", "aria-selected", "aria-disabled", "onMousemove", "onClick", "onMouseenter"]);
   }
-  var OptionItem = /* @__PURE__ */ _export_sfc(_sfc_main$1c, [["render", _sfc_render$d], ["__file", "option-item.vue"]]);
+  var OptionItem = /* @__PURE__ */ _export_sfc(_sfc_main$18, [["render", _sfc_render$9], ["__file", "option-item.vue"]]);
 
   const props = {
     loading: Boolean,
@@ -40854,7 +43363,7 @@
     id: String,
     ariaLabel: String
   };
-  var ElSelectMenu$1 = vue.defineComponent({
+  var ElSelectMenu = vue.defineComponent({
     name: "ElSelectDropdown",
     props,
     setup(props2, {
@@ -41181,7 +43690,7 @@
     };
   }
 
-  const useSelect$2 = (props, emit) => {
+  const useSelect$1 = (props, emit) => {
     const { t } = useLocale();
     const nsSelect = useNamespace("select");
     const nsInput = useNamespace("input");
@@ -42098,70 +44607,13 @@
       handleCompositionUpdate
     };
   };
-  var useSelect$3 = useSelect$2;
+  var useSelect$2 = useSelect$1;
 
-  const useSelectionTooltip = (selectionRef, collapseItemRef, multiple, hasModelValue) => {
-    const ns = useNamespace("select");
-    const tooltip = vue.reactive({
-      visible: false,
-      content: "",
-      reference: void 0
-    });
-    let hoveredTarget;
-    const hide = () => {
-      hoveredTarget = void 0;
-      tooltip.visible = false;
-    };
-    const update = () => {
-      var _a, _b;
-      const selection = selectionRef.value;
-      if (!hasModelValue.value || !selection || !hoveredTarget || !selection.contains(hoveredTarget)) {
-        hide();
-        return;
-      }
-      let item = null;
-      if (multiple.value) {
-        item = hoveredTarget;
-        while (item !== selection && item.parentElement !== selection) {
-          item = item.parentElement;
-        }
-        if (item === selection || item === collapseItemRef.value || item.classList.contains(ns.e("input-wrapper"))) {
-          tooltip.visible = false;
-          return;
-        }
-      } else {
-        item = selection.querySelector(`.${ns.e("placeholder")}`);
-      }
-      if (!item) {
-        tooltip.visible = false;
-        return;
-      }
-      const overflowing = [item, ...item.querySelectorAll("*")].some((element) => {
-        const style = getComputedStyle(element);
-        return element.clientWidth > 0 && element.scrollWidth > element.clientWidth + 1 && style.overflowX !== "visible" || element.clientHeight > 0 && element.scrollHeight > element.clientHeight + 1 && style.overflowY !== "visible";
-      });
-      const itemRect = item.getBoundingClientRect();
-      const selectionRect = selection.getBoundingClientRect();
-      const selectionStyle = getComputedStyle(selection);
-      const clipped = selectionStyle.overflowX !== "visible" && (itemRect.left < selectionRect.left - 1 || itemRect.right > selectionRect.right + 1) || selectionStyle.overflowY !== "visible" && (itemRect.top < selectionRect.top - 1 || itemRect.bottom > selectionRect.bottom + 1);
-      tooltip.content = (_b = (_a = item.textContent) == null ? void 0 : _a.trim()) != null ? _b : "";
-      tooltip.reference = item;
-      tooltip.visible = !!tooltip.content && (overflowing || clipped);
-    };
-    const handleMouseMove = (event) => {
-      hoveredTarget = event.target;
-      update();
-    };
-    useResizeObserver(selectionRef, update);
-    vue.onUpdated(update);
-    return { tooltip, handleMouseMove, hide };
-  };
-
-  const _sfc_main$1b = vue.defineComponent({
+  const _sfc_main$17 = vue.defineComponent({
     name: "ElSelectV2",
     components: {
       ElFloatLabel,
-      ElSelectMenu: ElSelectMenu$1,
+      ElSelectMenu,
       ElTag,
       ElTooltip,
       ElIcon,
@@ -42179,7 +44631,7 @@
         }
         return multiple ? fallback : rawModelValue;
       });
-      const API = useSelect$3(vue.reactive({
+      const API = useSelect$2(vue.reactive({
         ...vue.toRefs(props),
         modelValue
       }), emit);
@@ -42281,7 +44733,7 @@
       };
     }
   });
-  function _sfc_render$c(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$8(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_el_float_label = vue.resolveComponent("el-float-label");
     const _component_el_tag = vue.resolveComponent("el-tag");
     const _component_el_tooltip = vue.resolveComponent("el-tooltip");
@@ -42779,9 +45231,9 @@
       [_directive_click_outside, _ctx.handleSelectClickOutside, _ctx.popperRef]
     ]);
   }
-  var Select$1 = /* @__PURE__ */ _export_sfc(_sfc_main$1b, [["render", _sfc_render$c], ["__file", "select.vue"]]);
+  var Select = /* @__PURE__ */ _export_sfc(_sfc_main$17, [["render", _sfc_render$8], ["__file", "select.vue"]]);
 
-  const ElSelectV2 = withInstall(Select$1);
+  const ElSelectV2 = withInstall(Select);
 
   const inputSelectControlTypes = ["input", "select"];
   const isInputSelectLayout = (value) => isArray$1(value) && value.length === 2 && value.every((item) => inputSelectControlTypes.includes(item));
@@ -42849,7 +45301,7 @@
     "right-visible-change": (visible) => typeof visible === "boolean"
   };
 
-  const _sfc_main$1a = vue.defineComponent({
+  const _sfc_main$16 = vue.defineComponent({
     name: "ElInputSelect",
     inheritAttrs: false,
     props: inputSelectProps,
@@ -42987,7 +45439,7 @@
       };
     }
   });
-  var InputSelect = /* @__PURE__ */ _export_sfc(_sfc_main$1a, [["__file", "input-select.vue"]]);
+  var InputSelect = /* @__PURE__ */ _export_sfc(_sfc_main$16, [["__file", "input-select.vue"]]);
 
   const ElInputSelect = withInstall(InputSelect);
 
@@ -43061,7 +45513,7 @@
   const __default__$T = vue.defineComponent({
     name: "ElInputNumber"
   });
-  const _sfc_main$19 = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$15 = /* @__PURE__ */ vue.defineComponent({
     ...__default__$T,
     props: inputNumberProps,
     emits: inputNumberEmits,
@@ -43415,7 +45867,7 @@
       };
     }
   });
-  var InputNumber = /* @__PURE__ */ _export_sfc(_sfc_main$19, [["__file", "input-number.vue"]]);
+  var InputNumber = /* @__PURE__ */ _export_sfc(_sfc_main$15, [["__file", "input-number.vue"]]);
 
   const ElInputNumber = withInstall(InputNumber);
 
@@ -43848,7 +46300,7 @@
     name: "ElInputTag",
     inheritAttrs: false
   });
-  const _sfc_main$18 = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$14 = /* @__PURE__ */ vue.defineComponent({
     ...__default__$S,
     props: inputTagProps,
     emits: inputTagEmits,
@@ -44101,7 +46553,7 @@
       };
     }
   });
-  var InputTag = /* @__PURE__ */ _export_sfc(_sfc_main$18, [["__file", "input-tag.vue"]]);
+  var InputTag = /* @__PURE__ */ _export_sfc(_sfc_main$14, [["__file", "input-tag.vue"]]);
 
   const ElInputTag = withInstall(InputTag);
 
@@ -44133,7 +46585,7 @@
   const __default__$R = vue.defineComponent({
     name: "ElLink"
   });
-  const _sfc_main$17 = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$13 = /* @__PURE__ */ vue.defineComponent({
     ...__default__$R,
     props: linkProps,
     emits: linkEmits,
@@ -44193,7 +46645,7 @@
       };
     }
   });
-  var Link = /* @__PURE__ */ _export_sfc(_sfc_main$17, [["__file", "link.vue"]]);
+  var Link = /* @__PURE__ */ _export_sfc(_sfc_main$13, [["__file", "link.vue"]]);
 
   const ElLink = withInstall(Link);
 
@@ -44329,7 +46781,7 @@
   const __default__$Q = vue.defineComponent({
     name: "ElMenuCollapseTransition"
   });
-  const _sfc_main$16 = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$12 = /* @__PURE__ */ vue.defineComponent({
     ...__default__$Q,
     setup(__props) {
       const ns = useNamespace("menu");
@@ -44376,7 +46828,7 @@
       };
     }
   });
-  var ElMenuCollapseTransition = /* @__PURE__ */ _export_sfc(_sfc_main$16, [["__file", "menu-collapse-transition.vue"]]);
+  var ElMenuCollapseTransition = /* @__PURE__ */ _export_sfc(_sfc_main$12, [["__file", "menu-collapse-transition.vue"]]);
 
   function useMenu(instance, currentIndex) {
     const indexPath = vue.computed(() => {
@@ -44456,9 +46908,9 @@
       type: iconPropType
     }
   });
-  const COMPONENT_NAME$d = "ElSubMenu";
+  const COMPONENT_NAME$b = "ElSubMenu";
   var SubMenu = vue.defineComponent({
-    name: COMPONENT_NAME$d,
+    name: COMPONENT_NAME$b,
     props: subMenuProps,
     setup(props, { slots, expose }) {
       const instance = vue.getCurrentInstance();
@@ -44467,10 +46919,10 @@
       const nsSubMenu = useNamespace("sub-menu");
       const rootMenu = vue.inject(MENU_INJECTION_KEY);
       if (!rootMenu)
-        throwError(COMPONENT_NAME$d, "can not inject root menu");
+        throwError(COMPONENT_NAME$b, "can not inject root menu");
       const subMenu = vue.inject(`${SUB_MENU_INJECTION_KEY}${parentMenu.value.uid}`);
       if (!subMenu)
-        throwError(COMPONENT_NAME$d, "can not inject sub menu");
+        throwError(COMPONENT_NAME$b, "can not inject sub menu");
       const items = vue.ref({});
       const subMenus = vue.ref({});
       let timeout;
@@ -45063,11 +47515,11 @@
     click: (item) => isString$1(item.index) && isArray$1(item.indexPath)
   };
 
-  const COMPONENT_NAME$c = "ElMenuItem";
+  const COMPONENT_NAME$a = "ElMenuItem";
   const __default__$P = vue.defineComponent({
-    name: COMPONENT_NAME$c
+    name: COMPONENT_NAME$a
   });
-  const _sfc_main$15 = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$11 = /* @__PURE__ */ vue.defineComponent({
     ...__default__$P,
     props: menuItemProps,
     emits: menuItemEmits,
@@ -45079,11 +47531,11 @@
       const nsMenu = useNamespace("menu");
       const nsMenuItem = useNamespace("menu-item");
       if (!rootMenu)
-        throwError(COMPONENT_NAME$c, "can not inject root menu");
+        throwError(COMPONENT_NAME$a, "can not inject root menu");
       const { parentMenu, indexPath } = useMenu(instance, vue.toRef(props, "index"));
       const subMenu = vue.inject(`${SUB_MENU_INJECTION_KEY}${parentMenu.value.uid}`);
       if (!subMenu)
-        throwError(COMPONENT_NAME$c, "can not inject sub menu");
+        throwError(COMPONENT_NAME$a, "can not inject sub menu");
       const active = vue.computed(() => props.index === rootMenu.activeIndex);
       const item = vue.reactive({
         index: props.index,
@@ -45155,7 +47607,7 @@
       };
     }
   });
-  var MenuItem = /* @__PURE__ */ _export_sfc(_sfc_main$15, [["__file", "menu-item.vue"]]);
+  var MenuItem = /* @__PURE__ */ _export_sfc(_sfc_main$11, [["__file", "menu-item.vue"]]);
 
   const menuItemGroupProps = {
     title: String
@@ -45164,7 +47616,7 @@
   const __default__$O = vue.defineComponent({
     name: "ElMenuItemGroup"
   });
-  const _sfc_main$14 = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$10 = /* @__PURE__ */ vue.defineComponent({
     ...__default__$O,
     props: menuItemGroupProps,
     setup(__props) {
@@ -45187,7 +47639,7 @@
       };
     }
   });
-  var MenuItemGroup = /* @__PURE__ */ _export_sfc(_sfc_main$14, [["__file", "menu-item-group.vue"]]);
+  var MenuItemGroup = /* @__PURE__ */ _export_sfc(_sfc_main$10, [["__file", "menu-item-group.vue"]]);
 
   const ElMenu = withInstall(Menu, {
     MenuItem,
@@ -45216,7 +47668,7 @@
   const __default__$N = vue.defineComponent({
     name: "ElPageHeader"
   });
-  const _sfc_main$13 = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$$ = /* @__PURE__ */ vue.defineComponent({
     ...__default__$N,
     props: pageHeaderProps,
     emits: pageHeaderEmits,
@@ -45303,7 +47755,7 @@
       };
     }
   });
-  var PageHeader = /* @__PURE__ */ _export_sfc(_sfc_main$13, [["__file", "page-header.vue"]]);
+  var PageHeader = /* @__PURE__ */ _export_sfc(_sfc_main$$, [["__file", "page-header.vue"]]);
 
   const ElPageHeader = withInstall(PageHeader);
 
@@ -45329,7 +47781,7 @@
   const __default__$M = vue.defineComponent({
     name: "ElPaginationPrev"
   });
-  const _sfc_main$12 = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$_ = /* @__PURE__ */ vue.defineComponent({
     ...__default__$M,
     props: paginationPrevProps,
     emits: paginationPrevEmits,
@@ -45374,7 +47826,7 @@
       };
     }
   });
-  var Prev = /* @__PURE__ */ _export_sfc(_sfc_main$12, [["__file", "prev.vue"]]);
+  var Prev = /* @__PURE__ */ _export_sfc(_sfc_main$_, [["__file", "prev.vue"]]);
 
   const paginationNextProps = buildProps({
     disabled: Boolean,
@@ -45397,7 +47849,7 @@
   const __default__$L = vue.defineComponent({
     name: "ElPaginationNext"
   });
-  const _sfc_main$11 = /* @__PURE__ */ vue.defineComponent({
+  const _sfc_main$Z = /* @__PURE__ */ vue.defineComponent({
     ...__default__$L,
     props: paginationNextProps,
     emits: ["click"],
@@ -45442,2278 +47894,7 @@
       };
     }
   });
-  var Next = /* @__PURE__ */ _export_sfc(_sfc_main$11, [["__file", "next.vue"]]);
-
-  const selectGroupKey = Symbol("ElSelectGroup");
-  const selectKey = Symbol("ElSelect");
-
-  const COMPONENT_NAME$b = "ElOption";
-  const optionProps = buildProps({
-    value: {
-      type: [String, Number, Boolean, Object],
-      required: true
-    },
-    label: {
-      type: [String, Number]
-    },
-    created: Boolean,
-    showTip: {
-      type: Boolean,
-      default: true
-    },
-    tip: String,
-    placement: {
-      type: definePropType(String),
-      values: Ee,
-      default: "left"
-    },
-    disabled: Boolean,
-    rawOption: {
-      type: definePropType(Object)
-    }
-  });
-
-  function useOption(props, states) {
-    const select = vue.inject(selectKey);
-    if (!select) {
-      throwError(COMPONENT_NAME$b, "usage: <el-select><el-option /></el-select/>");
-    }
-    const selectGroup = vue.inject(selectGroupKey, { disabled: false });
-    const itemSelected = vue.computed(() => {
-      return contains(castArray$1(select.props.modelValue), props.value);
-    });
-    const limitReached = vue.computed(() => {
-      var _a;
-      if (select.props.multiple) {
-        const modelValue = castArray$1((_a = select.props.modelValue) != null ? _a : []);
-        return !itemSelected.value && modelValue.length >= select.props.multipleLimit && select.props.multipleLimit > 0;
-      } else {
-        return false;
-      }
-    });
-    const currentLabel = vue.computed(() => {
-      var _a;
-      return (_a = props.label) != null ? _a : isObject$1(props.value) ? "" : props.value;
-    });
-    const currentValue = vue.computed(() => {
-      return props.value || props.label || "";
-    });
-    const isDisabled = vue.computed(() => {
-      return props.disabled || states.groupDisabled || limitReached.value;
-    });
-    const instance = vue.getCurrentInstance();
-    const contains = (arr = [], target) => {
-      if (!isObject$1(props.value)) {
-        return arr && arr.includes(target);
-      } else {
-        const valueKey = select.props.valueKey;
-        return arr && arr.some((item) => {
-          return vue.toRaw(get(item, valueKey)) === get(target, valueKey);
-        });
-      }
-    };
-    const hoverItem = () => {
-      if (isDisabled.value) {
-        select.states.hoveringIndex = -1;
-        return;
-      }
-      select.states.hoveringIndex = select.optionsArray.indexOf(instance.proxy);
-    };
-    const updateOption = (query) => {
-      const regexp = new RegExp(escapeStringRegexp(query), "i");
-      states.visible = regexp.test(String(currentLabel.value)) || props.created;
-    };
-    vue.watch(() => currentLabel.value, () => {
-      if (!props.created && !select.props.remote)
-        select.setSelected();
-    });
-    vue.watch(() => props.value, (val, oldVal) => {
-      const { remote, valueKey } = select.props;
-      const shouldUpdate = remote ? val !== oldVal : !isEqual$1(val, oldVal);
-      if (shouldUpdate) {
-        select.onOptionDestroy(oldVal, instance.proxy);
-        select.onOptionCreate(instance.proxy);
-      }
-      if (!props.created && !remote) {
-        if (valueKey && isObject$1(val) && isObject$1(oldVal) && val[valueKey] === oldVal[valueKey]) {
-          return;
-        }
-        select.setSelected();
-      }
-    });
-    vue.watch(() => selectGroup.disabled, () => {
-      states.groupDisabled = selectGroup.disabled;
-    }, { immediate: true });
-    return {
-      select,
-      currentLabel,
-      currentValue,
-      itemSelected,
-      isDisabled,
-      hoverItem,
-      updateOption
-    };
-  }
-
-  const _sfc_main$10 = vue.defineComponent({
-    name: COMPONENT_NAME$b,
-    componentName: COMPONENT_NAME$b,
-    components: {
-      ElCheckbox,
-      ElRadio,
-      ElTooltip
-    },
-    props: optionProps,
-    setup(props, { slots }) {
-      const ns = useNamespace("select");
-      const id = useId();
-      const isTextOverflowing = vue.ref(false);
-      const hasDefaultSlot = vue.computed(() => {
-        var _a, _b;
-        return ((_b = (_a = slots.default) == null ? void 0 : _a.call(slots)) != null ? _b : []).some((node) => {
-          var _a2;
-          if (node.type === vue.Comment)
-            return false;
-          if (node.type === vue.Text) {
-            return Boolean(String((_a2 = node.children) != null ? _a2 : "").trim());
-          }
-          return true;
-        });
-      });
-      const containerKls = vue.computed(() => [
-        ns.be("dropdown", "item"),
-        ns.is("disabled", vue.unref(isDisabled)),
-        ns.is("selected", vue.unref(itemSelected)),
-        ns.is("hovering", vue.unref(hover))
-      ]);
-      const states = vue.reactive({
-        index: -1,
-        groupDisabled: false,
-        visible: true,
-        hover: false
-      });
-      const {
-        currentLabel,
-        itemSelected,
-        isDisabled,
-        select,
-        hoverItem,
-        updateOption
-      } = useOption(props, states);
-      const { visible, hover } = vue.toRefs(states);
-      const vm = vue.getCurrentInstance().proxy;
-      select.onOptionCreate(vm);
-      const multiple = vue.computed(() => select.props.multiple);
-      const getGroupElement = (option = vm) => {
-        var _a, _b;
-        return (_b = (_a = option.$el) == null ? void 0 : _a.closest) == null ? void 0 : _b.call(_a, `.${ns.b("group")}`);
-      };
-      const isGroupOption = () => Boolean(getGroupElement());
-      const optionStyle = vue.computed(() => ({
-        order: itemSelected.value ? 1 : 3
-      }));
-      vue.onBeforeUnmount(() => {
-        const key = vm.value;
-        vue.nextTick(() => {
-          const { selected: selectedOptions } = select.states;
-          const doesSelected = selectedOptions.some((item) => {
-            return item.value === vm.value;
-          });
-          if (select.states.cachedOptions.get(key) === vm && !doesSelected) {
-            select.states.cachedOptions.delete(key);
-          }
-        });
-        select.onOptionDestroy(key, vm);
-      });
-      function selectOptionClick() {
-        if (!isDisabled.value) {
-          select.handleOptionSelect(vm);
-        }
-      }
-      function handleGroupCheckboxClick(event) {
-        if (isGroupOption()) {
-          event.stopPropagation();
-        }
-      }
-      function handleGroupCheckboxChange() {
-        if (isGroupOption()) {
-          selectOptionClick();
-        }
-      }
-      function isGreaterThan(a, b, epsilon = 0.03) {
-        return a - b > epsilon;
-      }
-      const getPadding = (el) => {
-        const style = window.getComputedStyle(el, null);
-        const paddingLeft = Number.parseInt(style.paddingLeft, 10) || 0;
-        const paddingRight = Number.parseInt(style.paddingRight, 10) || 0;
-        const paddingTop = Number.parseInt(style.paddingTop, 10) || 0;
-        const paddingBottom = Number.parseInt(style.paddingBottom, 10) || 0;
-        return {
-          left: paddingLeft,
-          right: paddingRight,
-          top: paddingTop,
-          bottom: paddingBottom
-        };
-      };
-      const handleCellMouseEnter = (event) => {
-        const cellChild = event.target.querySelector(".option-wrap-content");
-        if (!cellChild)
-          return;
-        if (cellChild && !(cellChild == null ? void 0 : cellChild.childNodes.length)) {
-          isTextOverflowing.value = false;
-          return;
-        }
-        const range = document.createRange();
-        range.setStart(cellChild, 0);
-        range.setEnd(cellChild, cellChild.childNodes.length);
-        const { width: rangeWidth, height: rangeHeight } = range.getBoundingClientRect();
-        const { width: cellChildWidth, height: cellChildHeight } = cellChild.getBoundingClientRect();
-        const { top, left, right, bottom } = getPadding(cellChild);
-        const horizontalPadding = left + right;
-        const verticalPadding = top + bottom;
-        isTextOverflowing.value = isGreaterThan(rangeWidth + horizontalPadding, cellChildWidth) || isGreaterThan(rangeHeight + verticalPadding, cellChildHeight) || isGreaterThan(cellChild.scrollWidth, cellChildWidth);
-      };
-      return {
-        multiple,
-        ns,
-        id,
-        hasDefaultSlot,
-        containerKls,
-        rawOption: props.rawOption,
-        currentLabel,
-        itemSelected,
-        isDisabled,
-        select,
-        visible,
-        hover,
-        states,
-        isTextOverflowing,
-        showTip: props.showTip,
-        tip: vue.computed(() => props.tip),
-        placement: props.placement,
-        optionStyle,
-        handleCellMouseEnter,
-        hoverItem,
-        updateOption,
-        selectOptionClick,
-        handleGroupCheckboxClick,
-        handleGroupCheckboxChange
-      };
-    }
-  });
-  function _sfc_render$b(_ctx, _cache) {
-    const _component_el_radio = vue.resolveComponent("el-radio");
-    const _component_el_checkbox = vue.resolveComponent("el-checkbox");
-    const _component_el_tooltip = vue.resolveComponent("el-tooltip");
-    return vue.withDirectives((vue.openBlock(), vue.createElementBlock("li", {
-      id: _ctx.id,
-      class: vue.normalizeClass([_ctx.containerKls, _ctx.ns.is("multiple", _ctx.multiple)]),
-      style: vue.normalizeStyle(_ctx.optionStyle),
-      role: "option",
-      "aria-disabled": _ctx.isDisabled || void 0,
-      "aria-selected": _ctx.itemSelected,
-      onMousemove: _ctx.hoverItem,
-      onClick: vue.withModifiers(_ctx.selectOptionClick, ["stop"]),
-      onMouseenter: _ctx.handleCellMouseEnter
-    }, [
-      vue.createElementVNode("div", { class: "option-wrap" }, [
-        !_ctx.multiple ? (vue.openBlock(), vue.createBlock(_component_el_radio, {
-          key: 0,
-          "model-value": _ctx.itemSelected,
-          value: true,
-          disabled: _ctx.isDisabled,
-          onClick: vue.withModifiers(() => {
-          }, ["stop"]),
-          onChange: _ctx.selectOptionClick
-        }, null, 8, ["model-value", "disabled", "onClick", "onChange"])) : vue.createCommentVNode("v-if", true),
-        _ctx.multiple ? (vue.openBlock(), vue.createBlock(_component_el_checkbox, {
-          key: 1,
-          modelValue: _ctx.itemSelected,
-          "onUpdate:modelValue": ($event) => _ctx.itemSelected = $event,
-          disabled: _ctx.isDisabled,
-          onChange: _ctx.handleGroupCheckboxChange,
-          onClick: _ctx.handleGroupCheckboxClick
-        }, null, 8, ["modelValue", "onUpdate:modelValue", "disabled", "onChange", "onClick"])) : vue.createCommentVNode("v-if", true),
-        _ctx.hasDefaultSlot ? (vue.openBlock(), vue.createElementBlock("div", {
-          key: 2,
-          class: "option-wrap-custom-content"
-        }, [
-          vue.renderSlot(_ctx.$slots, "default")
-        ])) : (vue.openBlock(), vue.createBlock(_component_el_tooltip, {
-          key: 3,
-          ref: "tooltipRef",
-          effect: "light",
-          "show-after": 0,
-          "hide-after": 0,
-          transition: "none",
-          disabled: !_ctx.select.props.showOptionTooltip || !_ctx.showTip || !_ctx.isTextOverflowing && !_ctx.tip,
-          placement: _ctx.placement,
-          "popper-class": "optionPopperClass"
-        }, {
-          content: vue.withCtx(() => [
-            _ctx.isTextOverflowing ? (vue.openBlock(), vue.createElementBlock("div", { key: 0 }, vue.toDisplayString(_ctx.currentLabel), 1)) : vue.createCommentVNode("v-if", true),
-            _ctx.tip ? (vue.openBlock(), vue.createElementBlock("div", { key: 1 }, vue.toDisplayString(_ctx.tip), 1)) : vue.createCommentVNode("v-if", true)
-          ]),
-          default: vue.withCtx(() => {
-            var _a;
-            return [
-              vue.createElementVNode("div", { class: "option-wrap-content" }, [
-                vue.renderSlot(_ctx.$slots, "optionIcon", {
-                  item: _ctx.rawOption,
-                  value: _ctx.select.props.modelValue
-                }),
-                vue.createElementVNode("span", {
-                  class: vue.normalizeClass(["select-label", { "select-margin": (_a = _ctx.$slots) == null ? void 0 : _a.optionIcon }])
-                }, vue.toDisplayString(_ctx.currentLabel), 3)
-              ])
-            ];
-          }),
-          _: 3
-        }, 8, ["disabled", "placement"]))
-      ])
-    ], 46, ["id", "aria-disabled", "aria-selected", "onMousemove", "onClick", "onMouseenter"])), [
-      [vue.vShow, _ctx.visible]
-    ]);
-  }
-  var Option = /* @__PURE__ */ _export_sfc(_sfc_main$10, [["render", _sfc_render$b], ["__file", "option.vue"]]);
-
-  const _sfc_main$$ = vue.defineComponent({
-    name: "ElSelectDropdown",
-    componentName: "ElSelectDropdown",
-    setup() {
-      const select = vue.inject(selectKey);
-      const ns = useNamespace("select");
-      const popperClass = vue.computed(() => select.props.popperClass);
-      const isMultiple = vue.computed(() => select.props.multiple);
-      const isFitInputWidth = vue.computed(() => select.props.fitInputWidth);
-      const optionWidth = vue.computed(() => addUnit(select.props.optionWidth));
-      const minWidth = vue.ref("");
-      const dropdownStyle = vue.computed(() => {
-        if (!isFitInputWidth.value && optionWidth.value) {
-          return {
-            width: optionWidth.value,
-            minWidth: isMultiple.value ? void 0 : `${240 - BORDER_HORIZONTAL_WIDTH}px`
-          };
-        }
-        const width = isMultiple.value ? minWidth.value : `${Math.max(Number.parseFloat(minWidth.value) || 0, 240 - BORDER_HORIZONTAL_WIDTH)}px`;
-        return {
-          [isFitInputWidth.value ? "width" : "minWidth"]: width
-        };
-      });
-      function updateMinWidth() {
-        var _a;
-        const offsetWidth = (_a = select.selectRef) == null ? void 0 : _a.offsetWidth;
-        if (offsetWidth) {
-          minWidth.value = `${offsetWidth - BORDER_HORIZONTAL_WIDTH}px`;
-        } else {
-          minWidth.value = "";
-        }
-      }
-      vue.onMounted(() => {
-        updateMinWidth();
-        useResizeObserver(select.selectRef, updateMinWidth);
-      });
-      return {
-        ns,
-        minWidth,
-        dropdownStyle,
-        popperClass,
-        isMultiple,
-        isFitInputWidth
-      };
-    }
-  });
-  function _sfc_render$a(_ctx, _cache, $props, $setup, $data, $options) {
-    return vue.openBlock(), vue.createElementBlock("div", {
-      class: vue.normalizeClass([_ctx.ns.b("dropdown"), _ctx.ns.is("multiple", _ctx.isMultiple), _ctx.popperClass]),
-      style: vue.normalizeStyle(_ctx.dropdownStyle)
-    }, [
-      _ctx.$slots.header ? (vue.openBlock(), vue.createElementBlock("div", {
-        key: 0,
-        class: vue.normalizeClass(_ctx.ns.be("dropdown", "header"))
-      }, [
-        vue.renderSlot(_ctx.$slots, "header")
-      ], 2)) : vue.createCommentVNode("v-if", true),
-      vue.renderSlot(_ctx.$slots, "default"),
-      _ctx.$slots.footer ? (vue.openBlock(), vue.createElementBlock("div", {
-        key: 1,
-        class: vue.normalizeClass(_ctx.ns.be("dropdown", "footer"))
-      }, [
-        vue.renderSlot(_ctx.$slots, "footer")
-      ], 2)) : vue.createCommentVNode("v-if", true)
-    ], 6);
-  }
-  var ElSelectMenu = /* @__PURE__ */ _export_sfc(_sfc_main$$, [["render", _sfc_render$a], ["__file", "select-dropdown.vue"]]);
-
-  const useSelect$1 = (props, emit) => {
-    const { t } = useLocale();
-    const contentId = useId();
-    const nsSelect = useNamespace("select");
-    const nsInput = useNamespace("input");
-    const states = vue.reactive({
-      inputValue: "",
-      options: /* @__PURE__ */ new Map(),
-      cachedOptions: /* @__PURE__ */ new Map(),
-      optionValues: [],
-      selected: [],
-      selectionWidth: 0,
-      collapseItemWidth: 0,
-      selectedLabel: "",
-      hoveringIndex: -1,
-      previousQuery: null,
-      inputHovering: false,
-      menuVisibleOnFocus: false,
-      isBeforeHide: false
-    });
-    const selectRef = vue.ref();
-    const selectionRef = vue.ref();
-    const tooltipRef = vue.ref();
-    const tagTooltipRef = vue.ref();
-    const inputRef = vue.ref();
-    const prefixRef = vue.ref();
-    const suffixRef = vue.ref();
-    const menuRef = vue.ref();
-    const tagMenuRef = vue.ref();
-    const collapseItemRef = vue.ref();
-    const scrollbarRef = vue.ref();
-    const expanded = vue.ref(false);
-    const hoverOption = vue.ref();
-    const debouncing = vue.ref(false);
-    const { form, formItem } = useFormItem();
-    const selectDisabled = vue.computed(() => props.disabled || !!(form == null ? void 0 : form.disabled));
-    const { inputId } = useFormItemInputId(props, {
-      formItemContext: formItem,
-      inputDisabled: selectDisabled
-    });
-    const { valueOnClear, isEmptyValue } = useEmptyValues(props);
-    const {
-      isComposing,
-      handleCompositionStart,
-      handleCompositionUpdate,
-      handleCompositionEnd
-    } = useComposition({
-      afterComposition: (e) => onInput(e)
-    });
-    const { wrapperRef, isFocused, handleBlur } = useFocusController(inputRef, {
-      disabled: selectDisabled,
-      afterFocus() {
-        if (props.automaticDropdown && !expanded.value) {
-          expanded.value = true;
-          states.menuVisibleOnFocus = true;
-        }
-      },
-      beforeBlur(event) {
-        var _a, _b;
-        return ((_a = tooltipRef.value) == null ? void 0 : _a.isFocusInsideContent(event)) || ((_b = tagTooltipRef.value) == null ? void 0 : _b.isFocusInsideContent(event));
-      },
-      afterBlur() {
-        var _a;
-        expanded.value = false;
-        states.menuVisibleOnFocus = false;
-        if (props.validateEvent) {
-          (_a = formItem == null ? void 0 : formItem.validate) == null ? void 0 : _a.call(formItem, "blur").catch((err) => debugWarn());
-        }
-      }
-    });
-    const hasModelValue = vue.computed(() => {
-      return isArray$1(props.modelValue) ? props.modelValue.length > 0 : !isEmptyValue(props.modelValue);
-    });
-    const needStatusIcon = vue.computed(() => {
-      var _a;
-      return (_a = form == null ? void 0 : form.statusIcon) != null ? _a : false;
-    });
-    const showClearBtn = vue.computed(() => {
-      return props.clearable && !props.multiple && !selectDisabled.value && hasModelValue.value && (isFocused.value || states.inputHovering);
-    });
-    const iconComponent = vue.computed(() => props.remote && props.filterable && !props.remoteShowSuffix ? "" : props.suffixIcon);
-    const iconReverse = vue.computed(() => nsSelect.is("reverse", !!(iconComponent.value && expanded.value)));
-    const validateState = vue.computed(() => (formItem == null ? void 0 : formItem.validateState) || "");
-    const validateMessage = vue.computed(() => (formItem == null ? void 0 : formItem.validateMessage) || "");
-    const validateIcon = vue.computed(() => validateState.value && ValidateComponentsMap[validateState.value]);
-    const debounce = vue.computed(() => props.remote ? props.debounce : 0);
-    const isRemoteSearchEmpty = vue.computed(() => props.remote && !states.inputValue && states.options.size === 0);
-    const emptyText = vue.computed(() => {
-      if (props.loading) {
-        return props.loadingText || t("el.select.loading");
-      } else {
-        if (props.filterable && states.inputValue && states.options.size > 0 && filteredOptionsCount.value === 0) {
-          return props.noMatchText || t("el.select.noData");
-        }
-        if (states.options.size === 0) {
-          return props.noDataText || t("el.select.noData");
-        }
-      }
-      return null;
-    });
-    const filteredOptionsCount = vue.computed(() => optionsArray.value.filter((option) => option.visible).length);
-    const optionsArray = vue.computed(() => {
-      const list = Array.from(states.options.values());
-      const newList = [];
-      states.optionValues.forEach((item) => {
-        const index = list.findIndex((i) => i.value === item);
-        if (index > -1) {
-          newList.push(list[index]);
-        }
-      });
-      const orderedOptions = newList.length >= list.length ? newList : list;
-      return props.multiple ? orderedOptions : orderedOptions.sort((a, b) => Number(vue.unref(b.itemSelected)) - Number(vue.unref(a.itemSelected)));
-    });
-    const cachedOptionsArray = vue.computed(() => Array.from(states.cachedOptions.values()));
-    const showNewOption = vue.computed(() => {
-      const hasExistingOption = optionsArray.value.filter((option) => {
-        return !option.created;
-      }).some((option) => {
-        return option.currentLabel === states.inputValue;
-      });
-      return props.filterable && props.allowCreate && states.inputValue !== "" && !hasExistingOption;
-    });
-    const updateOptions = () => {
-      if (props.filterable && isFunction$1(props.filterMethod))
-        return;
-      if (props.filterable && props.remote && isFunction$1(props.remoteMethod))
-        return;
-      optionsArray.value.forEach((option) => {
-        var _a;
-        (_a = option.updateOption) == null ? void 0 : _a.call(option, states.inputValue);
-      });
-    };
-    const noPendingAutoSelection = Symbol("noPendingAutoSelection");
-    let pendingAutoSelectValue = noPendingAutoSelection;
-    const selectSize = useFormSize();
-    const collapseTagSize = vue.computed(() => ["small"].includes(selectSize.value) ? "small" : "default");
-    const dropdownMenuVisible = vue.computed({
-      get() {
-        return expanded.value && (props.loading || !isRemoteSearchEmpty.value) && (!debouncing.value || !isEmpty(states.previousQuery));
-      },
-      set(val) {
-        expanded.value = val;
-      }
-    });
-    const shouldShowPlaceholder = vue.computed(() => {
-      if (props.multiple && !isUndefined(props.modelValue)) {
-        return castArray$1(props.modelValue).length === 0 && !states.inputValue;
-      }
-      const value = isArray$1(props.modelValue) ? props.modelValue[0] : props.modelValue;
-      return props.filterable || isUndefined(value) ? !states.inputValue : true;
-    });
-    const currentPlaceholder = vue.computed(() => {
-      var _a;
-      const _placeholder = (_a = props.placeholder) != null ? _a : t("el.select.placeholder");
-      return props.multiple || !hasModelValue.value ? _placeholder : states.selectedLabel;
-    });
-    const mouseEnterEventName = vue.computed(() => isIOS ? null : "mouseenter");
-    vue.watch(() => props.modelValue, (val, oldVal) => {
-      if (pendingAutoSelectValue !== noPendingAutoSelection && isEqual$1(val, pendingAutoSelectValue)) {
-        pendingAutoSelectValue = noPendingAutoSelection;
-      }
-      if (props.multiple) {
-        if (props.filterable && !props.reserveKeyword) {
-          states.inputValue = "";
-          handleQueryChange("");
-        }
-      }
-      setSelected();
-      if (!isEqual$1(val, oldVal) && props.validateEvent) {
-        formItem == null ? void 0 : formItem.validate("change").catch((err) => debugWarn());
-      }
-    }, {
-      flush: "post",
-      deep: true
-    });
-    vue.watch(() => expanded.value, (val) => {
-      if (val) {
-        handleQueryChange(states.inputValue);
-      } else {
-        states.inputValue = "";
-        states.previousQuery = null;
-        states.isBeforeHide = true;
-      }
-      emit("visible-change", val);
-    });
-    vue.watch(() => states.options.entries(), () => {
-      if (!isClient)
-        return;
-      setSelected();
-      if (props.defaultFirstOption && (props.filterable || props.remote) && filteredOptionsCount.value) {
-        checkDefaultFirstOption();
-      }
-    }, {
-      flush: "post"
-    });
-    vue.watch([() => states.hoveringIndex, optionsArray], ([val]) => {
-      if (isNumber(val) && val > -1) {
-        hoverOption.value = optionsArray.value[val] || {};
-      } else {
-        hoverOption.value = {};
-      }
-      optionsArray.value.forEach((option) => {
-        option.hover = hoverOption.value === option;
-      });
-    });
-    vue.watchEffect(() => {
-      if (states.isBeforeHide)
-        return;
-      updateOptions();
-    });
-    const handleQueryChange = (val) => {
-      if (states.previousQuery === val || isComposing.value) {
-        return;
-      }
-      states.previousQuery = val;
-      if (props.filterable && isFunction$1(props.filterMethod)) {
-        props.filterMethod(val);
-      } else if (props.filterable && props.remote && isFunction$1(props.remoteMethod)) {
-        props.remoteMethod(val);
-      }
-      if (props.defaultFirstOption && (props.filterable || props.remote) && filteredOptionsCount.value) {
-        vue.nextTick(checkDefaultFirstOption);
-      } else {
-        vue.nextTick(updateHoveringIndex);
-      }
-    };
-    const checkDefaultFirstOption = () => {
-      const optionsInDropdown = optionsArray.value.filter((n) => n.visible && !n.disabled && !n.states.groupDisabled);
-      const userCreatedOption = optionsInDropdown.find((n) => n.created);
-      const firstOriginOption = optionsInDropdown[0];
-      const valueList = optionsArray.value.map((item) => item.value);
-      states.hoveringIndex = getValueIndex(valueList, userCreatedOption || firstOriginOption);
-    };
-    const setSelected = () => {
-      if (!props.multiple) {
-        const value = isArray$1(props.modelValue) ? props.modelValue[0] : props.modelValue;
-        const option = getOption(value);
-        states.selectedLabel = option.currentLabel;
-        states.selected = [option];
-        return;
-      } else {
-        states.selectedLabel = "";
-      }
-      const selectedValues = isUndefined(props.modelValue) ? [] : castArray$1(props.modelValue);
-      const result = [];
-      optionsArray.value.forEach((option) => {
-        if (getValueIndex(selectedValues, option) > -1 && !result.some((selected) => getValueKey(selected) === getValueKey(option))) {
-          result.push(getOption(option.value));
-        }
-      });
-      selectedValues.forEach((value) => {
-        const selectedOption = getOption(value);
-        if (result.some((option) => getValueKey(option) === getValueKey(selectedOption))) {
-          return;
-        }
-        result.push(selectedOption);
-      });
-      states.selected = result;
-    };
-    const findCachedOption = (value) => {
-      const isObjectValue = isPlainObject$1(value);
-      for (let i = states.cachedOptions.size - 1; i >= 0; i--) {
-        const cachedOption = cachedOptionsArray.value[i];
-        const isEqualValue = isObjectValue ? get(cachedOption.value, props.valueKey) === get(value, props.valueKey) : cachedOption.value === value;
-        if (isEqualValue) {
-          return cachedOption;
-        }
-      }
-    };
-    const getOption = (value) => {
-      const isObjectValue = isPlainObject$1(value);
-      const cachedOption = findCachedOption(value);
-      if (cachedOption) {
-        return {
-          index: optionsArray.value.filter((opt) => !opt.created).indexOf(cachedOption),
-          value,
-          currentLabel: cachedOption.currentLabel,
-          get isDisabled() {
-            return cachedOption.isDisabled;
-          }
-        };
-      }
-      const label = isObjectValue ? value.label : value != null ? value : "";
-      return {
-        index: -1,
-        value,
-        currentLabel: label
-      };
-    };
-    const getLabelSlotItem = (item) => {
-      var _a, _b;
-      const cachedOption = findCachedOption(item.value);
-      if (cachedOption) {
-        const optionSource = cachedOption;
-        if (isPlainObject$1(optionSource.rawOption)) {
-          return optionSource.rawOption;
-        }
-        if (isPlainObject$1(optionSource.value)) {
-          return optionSource.value;
-        }
-        const slotItem = {
-          ...(_a = optionSource.$attrs) != null ? _a : {},
-          ...(_b = optionSource.$props) != null ? _b : cachedOption
-        };
-        return Object.keys(slotItem).length ? slotItem : item;
-      }
-      return isPlainObject$1(item.value) ? item.value : item;
-    };
-    const updateHoveringIndex = () => {
-      states.hoveringIndex = optionsArray.value.findIndex((item) => states.selected.some((selected) => getValueKey(selected) === getValueKey(item)));
-    };
-    const resetSelectionWidth = () => {
-      states.selectionWidth = Number.parseFloat(window.getComputedStyle(selectionRef.value).width);
-    };
-    const resetCollapseItemWidth = () => {
-      states.collapseItemWidth = collapseItemRef.value.getBoundingClientRect().width;
-    };
-    const updateTooltip = () => {
-      var _a, _b;
-      (_b = (_a = tooltipRef.value) == null ? void 0 : _a.updatePopper) == null ? void 0 : _b.call(_a);
-    };
-    const updateTagTooltip = () => {
-      var _a, _b;
-      (_b = (_a = tagTooltipRef.value) == null ? void 0 : _a.updatePopper) == null ? void 0 : _b.call(_a);
-    };
-    const onInputChange = () => {
-      if (states.inputValue.length > 0 && !expanded.value) {
-        expanded.value = true;
-      }
-      handleQueryChange(states.inputValue);
-    };
-    const onInput = (event) => {
-      states.inputValue = event.target.value;
-      if (props.remote) {
-        debouncing.value = true;
-        debouncedOnInputChange();
-      } else {
-        return onInputChange();
-      }
-    };
-    const debouncedOnInputChange = useDebounceFn(() => {
-      onInputChange();
-      debouncing.value = false;
-    }, debounce);
-    const emitChange = (val) => {
-      if (!isEqual$1(props.modelValue, val)) {
-        emit(CHANGE_EVENT, val);
-      }
-    };
-    const checkBeforeChange = async (value, oldValue) => {
-      if (isEqual$1(value, oldValue) || !props.beforeChange)
-        return true;
-      const shouldChange = props.beforeChange(value, oldValue);
-      const isPromiseOrBool = [
-        isPromise(shouldChange),
-        isBoolean(shouldChange)
-      ].includes(true);
-      if (!isPromiseOrBool) {
-        throwError("ElSelect", "beforeChange must return type `Promise<boolean>` or `boolean`");
-      }
-      if (isPromise(shouldChange)) {
-        try {
-          return !!await shouldChange;
-        } catch (error) {
-          return false;
-        }
-      }
-      return shouldChange;
-    };
-    const getLastNotDisabledIndex = (value) => findLastIndex(value, (it) => {
-      const option = states.cachedOptions.get(it);
-      return option && !option.disabled && !option.states.groupDisabled;
-    });
-    const deletePrevTag = (e) => {
-      const code = getEventCode(e);
-      if (!props.multiple)
-        return;
-      if (code === EVENT_CODE.delete)
-        return;
-      if (e.target.value.length <= 0) {
-        const value = castArray$1(props.modelValue).slice();
-        const lastNotDisabledIndex = getLastNotDisabledIndex(value);
-        if (lastNotDisabledIndex < 0)
-          return;
-        const removeTagValue = value[lastNotDisabledIndex];
-        value.splice(lastNotDisabledIndex, 1);
-        emit(UPDATE_MODEL_EVENT, value);
-        emitChange(value);
-        emit("remove-tag", removeTagValue);
-      }
-    };
-    const deleteTag = (event, tag) => {
-      const index = states.selected.indexOf(tag);
-      if (index > -1 && !selectDisabled.value) {
-        const value = castArray$1(props.modelValue).slice();
-        const targetIndex = value.indexOf(tag.value);
-        if (targetIndex >= 0) {
-          value.splice(targetIndex, 1);
-          emit(UPDATE_MODEL_EVENT, value);
-          emitChange(value);
-          emit("remove-tag", tag.value);
-        }
-      }
-      event.stopPropagation();
-      focus();
-    };
-    const deleteSelected = (event) => {
-      event.stopPropagation();
-      const value = props.multiple ? [] : valueOnClear.value;
-      if (props.multiple) {
-        for (const item of states.selected) {
-          if (item.isDisabled)
-            value.push(item.value);
-        }
-      }
-      emit(UPDATE_MODEL_EVENT, value);
-      emitChange(value);
-      states.hoveringIndex = -1;
-      expanded.value = false;
-      emit("clear");
-      focus();
-    };
-    const handleOptionSelect = async (option) => {
-      var _a;
-      if (props.multiple) {
-        const value = castArray$1((_a = props.modelValue) != null ? _a : []).slice();
-        const optionIndex = getValueIndex(value, option);
-        const isSelected = optionIndex > -1;
-        const canSelect = props.multipleLimit <= 0 || value.length < props.multipleLimit;
-        if (optionIndex > -1) {
-          value.splice(optionIndex, 1);
-        } else if (canSelect) {
-          value.push(option.value);
-        }
-        if (!await checkBeforeChange(value, props.modelValue))
-          return;
-        emit(UPDATE_MODEL_EVENT, value);
-        emitChange(value);
-        if (isSelected || canSelect) {
-          emit("option-select", option, value);
-        }
-        if (option.created) {
-          handleQueryChange("");
-        }
-        if (props.filterable && !props.reserveKeyword) {
-          states.inputValue = "";
-        }
-      } else {
-        if (!await checkBeforeChange(option.value, props.modelValue))
-          return;
-        !isEqual$1(props.modelValue, option.value) && emit(UPDATE_MODEL_EVENT, option.value);
-        emitChange(option.value);
-        emit("option-select", option, option.value);
-        expanded.value = false;
-      }
-      focus();
-      if (expanded.value)
-        return;
-      vue.nextTick(() => {
-        scrollToOption(option);
-      });
-    };
-    const getValueIndex = (arr, option) => {
-      if (isUndefined(option))
-        return -1;
-      if (!isObject$1(option.value))
-        return arr.indexOf(option.value);
-      return arr.findIndex((item) => {
-        return isEqual$1(get(item, props.valueKey), getValueKey(option));
-      });
-    };
-    const getOptionValueKey = (value) => isObject$1(value) ? get(value, props.valueKey) : value;
-    const selectAllExcludedValueKeys = vue.computed(() => new Set(props.selectAllExcludedValues.map(getOptionValueKey)));
-    const visibleOptions = vue.computed(() => optionsArray.value.filter((option) => option.visible));
-    const selectableMultipleOptions = vue.computed(() => visibleOptions.value.filter((option) => !option.isDisabled && !selectAllExcludedValueKeys.value.has(getOptionValueKey(option.value))));
-    const isOptionSelected = (option) => getValueIndex(castArray$1(props.modelValue), option) > -1;
-    const hasVisibleSelectedOptions = vue.computed(() => visibleOptions.value.some(isOptionSelected));
-    const hasVisibleUnselectedOptions = vue.computed(() => visibleOptions.value.some((option) => !isOptionSelected(option)));
-    const selectionSectionLabel = vue.computed(() => hasVisibleSelectedOptions.value ? "Selected" : "Unselected");
-    const isAllVisibleOptionsSelected = vue.computed(() => selectableMultipleOptions.value.length > 0 && selectableMultipleOptions.value.every(isOptionSelected));
-    const isSelectAllIndeterminate = vue.computed(() => selectableMultipleOptions.value.some(isOptionSelected) && !isAllVisibleOptionsSelected.value);
-    const selectAllLabel = "Select All";
-    const isSelectAllDisabled = vue.computed(() => selectDisabled.value || selectableMultipleOptions.value.length === 0);
-    const toggleSelectAll = async () => {
-      if (!props.multiple || selectDisabled.value || selectableMultipleOptions.value.length === 0) {
-        return;
-      }
-      let value = castArray$1(props.modelValue).slice();
-      if (isAllVisibleOptionsSelected.value) {
-        value = value.filter((selectedValue) => {
-          const option = optionsArray.value.find((item) => getValueIndex([selectedValue], item) > -1);
-          return selectAllExcludedValueKeys.value.has(getOptionValueKey(selectedValue)) || Boolean(option == null ? void 0 : option.isDisabled);
-        });
-      } else {
-        for (const option of selectableMultipleOptions.value) {
-          if (getValueIndex(value, option) > -1)
-            continue;
-          if (props.multipleLimit > 0 && value.length >= props.multipleLimit) {
-            break;
-          }
-          value.push(option.value);
-        }
-      }
-      if (!await checkBeforeChange(value, props.modelValue))
-        return;
-      emit(UPDATE_MODEL_EVENT, value);
-      emitChange(value);
-      emit("select-all", value);
-      focus();
-    };
-    const scrollToOption = (option) => {
-      var _a, _b, _c, _d, _e;
-      const targetOption = isArray$1(option) ? option[0] : option;
-      let target = null;
-      if (!isNil(targetOption == null ? void 0 : targetOption.value)) {
-        const options = optionsArray.value.filter((item) => item.value === targetOption.value);
-        if (options.length > 0) {
-          target = options[0].$el;
-        }
-      }
-      if (tooltipRef.value && target) {
-        const menu = (_d = (_c = (_b = (_a = tooltipRef.value) == null ? void 0 : _a.popperRef) == null ? void 0 : _b.contentRef) == null ? void 0 : _c.querySelector) == null ? void 0 : _d.call(_c, `.${nsSelect.be("dropdown", "wrap")}`);
-        if (menu) {
-          scrollIntoView(menu, target);
-        }
-      }
-      (_e = scrollbarRef.value) == null ? void 0 : _e.handleScroll();
-    };
-    const onOptionCreate = (vm) => {
-      states.options.set(vm.value, vm);
-      states.cachedOptions.set(vm.value, vm);
-    };
-    const onOptionDestroy = (key, vm) => {
-      if (states.options.get(key) === vm) {
-        states.options.delete(key);
-      }
-    };
-    const popperRef = vue.computed(() => {
-      var _a, _b;
-      return (_b = (_a = tooltipRef.value) == null ? void 0 : _a.popperRef) == null ? void 0 : _b.contentRef;
-    });
-    const handleMenuEnter = () => {
-      states.isBeforeHide = false;
-      vue.nextTick(() => {
-        var _a;
-        (_a = scrollbarRef.value) == null ? void 0 : _a.update();
-        scrollToOption(states.selected);
-      });
-    };
-    const focus = () => {
-      var _a;
-      (_a = inputRef.value) == null ? void 0 : _a.focus();
-    };
-    const blur = () => {
-      var _a;
-      if (expanded.value) {
-        expanded.value = false;
-        vue.nextTick(() => {
-          var _a2;
-          return (_a2 = inputRef.value) == null ? void 0 : _a2.blur();
-        });
-        return;
-      }
-      (_a = inputRef.value) == null ? void 0 : _a.blur();
-    };
-    const handleClearClick = (event) => {
-      deleteSelected(event);
-    };
-    const handleClickOutside = (event) => {
-      expanded.value = false;
-      if (isFocused.value) {
-        const _event = new FocusEvent("blur", event);
-        vue.nextTick(() => handleBlur(_event));
-      }
-    };
-    const handleEsc = () => {
-      if (states.inputValue.length > 0) {
-        states.inputValue = "";
-      } else {
-        expanded.value = false;
-      }
-    };
-    const toggleMenu = () => {
-      if (selectDisabled.value)
-        return;
-      if (isIOS)
-        states.inputHovering = true;
-      if (states.menuVisibleOnFocus) {
-        states.menuVisibleOnFocus = false;
-      } else {
-        expanded.value = !expanded.value;
-      }
-    };
-    const selectOption = () => {
-      if (!expanded.value) {
-        toggleMenu();
-      } else {
-        const option = optionsArray.value[states.hoveringIndex];
-        if (option && !option.isDisabled) {
-          handleOptionSelect(option);
-        }
-      }
-    };
-    const getValueKey = (item) => getOptionValueKey(item.value);
-    const optionsAllDisabled = vue.computed(() => optionsArray.value.filter((option) => option.visible).every((option) => option.isDisabled));
-    const showTagList = vue.computed(() => {
-      if (!props.multiple) {
-        return [];
-      }
-      return props.collapseTags ? states.selected.slice(0, props.maxCollapseTags) : states.selected;
-    });
-    const collapseTagList = vue.computed(() => {
-      if (!props.multiple) {
-        return [];
-      }
-      return props.collapseTags ? states.selected.slice(props.maxCollapseTags) : [];
-    });
-    const navigateOptions = (direction) => {
-      if (!expanded.value) {
-        expanded.value = true;
-        return;
-      }
-      if (states.options.size === 0 || filteredOptionsCount.value === 0 || isComposing.value)
-        return;
-      if (!optionsAllDisabled.value) {
-        if (direction === "next") {
-          states.hoveringIndex++;
-          if (states.hoveringIndex === states.options.size) {
-            states.hoveringIndex = 0;
-          }
-        } else if (direction === "prev") {
-          states.hoveringIndex--;
-          if (states.hoveringIndex < 0) {
-            states.hoveringIndex = states.options.size - 1;
-          }
-        }
-        const option = optionsArray.value[states.hoveringIndex];
-        if (option.isDisabled || !option.visible) {
-          navigateOptions(direction);
-        }
-        vue.nextTick(() => scrollToOption(hoverOption.value));
-      }
-    };
-    const getGapWidth = () => {
-      if (!selectionRef.value)
-        return 0;
-      const style = window.getComputedStyle(selectionRef.value);
-      return Number.parseFloat(style.gap || "6px");
-    };
-    const tagStyle = vue.computed(() => {
-      const gapWidth = getGapWidth();
-      const inputSlotWidth = props.filterable ? gapWidth + MINIMUM_INPUT_WIDTH : 0;
-      const maxWidth = collapseItemRef.value && props.maxCollapseTags === 1 ? states.selectionWidth - states.collapseItemWidth - gapWidth - inputSlotWidth : states.selectionWidth - inputSlotWidth;
-      return { maxWidth: `${maxWidth}px` };
-    });
-    const collapseTagStyle = vue.computed(() => {
-      return { maxWidth: `${states.selectionWidth}px` };
-    });
-    const popupScroll = (data) => {
-      emit("popup-scroll", data);
-    };
-    useResizeObserver(selectionRef, resetSelectionWidth);
-    useResizeObserver(wrapperRef, updateTooltip);
-    useResizeObserver(tagMenuRef, updateTagTooltip);
-    useResizeObserver(collapseItemRef, resetCollapseItemWidth);
-    let stop;
-    vue.watch(() => dropdownMenuVisible.value, (newVal) => {
-      if (newVal) {
-        stop = useResizeObserver(menuRef, updateTooltip).stop;
-      } else {
-        stop == null ? void 0 : stop();
-        stop = void 0;
-      }
-    });
-    vue.onMounted(() => {
-      setSelected();
-    });
-    return {
-      inputId,
-      contentId,
-      nsSelect,
-      nsInput,
-      states,
-      isFocused,
-      expanded,
-      optionsArray,
-      hoverOption,
-      selectSize,
-      filteredOptionsCount,
-      visibleOptions,
-      hasVisibleSelectedOptions,
-      hasVisibleUnselectedOptions,
-      selectionSectionLabel,
-      isAllVisibleOptionsSelected,
-      isSelectAllIndeterminate,
-      selectAllLabel,
-      isSelectAllDisabled,
-      updateTooltip,
-      updateTagTooltip,
-      debouncedOnInputChange,
-      onInput,
-      deletePrevTag,
-      deleteTag,
-      deleteSelected,
-      handleOptionSelect,
-      toggleSelectAll,
-      scrollToOption,
-      hasModelValue,
-      shouldShowPlaceholder,
-      currentPlaceholder,
-      mouseEnterEventName,
-      needStatusIcon,
-      showClearBtn,
-      iconComponent,
-      iconReverse,
-      validateState,
-      validateMessage,
-      validateIcon,
-      showNewOption,
-      updateOptions,
-      collapseTagSize,
-      setSelected,
-      selectDisabled,
-      emptyText,
-      handleCompositionStart,
-      handleCompositionUpdate,
-      handleCompositionEnd,
-      onOptionCreate,
-      onOptionDestroy,
-      handleMenuEnter,
-      focus,
-      blur,
-      handleClearClick,
-      handleClickOutside,
-      handleEsc,
-      toggleMenu,
-      selectOption,
-      getValueKey,
-      getLabelSlotItem,
-      navigateOptions,
-      dropdownMenuVisible,
-      showTagList,
-      collapseTagList,
-      popupScroll,
-      getOption,
-      tagStyle,
-      collapseTagStyle,
-      popperRef,
-      inputRef,
-      tooltipRef,
-      tagTooltipRef,
-      prefixRef,
-      suffixRef,
-      selectRef,
-      wrapperRef,
-      selectionRef,
-      scrollbarRef,
-      menuRef,
-      tagMenuRef,
-      collapseItemRef
-    };
-  };
-
-  var ElOptions = vue.defineComponent({
-    name: "ElOptions",
-    setup(_, { slots }) {
-      const select = vue.inject(selectKey);
-      let cachedValueList = [];
-      return () => {
-        var _a, _b;
-        const children = (_a = slots.default) == null ? void 0 : _a.call(slots);
-        const valueList = [];
-        function filterOptions(children2) {
-          if (!isArray$1(children2))
-            return;
-          children2.forEach((item) => {
-            var _a2, _b2, _c, _d;
-            const name = (_a2 = (item == null ? void 0 : item.type) || {}) == null ? void 0 : _a2.name;
-            if (name === "ElOptionGroup") {
-              filterOptions(!isString$1(item.children) && !isArray$1(item.children) && isFunction$1((_b2 = item.children) == null ? void 0 : _b2.default) ? (_c = item.children) == null ? void 0 : _c.default() : item.children);
-            } else if (name === "ElOption") {
-              valueList.push((_d = item.props) == null ? void 0 : _d.value);
-            } else if (isArray$1(item.children)) {
-              filterOptions(item.children);
-            }
-          });
-        }
-        if (children.length) {
-          filterOptions((_b = children[0]) == null ? void 0 : _b.children);
-        }
-        if (!isEqual$1(valueList, cachedValueList)) {
-          cachedValueList = valueList;
-          if (select) {
-            select.states.optionValues = valueList;
-          }
-        }
-        return children;
-      };
-    }
-  });
-
-  const selectProps = buildProps({
-    name: String,
-    id: String,
-    modelValue: {
-      type: definePropType([
-        Array,
-        String,
-        Number,
-        Boolean,
-        Object
-      ]),
-      default: void 0
-    },
-    autocomplete: {
-      type: String,
-      default: "off"
-    },
-    automaticDropdown: Boolean,
-    size: useSizeProp,
-    expand: Boolean,
-    effect: {
-      type: definePropType(String),
-      default: "light"
-    },
-    disabled: Boolean,
-    addItem: Boolean,
-    inputType: {
-      type: String,
-      values: ["error", "info", "warning"]
-    },
-    clearable: Boolean,
-    filterable: {
-      type: Boolean,
-      default: true
-    },
-    beforeChange: {
-      type: definePropType(Function)
-    },
-    allowCreate: Boolean,
-    loading: Boolean,
-    popperClass: {
-      type: String,
-      default: ""
-    },
-    popperStyle: {
-      type: definePropType([String, Object])
-    },
-    popperOptions: {
-      type: definePropType(Object),
-      default: () => ({})
-    },
-    remote: Boolean,
-    debounce: {
-      type: Number,
-      default: 300
-    },
-    loadingText: String,
-    noMatchText: String,
-    noDataText: String,
-    remoteMethod: {
-      type: definePropType(Function)
-    },
-    filterMethod: {
-      type: definePropType(Function)
-    },
-    multiple: Boolean,
-    multipleLimit: {
-      type: Number,
-      default: 0
-    },
-    selectAllExcludedValues: {
-      type: definePropType(Array),
-      default: () => []
-    },
-    showSelectAll: {
-      type: Boolean,
-      default: true
-    },
-    filterMaxLength: {
-      type: Number,
-      default: 99
-    },
-    placeholder: {
-      type: String
-    },
-    defaultFirstOption: Boolean,
-    reserveKeyword: {
-      type: Boolean,
-      default: true
-    },
-    floatLabel: {
-      type: Boolean,
-      default: true
-    },
-    addShowTip: String,
-    haveAll: {
-      type: String
-    },
-    valueKey: {
-      type: String,
-      default: "value"
-    },
-    collapseTags: Boolean,
-    collapseTagsTooltip: Boolean,
-    maxCollapseTags: {
-      type: Number,
-      default: 1
-    },
-    teleported: useTooltipContentProps.teleported,
-    persistent: {
-      type: Boolean,
-      default: true
-    },
-    clearIcon: {
-      type: iconPropType,
-      default: circle_close_default
-    },
-    fitInputWidth: {
-      type: Boolean,
-      default: true
-    },
-    optionWidth: {
-      type: [String, Number],
-      default: void 0
-    },
-    showOptionTooltip: {
-      type: Boolean,
-      default: true
-    },
-    suffixIcon: {
-      type: iconPropType,
-      default: arrow_down_default
-    },
-    labelSuffix: {
-      type: String,
-      default: ""
-    },
-    tagType: { ...tagProps.type, default: "info" },
-    tagEffect: { ...tagProps.effect, default: "light" },
-    validateEvent: {
-      type: Boolean,
-      default: true
-    },
-    remoteShowSuffix: Boolean,
-    showArrow: Boolean,
-    offset: {
-      type: Number,
-      default: 4
-    },
-    placement: {
-      type: definePropType(String),
-      values: Ee,
-      default: "bottom-start"
-    },
-    fallbackPlacements: {
-      type: definePropType(Array),
-      default: ["bottom-start", "top-start", "right", "left"]
-    },
-    tabindex: {
-      type: [String, Number],
-      default: 0
-    },
-    appendTo: useTooltipContentProps.appendTo,
-    options: {
-      type: definePropType(Array)
-    },
-    props: {
-      type: definePropType(Object),
-      default: () => defaultProps$5
-    },
-    ...useEmptyValuesProps,
-    ...useAriaProps(["ariaLabel"])
-  });
-  const selectEmits = {
-    [UPDATE_MODEL_EVENT]: (val) => true,
-    [CHANGE_EVENT]: (val) => true,
-    "option-select": (option, val) => true,
-    "select-all": (val) => true,
-    "popup-scroll": scrollbarEmits.scroll,
-    "remove-tag": (val) => true,
-    "visible-change": (visible) => true,
-    focus: (evt) => evt instanceof FocusEvent,
-    blur: (evt) => evt instanceof FocusEvent,
-    clear: () => true
-  };
-
-  const _sfc_main$_ = vue.defineComponent({
-    name: "ElOptionGroup",
-    componentName: "ElOptionGroup",
-    props: {
-      label: String,
-      disabled: Boolean
-    },
-    setup(props) {
-      const select = vue.inject(selectKey);
-      const ns = useNamespace("select");
-      const groupRef = vue.ref();
-      const instance = vue.getCurrentInstance();
-      const children = vue.ref([]);
-      vue.provide(selectGroupKey, vue.reactive({
-        ...vue.toRefs(props)
-      }));
-      const visible = vue.computed(() => children.value.some((option) => option.visible === true));
-      const hasVisibleSelectedOptions = vue.computed(() => children.value.some((option) => option.visible === true && vue.unref(option.itemSelected)));
-      const hasVisibleUnselectedOptions = vue.computed(() => children.value.some((option) => option.visible === true && !vue.unref(option.itemSelected)));
-      const isOption = (node) => {
-        var _a;
-        return node.type.name === "ElOption" && !!((_a = node.component) == null ? void 0 : _a.proxy);
-      };
-      const flattedChildren = (node) => {
-        const nodes = castArray$1(node);
-        const children2 = [];
-        nodes.forEach((child) => {
-          var _a;
-          if (!vue.isVNode(child))
-            return;
-          if (isOption(child)) {
-            children2.push(child.component.proxy);
-          } else if (isArray$1(child.children) && child.children.length) {
-            children2.push(...flattedChildren(child.children));
-          } else if ((_a = child.component) == null ? void 0 : _a.subTree) {
-            children2.push(...flattedChildren(child.component.subTree));
-          }
-        });
-        return children2;
-      };
-      const updateChildren = () => {
-        children.value = flattedChildren(instance.subTree);
-      };
-      vue.onMounted(() => {
-        updateChildren();
-      });
-      useMutationObserver(groupRef, updateChildren, {
-        attributes: true,
-        subtree: true,
-        childList: true
-      });
-      return {
-        groupRef,
-        select,
-        visible,
-        hasVisibleSelectedOptions,
-        hasVisibleUnselectedOptions,
-        ns
-      };
-    }
-  });
-  function _sfc_render$9(_ctx, _cache, $props, $setup, $data, $options) {
-    return vue.withDirectives((vue.openBlock(), vue.createElementBlock("ul", {
-      ref: "groupRef",
-      class: vue.normalizeClass([
-        _ctx.ns.be("group", "wrap"),
-        _ctx.ns.is("multiple", _ctx.select.props.multiple),
-        _ctx.ns.is("selection-group", true)
-      ])
-    }, [
-      _ctx.hasVisibleSelectedOptions ? (vue.openBlock(), vue.createElementBlock("li", {
-        key: 0,
-        class: vue.normalizeClass([_ctx.ns.be("group", "business-title"), _ctx.ns.is("selected-group")])
-      }, vue.toDisplayString(_ctx.label), 3)) : vue.createCommentVNode("v-if", true),
-      _ctx.hasVisibleUnselectedOptions ? (vue.openBlock(), vue.createElementBlock("li", {
-        key: 1,
-        class: vue.normalizeClass([_ctx.ns.be("group", "business-title"), _ctx.ns.is("unselected-group")])
-      }, vue.toDisplayString(_ctx.label), 3)) : vue.createCommentVNode("v-if", true),
-      vue.renderSlot(_ctx.$slots, "default")
-    ], 2)), [
-      [vue.vShow, _ctx.visible]
-    ]);
-  }
-  var OptionGroup = /* @__PURE__ */ _export_sfc(_sfc_main$_, [["render", _sfc_render$9], ["__file", "option-group.vue"]]);
-
-  const COMPONENT_NAME$a = "ElSelect";
-  const _sfc_main$Z = vue.defineComponent({
-    name: COMPONENT_NAME$a,
-    componentName: COMPONENT_NAME$a,
-    components: {
-      ElFloatLabel,
-      ElSelectMenu,
-      ElOption: Option,
-      ElOptions,
-      ElOptionGroup: OptionGroup,
-      ElTag,
-      ElScrollbar,
-      ElTooltip,
-      ElIcon,
-      ElCheckbox
-    },
-    directives: { ClickOutside },
-    props: selectProps,
-    emits: [
-      UPDATE_MODEL_EVENT,
-      CHANGE_EVENT,
-      "option-select",
-      "select-all",
-      "remove-tag",
-      "add-item",
-      "clear",
-      "visible-change",
-      "focus",
-      "blur",
-      "popup-scroll"
-    ],
-    setup(props, { emit, slots }) {
-      const instance = vue.getCurrentInstance();
-      const originalWarnHandler = instance.appContext.config.warnHandler;
-      instance.appContext.config.warnHandler = (...args) => {
-        if (!args[0] || args[0].includes('Slot "default" invoked outside of the render function')) {
-          return;
-        }
-        console.warn(...args);
-      };
-      const modelValue = vue.computed(() => {
-        const { modelValue: rawModelValue, multiple } = props;
-        const fallback = multiple ? [] : void 0;
-        if (isArray$1(rawModelValue)) {
-          return multiple ? rawModelValue : fallback;
-        }
-        return multiple ? fallback : rawModelValue;
-      });
-      const _props = vue.reactive({
-        ...vue.toRefs(props),
-        modelValue
-      });
-      const API = useSelect$1(_props, emit);
-      const { floating, floatingMinHeight } = useFloatingSelection(props, API);
-      const floatLabelRef = vue.ref();
-      const {
-        tooltip: selectionTooltip,
-        handleMouseMove: handleSelectionMouseMove,
-        hide: hideSelectionTooltip
-      } = useSelectionTooltip(API.selectionRef, API.collapseItemRef, vue.computed(() => props.multiple), API.hasModelValue);
-      const { calculatorRef, inputStyle } = useCalcInputWidth();
-      const { getLabel, getValue, getOptions, getDisabled, getTip } = useProps(props);
-      const validateError = vue.computed(() => (API == null ? void 0 : API.validateState.value) === "error");
-      const validateMsg = vue.computed(() => {
-        var _a;
-        return String((_a = API == null ? void 0 : API.validateMessage.value) != null ? _a : "");
-      });
-      const showEmptyErrorTooltip = vue.computed(() => props.inputType === "error" && !API.hasModelValue.value);
-      const errorTooltipContent = vue.computed(() => {
-        if (validateError.value && validateMsg.value)
-          return validateMsg.value;
-        if (showEmptyErrorTooltip.value)
-          return "Required";
-        return "";
-      });
-      const errorTooltipDisabled = vue.computed(() => !errorTooltipContent.value);
-      const errorTooltipVisible = vue.ref(false);
-      const dropdownPlacement = vue.ref(props.placement);
-      const dropdownPlacementModifier = {
-        name: "syncErrorTooltipPlacement",
-        enabled: true,
-        phase: "afterWrite",
-        fn: ({ state }) => {
-          dropdownPlacement.value = state.placement;
-        }
-      };
-      const dropdownPopperOptions = vue.computed(() => {
-        var _a;
-        return {
-          ...props.popperOptions,
-          modifiers: [
-            ...(_a = props.popperOptions.modifiers) != null ? _a : [],
-            dropdownPlacementModifier
-          ]
-        };
-      });
-      const errorTooltipPlacement = vue.computed(() => API.dropdownMenuVisible.value && dropdownPlacement.value.startsWith("top") ? "left-start" : "top-start");
-      const handleSelectClick = () => {
-        API.toggleMenu();
-        errorTooltipVisible.value = !errorTooltipDisabled.value;
-      };
-      const handleSelectClickOutside = (event) => {
-        errorTooltipVisible.value = false;
-        API.handleClickOutside(event);
-      };
-      vue.watch([API.isFocused, errorTooltipDisabled], ([focused, disabled]) => {
-        errorTooltipVisible.value = focused && !disabled;
-      });
-      const getOptionProps = (option) => ({
-        label: getLabel(option),
-        value: getValue(option),
-        disabled: getDisabled(option),
-        tip: getTip(option),
-        rawOption: option
-      });
-      const flatTreeSelectData = (data) => {
-        return data.reduce((acc, item) => {
-          acc.push(item);
-          if (item.children && item.children.length > 0) {
-            acc.push(...flatTreeSelectData(item.children));
-          }
-          return acc;
-        }, []);
-      };
-      const handleAddSelect = () => {
-        emit("add-item", API.states.inputValue);
-      };
-      const manuallyRenderSlots = (vnodes) => {
-        const children = flattedChildren(vnodes || []);
-        children.forEach((item) => {
-          var _a;
-          if (isObject$1(item) && (item.type.name === "ElOption" || item.type.name === "ElTree")) {
-            const _name = item.type.name;
-            if (_name === "ElTree") {
-              const treeData = ((_a = item.props) == null ? void 0 : _a.data) || [];
-              const flatData = flatTreeSelectData(treeData);
-              flatData.forEach((treeItem) => {
-                treeItem.rawOption = treeItem;
-                treeItem.currentLabel = treeItem.label || (isObject$1(treeItem.value) ? "" : treeItem.value);
-                API.onOptionCreate(treeItem);
-              });
-            } else if (_name === "ElOption") {
-              const obj = { ...item.props };
-              obj.currentLabel = obj.label || (isObject$1(obj.value) ? "" : obj.value);
-              API.onOptionCreate(obj);
-            }
-          }
-        });
-      };
-      vue.watch(() => {
-        var _a;
-        return [(_a = slots.default) == null ? void 0 : _a.call(slots), modelValue.value];
-      }, () => {
-        var _a;
-        if (props.persistent || API.states.options.size > 0) {
-          return;
-        }
-        manuallyRenderSlots((_a = slots.default) == null ? void 0 : _a.call(slots));
-      }, {
-        immediate: true
-      });
-      vue.provide(selectKey, vue.reactive({
-        props: _props,
-        states: API.states,
-        selectRef: API.selectRef,
-        optionsArray: API.optionsArray,
-        setSelected: API.setSelected,
-        handleOptionSelect: API.handleOptionSelect,
-        onOptionCreate: API.onOptionCreate,
-        onOptionDestroy: API.onOptionDestroy
-      }));
-      const selectedLabel = vue.computed(() => {
-        if (!props.multiple) {
-          return API.states.selectedLabel;
-        }
-        return API.states.selected.map((i) => i.currentLabel);
-      });
-      vue.onBeforeUnmount(() => {
-        instance.appContext.config.warnHandler = originalWarnHandler;
-      });
-      return {
-        ...API,
-        floating,
-        floatingMinHeight,
-        selectionTooltip,
-        floatLabelRef,
-        handleSelectionMouseMove,
-        hideSelectionTooltip,
-        modelValue,
-        selectedLabel,
-        calculatorRef,
-        inputStyle,
-        validateError,
-        validateMsg,
-        errorTooltipContent,
-        errorTooltipDisabled,
-        errorTooltipVisible,
-        errorTooltipPlacement,
-        dropdownPopperOptions,
-        handleSelectClick,
-        handleSelectClickOutside,
-        handleAddSelect,
-        getLabel,
-        isEmpty,
-        getValue,
-        getOptions,
-        getDisabled,
-        getOptionProps
-      };
-    }
-  });
-  function _sfc_render$8(_ctx, _cache) {
-    const _component_el_float_label = vue.resolveComponent("el-float-label");
-    const _component_el_tag = vue.resolveComponent("el-tag");
-    const _component_el_tooltip = vue.resolveComponent("el-tooltip");
-    const _component_el_icon = vue.resolveComponent("el-icon");
-    const _component_el_option = vue.resolveComponent("el-option");
-    const _component_el_option_group = vue.resolveComponent("el-option-group");
-    const _component_el_options = vue.resolveComponent("el-options");
-    const _component_el_scrollbar = vue.resolveComponent("el-scrollbar");
-    const _component_el_checkbox = vue.resolveComponent("el-checkbox");
-    const _component_el_select_menu = vue.resolveComponent("el-select-menu");
-    const _directive_click_outside = vue.resolveDirective("click-outside");
-    return vue.withDirectives((vue.openBlock(), vue.createElementBlock("div", {
-      ref: "selectRef",
-      class: vue.normalizeClass([
-        _ctx.nsSelect.b(),
-        _ctx.nsSelect.m(_ctx.selectSize),
-        _ctx.nsSelect.m(_ctx.inputType),
-        _ctx.nsSelect.is("expanded", _ctx.$props.expand),
-        _ctx.nsSelect.is("floating", _ctx.floating),
-        {
-          [_ctx.nsSelect.m("inputType")]: !!_ctx.inputType,
-          [_ctx.nsSelect.m("filled")]: !!_ctx.inputType && _ctx.hasModelValue,
-          "multi-select": _ctx.multiple && _ctx.isFocused
-        }
-      ]),
-      style: vue.normalizeStyle({ minHeight: _ctx.floatingMinHeight }),
-      [vue.toHandlerKey(_ctx.mouseEnterEventName)]: ($event) => _ctx.states.inputHovering = true,
-      onMouseleave: ($event) => _ctx.states.inputHovering = false
-    }, [
-      vue.createVNode(_component_el_tooltip, {
-        trigger: "click",
-        effect: "light",
-        placement: _ctx.errorTooltipPlacement,
-        offset: 4,
-        content: _ctx.errorTooltipContent,
-        disabled: _ctx.errorTooltipDisabled,
-        visible: _ctx.errorTooltipVisible,
-        "show-after": 0,
-        "hide-after": 0,
-        transition: "none"
-      }, {
-        default: vue.withCtx(() => [
-          vue.createElementVNode("div", {
-            class: vue.normalizeClass([
-              _ctx.nsSelect.e("container"),
-              _ctx.nsSelect.is("append", !!_ctx.$slots.append),
-              _ctx.nsSelect.is("multiple", _ctx.multiple)
-            ])
-          }, [
-            vue.createVNode(_component_el_tooltip, {
-              ref: "tooltipRef",
-              visible: _ctx.dropdownMenuVisible,
-              placement: _ctx.placement,
-              teleported: _ctx.teleported,
-              "popper-class": [_ctx.nsSelect.e("popper"), _ctx.popperClass],
-              "popper-style": _ctx.popperStyle,
-              "popper-options": _ctx.dropdownPopperOptions,
-              "fallback-placements": _ctx.fallbackPlacements,
-              effect: _ctx.effect,
-              pure: "",
-              trigger: "click",
-              transition: `${_ctx.nsSelect.namespace.value}-zoom-in-top`,
-              "stop-popper-mouse-event": false,
-              "gpu-acceleration": false,
-              persistent: _ctx.persistent,
-              "append-to": _ctx.appendTo,
-              "show-arrow": false,
-              offset: _ctx.offset,
-              onBeforeShow: _ctx.handleMenuEnter,
-              onHide: ($event) => _ctx.states.isBeforeHide = false
-            }, {
-              default: vue.withCtx(() => {
-                var _a;
-                return [
-                  vue.createElementVNode("div", {
-                    ref: "wrapperRef",
-                    class: vue.normalizeClass([
-                      _ctx.nsSelect.e("wrapper"),
-                      _ctx.nsSelect.is("focused", _ctx.isFocused),
-                      _ctx.nsSelect.is("all", !!_ctx.haveAll),
-                      _ctx.nsSelect.is("hovering", _ctx.states.inputHovering),
-                      _ctx.nsSelect.is("filterable", _ctx.filterable),
-                      _ctx.nsSelect.is("disabled", _ctx.selectDisabled),
-                      _ctx.nsSelect.is("value", _ctx.hasModelValue),
-                      _ctx.nsSelect.is("multiple", _ctx.multiple)
-                    ]),
-                    onClick: vue.withModifiers(_ctx.handleSelectClick, ["prevent"]),
-                    onMousemove: _ctx.handleSelectionMouseMove,
-                    onMouseleave: _ctx.hideSelectionTooltip
-                  }, [
-                    _ctx.floatLabel ? (vue.openBlock(), vue.createBlock(_component_el_float_label, {
-                      key: 0,
-                      ref: "floatLabelRef",
-                      immediate: "",
-                      class: vue.normalizeClass(["float-label", {
-                        "prefix-label": _ctx.$slots.prefix,
-                        "select-visible": _ctx.dropdownMenuVisible || !_ctx.isEmpty(_ctx.states.inputValue)
-                      }]),
-                      text: _ctx.placeholder,
-                      onBeforeShow: _ctx.hideSelectionTooltip
-                    }, vue.createSlots({
-                      _: 2
-                    }, [
-                      _ctx.$slots.labelIcon ? {
-                        name: "labelIcon",
-                        fn: vue.withCtx(() => [
-                          vue.renderSlot(_ctx.$slots, "labelIcon")
-                        ])
-                      } : void 0
-                    ]), 1032, ["text", "class", "onBeforeShow"])) : vue.createCommentVNode("v-if", true),
-                    _ctx.$slots.prefix ? (vue.openBlock(), vue.createElementBlock("div", {
-                      key: 1,
-                      ref: "prefixRef",
-                      class: vue.normalizeClass(_ctx.nsSelect.e("prefix"))
-                    }, [
-                      vue.renderSlot(_ctx.$slots, "prefix")
-                    ], 2)) : vue.createCommentVNode("v-if", true),
-                    vue.createElementVNode("div", {
-                      ref: "selectionRef",
-                      class: vue.normalizeClass([
-                        _ctx.nsSelect.e("selection"),
-                        _ctx.nsSelect.is("near", _ctx.multiple && !_ctx.$slots.prefix && !!_ctx.states.selected.length)
-                      ])
-                    }, [
-                      _ctx.multiple ? vue.renderSlot(_ctx.$slots, "tag", {
-                        key: 0,
-                        data: _ctx.states.selected,
-                        deleteTag: _ctx.deleteTag,
-                        selectDisabled: _ctx.selectDisabled
-                      }, () => [
-                        _ctx.haveAll && !_ctx.states.selected.length ? (vue.openBlock(), vue.createElementBlock("span", {
-                          key: 0,
-                          class: "select-all-tag"
-                        }, vue.toDisplayString(_ctx.haveAll), 1)) : vue.createCommentVNode("v-if", true),
-                        (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.showTagList, (item) => {
-                          return vue.openBlock(), vue.createElementBlock("div", {
-                            key: _ctx.getValueKey(item),
-                            class: vue.normalizeClass(_ctx.nsSelect.e("selected-item"))
-                          }, [
-                            vue.createVNode(_component_el_tag, {
-                              closable: false,
-                              size: _ctx.collapseTagSize,
-                              type: _ctx.tagType,
-                              effect: _ctx.tagEffect,
-                              "disable-transitions": "",
-                              style: vue.normalizeStyle(_ctx.tagStyle),
-                              round: ""
-                            }, {
-                              default: vue.withCtx(() => [
-                                vue.createElementVNode("span", {
-                                  class: vue.normalizeClass(_ctx.nsSelect.e("tags-text"))
-                                }, [
-                                  vue.renderSlot(_ctx.$slots, "label", {
-                                    item: _ctx.getLabelSlotItem(item),
-                                    index: item.index,
-                                    label: item.currentLabel,
-                                    value: item.value
-                                  }, () => [
-                                    vue.createTextVNode(vue.toDisplayString(item.currentLabel), 1)
-                                  ])
-                                ], 2)
-                              ]),
-                              _: 2
-                            }, 1032, ["size", "type", "effect", "style"])
-                          ], 2);
-                        }), 128)),
-                        _ctx.collapseTags && _ctx.states.selected.length > _ctx.maxCollapseTags ? (vue.openBlock(), vue.createBlock(_component_el_tooltip, {
-                          key: 1,
-                          ref: "tagTooltipRef",
-                          "show-after": 0,
-                          "hide-after": 0,
-                          transition: "none",
-                          disabled: _ctx.dropdownMenuVisible || !_ctx.collapseTagsTooltip,
-                          "fallback-placements": ["bottom", "top", "right", "left"],
-                          effect: _ctx.effect,
-                          placement: "bottom",
-                          "popper-class": _ctx.popperClass,
-                          "popper-style": _ctx.popperStyle,
-                          teleported: _ctx.teleported
-                        }, {
-                          default: vue.withCtx(() => [
-                            vue.createElementVNode("div", {
-                              ref: "collapseItemRef",
-                              class: vue.normalizeClass(_ctx.nsSelect.e("selected-item"))
-                            }, [
-                              vue.createVNode(_component_el_tag, {
-                                closable: false,
-                                size: _ctx.collapseTagSize,
-                                type: _ctx.tagType,
-                                effect: _ctx.tagEffect,
-                                "disable-transitions": "",
-                                style: vue.normalizeStyle(_ctx.collapseTagStyle),
-                                round: ""
-                              }, {
-                                default: vue.withCtx(() => [
-                                  vue.createElementVNode("span", {
-                                    class: vue.normalizeClass(_ctx.nsSelect.e("tags-text"))
-                                  }, " + " + vue.toDisplayString(_ctx.states.selected.length - _ctx.maxCollapseTags), 3)
-                                ]),
-                                _: 1
-                              }, 8, ["size", "type", "effect", "style"])
-                            ], 2)
-                          ]),
-                          content: vue.withCtx(() => [
-                            vue.createElementVNode("div", {
-                              ref: "tagMenuRef",
-                              class: vue.normalizeClass(_ctx.nsSelect.e("selection"))
-                            }, [
-                              (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.collapseTagList, (item) => {
-                                return vue.openBlock(), vue.createElementBlock("div", {
-                                  key: _ctx.getValueKey(item),
-                                  class: vue.normalizeClass(_ctx.nsSelect.e("selected-item"))
-                                }, [
-                                  vue.createVNode(_component_el_tag, {
-                                    class: "in-tooltip",
-                                    closable: false,
-                                    size: _ctx.collapseTagSize,
-                                    type: _ctx.tagType,
-                                    effect: _ctx.tagEffect,
-                                    "disable-transitions": "",
-                                    round: ""
-                                  }, {
-                                    default: vue.withCtx(() => [
-                                      vue.createElementVNode("span", {
-                                        class: vue.normalizeClass(_ctx.nsSelect.e("tags-text"))
-                                      }, [
-                                        vue.renderSlot(_ctx.$slots, "label", {
-                                          item: _ctx.getLabelSlotItem(item),
-                                          index: item.index,
-                                          label: item.currentLabel,
-                                          value: item.value
-                                        }, () => [
-                                          vue.createTextVNode(vue.toDisplayString(item.currentLabel), 1)
-                                        ])
-                                      ], 2)
-                                    ]),
-                                    _: 2
-                                  }, 1032, ["size", "type", "effect"])
-                                ], 2);
-                              }), 128))
-                            ], 2)
-                          ]),
-                          _: 3
-                        }, 8, ["disabled", "effect", "popper-class", "popper-style", "teleported"])) : vue.createCommentVNode("v-if", true)
-                      ]) : vue.createCommentVNode("v-if", true),
-                      vue.createElementVNode("div", {
-                        class: vue.normalizeClass([
-                          _ctx.nsSelect.e("selected-item"),
-                          _ctx.nsSelect.e("input-wrapper"),
-                          _ctx.nsSelect.is("hidden", !_ctx.filterable)
-                        ])
-                      }, [
-                        vue.withDirectives(vue.createElementVNode("input", {
-                          id: _ctx.inputId,
-                          ref: "inputRef",
-                          "onUpdate:modelValue": ($event) => _ctx.states.inputValue = $event,
-                          type: "text",
-                          name: _ctx.name,
-                          class: vue.normalizeClass([_ctx.nsSelect.e("input"), _ctx.nsSelect.is(_ctx.selectSize)]),
-                          disabled: _ctx.selectDisabled,
-                          autocomplete: _ctx.autocomplete,
-                          maxlength: _ctx.filterMaxLength,
-                          style: vue.normalizeStyle(_ctx.inputStyle),
-                          tabindex: _ctx.tabindex,
-                          role: "combobox",
-                          readonly: !_ctx.filterable,
-                          spellcheck: "false",
-                          "aria-activedescendant": ((_a = _ctx.hoverOption) == null ? void 0 : _a.id) || "",
-                          "aria-controls": _ctx.contentId,
-                          "aria-expanded": _ctx.dropdownMenuVisible,
-                          "aria-label": _ctx.ariaLabel,
-                          "aria-autocomplete": "none",
-                          "aria-haspopup": "listbox",
-                          onKeydown: [
-                            vue.withKeys(vue.withModifiers(($event) => _ctx.navigateOptions("next"), ["stop", "prevent"]), ["down"]),
-                            vue.withKeys(vue.withModifiers(($event) => _ctx.navigateOptions("prev"), ["stop", "prevent"]), ["up"]),
-                            vue.withKeys(vue.withModifiers(_ctx.handleEsc, ["stop", "prevent"]), ["esc"]),
-                            vue.withKeys(vue.withModifiers(_ctx.selectOption, ["stop", "prevent"]), ["enter"]),
-                            vue.withKeys(vue.withModifiers(_ctx.deletePrevTag, ["stop"]), ["delete"])
-                          ],
-                          onCompositionstart: _ctx.handleCompositionStart,
-                          onCompositionupdate: _ctx.handleCompositionUpdate,
-                          onCompositionend: _ctx.handleCompositionEnd,
-                          onInput: _ctx.onInput,
-                          onClick: vue.withModifiers(_ctx.toggleMenu, ["stop"])
-                        }, null, 46, ["id", "onUpdate:modelValue", "name", "disabled", "autocomplete", "maxlength", "tabindex", "readonly", "aria-activedescendant", "aria-controls", "aria-expanded", "aria-label", "onKeydown", "onCompositionstart", "onCompositionupdate", "onCompositionend", "onInput", "onClick"]), [
-                          [vue.vModelText, _ctx.states.inputValue]
-                        ]),
-                        _ctx.filterable ? (vue.openBlock(), vue.createElementBlock("span", {
-                          key: 0,
-                          ref: "calculatorRef",
-                          "aria-hidden": "true",
-                          class: vue.normalizeClass(_ctx.nsSelect.e("input-calculator")),
-                          textContent: vue.toDisplayString(_ctx.states.inputValue)
-                        }, null, 10, ["textContent"])) : vue.createCommentVNode("v-if", true)
-                      ], 2),
-                      !_ctx.floatLabel && !_ctx.states.inputValue || _ctx.shouldShowPlaceholder && _ctx.hasModelValue ? (vue.openBlock(), vue.createElementBlock("div", {
-                        key: 1,
-                        class: vue.normalizeClass([
-                          _ctx.nsSelect.e("selected-item"),
-                          _ctx.nsSelect.e("placeholder"),
-                          _ctx.nsSelect.is("transparent", !_ctx.hasModelValue || _ctx.expanded && !_ctx.states.inputValue)
-                        ])
-                      }, [
-                        vue.renderSlot(_ctx.$slots, "label", {
-                          item: _ctx.getLabelSlotItem(_ctx.getOption(_ctx.modelValue)),
-                          index: _ctx.getOption(_ctx.modelValue).index,
-                          label: _ctx.currentPlaceholder,
-                          value: _ctx.modelValue
-                        }, () => [
-                          _ctx.$slots.itemIcon ? (vue.openBlock(), vue.createElementBlock("div", {
-                            key: 0,
-                            class: "iconItemWrap"
-                          }, [
-                            vue.renderSlot(_ctx.$slots, "itemIcon", {
-                              item: _ctx.getLabelSlotItem(_ctx.getOption(_ctx.modelValue)),
-                              index: _ctx.getOption(_ctx.modelValue).index,
-                              label: _ctx.currentPlaceholder,
-                              value: _ctx.modelValue
-                            }),
-                            vue.createElementVNode("span", { class: "itemPlaceholder" }, vue.toDisplayString(_ctx.currentPlaceholder), 1)
-                          ])) : (vue.openBlock(), vue.createElementBlock("span", { key: 1 }, vue.toDisplayString(_ctx.currentPlaceholder), 1))
-                        ])
-                      ], 2)) : vue.createCommentVNode("v-if", true)
-                    ], 2),
-                    vue.createElementVNode("div", {
-                      ref: "suffixRef",
-                      class: vue.normalizeClass(_ctx.nsSelect.e("suffix"))
-                    }, [
-                      vue.createTextVNode(vue.toDisplayString(_ctx.labelSuffix) + " ", 1),
-                      _ctx.$slots.info ? vue.renderSlot(_ctx.$slots, "info", { key: 0 }) : vue.createCommentVNode("v-if", true),
-                      _ctx.$slots.suffixBeforeIcon ? vue.renderSlot(_ctx.$slots, "suffixBeforeIcon", { key: 1 }) : vue.createCommentVNode("v-if", true),
-                      _ctx.iconComponent && !_ctx.showClearBtn && !_ctx.$slots.info ? (vue.openBlock(), vue.createBlock(_component_el_icon, {
-                        key: 2,
-                        class: vue.normalizeClass([
-                          _ctx.nsSelect.e("caret"),
-                          _ctx.nsSelect.e("icon"),
-                          _ctx.iconReverse
-                        ])
-                      }, {
-                        default: vue.withCtx(() => [
-                          (vue.openBlock(), vue.createElementBlock("svg", {
-                            width: "24",
-                            height: "24",
-                            viewBox: "0 0 24 24",
-                            xmlns: "http://www.w3.org/2000/svg"
-                          }, [
-                            vue.createElementVNode("path", { d: "M5.00012 9H19.0001L12.7071 15.293C12.5196 15.4805 12.2653 15.5858 12.0001 15.5858C11.735 15.5858 11.4806 15.4805 11.2931 15.293L5.00012 9Z" })
-                          ]))
-                        ]),
-                        _: 1
-                      }, 8, ["class"])) : vue.createCommentVNode("v-if", true),
-                      _ctx.showClearBtn && _ctx.clearIcon ? (vue.openBlock(), vue.createBlock(_component_el_icon, {
-                        key: 3,
-                        class: vue.normalizeClass([
-                          _ctx.nsSelect.e("caret"),
-                          _ctx.nsSelect.e("icon"),
-                          _ctx.nsSelect.e("clear")
-                        ]),
-                        onClick: _ctx.handleClearClick
-                      }, {
-                        default: vue.withCtx(() => [
-                          (vue.openBlock(), vue.createElementBlock("svg", {
-                            xmlns: "http://www.w3.org/2000/svg",
-                            width: "12",
-                            height: "12",
-                            viewBox: "0 0 12 12",
-                            fill: "none"
-                          }, [
-                            vue.createElementVNode("path", {
-                              d: "M9.35349 3.35348L8.64648 2.64648L5.99998 5.29298L3.35348 2.64648L2.64648 3.35348L5.29298 5.99998L2.64648 8.64648L3.35348 9.35349L5.99998 6.70698L8.64648 9.35349L9.35349 8.64648L6.70698 5.99998L9.35349 3.35348Z",
-                              fill: "#2A3F4D"
-                            })
-                          ]))
-                        ]),
-                        _: 1
-                      }, 8, ["class", "onClick"])) : vue.createCommentVNode("v-if", true),
-                      _ctx.$slots.suffixAfterIcon ? vue.renderSlot(_ctx.$slots, "suffixAfterIcon", { key: 4 }) : vue.createCommentVNode("v-if", true)
-                    ], 2)
-                  ], 42, ["onClick", "onMousemove", "onMouseleave"])
-                ];
-              }),
-              content: vue.withCtx(() => [
-                vue.createVNode(_component_el_select_menu, { ref: "menuRef" }, {
-                  default: vue.withCtx(() => [
-                    _ctx.$slots.header ? (vue.openBlock(), vue.createElementBlock("div", {
-                      key: 0,
-                      class: vue.normalizeClass(_ctx.nsSelect.be("dropdown", "header")),
-                      onClick: vue.withModifiers(() => {
-                      }, ["stop"])
-                    }, [
-                      vue.renderSlot(_ctx.$slots, "header")
-                    ], 10, ["onClick"])) : vue.createCommentVNode("v-if", true),
-                    vue.withDirectives(vue.createVNode(_component_el_scrollbar, {
-                      id: _ctx.contentId,
-                      ref: "scrollbarRef",
-                      tag: "ul",
-                      "wrap-class": _ctx.nsSelect.be("dropdown", "wrap"),
-                      "view-class": _ctx.nsSelect.be("dropdown", "list"),
-                      class: vue.normalizeClass([_ctx.nsSelect.is("empty", _ctx.filteredOptionsCount === 0)]),
-                      role: "listbox",
-                      "aria-label": _ctx.ariaLabel,
-                      "aria-orientation": "vertical",
-                      onScroll: _ctx.popupScroll
-                    }, {
-                      default: vue.withCtx(() => [
-                        _ctx.visibleOptions.length ? (vue.openBlock(), vue.createElementBlock("div", {
-                          key: 0,
-                          class: vue.normalizeClass([
-                            _ctx.nsSelect.be("dropdown", "section-title"),
-                            _ctx.nsSelect.is("selected-section", _ctx.hasVisibleSelectedOptions)
-                          ])
-                        }, vue.toDisplayString(_ctx.selectionSectionLabel), 3)) : vue.createCommentVNode("v-if", true),
-                        _ctx.hasVisibleSelectedOptions && _ctx.hasVisibleUnselectedOptions ? (vue.openBlock(), vue.createElementBlock("div", {
-                          key: 1,
-                          class: vue.normalizeClass([
-                            _ctx.nsSelect.be("dropdown", "section-title"),
-                            _ctx.nsSelect.is("unselected-section")
-                          ])
-                        }, " Unselected ", 2)) : vue.createCommentVNode("v-if", true),
-                        _ctx.states.selected.length && _ctx.haveAll ? (vue.openBlock(), vue.createElementBlock("div", {
-                          key: 2,
-                          class: "select-all-item"
-                        }, vue.toDisplayString(_ctx.haveAll), 1)) : vue.createCommentVNode("v-if", true),
-                        _ctx.addShowTip && _ctx.filterable ? (vue.openBlock(), vue.createElementBlock("div", {
-                          key: 3,
-                          class: "select-add-tip"
-                        }, vue.toDisplayString(_ctx.addShowTip), 1)) : vue.createCommentVNode("v-if", true),
-                        _ctx.showNewOption ? (vue.openBlock(), vue.createBlock(_component_el_option, {
-                          key: 4,
-                          value: _ctx.states.inputValue,
-                          created: true
-                        }, null, 8, ["value"])) : vue.createCommentVNode("v-if", true),
-                        vue.createVNode(_component_el_options, null, {
-                          default: vue.withCtx(() => [
-                            vue.renderSlot(_ctx.$slots, "default", {}, () => [
-                              (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.options, (option, index) => {
-                                var _a;
-                                return vue.openBlock(), vue.createElementBlock(vue.Fragment, { key: index }, [
-                                  ((_a = _ctx.getOptions(option)) == null ? void 0 : _a.length) ? (vue.openBlock(), vue.createBlock(_component_el_option_group, {
-                                    key: 0,
-                                    label: _ctx.getLabel(option),
-                                    disabled: _ctx.getDisabled(option)
-                                  }, {
-                                    default: vue.withCtx(() => [
-                                      (vue.openBlock(true), vue.createElementBlock(vue.Fragment, null, vue.renderList(_ctx.getOptions(option), (item) => {
-                                        return vue.openBlock(), vue.createBlock(_component_el_option, vue.mergeProps({
-                                          key: _ctx.getValue(item)
-                                        }, _ctx.getOptionProps(item)), null, 16);
-                                      }), 128))
-                                    ]),
-                                    _: 2
-                                  }, 1032, ["label", "disabled"])) : (vue.openBlock(), vue.createBlock(_component_el_option, vue.normalizeProps(vue.mergeProps({ key: 1 }, _ctx.getOptionProps(option))), null, 16))
-                                ], 64);
-                              }), 128))
-                            ])
-                          ]),
-                          _: 3
-                        })
-                      ]),
-                      _: 3
-                    }, 8, ["id", "wrap-class", "view-class", "class", "aria-label", "onScroll"]), [
-                      [vue.vShow, (_ctx.states.options.size > 0 || _ctx.addItem) && !_ctx.loading]
-                    ]),
-                    _ctx.$slots.loading && _ctx.loading ? (vue.openBlock(), vue.createElementBlock("div", {
-                      key: 1,
-                      class: vue.normalizeClass(_ctx.nsSelect.be("dropdown", "loading"))
-                    }, [
-                      vue.renderSlot(_ctx.$slots, "loading")
-                    ], 2)) : _ctx.loading || _ctx.filteredOptionsCount === 0 ? (vue.openBlock(), vue.createElementBlock("div", {
-                      key: 2,
-                      class: vue.normalizeClass([
-                        _ctx.nsSelect.be("dropdown", "empty"),
-                        _ctx.nsSelect.is("no-data", !_ctx.loading && !_ctx.$slots.empty && !_ctx.addItem)
-                      ])
-                    }, [
-                      vue.renderSlot(_ctx.$slots, "empty", {}, () => [
-                        !_ctx.addItem ? (vue.openBlock(), vue.createElementBlock("span", { key: 0 }, vue.toDisplayString(_ctx.emptyText), 1)) : (vue.openBlock(), vue.createElementBlock("div", {
-                          key: 1,
-                          class: "el-select-dropdown__item add-item",
-                          onClick: _ctx.handleAddSelect
-                        }, [
-                          vue.createVNode(_component_el_icon, { color: "#4f566" }, {
-                            default: vue.withCtx(() => [
-                              (vue.openBlock(), vue.createElementBlock("svg", {
-                                width: "12",
-                                height: "12",
-                                viewBox: "0 0 12 12",
-                                xmlns: "http://www.w3.org/2000/svg"
-                              }, [
-                                vue.createElementVNode("g", { "clip-path": "url(#clip0_743_39597)" }, [
-                                  vue.createElementVNode("path", { d: "M12 5.25H6.75V0H5.25V5.25H0V6.75H5.25V12H6.75V6.75H12V5.25Z" })
-                                ]),
-                                vue.createElementVNode("defs", null, [
-                                  vue.createElementVNode("clipPath", { id: "clip0_743_39597" }, [
-                                    vue.createElementVNode("rect", {
-                                      width: "12",
-                                      height: "12",
-                                      fill: "white"
-                                    })
-                                  ])
-                                ])
-                              ]))
-                            ]),
-                            _: 1
-                          }),
-                          vue.createElementVNode("span", { class: "tip" }, vue.toDisplayString(_ctx.states.inputValue), 1)
-                        ], 8, ["onClick"]))
-                      ])
-                    ], 2)) : vue.createCommentVNode("v-if", true),
-                    _ctx.showSelectAll && _ctx.multiple && _ctx.visibleOptions.length ? (vue.openBlock(), vue.createElementBlock("div", {
-                      key: 3,
-                      class: vue.normalizeClass(_ctx.nsSelect.be("dropdown", "bulk-action")),
-                      onClick: vue.withModifiers(_ctx.toggleSelectAll, ["stop"])
-                    }, [
-                      vue.createVNode(_component_el_checkbox, {
-                        "model-value": _ctx.isAllVisibleOptionsSelected,
-                        indeterminate: _ctx.isSelectAllIndeterminate,
-                        disabled: _ctx.isSelectAllDisabled,
-                        onClick: vue.withModifiers(() => {
-                        }, ["stop"]),
-                        onChange: _ctx.toggleSelectAll
-                      }, null, 8, ["model-value", "indeterminate", "disabled", "onClick", "onChange"]),
-                      vue.createElementVNode("span", null, vue.toDisplayString(_ctx.selectAllLabel), 1)
-                    ], 10, ["onClick"])) : vue.createCommentVNode("v-if", true),
-                    _ctx.$slots.footer ? (vue.openBlock(), vue.createElementBlock("div", {
-                      key: 4,
-                      class: vue.normalizeClass(_ctx.nsSelect.be("dropdown", "footer")),
-                      onClick: vue.withModifiers(() => {
-                      }, ["stop"])
-                    }, [
-                      vue.renderSlot(_ctx.$slots, "footer")
-                    ], 10, ["onClick"])) : vue.createCommentVNode("v-if", true)
-                  ]),
-                  _: 3
-                }, 512)
-              ]),
-              _: 3
-            }, 8, ["visible", "placement", "teleported", "popper-class", "popper-style", "popper-options", "fallback-placements", "effect", "transition", "persistent", "append-to", "offset", "onBeforeShow", "onHide"]),
-            _ctx.$slots.append ? (vue.openBlock(), vue.createElementBlock("div", {
-              key: 0,
-              class: vue.normalizeClass(_ctx.nsSelect.e("append")),
-              onMousedown: vue.withModifiers(() => {
-              }, ["stop"]),
-              onClick: vue.withModifiers(() => {
-              }, ["stop"])
-            }, [
-              vue.renderSlot(_ctx.$slots, "append")
-            ], 42, ["onMousedown", "onClick"])) : vue.createCommentVNode("v-if", true)
-          ], 2)
-        ]),
-        _: 3
-      }, 8, ["placement", "content", "disabled", "visible"]),
-      _ctx.selectionTooltip.visible ? (vue.openBlock(), vue.createBlock(_component_el_tooltip, {
-        key: 0,
-        visible: _ctx.selectionTooltip.visible,
-        "virtual-ref": _ctx.selectionTooltip.reference,
-        content: _ctx.selectionTooltip.content,
-        "show-after": 0,
-        "hide-after": 0,
-        transition: "none",
-        teleported: _ctx.teleported,
-        "append-to": _ctx.appendTo,
-        enterable: false,
-        "virtual-triggering": "",
-        effect: "light",
-        placement: "top",
-        onBeforeShow: ($event) => {
-          var _a;
-          return (_a = _ctx.floatLabelRef) == null ? void 0 : _a.hide();
-        }
-      }, null, 8, ["visible", "virtual-ref", "content", "teleported", "append-to", "onBeforeShow"])) : vue.createCommentVNode("v-if", true)
-    ], 16, ["onMouseleave"])), [
-      [_directive_click_outside, _ctx.handleSelectClickOutside, _ctx.popperRef]
-    ]);
-  }
-  var Select = /* @__PURE__ */ _export_sfc(_sfc_main$Z, [["render", _sfc_render$8], ["__file", "select.vue"]]);
-
-  const ElSelect = withInstall(Select, {
-    Option,
-    OptionGroup
-  });
-  const ElOption = withNoopInstall(Option);
-  const ElOptionGroup = withNoopInstall(OptionGroup);
+  var Next = /* @__PURE__ */ _export_sfc(_sfc_main$Z, [["__file", "next.vue"]]);
 
   const usePagination = () => vue.inject(elPaginationKey, {});
 
@@ -70586,6 +70767,7 @@
     ElBreadcrumbItem,
     ElButton,
     ElButtonGroup$1,
+    ElButtonSelect,
     ElCalendar,
     ElCard,
     ElCarousel,
@@ -72361,6 +72543,7 @@
   exports.ElBreadcrumbItem = ElBreadcrumbItem;
   exports.ElButton = ElButton;
   exports.ElButtonGroup = ElButtonGroup$1;
+  exports.ElButtonSelect = ElButtonSelect;
   exports.ElCalendar = ElCalendar;
   exports.ElCard = ElCard;
   exports.ElCarousel = ElCarousel;
@@ -72543,6 +72726,8 @@
   exports.buttonGroupContextKey = buttonGroupContextKey;
   exports.buttonNativeTypes = buttonNativeTypes;
   exports.buttonProps = buttonProps;
+  exports.buttonSelectEmits = buttonSelectEmits;
+  exports.buttonSelectProps = buttonSelectProps;
   exports.buttonTypes = buttonTypes;
   exports.calendarEmits = calendarEmits;
   exports.calendarProps = calendarProps;

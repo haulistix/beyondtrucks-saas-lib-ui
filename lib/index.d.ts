@@ -404,6 +404,499 @@ declare const __VLS_component_15: DefineComponent<{
     readonly type: EpPropMergeType<StringConstructor, "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
 }>;
 declare const __VLS_component_16: DefineComponent<{
+    modelValue: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Record<string, any>) | (() => ButtonSelectValue) | ((new (...args: any[]) => string | number | boolean | Record<string, any>) | (() => ButtonSelectValue))[], unknown, unknown, undefined, boolean>;
+    prefix: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    fitInputWidth: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    disabled: BooleanConstructor;
+    tabindex: EpPropFinalized<(NumberConstructor | StringConstructor)[], unknown, unknown, number, boolean>;
+    offset: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    multiple: BooleanConstructor;
+    id: StringConstructor;
+    props: EpPropFinalized<(new (...args: any[]) => Props_2) | (() => Props_2) | ((new (...args: any[]) => Props_2) | (() => Props_2))[], unknown, unknown, () => Required<Props_2>, boolean>;
+    name: StringConstructor;
+    loading: BooleanConstructor;
+    placeholder: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], Placement, unknown, string, boolean>;
+    options: {
+        readonly type: PropType<Record<string, any>[]>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    effect: EpPropFinalized<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown, string, boolean>;
+    ariaLabel: StringConstructor;
+    valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
+    emptyValues: ArrayConstructor;
+    labelSuffix: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    fallbackPlacements: EpPropFinalized<(new (...args: any[]) => Placement[]) | (() => Placement[]) | ((new (...args: any[]) => Placement[]) | (() => Placement[]))[], unknown, unknown, string[], boolean>;
+    popperOptions: EpPropFinalized<(new (...args: any[]) => Partial<Options>) | (() => Partial<Options>) | ((new (...args: any[]) => Partial<Options>) | (() => Partial<Options>))[], unknown, unknown, () => Partial<Options>, boolean>;
+    popperClass: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    appendTo: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    showArrow: BooleanConstructor;
+    inputType: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    autocomplete: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    floatLabel: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    clearable: BooleanConstructor;
+    clearIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    suffixIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    expand: BooleanConstructor;
+    valueKey: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    debounce: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    filterMethod: {
+        readonly type: PropType<(query: string) => void>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    filterable: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    haveAll: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    maxCollapseTags: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    showOptionTooltip: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    beforeChange: {
+        readonly type: PropType<(value: OptionValue | OptionValue[] | null | undefined, oldValue: OptionValue | OptionValue[] | null | undefined) => Awaitable<boolean>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    multipleLimit: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    selectAllExcludedValues: EpPropFinalized<(new (...args: any[]) => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | ((new (...args: any[]) => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]))[], unknown, unknown, () => never[], boolean>;
+    showSelectAll: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    remoteMethod: {
+        readonly type: PropType<(query: string) => void>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    reserveKeyword: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    tagType: {
+        default: string;
+        type: PropType<EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>>;
+        required: false;
+        validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    tagEffect: {
+        default: string;
+        type: PropType<EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>>;
+        required: false;
+        validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    allowCreate: BooleanConstructor;
+    automaticDropdown: BooleanConstructor;
+    collapseTags: BooleanConstructor;
+    collapseTagsTooltip: BooleanConstructor;
+    defaultFirstOption: BooleanConstructor;
+    loadingText: StringConstructor;
+    noDataText: StringConstructor;
+    noMatchText: StringConstructor;
+    remote: BooleanConstructor;
+    addItem: BooleanConstructor;
+    filterMaxLength: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    addShowTip: StringConstructor;
+    optionWidth: EpPropFinalized<(NumberConstructor | StringConstructor)[], unknown, unknown, undefined, boolean>;
+    remoteShowSuffix: BooleanConstructor;
+}, {
+    selectRef: Ref<SelectInstance | undefined>;
+    focus: () => void | undefined;
+    blur: () => void | undefined;
+    toggleMenu: () => void | undefined;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    focus: (evt: FocusEvent) => void;
+    "update:modelValue": (val: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null) | ((new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null))[], unknown, unknown> | undefined) => void;
+    change: (val: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null) | ((new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null))[], unknown, unknown> | undefined) => void;
+    blur: (evt: FocusEvent) => void;
+    "option-select": (option: SelectOptionProxy, val: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null) | ((new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null))[], unknown, unknown> | undefined) => void;
+    "visible-change": (visible: boolean) => void;
+    "popup-scroll": (args_0: {
+        scrollTop: number;
+        scrollLeft: number;
+    }) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    modelValue: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Record<string, any>) | (() => ButtonSelectValue) | ((new (...args: any[]) => string | number | boolean | Record<string, any>) | (() => ButtonSelectValue))[], unknown, unknown, undefined, boolean>;
+    prefix: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    fitInputWidth: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    disabled: BooleanConstructor;
+    tabindex: EpPropFinalized<(NumberConstructor | StringConstructor)[], unknown, unknown, number, boolean>;
+    offset: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    multiple: BooleanConstructor;
+    id: StringConstructor;
+    props: EpPropFinalized<(new (...args: any[]) => Props_2) | (() => Props_2) | ((new (...args: any[]) => Props_2) | (() => Props_2))[], unknown, unknown, () => Required<Props_2>, boolean>;
+    name: StringConstructor;
+    loading: BooleanConstructor;
+    placeholder: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], Placement, unknown, string, boolean>;
+    options: {
+        readonly type: PropType<Record<string, any>[]>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    effect: EpPropFinalized<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown, string, boolean>;
+    ariaLabel: StringConstructor;
+    valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
+    emptyValues: ArrayConstructor;
+    labelSuffix: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    fallbackPlacements: EpPropFinalized<(new (...args: any[]) => Placement[]) | (() => Placement[]) | ((new (...args: any[]) => Placement[]) | (() => Placement[]))[], unknown, unknown, string[], boolean>;
+    popperOptions: EpPropFinalized<(new (...args: any[]) => Partial<Options>) | (() => Partial<Options>) | ((new (...args: any[]) => Partial<Options>) | (() => Partial<Options>))[], unknown, unknown, () => Partial<Options>, boolean>;
+    popperClass: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    appendTo: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    showArrow: BooleanConstructor;
+    inputType: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    autocomplete: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    floatLabel: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    clearable: BooleanConstructor;
+    clearIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    suffixIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    expand: BooleanConstructor;
+    valueKey: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    debounce: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    filterMethod: {
+        readonly type: PropType<(query: string) => void>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    filterable: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    haveAll: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    maxCollapseTags: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    showOptionTooltip: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    beforeChange: {
+        readonly type: PropType<(value: OptionValue | OptionValue[] | null | undefined, oldValue: OptionValue | OptionValue[] | null | undefined) => Awaitable<boolean>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    multipleLimit: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    selectAllExcludedValues: EpPropFinalized<(new (...args: any[]) => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | ((new (...args: any[]) => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]))[], unknown, unknown, () => never[], boolean>;
+    showSelectAll: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    remoteMethod: {
+        readonly type: PropType<(query: string) => void>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    reserveKeyword: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    tagType: {
+        default: string;
+        type: PropType<EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>>;
+        required: false;
+        validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    tagEffect: {
+        default: string;
+        type: PropType<EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>>;
+        required: false;
+        validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    allowCreate: BooleanConstructor;
+    automaticDropdown: BooleanConstructor;
+    collapseTags: BooleanConstructor;
+    collapseTagsTooltip: BooleanConstructor;
+    defaultFirstOption: BooleanConstructor;
+    loadingText: StringConstructor;
+    noDataText: StringConstructor;
+    noMatchText: StringConstructor;
+    remote: BooleanConstructor;
+    addItem: BooleanConstructor;
+    filterMaxLength: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    addShowTip: StringConstructor;
+    optionWidth: EpPropFinalized<(NumberConstructor | StringConstructor)[], unknown, unknown, undefined, boolean>;
+    remoteShowSuffix: BooleanConstructor;
+}>> & {
+    "onUpdate:modelValue"?: ((val: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null) | ((new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null))[], unknown, unknown> | undefined) => any) | undefined;
+    onChange?: ((val: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null) | ((new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null))[], unknown, unknown> | undefined) => any) | undefined;
+    onFocus?: ((evt: FocusEvent) => any) | undefined;
+    onBlur?: ((evt: FocusEvent) => any) | undefined;
+    "onOption-select"?: ((option: SelectOptionProxy, val: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null) | ((new (...args: any[]) => string | number | boolean | Record<string, any> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown> | EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[] | null))[], unknown, unknown> | undefined) => any) | undefined;
+    "onVisible-change"?: ((visible: boolean) => any) | undefined;
+    "onPopup-scroll"?: ((args_0: {
+        scrollTop: number;
+        scrollLeft: number;
+    }) => any) | undefined;
+}, {
+    disabled: boolean;
+    tabindex: EpPropMergeType<(NumberConstructor | StringConstructor)[], unknown, unknown>;
+    offset: number;
+    multiple: boolean;
+    props: Props_2;
+    loading: boolean;
+    modelValue: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Record<string, any>) | (() => ButtonSelectValue) | ((new (...args: any[]) => string | number | boolean | Record<string, any>) | (() => ButtonSelectValue))[], unknown, unknown>;
+    placement: EpPropMergeType<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], Placement, unknown>;
+    effect: EpPropMergeType<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown>;
+    prefix: string;
+    valueOnClear: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown>;
+    labelSuffix: string;
+    fallbackPlacements: Placement[];
+    popperOptions: Partial<Options>;
+    popperClass: string;
+    teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    persistent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    showArrow: boolean;
+    autocomplete: string;
+    floatLabel: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    clearable: boolean;
+    validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    expand: boolean;
+    valueKey: string;
+    debounce: number;
+    fitInputWidth: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    filterable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    maxCollapseTags: number;
+    showOptionTooltip: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    multipleLimit: number;
+    selectAllExcludedValues: EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[];
+    showSelectAll: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    reserveKeyword: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    tagType: EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
+    tagEffect: EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>;
+    allowCreate: boolean;
+    automaticDropdown: boolean;
+    collapseTags: boolean;
+    collapseTagsTooltip: boolean;
+    defaultFirstOption: boolean;
+    remote: boolean;
+    addItem: boolean;
+    filterMaxLength: number;
+    optionWidth: EpPropMergeType<(NumberConstructor | StringConstructor)[], unknown, unknown>;
+    remoteShowSuffix: boolean;
+}>;
+declare const __VLS_component_17: DefineComponent<{
+    readonly ariaLabel: StringConstructor;
+    readonly ariaOrientation: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly distance: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly height: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, "", boolean>;
+    readonly maxHeight: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, "", boolean>;
+    readonly native: BooleanConstructor;
+    readonly wrapStyle: EpPropFinalized<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown, "", boolean>;
+    readonly wrapClass: EpPropFinalized<readonly [
+        StringConstructor,
+        ArrayConstructor
+    ], unknown, unknown, "", boolean>;
+    readonly viewClass: EpPropFinalized<readonly [
+        StringConstructor,
+        ArrayConstructor
+    ], unknown, unknown, "", boolean>;
+    readonly viewStyle: EpPropFinalized<readonly [
+        StringConstructor,
+        ArrayConstructor,
+        ObjectConstructor
+    ], unknown, unknown, "", boolean>;
+    readonly noresize: BooleanConstructor;
+    readonly tag: EpPropFinalized<StringConstructor, unknown, unknown, "div", boolean>;
+    readonly always: BooleanConstructor;
+    readonly minSize: EpPropFinalized<NumberConstructor, unknown, unknown, 20, boolean>;
+    readonly tabindex: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, undefined, boolean>;
+    readonly id: StringConstructor;
+    readonly role: StringConstructor;
+}, {
+    /** @description scrollbar wrap ref */
+    wrapRef: Ref<HTMLDivElement | undefined>;
+    /** @description update scrollbar state manually */
+    update: () => void;
+    /** @description scrolls to a particular set of coordinates */
+    scrollTo: typeof scrollTo_2;
+    /** @description set distance to scroll top */
+    setScrollTop: (value: number) => void;
+    /** @description set distance to scroll left */
+    setScrollLeft: (value: number) => void;
+    /** @description handle scroll event */
+    handleScroll: () => void;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    scroll: (args_0: {
+        scrollTop: number;
+        scrollLeft: number;
+    }) => void;
+    "end-reached": (direction: ScrollbarDirection) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly ariaLabel: StringConstructor;
+    readonly ariaOrientation: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly distance: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly height: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, "", boolean>;
+    readonly maxHeight: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, "", boolean>;
+    readonly native: BooleanConstructor;
+    readonly wrapStyle: EpPropFinalized<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown, "", boolean>;
+    readonly wrapClass: EpPropFinalized<readonly [
+        StringConstructor,
+        ArrayConstructor
+    ], unknown, unknown, "", boolean>;
+    readonly viewClass: EpPropFinalized<readonly [
+        StringConstructor,
+        ArrayConstructor
+    ], unknown, unknown, "", boolean>;
+    readonly viewStyle: EpPropFinalized<readonly [
+        StringConstructor,
+        ArrayConstructor,
+        ObjectConstructor
+    ], unknown, unknown, "", boolean>;
+    readonly noresize: BooleanConstructor;
+    readonly tag: EpPropFinalized<StringConstructor, unknown, unknown, "div", boolean>;
+    readonly always: BooleanConstructor;
+    readonly minSize: EpPropFinalized<NumberConstructor, unknown, unknown, 20, boolean>;
+    readonly tabindex: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, undefined, boolean>;
+    readonly id: StringConstructor;
+    readonly role: StringConstructor;
+}>> & {
+    onScroll?: ((args_0: {
+        scrollTop: number;
+        scrollLeft: number;
+    }) => any) | undefined;
+    "onEnd-reached"?: ((direction: ScrollbarDirection) => any) | undefined;
+}, {
+    readonly tabindex: EpPropMergeType<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown>;
+    readonly height: EpPropMergeType<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown>;
+    readonly maxHeight: EpPropMergeType<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown>;
+    readonly always: boolean;
+    readonly minSize: number;
+    readonly distance: number;
+    readonly wrapStyle: StyleValue;
+    readonly wrapClass: EpPropMergeType<readonly [
+        StringConstructor,
+        ArrayConstructor
+    ], unknown, unknown>;
+    readonly viewClass: EpPropMergeType<readonly [
+        StringConstructor,
+        ArrayConstructor
+    ], unknown, unknown>;
+    readonly viewStyle: EpPropMergeType<readonly [
+        StringConstructor,
+        ArrayConstructor,
+        ObjectConstructor
+    ], unknown, unknown>;
+    readonly tag: string;
+    readonly native: boolean;
+    readonly noresize: boolean;
+}>;
+declare const __VLS_component_18: DefineComponent<{
     readonly modelValue: {
         readonly type: PropType<Date>;
         readonly required: false;
@@ -454,7 +947,7 @@ declare const __VLS_component_16: DefineComponent<{
     "onUpdate:modelValue"?: ((value: Date) => any) | undefined;
     onInput?: ((value: Date) => any) | undefined;
 }, {}>;
-declare const __VLS_component_17: DefineComponent<{
+declare const __VLS_component_19: DefineComponent<{
     readonly selectedDay: {
         readonly type: PropType<Dayjs>;
         readonly required: false;
@@ -518,7 +1011,49 @@ declare const __VLS_component_17: DefineComponent<{
 }>> & {
     onPick?: ((value: Dayjs) => any) | undefined;
 }, {}>;
-declare const __VLS_component_18: DefineComponent<{
+declare const __VLS_component_2: DefineComponent<{
+    readonly showAfter: NumberConstructor;
+    readonly hideAfter: EpPropFinalized<NumberConstructor, unknown, unknown, 200, boolean>;
+    readonly autoClose: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly description: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly type: EpPropFinalized<StringConstructor, "error" | "primary" | "success" | "warning" | "info", unknown, "info", boolean>;
+    readonly closable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly closeText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly showIcon: BooleanConstructor;
+    readonly center: BooleanConstructor;
+    readonly effect: EpPropFinalized<StringConstructor, "dark" | "light", unknown, "light", boolean>;
+}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    open: () => void;
+    close: (evt?: Event | undefined) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly showAfter: NumberConstructor;
+    readonly hideAfter: EpPropFinalized<NumberConstructor, unknown, unknown, 200, boolean>;
+    readonly autoClose: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly description: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly type: EpPropFinalized<StringConstructor, "error" | "primary" | "success" | "warning" | "info", unknown, "info", boolean>;
+    readonly closable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly closeText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly showIcon: BooleanConstructor;
+    readonly center: BooleanConstructor;
+    readonly effect: EpPropFinalized<StringConstructor, "dark" | "light", unknown, "light", boolean>;
+}>> & {
+    onOpen?: (() => any) | undefined;
+    onClose?: ((evt?: Event | undefined) => any) | undefined;
+}, {
+    readonly title: string;
+    readonly center: boolean;
+    readonly type: EpPropMergeType<StringConstructor, "error" | "primary" | "success" | "warning" | "info", unknown>;
+    readonly description: string;
+    readonly effect: EpPropMergeType<StringConstructor, "dark" | "light", unknown>;
+    readonly hideAfter: number;
+    readonly autoClose: number;
+    readonly closable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly closeText: string;
+    readonly showIcon: boolean;
+}>;
+declare const __VLS_component_20: DefineComponent<{
     readonly header: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly footer: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly bodyStyle: EpPropFinalized<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown, "", boolean>;
@@ -540,7 +1075,7 @@ declare const __VLS_component_18: DefineComponent<{
     readonly bodyStyle: StyleValue;
     readonly shadow: EpPropMergeType<StringConstructor, "always" | "never" | "hover", unknown>;
 }>;
-declare const __VLS_component_19: DefineComponent<{
+declare const __VLS_component_21: DefineComponent<{
     readonly initialIndex: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
     readonly height: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly trigger: EpPropFinalized<StringConstructor, "click" | "hover", unknown, "hover", boolean>;
@@ -596,49 +1131,7 @@ declare const __VLS_component_19: DefineComponent<{
     readonly pauseOnHover: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly motionBlur: boolean;
 }>;
-declare const __VLS_component_2: DefineComponent<{
-    readonly showAfter: NumberConstructor;
-    readonly hideAfter: EpPropFinalized<NumberConstructor, unknown, unknown, 200, boolean>;
-    readonly autoClose: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly description: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly type: EpPropFinalized<StringConstructor, "error" | "primary" | "success" | "warning" | "info", unknown, "info", boolean>;
-    readonly closable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly closeText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly showIcon: BooleanConstructor;
-    readonly center: BooleanConstructor;
-    readonly effect: EpPropFinalized<StringConstructor, "dark" | "light", unknown, "light", boolean>;
-}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    open: () => void;
-    close: (evt?: Event | undefined) => void;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly showAfter: NumberConstructor;
-    readonly hideAfter: EpPropFinalized<NumberConstructor, unknown, unknown, 200, boolean>;
-    readonly autoClose: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly description: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly type: EpPropFinalized<StringConstructor, "error" | "primary" | "success" | "warning" | "info", unknown, "info", boolean>;
-    readonly closable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly closeText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly showIcon: BooleanConstructor;
-    readonly center: BooleanConstructor;
-    readonly effect: EpPropFinalized<StringConstructor, "dark" | "light", unknown, "light", boolean>;
-}>> & {
-    onOpen?: (() => any) | undefined;
-    onClose?: ((evt?: Event | undefined) => any) | undefined;
-}, {
-    readonly title: string;
-    readonly center: boolean;
-    readonly type: EpPropMergeType<StringConstructor, "error" | "primary" | "success" | "warning" | "info", unknown>;
-    readonly description: string;
-    readonly effect: EpPropMergeType<StringConstructor, "dark" | "light", unknown>;
-    readonly hideAfter: number;
-    readonly autoClose: number;
-    readonly closable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly closeText: string;
-    readonly showIcon: boolean;
-}>;
-declare const __VLS_component_20: DefineComponent<{
+declare const __VLS_component_22: DefineComponent<{
     readonly name: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly label: EpPropFinalized<readonly [
         StringConstructor,
@@ -657,7 +1150,7 @@ declare const __VLS_component_20: DefineComponent<{
     ], unknown, unknown>;
     readonly name: string;
 }>;
-declare const __VLS_component_21: DefineComponent<{
+declare const __VLS_component_23: DefineComponent<{
     emptyValues: ArrayConstructor;
     valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
     size: {
@@ -1086,20 +1579,20 @@ declare const __VLS_component_21: DefineComponent<{
     clearable: boolean;
     validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     debounce: number;
-    checkOnClickNode: boolean;
-    showPrefix: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    filterable: boolean;
     filterMethod: (node: CascaderNode, keyword: string) => boolean;
-    showAllLevels: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    collapseTags: boolean;
+    filterable: boolean;
     maxCollapseTags: number;
-    collapseTagsTooltip: boolean;
-    beforeFilter: (value: string) => boolean | Promise<any>;
     tagType: EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
     tagEffect: EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>;
+    collapseTags: boolean;
+    collapseTagsTooltip: boolean;
+    checkOnClickNode: boolean;
+    showPrefix: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    showAllLevels: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    beforeFilter: (value: string) => boolean | Promise<any>;
     showCheckedStrategy: string;
 }>;
-declare const __VLS_component_22: DefineComponent<{
+declare const __VLS_component_24: DefineComponent<{
     border: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
     renderLabel: {
         readonly type: PropType<RenderLabel>;
@@ -1284,7 +1777,7 @@ declare const __VLS_component_22: DefineComponent<{
     props: CascaderProps;
     options: CascaderOption[];
 }>;
-declare const __VLS_component_23: DefineComponent<{
+declare const __VLS_component_25: DefineComponent<{
     nodes: {
         type: PropType<CascaderNode[]>;
         required: true;
@@ -1303,7 +1796,7 @@ declare const __VLS_component_23: DefineComponent<{
         required: true;
     };
 }>>, {}>;
-declare const __VLS_component_24: DefineComponent<{
+declare const __VLS_component_26: DefineComponent<{
     readonly checked: BooleanConstructor;
     readonly disabled: BooleanConstructor;
     readonly type: EpPropFinalized<StringConstructor, "primary" | "success" | "warning" | "info" | "danger", unknown, "primary", boolean>;
@@ -1322,269 +1815,269 @@ declare const __VLS_component_24: DefineComponent<{
     readonly type: EpPropMergeType<StringConstructor, "primary" | "success" | "warning" | "info" | "danger", unknown>;
     readonly checked: boolean;
 }>;
-declare const __VLS_component_25: DefineComponent<{
-    ariaControls: StringConstructor;
-    modelValue: {
-        type: (BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    label: {
-        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    value: {
-        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    indeterminate: BooleanConstructor;
-    disabled: BooleanConstructor;
-    isShow: BooleanConstructor;
-    checked: BooleanConstructor;
-    name: {
-        type: StringConstructor;
-        default: undefined;
-    };
-    trueValue: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    falseValue: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    trueLabel: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    falseLabel: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    id: {
-        type: StringConstructor;
-        default: undefined;
-    };
-    border: BooleanConstructor;
-    size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    tabindex: (NumberConstructor | StringConstructor)[];
-    validateEvent: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    "update:modelValue": (val: CheckboxValueType) => void;
-    change: (val: CheckboxValueType) => void;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    ariaControls: StringConstructor;
-    modelValue: {
-        type: (BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    label: {
-        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    value: {
-        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    indeterminate: BooleanConstructor;
-    disabled: BooleanConstructor;
-    isShow: BooleanConstructor;
-    checked: BooleanConstructor;
-    name: {
-        type: StringConstructor;
-        default: undefined;
-    };
-    trueValue: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    falseValue: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    trueLabel: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    falseLabel: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    id: {
-        type: StringConstructor;
-        default: undefined;
-    };
-    border: BooleanConstructor;
-    size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    tabindex: (NumberConstructor | StringConstructor)[];
-    validateEvent: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-}>> & {
-    "onUpdate:modelValue"?: ((val: CheckboxValueType) => any) | undefined;
-    onChange?: ((val: CheckboxValueType) => any) | undefined;
-}, {
-    label: string | number | boolean | Record<string, any>;
-    disabled: boolean;
-    border: boolean;
-    value: string | number | boolean | Record<string, any>;
-    id: string;
-    name: string;
-    modelValue: string | number | boolean;
-    validateEvent: boolean;
-    indeterminate: boolean;
-    isShow: boolean;
-    checked: boolean;
-    trueValue: string | number;
-    falseValue: string | number;
-    trueLabel: string | number;
-    falseLabel: string | number;
-}>;
-declare const __VLS_component_26: DefineComponent<{
-    ariaControls: StringConstructor;
-    modelValue: {
-        type: (BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    label: {
-        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    value: {
-        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    indeterminate: BooleanConstructor;
-    disabled: BooleanConstructor;
-    isShow: BooleanConstructor;
-    checked: BooleanConstructor;
-    name: {
-        type: StringConstructor;
-        default: undefined;
-    };
-    trueValue: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    falseValue: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    trueLabel: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    falseLabel: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    id: {
-        type: StringConstructor;
-        default: undefined;
-    };
-    border: BooleanConstructor;
-    size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    tabindex: (NumberConstructor | StringConstructor)[];
-    validateEvent: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    "update:modelValue": (val: CheckboxValueType) => void;
-    change: (val: CheckboxValueType) => void;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    ariaControls: StringConstructor;
-    modelValue: {
-        type: (BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    label: {
-        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    value: {
-        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    indeterminate: BooleanConstructor;
-    disabled: BooleanConstructor;
-    isShow: BooleanConstructor;
-    checked: BooleanConstructor;
-    name: {
-        type: StringConstructor;
-        default: undefined;
-    };
-    trueValue: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    falseValue: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    trueLabel: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    falseLabel: {
-        type: (NumberConstructor | StringConstructor)[];
-        default: undefined;
-    };
-    id: {
-        type: StringConstructor;
-        default: undefined;
-    };
-    border: BooleanConstructor;
-    size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    tabindex: (NumberConstructor | StringConstructor)[];
-    validateEvent: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-}>> & {
-    "onUpdate:modelValue"?: ((val: CheckboxValueType) => any) | undefined;
-    onChange?: ((val: CheckboxValueType) => any) | undefined;
-}, {
-    label: string | number | boolean | Record<string, any>;
-    disabled: boolean;
-    border: boolean;
-    value: string | number | boolean | Record<string, any>;
-    id: string;
-    name: string;
-    modelValue: string | number | boolean;
-    validateEvent: boolean;
-    indeterminate: boolean;
-    isShow: boolean;
-    checked: boolean;
-    trueValue: string | number;
-    falseValue: string | number;
-    trueLabel: string | number;
-    falseLabel: string | number;
-}>;
 declare const __VLS_component_27: DefineComponent<{
+    ariaControls: StringConstructor;
+    modelValue: {
+        type: (BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    label: {
+        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    value: {
+        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    indeterminate: BooleanConstructor;
+    disabled: BooleanConstructor;
+    isShow: BooleanConstructor;
+    checked: BooleanConstructor;
+    name: {
+        type: StringConstructor;
+        default: undefined;
+    };
+    trueValue: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    falseValue: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    trueLabel: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    falseLabel: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    id: {
+        type: StringConstructor;
+        default: undefined;
+    };
+    border: BooleanConstructor;
+    size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    tabindex: (NumberConstructor | StringConstructor)[];
+    validateEvent: {
+        type: BooleanConstructor;
+        default: boolean;
+    };
+}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    "update:modelValue": (val: CheckboxValueType) => void;
+    change: (val: CheckboxValueType) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    ariaControls: StringConstructor;
+    modelValue: {
+        type: (BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    label: {
+        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    value: {
+        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    indeterminate: BooleanConstructor;
+    disabled: BooleanConstructor;
+    isShow: BooleanConstructor;
+    checked: BooleanConstructor;
+    name: {
+        type: StringConstructor;
+        default: undefined;
+    };
+    trueValue: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    falseValue: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    trueLabel: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    falseLabel: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    id: {
+        type: StringConstructor;
+        default: undefined;
+    };
+    border: BooleanConstructor;
+    size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    tabindex: (NumberConstructor | StringConstructor)[];
+    validateEvent: {
+        type: BooleanConstructor;
+        default: boolean;
+    };
+}>> & {
+    "onUpdate:modelValue"?: ((val: CheckboxValueType) => any) | undefined;
+    onChange?: ((val: CheckboxValueType) => any) | undefined;
+}, {
+    label: string | number | boolean | Record<string, any>;
+    disabled: boolean;
+    border: boolean;
+    value: string | number | boolean | Record<string, any>;
+    id: string;
+    name: string;
+    modelValue: string | number | boolean;
+    validateEvent: boolean;
+    indeterminate: boolean;
+    isShow: boolean;
+    checked: boolean;
+    trueValue: string | number;
+    falseValue: string | number;
+    trueLabel: string | number;
+    falseLabel: string | number;
+}>;
+declare const __VLS_component_28: DefineComponent<{
+    ariaControls: StringConstructor;
+    modelValue: {
+        type: (BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    label: {
+        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    value: {
+        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    indeterminate: BooleanConstructor;
+    disabled: BooleanConstructor;
+    isShow: BooleanConstructor;
+    checked: BooleanConstructor;
+    name: {
+        type: StringConstructor;
+        default: undefined;
+    };
+    trueValue: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    falseValue: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    trueLabel: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    falseLabel: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    id: {
+        type: StringConstructor;
+        default: undefined;
+    };
+    border: BooleanConstructor;
+    size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    tabindex: (NumberConstructor | StringConstructor)[];
+    validateEvent: {
+        type: BooleanConstructor;
+        default: boolean;
+    };
+}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    "update:modelValue": (val: CheckboxValueType) => void;
+    change: (val: CheckboxValueType) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    ariaControls: StringConstructor;
+    modelValue: {
+        type: (BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    label: {
+        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    value: {
+        type: (ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    indeterminate: BooleanConstructor;
+    disabled: BooleanConstructor;
+    isShow: BooleanConstructor;
+    checked: BooleanConstructor;
+    name: {
+        type: StringConstructor;
+        default: undefined;
+    };
+    trueValue: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    falseValue: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    trueLabel: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    falseLabel: {
+        type: (NumberConstructor | StringConstructor)[];
+        default: undefined;
+    };
+    id: {
+        type: StringConstructor;
+        default: undefined;
+    };
+    border: BooleanConstructor;
+    size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    tabindex: (NumberConstructor | StringConstructor)[];
+    validateEvent: {
+        type: BooleanConstructor;
+        default: boolean;
+    };
+}>> & {
+    "onUpdate:modelValue"?: ((val: CheckboxValueType) => any) | undefined;
+    onChange?: ((val: CheckboxValueType) => any) | undefined;
+}, {
+    label: string | number | boolean | Record<string, any>;
+    disabled: boolean;
+    border: boolean;
+    value: string | number | boolean | Record<string, any>;
+    id: string;
+    name: string;
+    modelValue: string | number | boolean;
+    validateEvent: boolean;
+    indeterminate: boolean;
+    isShow: boolean;
+    checked: boolean;
+    trueValue: string | number;
+    falseValue: string | number;
+    trueLabel: string | number;
+    falseLabel: string | number;
+}>;
+declare const __VLS_component_29: DefineComponent<{
     readonly ariaLabel: StringConstructor;
     readonly modelValue: EpPropFinalized<(new (...args: any[]) => CheckboxGroupValueType) | (() => CheckboxGroupValueType) | ((new (...args: any[]) => CheckboxGroupValueType) | (() => CheckboxGroupValueType))[], unknown, unknown, () => never[], boolean>;
     readonly disabled: BooleanConstructor;
@@ -1689,78 +2182,6 @@ declare const __VLS_component_27: DefineComponent<{
     readonly modelValue: CheckboxGroupValueType;
     readonly validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly tag: string;
-}>;
-declare const __VLS_component_28: DefineComponent<{
-    readonly tag: EpPropFinalized<StringConstructor, unknown, unknown, "div", boolean>;
-    readonly span: EpPropFinalized<NumberConstructor, unknown, unknown, 24, boolean>;
-    readonly offset: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly pull: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly push: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly xs: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly sm: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly md: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly lg: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly xl: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
-}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly tag: EpPropFinalized<StringConstructor, unknown, unknown, "div", boolean>;
-    readonly span: EpPropFinalized<NumberConstructor, unknown, unknown, 24, boolean>;
-    readonly offset: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly pull: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly push: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly xs: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly sm: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly md: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly lg: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly xl: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
-}>>, {
-    readonly span: number;
-    readonly push: number;
-    readonly offset: number;
-    readonly tag: string;
-    readonly pull: number;
-    readonly xs: EpPropMergeType<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown>;
-    readonly sm: EpPropMergeType<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown>;
-    readonly md: EpPropMergeType<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown>;
-    readonly lg: EpPropMergeType<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown>;
-    readonly xl: EpPropMergeType<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown>;
-}>;
-declare const __VLS_component_29: DefineComponent<{
-    readonly accordion: BooleanConstructor;
-    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue) | ((new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue))[], unknown, unknown, () => [
-    ], boolean>;
-    readonly expandIconPosition: EpPropFinalized<(new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType) | ((new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType))[], unknown, unknown, "right", boolean>;
-    readonly beforeCollapse: {
-        readonly type: PropType<(name: CollapseActiveName) => Awaitable<boolean>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-}, {
-    /** @description active names */
-    activeNames: Ref<(string | number)[]>;
-    /** @description set active names */
-    setActiveNames: (_activeNames: CollapseActiveName[]) => void;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    "update:modelValue": (value: CollapseModelValue) => void;
-    change: (value: CollapseModelValue) => void;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly accordion: BooleanConstructor;
-    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue) | ((new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue))[], unknown, unknown, () => [
-    ], boolean>;
-    readonly expandIconPosition: EpPropFinalized<(new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType) | ((new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType))[], unknown, unknown, "right", boolean>;
-    readonly beforeCollapse: {
-        readonly type: PropType<(name: CollapseActiveName) => Awaitable<boolean>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-}>> & {
-    "onUpdate:modelValue"?: ((value: CollapseModelValue) => any) | undefined;
-    onChange?: ((value: CollapseModelValue) => any) | undefined;
-}, {
-    readonly modelValue: EpPropMergeType<(new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue) | ((new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue))[], unknown, unknown>;
-    readonly expandIconPosition: EpPropMergeType<(new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType) | ((new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType))[], unknown, unknown>;
-    readonly accordion: boolean;
 }>;
 declare const __VLS_component_3: DefineComponent<{
     readonly valueKey: EpPropFinalized<StringConstructor, unknown, unknown, "value", boolean>;
@@ -2355,6 +2776,78 @@ declare const __VLS_component_3: DefineComponent<{
     readonly fitInputWidth: boolean;
 }>;
 declare const __VLS_component_30: DefineComponent<{
+    readonly tag: EpPropFinalized<StringConstructor, unknown, unknown, "div", boolean>;
+    readonly span: EpPropFinalized<NumberConstructor, unknown, unknown, 24, boolean>;
+    readonly offset: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly pull: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly push: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly xs: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly sm: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly md: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly lg: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly xl: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
+}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly tag: EpPropFinalized<StringConstructor, unknown, unknown, "div", boolean>;
+    readonly span: EpPropFinalized<NumberConstructor, unknown, unknown, 24, boolean>;
+    readonly offset: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly pull: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly push: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly xs: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly sm: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly md: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly lg: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly xl: EpPropFinalized<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown, () => Mutable<{}>, boolean>;
+}>>, {
+    readonly span: number;
+    readonly push: number;
+    readonly offset: number;
+    readonly tag: string;
+    readonly pull: number;
+    readonly xs: EpPropMergeType<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown>;
+    readonly sm: EpPropMergeType<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown>;
+    readonly md: EpPropMergeType<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown>;
+    readonly lg: EpPropMergeType<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown>;
+    readonly xl: EpPropMergeType<(new (...args: any[]) => number | ColSizeObject) | (() => ColSize) | ((new (...args: any[]) => number | ColSizeObject) | (() => ColSize))[], unknown, unknown>;
+}>;
+declare const __VLS_component_31: DefineComponent<{
+    readonly accordion: BooleanConstructor;
+    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue) | ((new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue))[], unknown, unknown, () => [
+    ], boolean>;
+    readonly expandIconPosition: EpPropFinalized<(new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType) | ((new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType))[], unknown, unknown, "right", boolean>;
+    readonly beforeCollapse: {
+        readonly type: PropType<(name: CollapseActiveName) => Awaitable<boolean>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+}, {
+    /** @description active names */
+    activeNames: Ref<(string | number)[]>;
+    /** @description set active names */
+    setActiveNames: (_activeNames: CollapseActiveName[]) => void;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    "update:modelValue": (value: CollapseModelValue) => void;
+    change: (value: CollapseModelValue) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly accordion: BooleanConstructor;
+    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue) | ((new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue))[], unknown, unknown, () => [
+    ], boolean>;
+    readonly expandIconPosition: EpPropFinalized<(new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType) | ((new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType))[], unknown, unknown, "right", boolean>;
+    readonly beforeCollapse: {
+        readonly type: PropType<(name: CollapseActiveName) => Awaitable<boolean>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+}>> & {
+    "onUpdate:modelValue"?: ((value: CollapseModelValue) => any) | undefined;
+    onChange?: ((value: CollapseModelValue) => any) | undefined;
+}, {
+    readonly modelValue: EpPropMergeType<(new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue) | ((new (...args: any[]) => string | number | CollapseActiveName[]) | (() => CollapseModelValue))[], unknown, unknown>;
+    readonly expandIconPosition: EpPropMergeType<(new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType) | ((new (...args: any[]) => "left" | "right") | (() => CollapseIconPositionType))[], unknown, unknown>;
+    readonly accordion: boolean;
+}>;
+declare const __VLS_component_32: DefineComponent<{
     readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly name: EpPropFinalized<(new (...args: any[]) => string | number) | (() => CollapseActiveName) | ((new (...args: any[]) => string | number) | (() => CollapseActiveName))[], unknown, unknown, undefined, boolean>;
     readonly icon: {
@@ -2382,8 +2875,8 @@ declare const __VLS_component_30: DefineComponent<{
     readonly disabled: boolean;
     readonly name: EpPropMergeType<(new (...args: any[]) => string | number) | (() => CollapseActiveName) | ((new (...args: any[]) => string | number) | (() => CollapseActiveName))[], unknown, unknown>;
 }>;
-declare const __VLS_component_31: DefineComponent<{}, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, EmitsOptions, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{}>>, {}>;
-declare const __VLS_component_32: DefineComponent<{
+declare const __VLS_component_33: DefineComponent<{}, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, EmitsOptions, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{}>>, {}>;
+declare const __VLS_component_34: DefineComponent<{
     readonly direction: {
         readonly type: PropType<EpPropMergeType<StringConstructor, "horizontal" | "vertical", unknown>>;
         readonly required: false;
@@ -2398,7 +2891,7 @@ declare const __VLS_component_32: DefineComponent<{
         __epPropKey: true;
     };
 }>>, {}>;
-declare const __VLS_component_33: DefineComponent<{
+declare const __VLS_component_35: DefineComponent<{
     /**
     * @description width of the side section
     */
@@ -2417,7 +2910,7 @@ declare const __VLS_component_33: DefineComponent<{
 }>>, {
     width: string;
 }>;
-declare const __VLS_component_34: DefineComponent<{
+declare const __VLS_component_36: DefineComponent<{
     /**
     * @description height of the footer
     */
@@ -2436,27 +2929,27 @@ declare const __VLS_component_34: DefineComponent<{
 }>>, {
     height: string;
 }>;
-declare const __VLS_component_35: DefineComponent<{
-    /**
-    * @description height of the header
-    */
-    height: {
-        type: StringConstructor;
-        default: null;
-    };
-}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    /**
-    * @description height of the header
-    */
-    height: {
-        type: StringConstructor;
-        default: null;
-    };
-}>>, {
-    height: string;
-}>;
-declare const __VLS_component_36: DefineComponent<{}, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, EmitsOptions, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{}>>, {}>;
 declare const __VLS_component_37: DefineComponent<{
+    /**
+    * @description height of the header
+    */
+    height: {
+        type: StringConstructor;
+        default: null;
+    };
+}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    /**
+    * @description height of the header
+    */
+    height: {
+        type: StringConstructor;
+        default: null;
+    };
+}>>, {
+    height: string;
+}>;
+declare const __VLS_component_38: DefineComponent<{}, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, EmitsOptions, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{}>>, {}>;
+declare const __VLS_component_39: DefineComponent<{
     readonly format: EpPropFinalized<StringConstructor, unknown, unknown, "HH:mm:ss", boolean>;
     readonly prefix: StringConstructor;
     readonly suffix: StringConstructor;
@@ -2494,224 +2987,6 @@ declare const __VLS_component_37: DefineComponent<{
 }, {
     readonly value: EpPropMergeType<(new (...args: any[]) => number | Dayjs) | (() => number | Dayjs) | ((new (...args: any[]) => number | Dayjs) | (() => number | Dayjs))[], unknown, unknown>;
     readonly format: string;
-}>;
-declare const __VLS_component_38: DefineComponent<{
-    readonly border: BooleanConstructor;
-    readonly column: EpPropFinalized<NumberConstructor, unknown, unknown, 3, boolean>;
-    readonly direction: EpPropFinalized<StringConstructor, "horizontal" | "vertical", unknown, "horizontal", boolean>;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly extra: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly labelWidth: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, "", boolean>;
-}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly border: BooleanConstructor;
-    readonly column: EpPropFinalized<NumberConstructor, unknown, unknown, 3, boolean>;
-    readonly direction: EpPropFinalized<StringConstructor, "horizontal" | "vertical", unknown, "horizontal", boolean>;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly extra: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly labelWidth: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, "", boolean>;
-}>>, {
-    readonly title: string;
-    readonly direction: EpPropMergeType<StringConstructor, "horizontal" | "vertical", unknown>;
-    readonly border: boolean;
-    readonly column: number;
-    readonly labelWidth: EpPropMergeType<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown>;
-    readonly extra: string;
-}>;
-declare const __VLS_component_39: DefineComponent<{
-    readonly loading: BooleanConstructor;
-    readonly appendToBody: BooleanConstructor;
-    readonly appendTo: EpPropFinalized<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown, "body", boolean>;
-    readonly beforeClose: {
-        readonly type: PropType<DialogBeforeCloseFn>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly destroyOnClose: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly closeOnClickModal: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly closeOnPressEscape: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly lockScroll: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly modal: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly modalPenetrable: BooleanConstructor;
-    readonly openDelay: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly closeDelay: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly top: {
-        readonly type: PropType<string>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly modelValue: BooleanConstructor;
-    readonly modalClass: StringConstructor;
-    readonly headerClass: StringConstructor;
-    readonly bodyClass: StringConstructor;
-    readonly footerClass: StringConstructor;
-    readonly width: {
-        readonly type: PropType<EpPropMergeType<readonly [
-            StringConstructor,
-            NumberConstructor
-        ], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly zIndex: {
-        readonly type: PropType<number>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly trapFocus: BooleanConstructor;
-    readonly headerAriaLevel: EpPropFinalized<StringConstructor, unknown, unknown, "2", boolean>;
-    readonly transition: EpPropFinalized<(new (...args: any[]) => string | TransitionProps) | (() => DialogTransition) | ((new (...args: any[]) => string | TransitionProps) | (() => DialogTransition))[], unknown, unknown, undefined, boolean>;
-    readonly center: BooleanConstructor;
-    readonly alignCenter: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
-    readonly closeIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly draggable: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
-    readonly overflow: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
-    readonly fullscreen: BooleanConstructor;
-    readonly showClose: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly headerBackgroundColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly headerType: EpPropFinalized<(new (...args: any[]) => HeaderType) | (() => HeaderType) | ((new (...args: any[]) => HeaderType) | (() => HeaderType))[], unknown, unknown, "", boolean>;
-    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly ariaLevel: EpPropFinalized<StringConstructor, unknown, unknown, "2", boolean>;
-}, {
-    /** @description whether the dialog is visible */
-    visible: Ref<boolean>;
-    dialogContentRef: Ref<any>;
-    resetPosition: () => void;
-    handleClose: () => void;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    "update:modelValue": (value: boolean) => void;
-    open: () => void;
-    close: () => void;
-    opened: () => void;
-    closed: () => void;
-    openAutoFocus: () => void;
-    closeAutoFocus: () => void;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly loading: BooleanConstructor;
-    readonly appendToBody: BooleanConstructor;
-    readonly appendTo: EpPropFinalized<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown, "body", boolean>;
-    readonly beforeClose: {
-        readonly type: PropType<DialogBeforeCloseFn>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly destroyOnClose: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly closeOnClickModal: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly closeOnPressEscape: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly lockScroll: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly modal: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly modalPenetrable: BooleanConstructor;
-    readonly openDelay: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly closeDelay: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly top: {
-        readonly type: PropType<string>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly modelValue: BooleanConstructor;
-    readonly modalClass: StringConstructor;
-    readonly headerClass: StringConstructor;
-    readonly bodyClass: StringConstructor;
-    readonly footerClass: StringConstructor;
-    readonly width: {
-        readonly type: PropType<EpPropMergeType<readonly [
-            StringConstructor,
-            NumberConstructor
-        ], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly zIndex: {
-        readonly type: PropType<number>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly trapFocus: BooleanConstructor;
-    readonly headerAriaLevel: EpPropFinalized<StringConstructor, unknown, unknown, "2", boolean>;
-    readonly transition: EpPropFinalized<(new (...args: any[]) => string | TransitionProps) | (() => DialogTransition) | ((new (...args: any[]) => string | TransitionProps) | (() => DialogTransition))[], unknown, unknown, undefined, boolean>;
-    readonly center: BooleanConstructor;
-    readonly alignCenter: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
-    readonly closeIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly draggable: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
-    readonly overflow: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
-    readonly fullscreen: BooleanConstructor;
-    readonly showClose: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly headerBackgroundColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly headerType: EpPropFinalized<(new (...args: any[]) => HeaderType) | (() => HeaderType) | ((new (...args: any[]) => HeaderType) | (() => HeaderType))[], unknown, unknown, "", boolean>;
-    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly ariaLevel: EpPropFinalized<StringConstructor, unknown, unknown, "2", boolean>;
-}>> & {
-    "onUpdate:modelValue"?: ((value: boolean) => any) | undefined;
-    onOpen?: (() => any) | undefined;
-    onClose?: (() => any) | undefined;
-    onOpened?: (() => any) | undefined;
-    onClosed?: (() => any) | undefined;
-    onOpenAutoFocus?: (() => any) | undefined;
-    onCloseAutoFocus?: (() => any) | undefined;
-}, {
-    readonly title: string;
-    readonly center: boolean;
-    readonly overflow: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly transition: EpPropMergeType<(new (...args: any[]) => string | TransitionProps) | (() => DialogTransition) | ((new (...args: any[]) => string | TransitionProps) | (() => DialogTransition))[], unknown, unknown>;
-    readonly loading: boolean;
-    readonly modelValue: boolean;
-    readonly ariaLevel: string;
-    readonly appendTo: EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>;
-    readonly closeOnClickModal: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly modal: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly alignCenter: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly draggable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly showClose: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly headerBackgroundColor: string;
-    readonly headerType: EpPropMergeType<(new (...args: any[]) => HeaderType) | (() => HeaderType) | ((new (...args: any[]) => HeaderType) | (() => HeaderType))[], unknown, unknown>;
-    readonly fullscreen: boolean;
-    readonly destroyOnClose: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly closeOnPressEscape: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly lockScroll: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly openDelay: number;
-    readonly closeDelay: number;
-    readonly headerAriaLevel: string;
-    readonly appendToBody: boolean;
-    readonly modalPenetrable: boolean;
-    readonly trapFocus: boolean;
 }>;
 declare const __VLS_component_4: DefineComponent<{
     readonly inputmode: EpPropFinalized<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown, undefined, boolean>;
@@ -3031,6 +3306,224 @@ declare const __VLS_component_4: DefineComponent<{
     readonly autofocus: boolean;
 }>;
 declare const __VLS_component_40: DefineComponent<{
+    readonly border: BooleanConstructor;
+    readonly column: EpPropFinalized<NumberConstructor, unknown, unknown, 3, boolean>;
+    readonly direction: EpPropFinalized<StringConstructor, "horizontal" | "vertical", unknown, "horizontal", boolean>;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly extra: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly labelWidth: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, "", boolean>;
+}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly border: BooleanConstructor;
+    readonly column: EpPropFinalized<NumberConstructor, unknown, unknown, 3, boolean>;
+    readonly direction: EpPropFinalized<StringConstructor, "horizontal" | "vertical", unknown, "horizontal", boolean>;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly extra: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly labelWidth: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, "", boolean>;
+}>>, {
+    readonly title: string;
+    readonly direction: EpPropMergeType<StringConstructor, "horizontal" | "vertical", unknown>;
+    readonly border: boolean;
+    readonly column: number;
+    readonly labelWidth: EpPropMergeType<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown>;
+    readonly extra: string;
+}>;
+declare const __VLS_component_41: DefineComponent<{
+    readonly loading: BooleanConstructor;
+    readonly appendToBody: BooleanConstructor;
+    readonly appendTo: EpPropFinalized<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown, "body", boolean>;
+    readonly beforeClose: {
+        readonly type: PropType<DialogBeforeCloseFn>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly destroyOnClose: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly closeOnClickModal: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly closeOnPressEscape: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly lockScroll: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly modal: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly modalPenetrable: BooleanConstructor;
+    readonly openDelay: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly closeDelay: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly top: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly modelValue: BooleanConstructor;
+    readonly modalClass: StringConstructor;
+    readonly headerClass: StringConstructor;
+    readonly bodyClass: StringConstructor;
+    readonly footerClass: StringConstructor;
+    readonly width: {
+        readonly type: PropType<EpPropMergeType<readonly [
+            StringConstructor,
+            NumberConstructor
+        ], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly zIndex: {
+        readonly type: PropType<number>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly trapFocus: BooleanConstructor;
+    readonly headerAriaLevel: EpPropFinalized<StringConstructor, unknown, unknown, "2", boolean>;
+    readonly transition: EpPropFinalized<(new (...args: any[]) => string | TransitionProps) | (() => DialogTransition) | ((new (...args: any[]) => string | TransitionProps) | (() => DialogTransition))[], unknown, unknown, undefined, boolean>;
+    readonly center: BooleanConstructor;
+    readonly alignCenter: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
+    readonly closeIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly draggable: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
+    readonly overflow: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
+    readonly fullscreen: BooleanConstructor;
+    readonly showClose: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly headerBackgroundColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly headerType: EpPropFinalized<(new (...args: any[]) => HeaderType) | (() => HeaderType) | ((new (...args: any[]) => HeaderType) | (() => HeaderType))[], unknown, unknown, "", boolean>;
+    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly ariaLevel: EpPropFinalized<StringConstructor, unknown, unknown, "2", boolean>;
+}, {
+    /** @description whether the dialog is visible */
+    visible: Ref<boolean>;
+    dialogContentRef: Ref<any>;
+    resetPosition: () => void;
+    handleClose: () => void;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    "update:modelValue": (value: boolean) => void;
+    open: () => void;
+    close: () => void;
+    opened: () => void;
+    closed: () => void;
+    openAutoFocus: () => void;
+    closeAutoFocus: () => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly loading: BooleanConstructor;
+    readonly appendToBody: BooleanConstructor;
+    readonly appendTo: EpPropFinalized<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown, "body", boolean>;
+    readonly beforeClose: {
+        readonly type: PropType<DialogBeforeCloseFn>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly destroyOnClose: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly closeOnClickModal: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly closeOnPressEscape: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly lockScroll: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly modal: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly modalPenetrable: BooleanConstructor;
+    readonly openDelay: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly closeDelay: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly top: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly modelValue: BooleanConstructor;
+    readonly modalClass: StringConstructor;
+    readonly headerClass: StringConstructor;
+    readonly bodyClass: StringConstructor;
+    readonly footerClass: StringConstructor;
+    readonly width: {
+        readonly type: PropType<EpPropMergeType<readonly [
+            StringConstructor,
+            NumberConstructor
+        ], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly zIndex: {
+        readonly type: PropType<number>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly trapFocus: BooleanConstructor;
+    readonly headerAriaLevel: EpPropFinalized<StringConstructor, unknown, unknown, "2", boolean>;
+    readonly transition: EpPropFinalized<(new (...args: any[]) => string | TransitionProps) | (() => DialogTransition) | ((new (...args: any[]) => string | TransitionProps) | (() => DialogTransition))[], unknown, unknown, undefined, boolean>;
+    readonly center: BooleanConstructor;
+    readonly alignCenter: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
+    readonly closeIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly draggable: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
+    readonly overflow: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
+    readonly fullscreen: BooleanConstructor;
+    readonly showClose: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly headerBackgroundColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly headerType: EpPropFinalized<(new (...args: any[]) => HeaderType) | (() => HeaderType) | ((new (...args: any[]) => HeaderType) | (() => HeaderType))[], unknown, unknown, "", boolean>;
+    readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly ariaLevel: EpPropFinalized<StringConstructor, unknown, unknown, "2", boolean>;
+}>> & {
+    "onUpdate:modelValue"?: ((value: boolean) => any) | undefined;
+    onOpen?: (() => any) | undefined;
+    onClose?: (() => any) | undefined;
+    onOpened?: (() => any) | undefined;
+    onClosed?: (() => any) | undefined;
+    onOpenAutoFocus?: (() => any) | undefined;
+    onCloseAutoFocus?: (() => any) | undefined;
+}, {
+    readonly title: string;
+    readonly center: boolean;
+    readonly overflow: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly transition: EpPropMergeType<(new (...args: any[]) => string | TransitionProps) | (() => DialogTransition) | ((new (...args: any[]) => string | TransitionProps) | (() => DialogTransition))[], unknown, unknown>;
+    readonly loading: boolean;
+    readonly modelValue: boolean;
+    readonly ariaLevel: string;
+    readonly appendTo: EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>;
+    readonly closeOnClickModal: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly modal: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly alignCenter: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly draggable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly showClose: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly headerBackgroundColor: string;
+    readonly headerType: EpPropMergeType<(new (...args: any[]) => HeaderType) | (() => HeaderType) | ((new (...args: any[]) => HeaderType) | (() => HeaderType))[], unknown, unknown>;
+    readonly fullscreen: boolean;
+    readonly destroyOnClose: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly closeOnPressEscape: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly lockScroll: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly openDelay: number;
+    readonly closeDelay: number;
+    readonly headerAriaLevel: string;
+    readonly appendToBody: boolean;
+    readonly modalPenetrable: boolean;
+    readonly trapFocus: boolean;
+}>;
+declare const __VLS_component_42: DefineComponent<{
     readonly direction: EpPropFinalized<StringConstructor, "horizontal" | "vertical", unknown, "horizontal", boolean>;
     readonly contentPosition: EpPropFinalized<StringConstructor, "center" | "left" | "right", unknown, "center", boolean>;
     readonly borderStyle: EpPropFinalized<(new (...args: any[]) => string) | (() => string) | ((new (...args: any[]) => string) | (() => string))[], unknown, unknown, "solid", boolean>;
@@ -3046,7 +3539,7 @@ declare const __VLS_component_40: DefineComponent<{
     readonly margin: string;
     readonly contentPosition: EpPropMergeType<StringConstructor, "center" | "left" | "right", unknown>;
 }>;
-declare const __VLS_component_41: DefineComponent<{
+declare const __VLS_component_43: DefineComponent<{
     readonly direction: EpPropFinalized<StringConstructor, "ltr" | "rtl" | "ttb" | "btt", unknown, "rtl", boolean>;
     readonly resizable: BooleanConstructor;
     readonly loading: BooleanConstructor;
@@ -3239,11 +3732,11 @@ declare const __VLS_component_41: DefineComponent<{
     readonly appendToBody: boolean;
     readonly modalPenetrable: boolean;
     readonly trapFocus: boolean;
+    readonly resizable: boolean;
     readonly withHeader: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly modalFade: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly resizable: boolean;
 }>;
-declare const __VLS_component_42: DefineComponent<{
+declare const __VLS_component_44: DefineComponent<{
     readonly image: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly imageSize: NumberConstructor;
     readonly description: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
@@ -3255,7 +3748,7 @@ declare const __VLS_component_42: DefineComponent<{
     readonly image: string;
     readonly description: string;
 }>;
-declare const __VLS_component_43: DefineComponent<{
+declare const __VLS_component_45: DefineComponent<{
     readonly model: ObjectConstructor;
     readonly rules: {
         readonly type: PropType<Partial<Record<string, Arrayable<FormItemRule>>>>;
@@ -3943,7 +4436,7 @@ declare const __VLS_component_43: DefineComponent<{
     readonly hideRequiredAsterisk: boolean;
     readonly scrollToError: boolean;
 }>;
-declare const __VLS_component_44: DefineComponent<{
+declare const __VLS_component_46: DefineComponent<{
     readonly alwaysShowError: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
     readonly label: StringConstructor;
     readonly labelWidth: EpPropFinalized<readonly [
@@ -4053,7 +4546,7 @@ declare const __VLS_component_44: DefineComponent<{
     readonly inlineMessage: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly showMessage: boolean;
 }>;
-declare const __VLS_component_45: DefineComponent<{
+declare const __VLS_component_47: DefineComponent<{
     readonly size: {
         readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown>>;
         readonly required: false;
@@ -4080,7 +4573,7 @@ declare const __VLS_component_45: DefineComponent<{
         __epPropKey: true;
     };
 }>>, {}>;
-declare const __VLS_component_46: DefineComponent<{
+declare const __VLS_component_48: DefineComponent<{
     readonly hideOnClickModal: BooleanConstructor;
     readonly src: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly fit: EpPropFinalized<StringConstructor, "" | "fill" | "contain" | "none" | "cover" | "scale-down", unknown, "", boolean>;
@@ -4191,7 +4684,7 @@ declare const __VLS_component_46: DefineComponent<{
     readonly previewSrcList: string[];
     readonly previewTeleported: boolean;
 }>;
-declare const __VLS_component_47: DefineComponent<{
+declare const __VLS_component_49: DefineComponent<{
     readonly urlList: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => [
     ], boolean>;
     readonly zIndex: {
@@ -4268,651 +4761,6 @@ declare const __VLS_component_47: DefineComponent<{
     readonly maxScale: number;
     readonly hideOnClickModal: boolean;
     readonly showProgress: boolean;
-}>;
-declare const __VLS_component_48: DefineComponent<{
-    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number) | (() => InputDownValue) | ((new (...args: any[]) => string | number) | (() => InputDownValue))[], unknown, unknown, "", boolean>;
-    readonly options: EpPropFinalized<(new (...args: any[]) => InputDownOption[]) | (() => InputDownOption[]) | ((new (...args: any[]) => InputDownOption[]) | (() => InputDownOption[]))[], unknown, unknown, () => never[], boolean>;
-    readonly valueKey: EpPropFinalized<StringConstructor, unknown, unknown, "value", boolean>;
-    readonly labelKey: EpPropFinalized<StringConstructor, unknown, unknown, "label", boolean>;
-    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], "top" | "bottom" | "top-start" | "top-end" | "bottom-start" | "bottom-end", unknown, "bottom-start", boolean>;
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly appendTo: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly popperClass: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly inputmode: EpPropFinalized<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown, undefined, boolean>;
-    readonly name: StringConstructor;
-    readonly ariaLabel: StringConstructor;
-    readonly isHoverSuffix: BooleanConstructor;
-    readonly alwaysShowSuffix: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly expand: BooleanConstructor;
-    readonly disabled: BooleanConstructor;
-    readonly modelModifiers: EpPropFinalized<(new (...args: any[]) => InputModelModifiers) | (() => InputModelModifiers) | ((new (...args: any[]) => InputModelModifiers) | (() => InputModelModifiers))[], unknown, unknown, () => {}, boolean>;
-    readonly maxlength: {
-        readonly type: PropType<EpPropMergeType<readonly [
-            StringConstructor,
-            NumberConstructor
-        ], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly minlength: {
-        readonly type: PropType<EpPropMergeType<readonly [
-            StringConstructor,
-            NumberConstructor
-        ], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly type: EpPropFinalized<StringConstructor, unknown, unknown, "text", boolean>;
-    readonly unit: StringConstructor;
-    readonly inputType: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "error" | "warning" | "info", unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly infoTip: {
-        readonly type: PropType<string>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly resize: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "none" | "both" | "horizontal" | "vertical", unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly autosize: EpPropFinalized<(new (...args: any[]) => boolean | {
-        minRows?: number;
-        maxRows?: number;
-    }) | (() => InputAutoSize) | ((new (...args: any[]) => boolean | {
-        minRows?: number;
-        maxRows?: number;
-    }) | (() => InputAutoSize))[], unknown, unknown, false, boolean>;
-    readonly autocomplete: EpPropFinalized<(new (...args: any[]) => "" | "name" | "email" | "off" | "on" | "additional-name" | "address-level1" | "address-level2" | "address-level3" | "address-level4" | "address-line1" | "address-line2" | "address-line3" | "bday-day" | "bday-month" | "bday-year" | "cc-csc" | "cc-exp" | "cc-exp-month" | "cc-exp-year" | "cc-family-name" | "cc-given-name" | "cc-name" | "cc-number" | "cc-type" | "country" | "country-name" | "current-password" | "family-name" | "given-name" | "honorific-prefix" | "honorific-suffix" | "new-password" | "one-time-code" | "organization" | "postal-code" | "street-address" | "transaction-amount" | "transaction-currency" | "username" | "tel" | "tel-area-code" | "tel-country-code" | "tel-extension" | "tel-local" | "tel-local-prefix" | "tel-local-suffix" | "tel-national" | "home email" | "home tel" | "home tel-area-code" | "home tel-country-code" | "home tel-extension" | "home tel-local" | "home tel-local-prefix" | "home tel-local-suffix" | "home tel-national" | "mobile email" | "mobile tel" | "mobile tel-area-code" | "mobile tel-country-code" | "mobile tel-extension" | "mobile tel-local" | "mobile tel-local-prefix" | "mobile tel-local-suffix" | "mobile tel-national" | "work email" | "work tel" | "work tel-area-code" | "work tel-country-code" | "work tel-extension" | "work tel-local" | "work tel-local-prefix" | "work tel-local-suffix" | "work tel-national" | "name webauthn" | "additional-name webauthn" | "address-level1 webauthn" | "address-level2 webauthn" | "address-level3 webauthn" | "address-level4 webauthn" | "address-line1 webauthn" | "address-line2 webauthn" | "address-line3 webauthn" | "bday-day webauthn" | "bday-month webauthn" | "bday-year webauthn" | "cc-csc webauthn" | "cc-exp webauthn" | "cc-exp-month webauthn" | "cc-exp-year webauthn" | "cc-family-name webauthn" | "cc-given-name webauthn" | "cc-name webauthn" | "cc-number webauthn" | "cc-type webauthn" | "country webauthn" | "country-name webauthn" | "current-password webauthn" | "family-name webauthn" | "given-name webauthn" | "honorific-prefix webauthn" | "honorific-suffix webauthn" | "new-password webauthn" | "one-time-code webauthn" | "organization webauthn" | "postal-code webauthn" | "street-address webauthn" | "transaction-amount webauthn" | "transaction-currency webauthn" | "username webauthn" | "email webauthn" | "tel webauthn" | "tel-area-code webauthn" | "tel-country-code webauthn" | "tel-extension webauthn" | "tel-local webauthn" | "tel-local-prefix webauthn" | "tel-local-suffix webauthn" | "tel-national webauthn" | "home email webauthn" | "home tel webauthn" | "home tel-area-code webauthn" | "home tel-country-code webauthn" | "home tel-extension webauthn" | "home tel-local webauthn" | "home tel-local-prefix webauthn" | "home tel-local-suffix webauthn" | "home tel-national webauthn" | "mobile email webauthn" | "mobile tel webauthn" | "mobile tel-area-code webauthn" | "mobile tel-country-code webauthn" | "mobile tel-extension webauthn" | "mobile tel-local webauthn" | "mobile tel-local-prefix webauthn" | "mobile tel-local-suffix webauthn" | "mobile tel-national webauthn" | "work email webauthn" | "work tel webauthn" | "work tel-area-code webauthn" | "work tel-country-code webauthn" | "work tel-extension webauthn" | "work tel-local webauthn" | "work tel-local-prefix webauthn" | "work tel-local-suffix webauthn" | "work tel-national webauthn" | "billing name" | "billing name webauthn" | "billing additional-name" | "billing additional-name webauthn" | "billing address-level1" | "billing address-level1 webauthn" | "billing address-level2" | "billing address-level2 webauthn" | "billing address-level3" | "billing address-level3 webauthn" | "billing address-level4" | "billing address-level4 webauthn" | "billing address-line1" | "billing address-line1 webauthn" | "billing address-line2" | "billing address-line2 webauthn" | "billing address-line3" | "billing address-line3 webauthn" | "billing bday-day" | "billing bday-day webauthn" | "billing bday-month" | "billing bday-month webauthn" | "billing bday-year" | "billing bday-year webauthn" | "billing cc-csc" | "billing cc-csc webauthn" | "billing cc-exp" | "billing cc-exp webauthn" | "billing cc-exp-month" | "billing cc-exp-month webauthn" | "billing cc-exp-year" | "billing cc-exp-year webauthn" | "billing cc-family-name" | "billing cc-family-name webauthn" | "billing cc-given-name" | "billing cc-given-name webauthn" | "billing cc-name" | "billing cc-name webauthn" | "billing cc-number" | "billing cc-number webauthn" | "billing cc-type" | "billing cc-type webauthn" | "billing country" | "billing country webauthn" | "billing country-name" | "billing country-name webauthn" | "billing current-password" | "billing current-password webauthn" | "billing family-name" | "billing family-name webauthn" | "billing given-name" | "billing given-name webauthn" | "billing honorific-prefix" | "billing honorific-prefix webauthn" | "billing honorific-suffix" | "billing honorific-suffix webauthn" | "billing new-password" | "billing new-password webauthn" | "billing one-time-code" | "billing one-time-code webauthn" | "billing organization" | "billing organization webauthn" | "billing postal-code" | "billing postal-code webauthn" | "billing street-address" | "billing street-address webauthn" | "billing transaction-amount" | "billing transaction-amount webauthn" | "billing transaction-currency" | "billing transaction-currency webauthn" | "billing username" | "billing username webauthn" | "billing email" | "billing email webauthn" | "billing tel" | "billing tel webauthn" | "billing tel-area-code" | "billing tel-area-code webauthn" | "billing tel-country-code" | "billing tel-country-code webauthn" | "billing tel-extension" | "billing tel-extension webauthn" | "billing tel-local" | "billing tel-local webauthn" | "billing tel-local-prefix" | "billing tel-local-prefix webauthn" | "billing tel-local-suffix" | "billing tel-local-suffix webauthn" | "billing tel-national" | "billing tel-national webauthn" | "billing home email" | "billing home email webauthn" | "billing home tel" | "billing home tel webauthn" | "billing home tel-area-code" | "billing home tel-area-code webauthn" | "billing home tel-country-code" | "billing home tel-country-code webauthn" | "billing home tel-extension" | "billing home tel-extension webauthn" | "billing home tel-local" | "billing home tel-local webauthn" | "billing home tel-local-prefix" | "billing home tel-local-prefix webauthn" | "billing home tel-local-suffix" | "billing home tel-local-suffix webauthn" | "billing home tel-national" | "billing home tel-national webauthn" | "billing mobile email" | "billing mobile email webauthn" | "billing mobile tel" | "billing mobile tel webauthn" | "billing mobile tel-area-code" | "billing mobile tel-area-code webauthn" | "billing mobile tel-country-code" | "billing mobile tel-country-code webauthn" | "billing mobile tel-extension" | "billing mobile tel-extension webauthn" | "billing mobile tel-local" | "billing mobile tel-local webauthn" | "billing mobile tel-local-prefix" | "billing mobile tel-local-prefix webauthn" | "billing mobile tel-local-suffix" | "billing mobile tel-local-suffix webauthn" | "billing mobile tel-national" | "billing mobile tel-national webauthn" | "billing work email" | "billing work email webauthn" | "billing work tel" | "billing work tel webauthn" | "billing work tel-area-code" | "billing work tel-area-code webauthn" | "billing work tel-country-code" | "billing work tel-country-code webauthn" | "billing work tel-extension" | "billing work tel-extension webauthn" | "billing work tel-local" | "billing work tel-local webauthn" | "billing work tel-local-prefix" | "billing work tel-local-prefix webauthn" | "billing work tel-local-suffix" | "billing work tel-local-suffix webauthn" | "billing work tel-national" | "billing work tel-national webauthn" | "shipping name" | "shipping name webauthn" | "shipping additional-name" | "shipping additional-name webauthn" | "shipping address-level1" | "shipping address-level1 webauthn" | "shipping address-level2" | "shipping address-level2 webauthn" | "shipping address-level3" | "shipping address-level3 webauthn" | "shipping address-level4" | "shipping address-level4 webauthn" | "shipping address-line1" | "shipping address-line1 webauthn" | "shipping address-line2" | "shipping address-line2 webauthn" | "shipping address-line3" | "shipping address-line3 webauthn" | "shipping bday-day" | "shipping bday-day webauthn" | "shipping bday-month" | "shipping bday-month webauthn" | "shipping bday-year" | "shipping bday-year webauthn" | "shipping cc-csc" | "shipping cc-csc webauthn" | "shipping cc-exp" | "shipping cc-exp webauthn" | "shipping cc-exp-month" | "shipping cc-exp-month webauthn" | "shipping cc-exp-year" | "shipping cc-exp-year webauthn" | "shipping cc-family-name" | "shipping cc-family-name webauthn" | "shipping cc-given-name" | "shipping cc-given-name webauthn" | "shipping cc-name" | "shipping cc-name webauthn" | "shipping cc-number" | "shipping cc-number webauthn" | "shipping cc-type" | "shipping cc-type webauthn" | "shipping country" | "shipping country webauthn" | "shipping country-name" | "shipping country-name webauthn" | "shipping current-password" | "shipping current-password webauthn" | "shipping family-name" | "shipping family-name webauthn" | "shipping given-name" | "shipping given-name webauthn" | "shipping honorific-prefix" | "shipping honorific-prefix webauthn" | "shipping honorific-suffix" | "shipping honorific-suffix webauthn" | "shipping new-password" | "shipping new-password webauthn" | "shipping one-time-code" | "shipping one-time-code webauthn" | "shipping organization" | "shipping organization webauthn" | "shipping postal-code" | "shipping postal-code webauthn" | "shipping street-address" | "shipping street-address webauthn" | "shipping transaction-amount" | "shipping transaction-amount webauthn" | "shipping transaction-currency" | "shipping transaction-currency webauthn" | "shipping username" | "shipping username webauthn" | "shipping email" | "shipping email webauthn" | "shipping tel" | "shipping tel webauthn" | "shipping tel-area-code" | "shipping tel-area-code webauthn" | "shipping tel-country-code" | "shipping tel-country-code webauthn" | "shipping tel-extension" | "shipping tel-extension webauthn" | "shipping tel-local" | "shipping tel-local webauthn" | "shipping tel-local-prefix" | "shipping tel-local-prefix webauthn" | "shipping tel-local-suffix" | "shipping tel-local-suffix webauthn" | "shipping tel-national" | "shipping tel-national webauthn" | "shipping home email" | "shipping home email webauthn" | "shipping home tel" | "shipping home tel webauthn" | "shipping home tel-area-code" | "shipping home tel-area-code webauthn" | "shipping home tel-country-code" | "shipping home tel-country-code webauthn" | "shipping home tel-extension" | "shipping home tel-extension webauthn" | "shipping home tel-local" | "shipping home tel-local webauthn" | "shipping home tel-local-prefix" | "shipping home tel-local-prefix webauthn" | "shipping home tel-local-suffix" | "shipping home tel-local-suffix webauthn" | "shipping home tel-national" | "shipping home tel-national webauthn" | "shipping mobile email" | "shipping mobile email webauthn" | "shipping mobile tel" | "shipping mobile tel webauthn" | "shipping mobile tel-area-code" | "shipping mobile tel-area-code webauthn" | "shipping mobile tel-country-code" | "shipping mobile tel-country-code webauthn" | "shipping mobile tel-extension" | "shipping mobile tel-extension webauthn" | "shipping mobile tel-local" | "shipping mobile tel-local webauthn" | "shipping mobile tel-local-prefix" | "shipping mobile tel-local-prefix webauthn" | "shipping mobile tel-local-suffix" | "shipping mobile tel-local-suffix webauthn" | "shipping mobile tel-national" | "shipping mobile tel-national webauthn" | "shipping work email" | "shipping work email webauthn" | "shipping work tel" | "shipping work tel webauthn" | "shipping work tel-area-code" | "shipping work tel-area-code webauthn" | "shipping work tel-country-code" | "shipping work tel-country-code webauthn" | "shipping work tel-extension" | "shipping work tel-extension webauthn" | "shipping work tel-local" | "shipping work tel-local webauthn" | "shipping work tel-local-prefix" | "shipping work tel-local-prefix webauthn" | "shipping work tel-local-suffix" | "shipping work tel-local-suffix webauthn" | "shipping work tel-national" | "shipping work tel-national webauthn" | `section-${string} name` | `section-${string} name webauthn` | `section-${string} additional-name` | `section-${string} additional-name webauthn` | `section-${string} address-level1` | `section-${string} address-level1 webauthn` | `section-${string} address-level2` | `section-${string} address-level2 webauthn` | `section-${string} address-level3` | `section-${string} address-level3 webauthn` | `section-${string} address-level4` | `section-${string} address-level4 webauthn` | `section-${string} address-line1` | `section-${string} address-line1 webauthn` | `section-${string} address-line2` | `section-${string} address-line2 webauthn` | `section-${string} address-line3` | `section-${string} address-line3 webauthn` | `section-${string} bday-day` | `section-${string} bday-day webauthn` | `section-${string} bday-month` | `section-${string} bday-month webauthn` | `section-${string} bday-year` | `section-${string} bday-year webauthn` | `section-${string} cc-csc` | `section-${string} cc-csc webauthn` | `section-${string} cc-exp` | `section-${string} cc-exp webauthn` | `section-${string} cc-exp-month` | `section-${string} cc-exp-month webauthn` | `section-${string} cc-exp-year` | `section-${string} cc-exp-year webauthn` | `section-${string} cc-family-name` | `section-${string} cc-family-name webauthn` | `section-${string} cc-given-name` | `section-${string} cc-given-name webauthn` | `section-${string} cc-name` | `section-${string} cc-name webauthn` | `section-${string} cc-number` | `section-${string} cc-number webauthn` | `section-${string} cc-type` | `section-${string} cc-type webauthn` | `section-${string} country` | `section-${string} country webauthn` | `section-${string} country-name` | `section-${string} country-name webauthn` | `section-${string} current-password` | `section-${string} current-password webauthn` | `section-${string} family-name` | `section-${string} family-name webauthn` | `section-${string} given-name` | `section-${string} given-name webauthn` | `section-${string} honorific-prefix` | `section-${string} honorific-prefix webauthn` | `section-${string} honorific-suffix` | `section-${string} honorific-suffix webauthn` | `section-${string} new-password` | `section-${string} new-password webauthn` | `section-${string} one-time-code` | `section-${string} one-time-code webauthn` | `section-${string} organization` | `section-${string} organization webauthn` | `section-${string} postal-code` | `section-${string} postal-code webauthn` | `section-${string} street-address` | `section-${string} street-address webauthn` | `section-${string} transaction-amount` | `section-${string} transaction-amount webauthn` | `section-${string} transaction-currency` | `section-${string} transaction-currency webauthn` | `section-${string} username` | `section-${string} username webauthn` | `section-${string} email` | `section-${string} email webauthn` | `section-${string} tel` | `section-${string} tel webauthn` | `section-${string} tel-area-code` | `section-${string} tel-area-code webauthn` | `section-${string} tel-country-code` | `section-${string} tel-country-code webauthn` | `section-${string} tel-extension` | `section-${string} tel-extension webauthn` | `section-${string} tel-local` | `section-${string} tel-local webauthn` | `section-${string} tel-local-prefix` | `section-${string} tel-local-prefix webauthn` | `section-${string} tel-local-suffix` | `section-${string} tel-local-suffix webauthn` | `section-${string} tel-national` | `section-${string} tel-national webauthn` | `section-${string} home email` | `section-${string} home email webauthn` | `section-${string} home tel` | `section-${string} home tel webauthn` | `section-${string} home tel-area-code` | `section-${string} home tel-area-code webauthn` | `section-${string} home tel-country-code` | `section-${string} home tel-country-code webauthn` | `section-${string} home tel-extension` | `section-${string} home tel-extension webauthn` | `section-${string} home tel-local` | `section-${string} home tel-local webauthn` | `section-${string} home tel-local-prefix` | `section-${string} home tel-local-prefix webauthn` | `section-${string} home tel-local-suffix` | `section-${string} home tel-local-suffix webauthn` | `section-${string} home tel-national` | `section-${string} home tel-national webauthn` | `section-${string} mobile email` | `section-${string} mobile email webauthn` | `section-${string} mobile tel` | `section-${string} mobile tel webauthn` | `section-${string} mobile tel-area-code` | `section-${string} mobile tel-area-code webauthn` | `section-${string} mobile tel-country-code` | `section-${string} mobile tel-country-code webauthn` | `section-${string} mobile tel-extension` | `section-${string} mobile tel-extension webauthn` | `section-${string} mobile tel-local` | `section-${string} mobile tel-local webauthn` | `section-${string} mobile tel-local-prefix` | `section-${string} mobile tel-local-prefix webauthn` | `section-${string} mobile tel-local-suffix` | `section-${string} mobile tel-local-suffix webauthn` | `section-${string} mobile tel-national` | `section-${string} mobile tel-national webauthn` | `section-${string} work email` | `section-${string} work email webauthn` | `section-${string} work tel` | `section-${string} work tel webauthn` | `section-${string} work tel-area-code` | `section-${string} work tel-area-code webauthn` | `section-${string} work tel-country-code` | `section-${string} work tel-country-code webauthn` | `section-${string} work tel-extension` | `section-${string} work tel-extension webauthn` | `section-${string} work tel-local` | `section-${string} work tel-local webauthn` | `section-${string} work tel-local-prefix` | `section-${string} work tel-local-prefix webauthn` | `section-${string} work tel-local-suffix` | `section-${string} work tel-local-suffix webauthn` | `section-${string} work tel-national` | `section-${string} work tel-national webauthn` | `section-${string} billing name` | `section-${string} billing name webauthn` | `section-${string} billing additional-name` | `section-${string} billing additional-name webauthn` | `section-${string} billing address-level1` | `section-${string} billing address-level1 webauthn` | `section-${string} billing address-level2` | `section-${string} billing address-level2 webauthn` | `section-${string} billing address-level3` | `section-${string} billing address-level3 webauthn` | `section-${string} billing address-level4` | `section-${string} billing address-level4 webauthn` | `section-${string} billing address-line1` | `section-${string} billing address-line1 webauthn` | `section-${string} billing address-line2` | `section-${string} billing address-line2 webauthn` | `section-${string} billing address-line3` | `section-${string} billing address-line3 webauthn` | `section-${string} billing bday-day` | `section-${string} billing bday-day webauthn` | `section-${string} billing bday-month` | `section-${string} billing bday-month webauthn` | `section-${string} billing bday-year` | `section-${string} billing bday-year webauthn` | `section-${string} billing cc-csc` | `section-${string} billing cc-csc webauthn` | `section-${string} billing cc-exp` | `section-${string} billing cc-exp webauthn` | `section-${string} billing cc-exp-month` | `section-${string} billing cc-exp-month webauthn` | `section-${string} billing cc-exp-year` | `section-${string} billing cc-exp-year webauthn` | `section-${string} billing cc-family-name` | `section-${string} billing cc-family-name webauthn` | `section-${string} billing cc-given-name` | `section-${string} billing cc-given-name webauthn` | `section-${string} billing cc-name` | `section-${string} billing cc-name webauthn` | `section-${string} billing cc-number` | `section-${string} billing cc-number webauthn` | `section-${string} billing cc-type` | `section-${string} billing cc-type webauthn` | `section-${string} billing country` | `section-${string} billing country webauthn` | `section-${string} billing country-name` | `section-${string} billing country-name webauthn` | `section-${string} billing current-password` | `section-${string} billing current-password webauthn` | `section-${string} billing family-name` | `section-${string} billing family-name webauthn` | `section-${string} billing given-name` | `section-${string} billing given-name webauthn` | `section-${string} billing honorific-prefix` | `section-${string} billing honorific-prefix webauthn` | `section-${string} billing honorific-suffix` | `section-${string} billing honorific-suffix webauthn` | `section-${string} billing new-password` | `section-${string} billing new-password webauthn` | `section-${string} billing one-time-code` | `section-${string} billing one-time-code webauthn` | `section-${string} billing organization` | `section-${string} billing organization webauthn` | `section-${string} billing postal-code` | `section-${string} billing postal-code webauthn` | `section-${string} billing street-address` | `section-${string} billing street-address webauthn` | `section-${string} billing transaction-amount` | `section-${string} billing transaction-amount webauthn` | `section-${string} billing transaction-currency` | `section-${string} billing transaction-currency webauthn` | `section-${string} billing username` | `section-${string} billing username webauthn` | `section-${string} billing email` | `section-${string} billing email webauthn` | `section-${string} billing tel` | `section-${string} billing tel webauthn` | `section-${string} billing tel-area-code` | `section-${string} billing tel-area-code webauthn` | `section-${string} billing tel-country-code` | `section-${string} billing tel-country-code webauthn` | `section-${string} billing tel-extension` | `section-${string} billing tel-extension webauthn` | `section-${string} billing tel-local` | `section-${string} billing tel-local webauthn` | `section-${string} billing tel-local-prefix` | `section-${string} billing tel-local-prefix webauthn` | `section-${string} billing tel-local-suffix` | `section-${string} billing tel-local-suffix webauthn` | `section-${string} billing tel-national` | `section-${string} billing tel-national webauthn` | `section-${string} billing home email` | `section-${string} billing home email webauthn` | `section-${string} billing home tel` | `section-${string} billing home tel webauthn` | `section-${string} billing home tel-area-code` | `section-${string} billing home tel-area-code webauthn` | `section-${string} billing home tel-country-code` | `section-${string} billing home tel-country-code webauthn` | `section-${string} billing home tel-extension` | `section-${string} billing home tel-extension webauthn` | `section-${string} billing home tel-local` | `section-${string} billing home tel-local webauthn` | `section-${string} billing home tel-local-prefix` | `section-${string} billing home tel-local-prefix webauthn` | `section-${string} billing home tel-local-suffix` | `section-${string} billing home tel-local-suffix webauthn` | `section-${string} billing home tel-national` | `section-${string} billing home tel-national webauthn` | `section-${string} billing mobile email` | `section-${string} billing mobile email webauthn` | `section-${string} billing mobile tel` | `section-${string} billing mobile tel webauthn` | `section-${string} billing mobile tel-area-code` | `section-${string} billing mobile tel-area-code webauthn` | `section-${string} billing mobile tel-country-code` | `section-${string} billing mobile tel-country-code webauthn` | `section-${string} billing mobile tel-extension` | `section-${string} billing mobile tel-extension webauthn` | `section-${string} billing mobile tel-local` | `section-${string} billing mobile tel-local webauthn` | `section-${string} billing mobile tel-local-prefix` | `section-${string} billing mobile tel-local-prefix webauthn` | `section-${string} billing mobile tel-local-suffix` | `section-${string} billing mobile tel-local-suffix webauthn` | `section-${string} billing mobile tel-national` | `section-${string} billing mobile tel-national webauthn` | `section-${string} billing work email` | `section-${string} billing work email webauthn` | `section-${string} billing work tel` | `section-${string} billing work tel webauthn` | `section-${string} billing work tel-area-code` | `section-${string} billing work tel-area-code webauthn` | `section-${string} billing work tel-country-code` | `section-${string} billing work tel-country-code webauthn` | `section-${string} billing work tel-extension` | `section-${string} billing work tel-extension webauthn` | `section-${string} billing work tel-local` | `section-${string} billing work tel-local webauthn` | `section-${string} billing work tel-local-prefix` | `section-${string} billing work tel-local-prefix webauthn` | `section-${string} billing work tel-local-suffix` | `section-${string} billing work tel-local-suffix webauthn` | `section-${string} billing work tel-national` | `section-${string} billing work tel-national webauthn` | `section-${string} shipping name` | `section-${string} shipping name webauthn` | `section-${string} shipping additional-name` | `section-${string} shipping additional-name webauthn` | `section-${string} shipping address-level1` | `section-${string} shipping address-level1 webauthn` | `section-${string} shipping address-level2` | `section-${string} shipping address-level2 webauthn` | `section-${string} shipping address-level3` | `section-${string} shipping address-level3 webauthn` | `section-${string} shipping address-level4` | `section-${string} shipping address-level4 webauthn` | `section-${string} shipping address-line1` | `section-${string} shipping address-line1 webauthn` | `section-${string} shipping address-line2` | `section-${string} shipping address-line2 webauthn` | `section-${string} shipping address-line3` | `section-${string} shipping address-line3 webauthn` | `section-${string} shipping bday-day` | `section-${string} shipping bday-day webauthn` | `section-${string} shipping bday-month` | `section-${string} shipping bday-month webauthn` | `section-${string} shipping bday-year` | `section-${string} shipping bday-year webauthn` | `section-${string} shipping cc-csc` | `section-${string} shipping cc-csc webauthn` | `section-${string} shipping cc-exp` | `section-${string} shipping cc-exp webauthn` | `section-${string} shipping cc-exp-month` | `section-${string} shipping cc-exp-month webauthn` | `section-${string} shipping cc-exp-year` | `section-${string} shipping cc-exp-year webauthn` | `section-${string} shipping cc-family-name` | `section-${string} shipping cc-family-name webauthn` | `section-${string} shipping cc-given-name` | `section-${string} shipping cc-given-name webauthn` | `section-${string} shipping cc-name` | `section-${string} shipping cc-name webauthn` | `section-${string} shipping cc-number` | `section-${string} shipping cc-number webauthn` | `section-${string} shipping cc-type` | `section-${string} shipping cc-type webauthn` | `section-${string} shipping country` | `section-${string} shipping country webauthn` | `section-${string} shipping country-name` | `section-${string} shipping country-name webauthn` | `section-${string} shipping current-password` | `section-${string} shipping current-password webauthn` | `section-${string} shipping family-name` | `section-${string} shipping family-name webauthn` | `section-${string} shipping given-name` | `section-${string} shipping given-name webauthn` | `section-${string} shipping honorific-prefix` | `section-${string} shipping honorific-prefix webauthn` | `section-${string} shipping honorific-suffix` | `section-${string} shipping honorific-suffix webauthn` | `section-${string} shipping new-password` | `section-${string} shipping new-password webauthn` | `section-${string} shipping one-time-code` | `section-${string} shipping one-time-code webauthn` | `section-${string} shipping organization` | `section-${string} shipping organization webauthn` | `section-${string} shipping postal-code` | `section-${string} shipping postal-code webauthn` | `section-${string} shipping street-address` | `section-${string} shipping street-address webauthn` | `section-${string} shipping transaction-amount` | `section-${string} shipping transaction-amount webauthn` | `section-${string} shipping transaction-currency` | `section-${string} shipping transaction-currency webauthn` | `section-${string} shipping username` | `section-${string} shipping username webauthn` | `section-${string} shipping email` | `section-${string} shipping email webauthn` | `section-${string} shipping tel` | `section-${string} shipping tel webauthn` | `section-${string} shipping tel-area-code` | `section-${string} shipping tel-area-code webauthn` | `section-${string} shipping tel-country-code` | `section-${string} shipping tel-country-code webauthn` | `section-${string} shipping tel-extension` | `section-${string} shipping tel-extension webauthn` | `section-${string} shipping tel-local` | `section-${string} shipping tel-local webauthn` | `section-${string} shipping tel-local-prefix` | `section-${string} shipping tel-local-prefix webauthn` | `section-${string} shipping tel-local-suffix` | `section-${string} shipping tel-local-suffix webauthn` | `section-${string} shipping tel-national` | `section-${string} shipping tel-national webauthn` | `section-${string} shipping home email` | `section-${string} shipping home email webauthn` | `section-${string} shipping home tel` | `section-${string} shipping home tel webauthn` | `section-${string} shipping home tel-area-code` | `section-${string} shipping home tel-area-code webauthn` | `section-${string} shipping home tel-country-code` | `section-${string} shipping home tel-country-code webauthn` | `section-${string} shipping home tel-extension` | `section-${string} shipping home tel-extension webauthn` | `section-${string} shipping home tel-local` | `section-${string} shipping home tel-local webauthn` | `section-${string} shipping home tel-local-prefix` | `section-${string} shipping home tel-local-prefix webauthn` | `section-${string} shipping home tel-local-suffix` | `section-${string} shipping home tel-local-suffix webauthn` | `section-${string} shipping home tel-national` | `section-${string} shipping home tel-national webauthn` | `section-${string} shipping mobile email` | `section-${string} shipping mobile email webauthn` | `section-${string} shipping mobile tel` | `section-${string} shipping mobile tel webauthn` | `section-${string} shipping mobile tel-area-code` | `section-${string} shipping mobile tel-area-code webauthn` | `section-${string} shipping mobile tel-country-code` | `section-${string} shipping mobile tel-country-code webauthn` | `section-${string} shipping mobile tel-extension` | `section-${string} shipping mobile tel-extension webauthn` | `section-${string} shipping mobile tel-local` | `section-${string} shipping mobile tel-local webauthn` | `section-${string} shipping mobile tel-local-prefix` | `section-${string} shipping mobile tel-local-prefix webauthn` | `section-${string} shipping mobile tel-local-suffix` | `section-${string} shipping mobile tel-local-suffix webauthn` | `section-${string} shipping mobile tel-national` | `section-${string} shipping mobile tel-national webauthn` | `section-${string} shipping work email` | `section-${string} shipping work email webauthn` | `section-${string} shipping work tel` | `section-${string} shipping work tel webauthn` | `section-${string} shipping work tel-area-code` | `section-${string} shipping work tel-area-code webauthn` | `section-${string} shipping work tel-country-code` | `section-${string} shipping work tel-country-code webauthn` | `section-${string} shipping work tel-extension` | `section-${string} shipping work tel-extension webauthn` | `section-${string} shipping work tel-local` | `section-${string} shipping work tel-local webauthn` | `section-${string} shipping work tel-local-prefix` | `section-${string} shipping work tel-local-prefix webauthn` | `section-${string} shipping work tel-local-suffix` | `section-${string} shipping work tel-local-suffix webauthn` | `section-${string} shipping work tel-national` | `section-${string} shipping work tel-national webauthn`) | (() => AutoFill) | ((new (...args: any[]) => "" | "name" | "email" | "off" | "on" | "additional-name" | "address-level1" | "address-level2" | "address-level3" | "address-level4" | "address-line1" | "address-line2" | "address-line3" | "bday-day" | "bday-month" | "bday-year" | "cc-csc" | "cc-exp" | "cc-exp-month" | "cc-exp-year" | "cc-family-name" | "cc-given-name" | "cc-name" | "cc-number" | "cc-type" | "country" | "country-name" | "current-password" | "family-name" | "given-name" | "honorific-prefix" | "honorific-suffix" | "new-password" | "one-time-code" | "organization" | "postal-code" | "street-address" | "transaction-amount" | "transaction-currency" | "username" | "tel" | "tel-area-code" | "tel-country-code" | "tel-extension" | "tel-local" | "tel-local-prefix" | "tel-local-suffix" | "tel-national" | "home email" | "home tel" | "home tel-area-code" | "home tel-country-code" | "home tel-extension" | "home tel-local" | "home tel-local-prefix" | "home tel-local-suffix" | "home tel-national" | "mobile email" | "mobile tel" | "mobile tel-area-code" | "mobile tel-country-code" | "mobile tel-extension" | "mobile tel-local" | "mobile tel-local-prefix" | "mobile tel-local-suffix" | "mobile tel-national" | "work email" | "work tel" | "work tel-area-code" | "work tel-country-code" | "work tel-extension" | "work tel-local" | "work tel-local-prefix" | "work tel-local-suffix" | "work tel-national" | "name webauthn" | "additional-name webauthn" | "address-level1 webauthn" | "address-level2 webauthn" | "address-level3 webauthn" | "address-level4 webauthn" | "address-line1 webauthn" | "address-line2 webauthn" | "address-line3 webauthn" | "bday-day webauthn" | "bday-month webauthn" | "bday-year webauthn" | "cc-csc webauthn" | "cc-exp webauthn" | "cc-exp-month webauthn" | "cc-exp-year webauthn" | "cc-family-name webauthn" | "cc-given-name webauthn" | "cc-name webauthn" | "cc-number webauthn" | "cc-type webauthn" | "country webauthn" | "country-name webauthn" | "current-password webauthn" | "family-name webauthn" | "given-name webauthn" | "honorific-prefix webauthn" | "honorific-suffix webauthn" | "new-password webauthn" | "one-time-code webauthn" | "organization webauthn" | "postal-code webauthn" | "street-address webauthn" | "transaction-amount webauthn" | "transaction-currency webauthn" | "username webauthn" | "email webauthn" | "tel webauthn" | "tel-area-code webauthn" | "tel-country-code webauthn" | "tel-extension webauthn" | "tel-local webauthn" | "tel-local-prefix webauthn" | "tel-local-suffix webauthn" | "tel-national webauthn" | "home email webauthn" | "home tel webauthn" | "home tel-area-code webauthn" | "home tel-country-code webauthn" | "home tel-extension webauthn" | "home tel-local webauthn" | "home tel-local-prefix webauthn" | "home tel-local-suffix webauthn" | "home tel-national webauthn" | "mobile email webauthn" | "mobile tel webauthn" | "mobile tel-area-code webauthn" | "mobile tel-country-code webauthn" | "mobile tel-extension webauthn" | "mobile tel-local webauthn" | "mobile tel-local-prefix webauthn" | "mobile tel-local-suffix webauthn" | "mobile tel-national webauthn" | "work email webauthn" | "work tel webauthn" | "work tel-area-code webauthn" | "work tel-country-code webauthn" | "work tel-extension webauthn" | "work tel-local webauthn" | "work tel-local-prefix webauthn" | "work tel-local-suffix webauthn" | "work tel-national webauthn" | "billing name" | "billing name webauthn" | "billing additional-name" | "billing additional-name webauthn" | "billing address-level1" | "billing address-level1 webauthn" | "billing address-level2" | "billing address-level2 webauthn" | "billing address-level3" | "billing address-level3 webauthn" | "billing address-level4" | "billing address-level4 webauthn" | "billing address-line1" | "billing address-line1 webauthn" | "billing address-line2" | "billing address-line2 webauthn" | "billing address-line3" | "billing address-line3 webauthn" | "billing bday-day" | "billing bday-day webauthn" | "billing bday-month" | "billing bday-month webauthn" | "billing bday-year" | "billing bday-year webauthn" | "billing cc-csc" | "billing cc-csc webauthn" | "billing cc-exp" | "billing cc-exp webauthn" | "billing cc-exp-month" | "billing cc-exp-month webauthn" | "billing cc-exp-year" | "billing cc-exp-year webauthn" | "billing cc-family-name" | "billing cc-family-name webauthn" | "billing cc-given-name" | "billing cc-given-name webauthn" | "billing cc-name" | "billing cc-name webauthn" | "billing cc-number" | "billing cc-number webauthn" | "billing cc-type" | "billing cc-type webauthn" | "billing country" | "billing country webauthn" | "billing country-name" | "billing country-name webauthn" | "billing current-password" | "billing current-password webauthn" | "billing family-name" | "billing family-name webauthn" | "billing given-name" | "billing given-name webauthn" | "billing honorific-prefix" | "billing honorific-prefix webauthn" | "billing honorific-suffix" | "billing honorific-suffix webauthn" | "billing new-password" | "billing new-password webauthn" | "billing one-time-code" | "billing one-time-code webauthn" | "billing organization" | "billing organization webauthn" | "billing postal-code" | "billing postal-code webauthn" | "billing street-address" | "billing street-address webauthn" | "billing transaction-amount" | "billing transaction-amount webauthn" | "billing transaction-currency" | "billing transaction-currency webauthn" | "billing username" | "billing username webauthn" | "billing email" | "billing email webauthn" | "billing tel" | "billing tel webauthn" | "billing tel-area-code" | "billing tel-area-code webauthn" | "billing tel-country-code" | "billing tel-country-code webauthn" | "billing tel-extension" | "billing tel-extension webauthn" | "billing tel-local" | "billing tel-local webauthn" | "billing tel-local-prefix" | "billing tel-local-prefix webauthn" | "billing tel-local-suffix" | "billing tel-local-suffix webauthn" | "billing tel-national" | "billing tel-national webauthn" | "billing home email" | "billing home email webauthn" | "billing home tel" | "billing home tel webauthn" | "billing home tel-area-code" | "billing home tel-area-code webauthn" | "billing home tel-country-code" | "billing home tel-country-code webauthn" | "billing home tel-extension" | "billing home tel-extension webauthn" | "billing home tel-local" | "billing home tel-local webauthn" | "billing home tel-local-prefix" | "billing home tel-local-prefix webauthn" | "billing home tel-local-suffix" | "billing home tel-local-suffix webauthn" | "billing home tel-national" | "billing home tel-national webauthn" | "billing mobile email" | "billing mobile email webauthn" | "billing mobile tel" | "billing mobile tel webauthn" | "billing mobile tel-area-code" | "billing mobile tel-area-code webauthn" | "billing mobile tel-country-code" | "billing mobile tel-country-code webauthn" | "billing mobile tel-extension" | "billing mobile tel-extension webauthn" | "billing mobile tel-local" | "billing mobile tel-local webauthn" | "billing mobile tel-local-prefix" | "billing mobile tel-local-prefix webauthn" | "billing mobile tel-local-suffix" | "billing mobile tel-local-suffix webauthn" | "billing mobile tel-national" | "billing mobile tel-national webauthn" | "billing work email" | "billing work email webauthn" | "billing work tel" | "billing work tel webauthn" | "billing work tel-area-code" | "billing work tel-area-code webauthn" | "billing work tel-country-code" | "billing work tel-country-code webauthn" | "billing work tel-extension" | "billing work tel-extension webauthn" | "billing work tel-local" | "billing work tel-local webauthn" | "billing work tel-local-prefix" | "billing work tel-local-prefix webauthn" | "billing work tel-local-suffix" | "billing work tel-local-suffix webauthn" | "billing work tel-national" | "billing work tel-national webauthn" | "shipping name" | "shipping name webauthn" | "shipping additional-name" | "shipping additional-name webauthn" | "shipping address-level1" | "shipping address-level1 webauthn" | "shipping address-level2" | "shipping address-level2 webauthn" | "shipping address-level3" | "shipping address-level3 webauthn" | "shipping address-level4" | "shipping address-level4 webauthn" | "shipping address-line1" | "shipping address-line1 webauthn" | "shipping address-line2" | "shipping address-line2 webauthn" | "shipping address-line3" | "shipping address-line3 webauthn" | "shipping bday-day" | "shipping bday-day webauthn" | "shipping bday-month" | "shipping bday-month webauthn" | "shipping bday-year" | "shipping bday-year webauthn" | "shipping cc-csc" | "shipping cc-csc webauthn" | "shipping cc-exp" | "shipping cc-exp webauthn" | "shipping cc-exp-month" | "shipping cc-exp-month webauthn" | "shipping cc-exp-year" | "shipping cc-exp-year webauthn" | "shipping cc-family-name" | "shipping cc-family-name webauthn" | "shipping cc-given-name" | "shipping cc-given-name webauthn" | "shipping cc-name" | "shipping cc-name webauthn" | "shipping cc-number" | "shipping cc-number webauthn" | "shipping cc-type" | "shipping cc-type webauthn" | "shipping country" | "shipping country webauthn" | "shipping country-name" | "shipping country-name webauthn" | "shipping current-password" | "shipping current-password webauthn" | "shipping family-name" | "shipping family-name webauthn" | "shipping given-name" | "shipping given-name webauthn" | "shipping honorific-prefix" | "shipping honorific-prefix webauthn" | "shipping honorific-suffix" | "shipping honorific-suffix webauthn" | "shipping new-password" | "shipping new-password webauthn" | "shipping one-time-code" | "shipping one-time-code webauthn" | "shipping organization" | "shipping organization webauthn" | "shipping postal-code" | "shipping postal-code webauthn" | "shipping street-address" | "shipping street-address webauthn" | "shipping transaction-amount" | "shipping transaction-amount webauthn" | "shipping transaction-currency" | "shipping transaction-currency webauthn" | "shipping username" | "shipping username webauthn" | "shipping email" | "shipping email webauthn" | "shipping tel" | "shipping tel webauthn" | "shipping tel-area-code" | "shipping tel-area-code webauthn" | "shipping tel-country-code" | "shipping tel-country-code webauthn" | "shipping tel-extension" | "shipping tel-extension webauthn" | "shipping tel-local" | "shipping tel-local webauthn" | "shipping tel-local-prefix" | "shipping tel-local-prefix webauthn" | "shipping tel-local-suffix" | "shipping tel-local-suffix webauthn" | "shipping tel-national" | "shipping tel-national webauthn" | "shipping home email" | "shipping home email webauthn" | "shipping home tel" | "shipping home tel webauthn" | "shipping home tel-area-code" | "shipping home tel-area-code webauthn" | "shipping home tel-country-code" | "shipping home tel-country-code webauthn" | "shipping home tel-extension" | "shipping home tel-extension webauthn" | "shipping home tel-local" | "shipping home tel-local webauthn" | "shipping home tel-local-prefix" | "shipping home tel-local-prefix webauthn" | "shipping home tel-local-suffix" | "shipping home tel-local-suffix webauthn" | "shipping home tel-national" | "shipping home tel-national webauthn" | "shipping mobile email" | "shipping mobile email webauthn" | "shipping mobile tel" | "shipping mobile tel webauthn" | "shipping mobile tel-area-code" | "shipping mobile tel-area-code webauthn" | "shipping mobile tel-country-code" | "shipping mobile tel-country-code webauthn" | "shipping mobile tel-extension" | "shipping mobile tel-extension webauthn" | "shipping mobile tel-local" | "shipping mobile tel-local webauthn" | "shipping mobile tel-local-prefix" | "shipping mobile tel-local-prefix webauthn" | "shipping mobile tel-local-suffix" | "shipping mobile tel-local-suffix webauthn" | "shipping mobile tel-national" | "shipping mobile tel-national webauthn" | "shipping work email" | "shipping work email webauthn" | "shipping work tel" | "shipping work tel webauthn" | "shipping work tel-area-code" | "shipping work tel-area-code webauthn" | "shipping work tel-country-code" | "shipping work tel-country-code webauthn" | "shipping work tel-extension" | "shipping work tel-extension webauthn" | "shipping work tel-local" | "shipping work tel-local webauthn" | "shipping work tel-local-prefix" | "shipping work tel-local-prefix webauthn" | "shipping work tel-local-suffix" | "shipping work tel-local-suffix webauthn" | "shipping work tel-national" | "shipping work tel-national webauthn" | `section-${string} name` | `section-${string} name webauthn` | `section-${string} additional-name` | `section-${string} additional-name webauthn` | `section-${string} address-level1` | `section-${string} address-level1 webauthn` | `section-${string} address-level2` | `section-${string} address-level2 webauthn` | `section-${string} address-level3` | `section-${string} address-level3 webauthn` | `section-${string} address-level4` | `section-${string} address-level4 webauthn` | `section-${string} address-line1` | `section-${string} address-line1 webauthn` | `section-${string} address-line2` | `section-${string} address-line2 webauthn` | `section-${string} address-line3` | `section-${string} address-line3 webauthn` | `section-${string} bday-day` | `section-${string} bday-day webauthn` | `section-${string} bday-month` | `section-${string} bday-month webauthn` | `section-${string} bday-year` | `section-${string} bday-year webauthn` | `section-${string} cc-csc` | `section-${string} cc-csc webauthn` | `section-${string} cc-exp` | `section-${string} cc-exp webauthn` | `section-${string} cc-exp-month` | `section-${string} cc-exp-month webauthn` | `section-${string} cc-exp-year` | `section-${string} cc-exp-year webauthn` | `section-${string} cc-family-name` | `section-${string} cc-family-name webauthn` | `section-${string} cc-given-name` | `section-${string} cc-given-name webauthn` | `section-${string} cc-name` | `section-${string} cc-name webauthn` | `section-${string} cc-number` | `section-${string} cc-number webauthn` | `section-${string} cc-type` | `section-${string} cc-type webauthn` | `section-${string} country` | `section-${string} country webauthn` | `section-${string} country-name` | `section-${string} country-name webauthn` | `section-${string} current-password` | `section-${string} current-password webauthn` | `section-${string} family-name` | `section-${string} family-name webauthn` | `section-${string} given-name` | `section-${string} given-name webauthn` | `section-${string} honorific-prefix` | `section-${string} honorific-prefix webauthn` | `section-${string} honorific-suffix` | `section-${string} honorific-suffix webauthn` | `section-${string} new-password` | `section-${string} new-password webauthn` | `section-${string} one-time-code` | `section-${string} one-time-code webauthn` | `section-${string} organization` | `section-${string} organization webauthn` | `section-${string} postal-code` | `section-${string} postal-code webauthn` | `section-${string} street-address` | `section-${string} street-address webauthn` | `section-${string} transaction-amount` | `section-${string} transaction-amount webauthn` | `section-${string} transaction-currency` | `section-${string} transaction-currency webauthn` | `section-${string} username` | `section-${string} username webauthn` | `section-${string} email` | `section-${string} email webauthn` | `section-${string} tel` | `section-${string} tel webauthn` | `section-${string} tel-area-code` | `section-${string} tel-area-code webauthn` | `section-${string} tel-country-code` | `section-${string} tel-country-code webauthn` | `section-${string} tel-extension` | `section-${string} tel-extension webauthn` | `section-${string} tel-local` | `section-${string} tel-local webauthn` | `section-${string} tel-local-prefix` | `section-${string} tel-local-prefix webauthn` | `section-${string} tel-local-suffix` | `section-${string} tel-local-suffix webauthn` | `section-${string} tel-national` | `section-${string} tel-national webauthn` | `section-${string} home email` | `section-${string} home email webauthn` | `section-${string} home tel` | `section-${string} home tel webauthn` | `section-${string} home tel-area-code` | `section-${string} home tel-area-code webauthn` | `section-${string} home tel-country-code` | `section-${string} home tel-country-code webauthn` | `section-${string} home tel-extension` | `section-${string} home tel-extension webauthn` | `section-${string} home tel-local` | `section-${string} home tel-local webauthn` | `section-${string} home tel-local-prefix` | `section-${string} home tel-local-prefix webauthn` | `section-${string} home tel-local-suffix` | `section-${string} home tel-local-suffix webauthn` | `section-${string} home tel-national` | `section-${string} home tel-national webauthn` | `section-${string} mobile email` | `section-${string} mobile email webauthn` | `section-${string} mobile tel` | `section-${string} mobile tel webauthn` | `section-${string} mobile tel-area-code` | `section-${string} mobile tel-area-code webauthn` | `section-${string} mobile tel-country-code` | `section-${string} mobile tel-country-code webauthn` | `section-${string} mobile tel-extension` | `section-${string} mobile tel-extension webauthn` | `section-${string} mobile tel-local` | `section-${string} mobile tel-local webauthn` | `section-${string} mobile tel-local-prefix` | `section-${string} mobile tel-local-prefix webauthn` | `section-${string} mobile tel-local-suffix` | `section-${string} mobile tel-local-suffix webauthn` | `section-${string} mobile tel-national` | `section-${string} mobile tel-national webauthn` | `section-${string} work email` | `section-${string} work email webauthn` | `section-${string} work tel` | `section-${string} work tel webauthn` | `section-${string} work tel-area-code` | `section-${string} work tel-area-code webauthn` | `section-${string} work tel-country-code` | `section-${string} work tel-country-code webauthn` | `section-${string} work tel-extension` | `section-${string} work tel-extension webauthn` | `section-${string} work tel-local` | `section-${string} work tel-local webauthn` | `section-${string} work tel-local-prefix` | `section-${string} work tel-local-prefix webauthn` | `section-${string} work tel-local-suffix` | `section-${string} work tel-local-suffix webauthn` | `section-${string} work tel-national` | `section-${string} work tel-national webauthn` | `section-${string} billing name` | `section-${string} billing name webauthn` | `section-${string} billing additional-name` | `section-${string} billing additional-name webauthn` | `section-${string} billing address-level1` | `section-${string} billing address-level1 webauthn` | `section-${string} billing address-level2` | `section-${string} billing address-level2 webauthn` | `section-${string} billing address-level3` | `section-${string} billing address-level3 webauthn` | `section-${string} billing address-level4` | `section-${string} billing address-level4 webauthn` | `section-${string} billing address-line1` | `section-${string} billing address-line1 webauthn` | `section-${string} billing address-line2` | `section-${string} billing address-line2 webauthn` | `section-${string} billing address-line3` | `section-${string} billing address-line3 webauthn` | `section-${string} billing bday-day` | `section-${string} billing bday-day webauthn` | `section-${string} billing bday-month` | `section-${string} billing bday-month webauthn` | `section-${string} billing bday-year` | `section-${string} billing bday-year webauthn` | `section-${string} billing cc-csc` | `section-${string} billing cc-csc webauthn` | `section-${string} billing cc-exp` | `section-${string} billing cc-exp webauthn` | `section-${string} billing cc-exp-month` | `section-${string} billing cc-exp-month webauthn` | `section-${string} billing cc-exp-year` | `section-${string} billing cc-exp-year webauthn` | `section-${string} billing cc-family-name` | `section-${string} billing cc-family-name webauthn` | `section-${string} billing cc-given-name` | `section-${string} billing cc-given-name webauthn` | `section-${string} billing cc-name` | `section-${string} billing cc-name webauthn` | `section-${string} billing cc-number` | `section-${string} billing cc-number webauthn` | `section-${string} billing cc-type` | `section-${string} billing cc-type webauthn` | `section-${string} billing country` | `section-${string} billing country webauthn` | `section-${string} billing country-name` | `section-${string} billing country-name webauthn` | `section-${string} billing current-password` | `section-${string} billing current-password webauthn` | `section-${string} billing family-name` | `section-${string} billing family-name webauthn` | `section-${string} billing given-name` | `section-${string} billing given-name webauthn` | `section-${string} billing honorific-prefix` | `section-${string} billing honorific-prefix webauthn` | `section-${string} billing honorific-suffix` | `section-${string} billing honorific-suffix webauthn` | `section-${string} billing new-password` | `section-${string} billing new-password webauthn` | `section-${string} billing one-time-code` | `section-${string} billing one-time-code webauthn` | `section-${string} billing organization` | `section-${string} billing organization webauthn` | `section-${string} billing postal-code` | `section-${string} billing postal-code webauthn` | `section-${string} billing street-address` | `section-${string} billing street-address webauthn` | `section-${string} billing transaction-amount` | `section-${string} billing transaction-amount webauthn` | `section-${string} billing transaction-currency` | `section-${string} billing transaction-currency webauthn` | `section-${string} billing username` | `section-${string} billing username webauthn` | `section-${string} billing email` | `section-${string} billing email webauthn` | `section-${string} billing tel` | `section-${string} billing tel webauthn` | `section-${string} billing tel-area-code` | `section-${string} billing tel-area-code webauthn` | `section-${string} billing tel-country-code` | `section-${string} billing tel-country-code webauthn` | `section-${string} billing tel-extension` | `section-${string} billing tel-extension webauthn` | `section-${string} billing tel-local` | `section-${string} billing tel-local webauthn` | `section-${string} billing tel-local-prefix` | `section-${string} billing tel-local-prefix webauthn` | `section-${string} billing tel-local-suffix` | `section-${string} billing tel-local-suffix webauthn` | `section-${string} billing tel-national` | `section-${string} billing tel-national webauthn` | `section-${string} billing home email` | `section-${string} billing home email webauthn` | `section-${string} billing home tel` | `section-${string} billing home tel webauthn` | `section-${string} billing home tel-area-code` | `section-${string} billing home tel-area-code webauthn` | `section-${string} billing home tel-country-code` | `section-${string} billing home tel-country-code webauthn` | `section-${string} billing home tel-extension` | `section-${string} billing home tel-extension webauthn` | `section-${string} billing home tel-local` | `section-${string} billing home tel-local webauthn` | `section-${string} billing home tel-local-prefix` | `section-${string} billing home tel-local-prefix webauthn` | `section-${string} billing home tel-local-suffix` | `section-${string} billing home tel-local-suffix webauthn` | `section-${string} billing home tel-national` | `section-${string} billing home tel-national webauthn` | `section-${string} billing mobile email` | `section-${string} billing mobile email webauthn` | `section-${string} billing mobile tel` | `section-${string} billing mobile tel webauthn` | `section-${string} billing mobile tel-area-code` | `section-${string} billing mobile tel-area-code webauthn` | `section-${string} billing mobile tel-country-code` | `section-${string} billing mobile tel-country-code webauthn` | `section-${string} billing mobile tel-extension` | `section-${string} billing mobile tel-extension webauthn` | `section-${string} billing mobile tel-local` | `section-${string} billing mobile tel-local webauthn` | `section-${string} billing mobile tel-local-prefix` | `section-${string} billing mobile tel-local-prefix webauthn` | `section-${string} billing mobile tel-local-suffix` | `section-${string} billing mobile tel-local-suffix webauthn` | `section-${string} billing mobile tel-national` | `section-${string} billing mobile tel-national webauthn` | `section-${string} billing work email` | `section-${string} billing work email webauthn` | `section-${string} billing work tel` | `section-${string} billing work tel webauthn` | `section-${string} billing work tel-area-code` | `section-${string} billing work tel-area-code webauthn` | `section-${string} billing work tel-country-code` | `section-${string} billing work tel-country-code webauthn` | `section-${string} billing work tel-extension` | `section-${string} billing work tel-extension webauthn` | `section-${string} billing work tel-local` | `section-${string} billing work tel-local webauthn` | `section-${string} billing work tel-local-prefix` | `section-${string} billing work tel-local-prefix webauthn` | `section-${string} billing work tel-local-suffix` | `section-${string} billing work tel-local-suffix webauthn` | `section-${string} billing work tel-national` | `section-${string} billing work tel-national webauthn` | `section-${string} shipping name` | `section-${string} shipping name webauthn` | `section-${string} shipping additional-name` | `section-${string} shipping additional-name webauthn` | `section-${string} shipping address-level1` | `section-${string} shipping address-level1 webauthn` | `section-${string} shipping address-level2` | `section-${string} shipping address-level2 webauthn` | `section-${string} shipping address-level3` | `section-${string} shipping address-level3 webauthn` | `section-${string} shipping address-level4` | `section-${string} shipping address-level4 webauthn` | `section-${string} shipping address-line1` | `section-${string} shipping address-line1 webauthn` | `section-${string} shipping address-line2` | `section-${string} shipping address-line2 webauthn` | `section-${string} shipping address-line3` | `section-${string} shipping address-line3 webauthn` | `section-${string} shipping bday-day` | `section-${string} shipping bday-day webauthn` | `section-${string} shipping bday-month` | `section-${string} shipping bday-month webauthn` | `section-${string} shipping bday-year` | `section-${string} shipping bday-year webauthn` | `section-${string} shipping cc-csc` | `section-${string} shipping cc-csc webauthn` | `section-${string} shipping cc-exp` | `section-${string} shipping cc-exp webauthn` | `section-${string} shipping cc-exp-month` | `section-${string} shipping cc-exp-month webauthn` | `section-${string} shipping cc-exp-year` | `section-${string} shipping cc-exp-year webauthn` | `section-${string} shipping cc-family-name` | `section-${string} shipping cc-family-name webauthn` | `section-${string} shipping cc-given-name` | `section-${string} shipping cc-given-name webauthn` | `section-${string} shipping cc-name` | `section-${string} shipping cc-name webauthn` | `section-${string} shipping cc-number` | `section-${string} shipping cc-number webauthn` | `section-${string} shipping cc-type` | `section-${string} shipping cc-type webauthn` | `section-${string} shipping country` | `section-${string} shipping country webauthn` | `section-${string} shipping country-name` | `section-${string} shipping country-name webauthn` | `section-${string} shipping current-password` | `section-${string} shipping current-password webauthn` | `section-${string} shipping family-name` | `section-${string} shipping family-name webauthn` | `section-${string} shipping given-name` | `section-${string} shipping given-name webauthn` | `section-${string} shipping honorific-prefix` | `section-${string} shipping honorific-prefix webauthn` | `section-${string} shipping honorific-suffix` | `section-${string} shipping honorific-suffix webauthn` | `section-${string} shipping new-password` | `section-${string} shipping new-password webauthn` | `section-${string} shipping one-time-code` | `section-${string} shipping one-time-code webauthn` | `section-${string} shipping organization` | `section-${string} shipping organization webauthn` | `section-${string} shipping postal-code` | `section-${string} shipping postal-code webauthn` | `section-${string} shipping street-address` | `section-${string} shipping street-address webauthn` | `section-${string} shipping transaction-amount` | `section-${string} shipping transaction-amount webauthn` | `section-${string} shipping transaction-currency` | `section-${string} shipping transaction-currency webauthn` | `section-${string} shipping username` | `section-${string} shipping username webauthn` | `section-${string} shipping email` | `section-${string} shipping email webauthn` | `section-${string} shipping tel` | `section-${string} shipping tel webauthn` | `section-${string} shipping tel-area-code` | `section-${string} shipping tel-area-code webauthn` | `section-${string} shipping tel-country-code` | `section-${string} shipping tel-country-code webauthn` | `section-${string} shipping tel-extension` | `section-${string} shipping tel-extension webauthn` | `section-${string} shipping tel-local` | `section-${string} shipping tel-local webauthn` | `section-${string} shipping tel-local-prefix` | `section-${string} shipping tel-local-prefix webauthn` | `section-${string} shipping tel-local-suffix` | `section-${string} shipping tel-local-suffix webauthn` | `section-${string} shipping tel-national` | `section-${string} shipping tel-national webauthn` | `section-${string} shipping home email` | `section-${string} shipping home email webauthn` | `section-${string} shipping home tel` | `section-${string} shipping home tel webauthn` | `section-${string} shipping home tel-area-code` | `section-${string} shipping home tel-area-code webauthn` | `section-${string} shipping home tel-country-code` | `section-${string} shipping home tel-country-code webauthn` | `section-${string} shipping home tel-extension` | `section-${string} shipping home tel-extension webauthn` | `section-${string} shipping home tel-local` | `section-${string} shipping home tel-local webauthn` | `section-${string} shipping home tel-local-prefix` | `section-${string} shipping home tel-local-prefix webauthn` | `section-${string} shipping home tel-local-suffix` | `section-${string} shipping home tel-local-suffix webauthn` | `section-${string} shipping home tel-national` | `section-${string} shipping home tel-national webauthn` | `section-${string} shipping mobile email` | `section-${string} shipping mobile email webauthn` | `section-${string} shipping mobile tel` | `section-${string} shipping mobile tel webauthn` | `section-${string} shipping mobile tel-area-code` | `section-${string} shipping mobile tel-area-code webauthn` | `section-${string} shipping mobile tel-country-code` | `section-${string} shipping mobile tel-country-code webauthn` | `section-${string} shipping mobile tel-extension` | `section-${string} shipping mobile tel-extension webauthn` | `section-${string} shipping mobile tel-local` | `section-${string} shipping mobile tel-local webauthn` | `section-${string} shipping mobile tel-local-prefix` | `section-${string} shipping mobile tel-local-prefix webauthn` | `section-${string} shipping mobile tel-local-suffix` | `section-${string} shipping mobile tel-local-suffix webauthn` | `section-${string} shipping mobile tel-national` | `section-${string} shipping mobile tel-national webauthn` | `section-${string} shipping work email` | `section-${string} shipping work email webauthn` | `section-${string} shipping work tel` | `section-${string} shipping work tel webauthn` | `section-${string} shipping work tel-area-code` | `section-${string} shipping work tel-area-code webauthn` | `section-${string} shipping work tel-country-code` | `section-${string} shipping work tel-country-code webauthn` | `section-${string} shipping work tel-extension` | `section-${string} shipping work tel-extension webauthn` | `section-${string} shipping work tel-local` | `section-${string} shipping work tel-local webauthn` | `section-${string} shipping work tel-local-prefix` | `section-${string} shipping work tel-local-prefix webauthn` | `section-${string} shipping work tel-local-suffix` | `section-${string} shipping work tel-local-suffix webauthn` | `section-${string} shipping work tel-national` | `section-${string} shipping work tel-national webauthn`) | (() => AutoFill))[], unknown, unknown, "off", boolean>;
-    readonly formatter: {
-        readonly type: PropType<Function>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly parser: {
-        readonly type: PropType<Function>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly placeholder: {
-        readonly type: PropType<string>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly form: {
-        readonly type: PropType<string>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly readonly: BooleanConstructor;
-    readonly floatLabel: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly clearable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly clearIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly showPassword: BooleanConstructor;
-    readonly showWordLimit: BooleanConstructor;
-    readonly wordLimitPosition: EpPropFinalized<StringConstructor, "inside" | "outside", unknown, "inside", boolean>;
-    readonly suffixIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly prefixIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly containerRole: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
-    readonly tabindex: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, 0, boolean>;
-    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly inputStyle: EpPropFinalized<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly autofocus: BooleanConstructor;
-    readonly rows: EpPropFinalized<NumberConstructor, unknown, unknown, 2, boolean>;
-}, {
-    autocompleteRef: Ref<AutocompleteInstance | undefined>;
-    focus: () => void | undefined;
-    blur: () => void | undefined;
-    close: () => void;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    select: (option: InputDownOption) => void;
-    focus: (event: FocusEvent) => void;
-    "update:modelValue": (value: InputDownValue) => void;
-    change: (value: InputDownValue) => void;
-    input: (value: InputDownValue) => void;
-    clear: () => void;
-    blur: (event: FocusEvent) => void;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number) | (() => InputDownValue) | ((new (...args: any[]) => string | number) | (() => InputDownValue))[], unknown, unknown, "", boolean>;
-    readonly options: EpPropFinalized<(new (...args: any[]) => InputDownOption[]) | (() => InputDownOption[]) | ((new (...args: any[]) => InputDownOption[]) | (() => InputDownOption[]))[], unknown, unknown, () => never[], boolean>;
-    readonly valueKey: EpPropFinalized<StringConstructor, unknown, unknown, "value", boolean>;
-    readonly labelKey: EpPropFinalized<StringConstructor, unknown, unknown, "label", boolean>;
-    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], "top" | "bottom" | "top-start" | "top-end" | "bottom-start" | "bottom-end", unknown, "bottom-start", boolean>;
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly appendTo: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly popperClass: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly inputmode: EpPropFinalized<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown, undefined, boolean>;
-    readonly name: StringConstructor;
-    readonly ariaLabel: StringConstructor;
-    readonly isHoverSuffix: BooleanConstructor;
-    readonly alwaysShowSuffix: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly expand: BooleanConstructor;
-    readonly disabled: BooleanConstructor;
-    readonly modelModifiers: EpPropFinalized<(new (...args: any[]) => InputModelModifiers) | (() => InputModelModifiers) | ((new (...args: any[]) => InputModelModifiers) | (() => InputModelModifiers))[], unknown, unknown, () => {}, boolean>;
-    readonly maxlength: {
-        readonly type: PropType<EpPropMergeType<readonly [
-            StringConstructor,
-            NumberConstructor
-        ], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly minlength: {
-        readonly type: PropType<EpPropMergeType<readonly [
-            StringConstructor,
-            NumberConstructor
-        ], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly type: EpPropFinalized<StringConstructor, unknown, unknown, "text", boolean>;
-    readonly unit: StringConstructor;
-    readonly inputType: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "error" | "warning" | "info", unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly infoTip: {
-        readonly type: PropType<string>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly resize: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "none" | "both" | "horizontal" | "vertical", unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly autosize: EpPropFinalized<(new (...args: any[]) => boolean | {
-        minRows?: number;
-        maxRows?: number;
-    }) | (() => InputAutoSize) | ((new (...args: any[]) => boolean | {
-        minRows?: number;
-        maxRows?: number;
-    }) | (() => InputAutoSize))[], unknown, unknown, false, boolean>;
-    readonly autocomplete: EpPropFinalized<(new (...args: any[]) => "" | "name" | "email" | "off" | "on" | "additional-name" | "address-level1" | "address-level2" | "address-level3" | "address-level4" | "address-line1" | "address-line2" | "address-line3" | "bday-day" | "bday-month" | "bday-year" | "cc-csc" | "cc-exp" | "cc-exp-month" | "cc-exp-year" | "cc-family-name" | "cc-given-name" | "cc-name" | "cc-number" | "cc-type" | "country" | "country-name" | "current-password" | "family-name" | "given-name" | "honorific-prefix" | "honorific-suffix" | "new-password" | "one-time-code" | "organization" | "postal-code" | "street-address" | "transaction-amount" | "transaction-currency" | "username" | "tel" | "tel-area-code" | "tel-country-code" | "tel-extension" | "tel-local" | "tel-local-prefix" | "tel-local-suffix" | "tel-national" | "home email" | "home tel" | "home tel-area-code" | "home tel-country-code" | "home tel-extension" | "home tel-local" | "home tel-local-prefix" | "home tel-local-suffix" | "home tel-national" | "mobile email" | "mobile tel" | "mobile tel-area-code" | "mobile tel-country-code" | "mobile tel-extension" | "mobile tel-local" | "mobile tel-local-prefix" | "mobile tel-local-suffix" | "mobile tel-national" | "work email" | "work tel" | "work tel-area-code" | "work tel-country-code" | "work tel-extension" | "work tel-local" | "work tel-local-prefix" | "work tel-local-suffix" | "work tel-national" | "name webauthn" | "additional-name webauthn" | "address-level1 webauthn" | "address-level2 webauthn" | "address-level3 webauthn" | "address-level4 webauthn" | "address-line1 webauthn" | "address-line2 webauthn" | "address-line3 webauthn" | "bday-day webauthn" | "bday-month webauthn" | "bday-year webauthn" | "cc-csc webauthn" | "cc-exp webauthn" | "cc-exp-month webauthn" | "cc-exp-year webauthn" | "cc-family-name webauthn" | "cc-given-name webauthn" | "cc-name webauthn" | "cc-number webauthn" | "cc-type webauthn" | "country webauthn" | "country-name webauthn" | "current-password webauthn" | "family-name webauthn" | "given-name webauthn" | "honorific-prefix webauthn" | "honorific-suffix webauthn" | "new-password webauthn" | "one-time-code webauthn" | "organization webauthn" | "postal-code webauthn" | "street-address webauthn" | "transaction-amount webauthn" | "transaction-currency webauthn" | "username webauthn" | "email webauthn" | "tel webauthn" | "tel-area-code webauthn" | "tel-country-code webauthn" | "tel-extension webauthn" | "tel-local webauthn" | "tel-local-prefix webauthn" | "tel-local-suffix webauthn" | "tel-national webauthn" | "home email webauthn" | "home tel webauthn" | "home tel-area-code webauthn" | "home tel-country-code webauthn" | "home tel-extension webauthn" | "home tel-local webauthn" | "home tel-local-prefix webauthn" | "home tel-local-suffix webauthn" | "home tel-national webauthn" | "mobile email webauthn" | "mobile tel webauthn" | "mobile tel-area-code webauthn" | "mobile tel-country-code webauthn" | "mobile tel-extension webauthn" | "mobile tel-local webauthn" | "mobile tel-local-prefix webauthn" | "mobile tel-local-suffix webauthn" | "mobile tel-national webauthn" | "work email webauthn" | "work tel webauthn" | "work tel-area-code webauthn" | "work tel-country-code webauthn" | "work tel-extension webauthn" | "work tel-local webauthn" | "work tel-local-prefix webauthn" | "work tel-local-suffix webauthn" | "work tel-national webauthn" | "billing name" | "billing name webauthn" | "billing additional-name" | "billing additional-name webauthn" | "billing address-level1" | "billing address-level1 webauthn" | "billing address-level2" | "billing address-level2 webauthn" | "billing address-level3" | "billing address-level3 webauthn" | "billing address-level4" | "billing address-level4 webauthn" | "billing address-line1" | "billing address-line1 webauthn" | "billing address-line2" | "billing address-line2 webauthn" | "billing address-line3" | "billing address-line3 webauthn" | "billing bday-day" | "billing bday-day webauthn" | "billing bday-month" | "billing bday-month webauthn" | "billing bday-year" | "billing bday-year webauthn" | "billing cc-csc" | "billing cc-csc webauthn" | "billing cc-exp" | "billing cc-exp webauthn" | "billing cc-exp-month" | "billing cc-exp-month webauthn" | "billing cc-exp-year" | "billing cc-exp-year webauthn" | "billing cc-family-name" | "billing cc-family-name webauthn" | "billing cc-given-name" | "billing cc-given-name webauthn" | "billing cc-name" | "billing cc-name webauthn" | "billing cc-number" | "billing cc-number webauthn" | "billing cc-type" | "billing cc-type webauthn" | "billing country" | "billing country webauthn" | "billing country-name" | "billing country-name webauthn" | "billing current-password" | "billing current-password webauthn" | "billing family-name" | "billing family-name webauthn" | "billing given-name" | "billing given-name webauthn" | "billing honorific-prefix" | "billing honorific-prefix webauthn" | "billing honorific-suffix" | "billing honorific-suffix webauthn" | "billing new-password" | "billing new-password webauthn" | "billing one-time-code" | "billing one-time-code webauthn" | "billing organization" | "billing organization webauthn" | "billing postal-code" | "billing postal-code webauthn" | "billing street-address" | "billing street-address webauthn" | "billing transaction-amount" | "billing transaction-amount webauthn" | "billing transaction-currency" | "billing transaction-currency webauthn" | "billing username" | "billing username webauthn" | "billing email" | "billing email webauthn" | "billing tel" | "billing tel webauthn" | "billing tel-area-code" | "billing tel-area-code webauthn" | "billing tel-country-code" | "billing tel-country-code webauthn" | "billing tel-extension" | "billing tel-extension webauthn" | "billing tel-local" | "billing tel-local webauthn" | "billing tel-local-prefix" | "billing tel-local-prefix webauthn" | "billing tel-local-suffix" | "billing tel-local-suffix webauthn" | "billing tel-national" | "billing tel-national webauthn" | "billing home email" | "billing home email webauthn" | "billing home tel" | "billing home tel webauthn" | "billing home tel-area-code" | "billing home tel-area-code webauthn" | "billing home tel-country-code" | "billing home tel-country-code webauthn" | "billing home tel-extension" | "billing home tel-extension webauthn" | "billing home tel-local" | "billing home tel-local webauthn" | "billing home tel-local-prefix" | "billing home tel-local-prefix webauthn" | "billing home tel-local-suffix" | "billing home tel-local-suffix webauthn" | "billing home tel-national" | "billing home tel-national webauthn" | "billing mobile email" | "billing mobile email webauthn" | "billing mobile tel" | "billing mobile tel webauthn" | "billing mobile tel-area-code" | "billing mobile tel-area-code webauthn" | "billing mobile tel-country-code" | "billing mobile tel-country-code webauthn" | "billing mobile tel-extension" | "billing mobile tel-extension webauthn" | "billing mobile tel-local" | "billing mobile tel-local webauthn" | "billing mobile tel-local-prefix" | "billing mobile tel-local-prefix webauthn" | "billing mobile tel-local-suffix" | "billing mobile tel-local-suffix webauthn" | "billing mobile tel-national" | "billing mobile tel-national webauthn" | "billing work email" | "billing work email webauthn" | "billing work tel" | "billing work tel webauthn" | "billing work tel-area-code" | "billing work tel-area-code webauthn" | "billing work tel-country-code" | "billing work tel-country-code webauthn" | "billing work tel-extension" | "billing work tel-extension webauthn" | "billing work tel-local" | "billing work tel-local webauthn" | "billing work tel-local-prefix" | "billing work tel-local-prefix webauthn" | "billing work tel-local-suffix" | "billing work tel-local-suffix webauthn" | "billing work tel-national" | "billing work tel-national webauthn" | "shipping name" | "shipping name webauthn" | "shipping additional-name" | "shipping additional-name webauthn" | "shipping address-level1" | "shipping address-level1 webauthn" | "shipping address-level2" | "shipping address-level2 webauthn" | "shipping address-level3" | "shipping address-level3 webauthn" | "shipping address-level4" | "shipping address-level4 webauthn" | "shipping address-line1" | "shipping address-line1 webauthn" | "shipping address-line2" | "shipping address-line2 webauthn" | "shipping address-line3" | "shipping address-line3 webauthn" | "shipping bday-day" | "shipping bday-day webauthn" | "shipping bday-month" | "shipping bday-month webauthn" | "shipping bday-year" | "shipping bday-year webauthn" | "shipping cc-csc" | "shipping cc-csc webauthn" | "shipping cc-exp" | "shipping cc-exp webauthn" | "shipping cc-exp-month" | "shipping cc-exp-month webauthn" | "shipping cc-exp-year" | "shipping cc-exp-year webauthn" | "shipping cc-family-name" | "shipping cc-family-name webauthn" | "shipping cc-given-name" | "shipping cc-given-name webauthn" | "shipping cc-name" | "shipping cc-name webauthn" | "shipping cc-number" | "shipping cc-number webauthn" | "shipping cc-type" | "shipping cc-type webauthn" | "shipping country" | "shipping country webauthn" | "shipping country-name" | "shipping country-name webauthn" | "shipping current-password" | "shipping current-password webauthn" | "shipping family-name" | "shipping family-name webauthn" | "shipping given-name" | "shipping given-name webauthn" | "shipping honorific-prefix" | "shipping honorific-prefix webauthn" | "shipping honorific-suffix" | "shipping honorific-suffix webauthn" | "shipping new-password" | "shipping new-password webauthn" | "shipping one-time-code" | "shipping one-time-code webauthn" | "shipping organization" | "shipping organization webauthn" | "shipping postal-code" | "shipping postal-code webauthn" | "shipping street-address" | "shipping street-address webauthn" | "shipping transaction-amount" | "shipping transaction-amount webauthn" | "shipping transaction-currency" | "shipping transaction-currency webauthn" | "shipping username" | "shipping username webauthn" | "shipping email" | "shipping email webauthn" | "shipping tel" | "shipping tel webauthn" | "shipping tel-area-code" | "shipping tel-area-code webauthn" | "shipping tel-country-code" | "shipping tel-country-code webauthn" | "shipping tel-extension" | "shipping tel-extension webauthn" | "shipping tel-local" | "shipping tel-local webauthn" | "shipping tel-local-prefix" | "shipping tel-local-prefix webauthn" | "shipping tel-local-suffix" | "shipping tel-local-suffix webauthn" | "shipping tel-national" | "shipping tel-national webauthn" | "shipping home email" | "shipping home email webauthn" | "shipping home tel" | "shipping home tel webauthn" | "shipping home tel-area-code" | "shipping home tel-area-code webauthn" | "shipping home tel-country-code" | "shipping home tel-country-code webauthn" | "shipping home tel-extension" | "shipping home tel-extension webauthn" | "shipping home tel-local" | "shipping home tel-local webauthn" | "shipping home tel-local-prefix" | "shipping home tel-local-prefix webauthn" | "shipping home tel-local-suffix" | "shipping home tel-local-suffix webauthn" | "shipping home tel-national" | "shipping home tel-national webauthn" | "shipping mobile email" | "shipping mobile email webauthn" | "shipping mobile tel" | "shipping mobile tel webauthn" | "shipping mobile tel-area-code" | "shipping mobile tel-area-code webauthn" | "shipping mobile tel-country-code" | "shipping mobile tel-country-code webauthn" | "shipping mobile tel-extension" | "shipping mobile tel-extension webauthn" | "shipping mobile tel-local" | "shipping mobile tel-local webauthn" | "shipping mobile tel-local-prefix" | "shipping mobile tel-local-prefix webauthn" | "shipping mobile tel-local-suffix" | "shipping mobile tel-local-suffix webauthn" | "shipping mobile tel-national" | "shipping mobile tel-national webauthn" | "shipping work email" | "shipping work email webauthn" | "shipping work tel" | "shipping work tel webauthn" | "shipping work tel-area-code" | "shipping work tel-area-code webauthn" | "shipping work tel-country-code" | "shipping work tel-country-code webauthn" | "shipping work tel-extension" | "shipping work tel-extension webauthn" | "shipping work tel-local" | "shipping work tel-local webauthn" | "shipping work tel-local-prefix" | "shipping work tel-local-prefix webauthn" | "shipping work tel-local-suffix" | "shipping work tel-local-suffix webauthn" | "shipping work tel-national" | "shipping work tel-national webauthn" | `section-${string} name` | `section-${string} name webauthn` | `section-${string} additional-name` | `section-${string} additional-name webauthn` | `section-${string} address-level1` | `section-${string} address-level1 webauthn` | `section-${string} address-level2` | `section-${string} address-level2 webauthn` | `section-${string} address-level3` | `section-${string} address-level3 webauthn` | `section-${string} address-level4` | `section-${string} address-level4 webauthn` | `section-${string} address-line1` | `section-${string} address-line1 webauthn` | `section-${string} address-line2` | `section-${string} address-line2 webauthn` | `section-${string} address-line3` | `section-${string} address-line3 webauthn` | `section-${string} bday-day` | `section-${string} bday-day webauthn` | `section-${string} bday-month` | `section-${string} bday-month webauthn` | `section-${string} bday-year` | `section-${string} bday-year webauthn` | `section-${string} cc-csc` | `section-${string} cc-csc webauthn` | `section-${string} cc-exp` | `section-${string} cc-exp webauthn` | `section-${string} cc-exp-month` | `section-${string} cc-exp-month webauthn` | `section-${string} cc-exp-year` | `section-${string} cc-exp-year webauthn` | `section-${string} cc-family-name` | `section-${string} cc-family-name webauthn` | `section-${string} cc-given-name` | `section-${string} cc-given-name webauthn` | `section-${string} cc-name` | `section-${string} cc-name webauthn` | `section-${string} cc-number` | `section-${string} cc-number webauthn` | `section-${string} cc-type` | `section-${string} cc-type webauthn` | `section-${string} country` | `section-${string} country webauthn` | `section-${string} country-name` | `section-${string} country-name webauthn` | `section-${string} current-password` | `section-${string} current-password webauthn` | `section-${string} family-name` | `section-${string} family-name webauthn` | `section-${string} given-name` | `section-${string} given-name webauthn` | `section-${string} honorific-prefix` | `section-${string} honorific-prefix webauthn` | `section-${string} honorific-suffix` | `section-${string} honorific-suffix webauthn` | `section-${string} new-password` | `section-${string} new-password webauthn` | `section-${string} one-time-code` | `section-${string} one-time-code webauthn` | `section-${string} organization` | `section-${string} organization webauthn` | `section-${string} postal-code` | `section-${string} postal-code webauthn` | `section-${string} street-address` | `section-${string} street-address webauthn` | `section-${string} transaction-amount` | `section-${string} transaction-amount webauthn` | `section-${string} transaction-currency` | `section-${string} transaction-currency webauthn` | `section-${string} username` | `section-${string} username webauthn` | `section-${string} email` | `section-${string} email webauthn` | `section-${string} tel` | `section-${string} tel webauthn` | `section-${string} tel-area-code` | `section-${string} tel-area-code webauthn` | `section-${string} tel-country-code` | `section-${string} tel-country-code webauthn` | `section-${string} tel-extension` | `section-${string} tel-extension webauthn` | `section-${string} tel-local` | `section-${string} tel-local webauthn` | `section-${string} tel-local-prefix` | `section-${string} tel-local-prefix webauthn` | `section-${string} tel-local-suffix` | `section-${string} tel-local-suffix webauthn` | `section-${string} tel-national` | `section-${string} tel-national webauthn` | `section-${string} home email` | `section-${string} home email webauthn` | `section-${string} home tel` | `section-${string} home tel webauthn` | `section-${string} home tel-area-code` | `section-${string} home tel-area-code webauthn` | `section-${string} home tel-country-code` | `section-${string} home tel-country-code webauthn` | `section-${string} home tel-extension` | `section-${string} home tel-extension webauthn` | `section-${string} home tel-local` | `section-${string} home tel-local webauthn` | `section-${string} home tel-local-prefix` | `section-${string} home tel-local-prefix webauthn` | `section-${string} home tel-local-suffix` | `section-${string} home tel-local-suffix webauthn` | `section-${string} home tel-national` | `section-${string} home tel-national webauthn` | `section-${string} mobile email` | `section-${string} mobile email webauthn` | `section-${string} mobile tel` | `section-${string} mobile tel webauthn` | `section-${string} mobile tel-area-code` | `section-${string} mobile tel-area-code webauthn` | `section-${string} mobile tel-country-code` | `section-${string} mobile tel-country-code webauthn` | `section-${string} mobile tel-extension` | `section-${string} mobile tel-extension webauthn` | `section-${string} mobile tel-local` | `section-${string} mobile tel-local webauthn` | `section-${string} mobile tel-local-prefix` | `section-${string} mobile tel-local-prefix webauthn` | `section-${string} mobile tel-local-suffix` | `section-${string} mobile tel-local-suffix webauthn` | `section-${string} mobile tel-national` | `section-${string} mobile tel-national webauthn` | `section-${string} work email` | `section-${string} work email webauthn` | `section-${string} work tel` | `section-${string} work tel webauthn` | `section-${string} work tel-area-code` | `section-${string} work tel-area-code webauthn` | `section-${string} work tel-country-code` | `section-${string} work tel-country-code webauthn` | `section-${string} work tel-extension` | `section-${string} work tel-extension webauthn` | `section-${string} work tel-local` | `section-${string} work tel-local webauthn` | `section-${string} work tel-local-prefix` | `section-${string} work tel-local-prefix webauthn` | `section-${string} work tel-local-suffix` | `section-${string} work tel-local-suffix webauthn` | `section-${string} work tel-national` | `section-${string} work tel-national webauthn` | `section-${string} billing name` | `section-${string} billing name webauthn` | `section-${string} billing additional-name` | `section-${string} billing additional-name webauthn` | `section-${string} billing address-level1` | `section-${string} billing address-level1 webauthn` | `section-${string} billing address-level2` | `section-${string} billing address-level2 webauthn` | `section-${string} billing address-level3` | `section-${string} billing address-level3 webauthn` | `section-${string} billing address-level4` | `section-${string} billing address-level4 webauthn` | `section-${string} billing address-line1` | `section-${string} billing address-line1 webauthn` | `section-${string} billing address-line2` | `section-${string} billing address-line2 webauthn` | `section-${string} billing address-line3` | `section-${string} billing address-line3 webauthn` | `section-${string} billing bday-day` | `section-${string} billing bday-day webauthn` | `section-${string} billing bday-month` | `section-${string} billing bday-month webauthn` | `section-${string} billing bday-year` | `section-${string} billing bday-year webauthn` | `section-${string} billing cc-csc` | `section-${string} billing cc-csc webauthn` | `section-${string} billing cc-exp` | `section-${string} billing cc-exp webauthn` | `section-${string} billing cc-exp-month` | `section-${string} billing cc-exp-month webauthn` | `section-${string} billing cc-exp-year` | `section-${string} billing cc-exp-year webauthn` | `section-${string} billing cc-family-name` | `section-${string} billing cc-family-name webauthn` | `section-${string} billing cc-given-name` | `section-${string} billing cc-given-name webauthn` | `section-${string} billing cc-name` | `section-${string} billing cc-name webauthn` | `section-${string} billing cc-number` | `section-${string} billing cc-number webauthn` | `section-${string} billing cc-type` | `section-${string} billing cc-type webauthn` | `section-${string} billing country` | `section-${string} billing country webauthn` | `section-${string} billing country-name` | `section-${string} billing country-name webauthn` | `section-${string} billing current-password` | `section-${string} billing current-password webauthn` | `section-${string} billing family-name` | `section-${string} billing family-name webauthn` | `section-${string} billing given-name` | `section-${string} billing given-name webauthn` | `section-${string} billing honorific-prefix` | `section-${string} billing honorific-prefix webauthn` | `section-${string} billing honorific-suffix` | `section-${string} billing honorific-suffix webauthn` | `section-${string} billing new-password` | `section-${string} billing new-password webauthn` | `section-${string} billing one-time-code` | `section-${string} billing one-time-code webauthn` | `section-${string} billing organization` | `section-${string} billing organization webauthn` | `section-${string} billing postal-code` | `section-${string} billing postal-code webauthn` | `section-${string} billing street-address` | `section-${string} billing street-address webauthn` | `section-${string} billing transaction-amount` | `section-${string} billing transaction-amount webauthn` | `section-${string} billing transaction-currency` | `section-${string} billing transaction-currency webauthn` | `section-${string} billing username` | `section-${string} billing username webauthn` | `section-${string} billing email` | `section-${string} billing email webauthn` | `section-${string} billing tel` | `section-${string} billing tel webauthn` | `section-${string} billing tel-area-code` | `section-${string} billing tel-area-code webauthn` | `section-${string} billing tel-country-code` | `section-${string} billing tel-country-code webauthn` | `section-${string} billing tel-extension` | `section-${string} billing tel-extension webauthn` | `section-${string} billing tel-local` | `section-${string} billing tel-local webauthn` | `section-${string} billing tel-local-prefix` | `section-${string} billing tel-local-prefix webauthn` | `section-${string} billing tel-local-suffix` | `section-${string} billing tel-local-suffix webauthn` | `section-${string} billing tel-national` | `section-${string} billing tel-national webauthn` | `section-${string} billing home email` | `section-${string} billing home email webauthn` | `section-${string} billing home tel` | `section-${string} billing home tel webauthn` | `section-${string} billing home tel-area-code` | `section-${string} billing home tel-area-code webauthn` | `section-${string} billing home tel-country-code` | `section-${string} billing home tel-country-code webauthn` | `section-${string} billing home tel-extension` | `section-${string} billing home tel-extension webauthn` | `section-${string} billing home tel-local` | `section-${string} billing home tel-local webauthn` | `section-${string} billing home tel-local-prefix` | `section-${string} billing home tel-local-prefix webauthn` | `section-${string} billing home tel-local-suffix` | `section-${string} billing home tel-local-suffix webauthn` | `section-${string} billing home tel-national` | `section-${string} billing home tel-national webauthn` | `section-${string} billing mobile email` | `section-${string} billing mobile email webauthn` | `section-${string} billing mobile tel` | `section-${string} billing mobile tel webauthn` | `section-${string} billing mobile tel-area-code` | `section-${string} billing mobile tel-area-code webauthn` | `section-${string} billing mobile tel-country-code` | `section-${string} billing mobile tel-country-code webauthn` | `section-${string} billing mobile tel-extension` | `section-${string} billing mobile tel-extension webauthn` | `section-${string} billing mobile tel-local` | `section-${string} billing mobile tel-local webauthn` | `section-${string} billing mobile tel-local-prefix` | `section-${string} billing mobile tel-local-prefix webauthn` | `section-${string} billing mobile tel-local-suffix` | `section-${string} billing mobile tel-local-suffix webauthn` | `section-${string} billing mobile tel-national` | `section-${string} billing mobile tel-national webauthn` | `section-${string} billing work email` | `section-${string} billing work email webauthn` | `section-${string} billing work tel` | `section-${string} billing work tel webauthn` | `section-${string} billing work tel-area-code` | `section-${string} billing work tel-area-code webauthn` | `section-${string} billing work tel-country-code` | `section-${string} billing work tel-country-code webauthn` | `section-${string} billing work tel-extension` | `section-${string} billing work tel-extension webauthn` | `section-${string} billing work tel-local` | `section-${string} billing work tel-local webauthn` | `section-${string} billing work tel-local-prefix` | `section-${string} billing work tel-local-prefix webauthn` | `section-${string} billing work tel-local-suffix` | `section-${string} billing work tel-local-suffix webauthn` | `section-${string} billing work tel-national` | `section-${string} billing work tel-national webauthn` | `section-${string} shipping name` | `section-${string} shipping name webauthn` | `section-${string} shipping additional-name` | `section-${string} shipping additional-name webauthn` | `section-${string} shipping address-level1` | `section-${string} shipping address-level1 webauthn` | `section-${string} shipping address-level2` | `section-${string} shipping address-level2 webauthn` | `section-${string} shipping address-level3` | `section-${string} shipping address-level3 webauthn` | `section-${string} shipping address-level4` | `section-${string} shipping address-level4 webauthn` | `section-${string} shipping address-line1` | `section-${string} shipping address-line1 webauthn` | `section-${string} shipping address-line2` | `section-${string} shipping address-line2 webauthn` | `section-${string} shipping address-line3` | `section-${string} shipping address-line3 webauthn` | `section-${string} shipping bday-day` | `section-${string} shipping bday-day webauthn` | `section-${string} shipping bday-month` | `section-${string} shipping bday-month webauthn` | `section-${string} shipping bday-year` | `section-${string} shipping bday-year webauthn` | `section-${string} shipping cc-csc` | `section-${string} shipping cc-csc webauthn` | `section-${string} shipping cc-exp` | `section-${string} shipping cc-exp webauthn` | `section-${string} shipping cc-exp-month` | `section-${string} shipping cc-exp-month webauthn` | `section-${string} shipping cc-exp-year` | `section-${string} shipping cc-exp-year webauthn` | `section-${string} shipping cc-family-name` | `section-${string} shipping cc-family-name webauthn` | `section-${string} shipping cc-given-name` | `section-${string} shipping cc-given-name webauthn` | `section-${string} shipping cc-name` | `section-${string} shipping cc-name webauthn` | `section-${string} shipping cc-number` | `section-${string} shipping cc-number webauthn` | `section-${string} shipping cc-type` | `section-${string} shipping cc-type webauthn` | `section-${string} shipping country` | `section-${string} shipping country webauthn` | `section-${string} shipping country-name` | `section-${string} shipping country-name webauthn` | `section-${string} shipping current-password` | `section-${string} shipping current-password webauthn` | `section-${string} shipping family-name` | `section-${string} shipping family-name webauthn` | `section-${string} shipping given-name` | `section-${string} shipping given-name webauthn` | `section-${string} shipping honorific-prefix` | `section-${string} shipping honorific-prefix webauthn` | `section-${string} shipping honorific-suffix` | `section-${string} shipping honorific-suffix webauthn` | `section-${string} shipping new-password` | `section-${string} shipping new-password webauthn` | `section-${string} shipping one-time-code` | `section-${string} shipping one-time-code webauthn` | `section-${string} shipping organization` | `section-${string} shipping organization webauthn` | `section-${string} shipping postal-code` | `section-${string} shipping postal-code webauthn` | `section-${string} shipping street-address` | `section-${string} shipping street-address webauthn` | `section-${string} shipping transaction-amount` | `section-${string} shipping transaction-amount webauthn` | `section-${string} shipping transaction-currency` | `section-${string} shipping transaction-currency webauthn` | `section-${string} shipping username` | `section-${string} shipping username webauthn` | `section-${string} shipping email` | `section-${string} shipping email webauthn` | `section-${string} shipping tel` | `section-${string} shipping tel webauthn` | `section-${string} shipping tel-area-code` | `section-${string} shipping tel-area-code webauthn` | `section-${string} shipping tel-country-code` | `section-${string} shipping tel-country-code webauthn` | `section-${string} shipping tel-extension` | `section-${string} shipping tel-extension webauthn` | `section-${string} shipping tel-local` | `section-${string} shipping tel-local webauthn` | `section-${string} shipping tel-local-prefix` | `section-${string} shipping tel-local-prefix webauthn` | `section-${string} shipping tel-local-suffix` | `section-${string} shipping tel-local-suffix webauthn` | `section-${string} shipping tel-national` | `section-${string} shipping tel-national webauthn` | `section-${string} shipping home email` | `section-${string} shipping home email webauthn` | `section-${string} shipping home tel` | `section-${string} shipping home tel webauthn` | `section-${string} shipping home tel-area-code` | `section-${string} shipping home tel-area-code webauthn` | `section-${string} shipping home tel-country-code` | `section-${string} shipping home tel-country-code webauthn` | `section-${string} shipping home tel-extension` | `section-${string} shipping home tel-extension webauthn` | `section-${string} shipping home tel-local` | `section-${string} shipping home tel-local webauthn` | `section-${string} shipping home tel-local-prefix` | `section-${string} shipping home tel-local-prefix webauthn` | `section-${string} shipping home tel-local-suffix` | `section-${string} shipping home tel-local-suffix webauthn` | `section-${string} shipping home tel-national` | `section-${string} shipping home tel-national webauthn` | `section-${string} shipping mobile email` | `section-${string} shipping mobile email webauthn` | `section-${string} shipping mobile tel` | `section-${string} shipping mobile tel webauthn` | `section-${string} shipping mobile tel-area-code` | `section-${string} shipping mobile tel-area-code webauthn` | `section-${string} shipping mobile tel-country-code` | `section-${string} shipping mobile tel-country-code webauthn` | `section-${string} shipping mobile tel-extension` | `section-${string} shipping mobile tel-extension webauthn` | `section-${string} shipping mobile tel-local` | `section-${string} shipping mobile tel-local webauthn` | `section-${string} shipping mobile tel-local-prefix` | `section-${string} shipping mobile tel-local-prefix webauthn` | `section-${string} shipping mobile tel-local-suffix` | `section-${string} shipping mobile tel-local-suffix webauthn` | `section-${string} shipping mobile tel-national` | `section-${string} shipping mobile tel-national webauthn` | `section-${string} shipping work email` | `section-${string} shipping work email webauthn` | `section-${string} shipping work tel` | `section-${string} shipping work tel webauthn` | `section-${string} shipping work tel-area-code` | `section-${string} shipping work tel-area-code webauthn` | `section-${string} shipping work tel-country-code` | `section-${string} shipping work tel-country-code webauthn` | `section-${string} shipping work tel-extension` | `section-${string} shipping work tel-extension webauthn` | `section-${string} shipping work tel-local` | `section-${string} shipping work tel-local webauthn` | `section-${string} shipping work tel-local-prefix` | `section-${string} shipping work tel-local-prefix webauthn` | `section-${string} shipping work tel-local-suffix` | `section-${string} shipping work tel-local-suffix webauthn` | `section-${string} shipping work tel-national` | `section-${string} shipping work tel-national webauthn`) | (() => AutoFill) | ((new (...args: any[]) => "" | "name" | "email" | "off" | "on" | "additional-name" | "address-level1" | "address-level2" | "address-level3" | "address-level4" | "address-line1" | "address-line2" | "address-line3" | "bday-day" | "bday-month" | "bday-year" | "cc-csc" | "cc-exp" | "cc-exp-month" | "cc-exp-year" | "cc-family-name" | "cc-given-name" | "cc-name" | "cc-number" | "cc-type" | "country" | "country-name" | "current-password" | "family-name" | "given-name" | "honorific-prefix" | "honorific-suffix" | "new-password" | "one-time-code" | "organization" | "postal-code" | "street-address" | "transaction-amount" | "transaction-currency" | "username" | "tel" | "tel-area-code" | "tel-country-code" | "tel-extension" | "tel-local" | "tel-local-prefix" | "tel-local-suffix" | "tel-national" | "home email" | "home tel" | "home tel-area-code" | "home tel-country-code" | "home tel-extension" | "home tel-local" | "home tel-local-prefix" | "home tel-local-suffix" | "home tel-national" | "mobile email" | "mobile tel" | "mobile tel-area-code" | "mobile tel-country-code" | "mobile tel-extension" | "mobile tel-local" | "mobile tel-local-prefix" | "mobile tel-local-suffix" | "mobile tel-national" | "work email" | "work tel" | "work tel-area-code" | "work tel-country-code" | "work tel-extension" | "work tel-local" | "work tel-local-prefix" | "work tel-local-suffix" | "work tel-national" | "name webauthn" | "additional-name webauthn" | "address-level1 webauthn" | "address-level2 webauthn" | "address-level3 webauthn" | "address-level4 webauthn" | "address-line1 webauthn" | "address-line2 webauthn" | "address-line3 webauthn" | "bday-day webauthn" | "bday-month webauthn" | "bday-year webauthn" | "cc-csc webauthn" | "cc-exp webauthn" | "cc-exp-month webauthn" | "cc-exp-year webauthn" | "cc-family-name webauthn" | "cc-given-name webauthn" | "cc-name webauthn" | "cc-number webauthn" | "cc-type webauthn" | "country webauthn" | "country-name webauthn" | "current-password webauthn" | "family-name webauthn" | "given-name webauthn" | "honorific-prefix webauthn" | "honorific-suffix webauthn" | "new-password webauthn" | "one-time-code webauthn" | "organization webauthn" | "postal-code webauthn" | "street-address webauthn" | "transaction-amount webauthn" | "transaction-currency webauthn" | "username webauthn" | "email webauthn" | "tel webauthn" | "tel-area-code webauthn" | "tel-country-code webauthn" | "tel-extension webauthn" | "tel-local webauthn" | "tel-local-prefix webauthn" | "tel-local-suffix webauthn" | "tel-national webauthn" | "home email webauthn" | "home tel webauthn" | "home tel-area-code webauthn" | "home tel-country-code webauthn" | "home tel-extension webauthn" | "home tel-local webauthn" | "home tel-local-prefix webauthn" | "home tel-local-suffix webauthn" | "home tel-national webauthn" | "mobile email webauthn" | "mobile tel webauthn" | "mobile tel-area-code webauthn" | "mobile tel-country-code webauthn" | "mobile tel-extension webauthn" | "mobile tel-local webauthn" | "mobile tel-local-prefix webauthn" | "mobile tel-local-suffix webauthn" | "mobile tel-national webauthn" | "work email webauthn" | "work tel webauthn" | "work tel-area-code webauthn" | "work tel-country-code webauthn" | "work tel-extension webauthn" | "work tel-local webauthn" | "work tel-local-prefix webauthn" | "work tel-local-suffix webauthn" | "work tel-national webauthn" | "billing name" | "billing name webauthn" | "billing additional-name" | "billing additional-name webauthn" | "billing address-level1" | "billing address-level1 webauthn" | "billing address-level2" | "billing address-level2 webauthn" | "billing address-level3" | "billing address-level3 webauthn" | "billing address-level4" | "billing address-level4 webauthn" | "billing address-line1" | "billing address-line1 webauthn" | "billing address-line2" | "billing address-line2 webauthn" | "billing address-line3" | "billing address-line3 webauthn" | "billing bday-day" | "billing bday-day webauthn" | "billing bday-month" | "billing bday-month webauthn" | "billing bday-year" | "billing bday-year webauthn" | "billing cc-csc" | "billing cc-csc webauthn" | "billing cc-exp" | "billing cc-exp webauthn" | "billing cc-exp-month" | "billing cc-exp-month webauthn" | "billing cc-exp-year" | "billing cc-exp-year webauthn" | "billing cc-family-name" | "billing cc-family-name webauthn" | "billing cc-given-name" | "billing cc-given-name webauthn" | "billing cc-name" | "billing cc-name webauthn" | "billing cc-number" | "billing cc-number webauthn" | "billing cc-type" | "billing cc-type webauthn" | "billing country" | "billing country webauthn" | "billing country-name" | "billing country-name webauthn" | "billing current-password" | "billing current-password webauthn" | "billing family-name" | "billing family-name webauthn" | "billing given-name" | "billing given-name webauthn" | "billing honorific-prefix" | "billing honorific-prefix webauthn" | "billing honorific-suffix" | "billing honorific-suffix webauthn" | "billing new-password" | "billing new-password webauthn" | "billing one-time-code" | "billing one-time-code webauthn" | "billing organization" | "billing organization webauthn" | "billing postal-code" | "billing postal-code webauthn" | "billing street-address" | "billing street-address webauthn" | "billing transaction-amount" | "billing transaction-amount webauthn" | "billing transaction-currency" | "billing transaction-currency webauthn" | "billing username" | "billing username webauthn" | "billing email" | "billing email webauthn" | "billing tel" | "billing tel webauthn" | "billing tel-area-code" | "billing tel-area-code webauthn" | "billing tel-country-code" | "billing tel-country-code webauthn" | "billing tel-extension" | "billing tel-extension webauthn" | "billing tel-local" | "billing tel-local webauthn" | "billing tel-local-prefix" | "billing tel-local-prefix webauthn" | "billing tel-local-suffix" | "billing tel-local-suffix webauthn" | "billing tel-national" | "billing tel-national webauthn" | "billing home email" | "billing home email webauthn" | "billing home tel" | "billing home tel webauthn" | "billing home tel-area-code" | "billing home tel-area-code webauthn" | "billing home tel-country-code" | "billing home tel-country-code webauthn" | "billing home tel-extension" | "billing home tel-extension webauthn" | "billing home tel-local" | "billing home tel-local webauthn" | "billing home tel-local-prefix" | "billing home tel-local-prefix webauthn" | "billing home tel-local-suffix" | "billing home tel-local-suffix webauthn" | "billing home tel-national" | "billing home tel-national webauthn" | "billing mobile email" | "billing mobile email webauthn" | "billing mobile tel" | "billing mobile tel webauthn" | "billing mobile tel-area-code" | "billing mobile tel-area-code webauthn" | "billing mobile tel-country-code" | "billing mobile tel-country-code webauthn" | "billing mobile tel-extension" | "billing mobile tel-extension webauthn" | "billing mobile tel-local" | "billing mobile tel-local webauthn" | "billing mobile tel-local-prefix" | "billing mobile tel-local-prefix webauthn" | "billing mobile tel-local-suffix" | "billing mobile tel-local-suffix webauthn" | "billing mobile tel-national" | "billing mobile tel-national webauthn" | "billing work email" | "billing work email webauthn" | "billing work tel" | "billing work tel webauthn" | "billing work tel-area-code" | "billing work tel-area-code webauthn" | "billing work tel-country-code" | "billing work tel-country-code webauthn" | "billing work tel-extension" | "billing work tel-extension webauthn" | "billing work tel-local" | "billing work tel-local webauthn" | "billing work tel-local-prefix" | "billing work tel-local-prefix webauthn" | "billing work tel-local-suffix" | "billing work tel-local-suffix webauthn" | "billing work tel-national" | "billing work tel-national webauthn" | "shipping name" | "shipping name webauthn" | "shipping additional-name" | "shipping additional-name webauthn" | "shipping address-level1" | "shipping address-level1 webauthn" | "shipping address-level2" | "shipping address-level2 webauthn" | "shipping address-level3" | "shipping address-level3 webauthn" | "shipping address-level4" | "shipping address-level4 webauthn" | "shipping address-line1" | "shipping address-line1 webauthn" | "shipping address-line2" | "shipping address-line2 webauthn" | "shipping address-line3" | "shipping address-line3 webauthn" | "shipping bday-day" | "shipping bday-day webauthn" | "shipping bday-month" | "shipping bday-month webauthn" | "shipping bday-year" | "shipping bday-year webauthn" | "shipping cc-csc" | "shipping cc-csc webauthn" | "shipping cc-exp" | "shipping cc-exp webauthn" | "shipping cc-exp-month" | "shipping cc-exp-month webauthn" | "shipping cc-exp-year" | "shipping cc-exp-year webauthn" | "shipping cc-family-name" | "shipping cc-family-name webauthn" | "shipping cc-given-name" | "shipping cc-given-name webauthn" | "shipping cc-name" | "shipping cc-name webauthn" | "shipping cc-number" | "shipping cc-number webauthn" | "shipping cc-type" | "shipping cc-type webauthn" | "shipping country" | "shipping country webauthn" | "shipping country-name" | "shipping country-name webauthn" | "shipping current-password" | "shipping current-password webauthn" | "shipping family-name" | "shipping family-name webauthn" | "shipping given-name" | "shipping given-name webauthn" | "shipping honorific-prefix" | "shipping honorific-prefix webauthn" | "shipping honorific-suffix" | "shipping honorific-suffix webauthn" | "shipping new-password" | "shipping new-password webauthn" | "shipping one-time-code" | "shipping one-time-code webauthn" | "shipping organization" | "shipping organization webauthn" | "shipping postal-code" | "shipping postal-code webauthn" | "shipping street-address" | "shipping street-address webauthn" | "shipping transaction-amount" | "shipping transaction-amount webauthn" | "shipping transaction-currency" | "shipping transaction-currency webauthn" | "shipping username" | "shipping username webauthn" | "shipping email" | "shipping email webauthn" | "shipping tel" | "shipping tel webauthn" | "shipping tel-area-code" | "shipping tel-area-code webauthn" | "shipping tel-country-code" | "shipping tel-country-code webauthn" | "shipping tel-extension" | "shipping tel-extension webauthn" | "shipping tel-local" | "shipping tel-local webauthn" | "shipping tel-local-prefix" | "shipping tel-local-prefix webauthn" | "shipping tel-local-suffix" | "shipping tel-local-suffix webauthn" | "shipping tel-national" | "shipping tel-national webauthn" | "shipping home email" | "shipping home email webauthn" | "shipping home tel" | "shipping home tel webauthn" | "shipping home tel-area-code" | "shipping home tel-area-code webauthn" | "shipping home tel-country-code" | "shipping home tel-country-code webauthn" | "shipping home tel-extension" | "shipping home tel-extension webauthn" | "shipping home tel-local" | "shipping home tel-local webauthn" | "shipping home tel-local-prefix" | "shipping home tel-local-prefix webauthn" | "shipping home tel-local-suffix" | "shipping home tel-local-suffix webauthn" | "shipping home tel-national" | "shipping home tel-national webauthn" | "shipping mobile email" | "shipping mobile email webauthn" | "shipping mobile tel" | "shipping mobile tel webauthn" | "shipping mobile tel-area-code" | "shipping mobile tel-area-code webauthn" | "shipping mobile tel-country-code" | "shipping mobile tel-country-code webauthn" | "shipping mobile tel-extension" | "shipping mobile tel-extension webauthn" | "shipping mobile tel-local" | "shipping mobile tel-local webauthn" | "shipping mobile tel-local-prefix" | "shipping mobile tel-local-prefix webauthn" | "shipping mobile tel-local-suffix" | "shipping mobile tel-local-suffix webauthn" | "shipping mobile tel-national" | "shipping mobile tel-national webauthn" | "shipping work email" | "shipping work email webauthn" | "shipping work tel" | "shipping work tel webauthn" | "shipping work tel-area-code" | "shipping work tel-area-code webauthn" | "shipping work tel-country-code" | "shipping work tel-country-code webauthn" | "shipping work tel-extension" | "shipping work tel-extension webauthn" | "shipping work tel-local" | "shipping work tel-local webauthn" | "shipping work tel-local-prefix" | "shipping work tel-local-prefix webauthn" | "shipping work tel-local-suffix" | "shipping work tel-local-suffix webauthn" | "shipping work tel-national" | "shipping work tel-national webauthn" | `section-${string} name` | `section-${string} name webauthn` | `section-${string} additional-name` | `section-${string} additional-name webauthn` | `section-${string} address-level1` | `section-${string} address-level1 webauthn` | `section-${string} address-level2` | `section-${string} address-level2 webauthn` | `section-${string} address-level3` | `section-${string} address-level3 webauthn` | `section-${string} address-level4` | `section-${string} address-level4 webauthn` | `section-${string} address-line1` | `section-${string} address-line1 webauthn` | `section-${string} address-line2` | `section-${string} address-line2 webauthn` | `section-${string} address-line3` | `section-${string} address-line3 webauthn` | `section-${string} bday-day` | `section-${string} bday-day webauthn` | `section-${string} bday-month` | `section-${string} bday-month webauthn` | `section-${string} bday-year` | `section-${string} bday-year webauthn` | `section-${string} cc-csc` | `section-${string} cc-csc webauthn` | `section-${string} cc-exp` | `section-${string} cc-exp webauthn` | `section-${string} cc-exp-month` | `section-${string} cc-exp-month webauthn` | `section-${string} cc-exp-year` | `section-${string} cc-exp-year webauthn` | `section-${string} cc-family-name` | `section-${string} cc-family-name webauthn` | `section-${string} cc-given-name` | `section-${string} cc-given-name webauthn` | `section-${string} cc-name` | `section-${string} cc-name webauthn` | `section-${string} cc-number` | `section-${string} cc-number webauthn` | `section-${string} cc-type` | `section-${string} cc-type webauthn` | `section-${string} country` | `section-${string} country webauthn` | `section-${string} country-name` | `section-${string} country-name webauthn` | `section-${string} current-password` | `section-${string} current-password webauthn` | `section-${string} family-name` | `section-${string} family-name webauthn` | `section-${string} given-name` | `section-${string} given-name webauthn` | `section-${string} honorific-prefix` | `section-${string} honorific-prefix webauthn` | `section-${string} honorific-suffix` | `section-${string} honorific-suffix webauthn` | `section-${string} new-password` | `section-${string} new-password webauthn` | `section-${string} one-time-code` | `section-${string} one-time-code webauthn` | `section-${string} organization` | `section-${string} organization webauthn` | `section-${string} postal-code` | `section-${string} postal-code webauthn` | `section-${string} street-address` | `section-${string} street-address webauthn` | `section-${string} transaction-amount` | `section-${string} transaction-amount webauthn` | `section-${string} transaction-currency` | `section-${string} transaction-currency webauthn` | `section-${string} username` | `section-${string} username webauthn` | `section-${string} email` | `section-${string} email webauthn` | `section-${string} tel` | `section-${string} tel webauthn` | `section-${string} tel-area-code` | `section-${string} tel-area-code webauthn` | `section-${string} tel-country-code` | `section-${string} tel-country-code webauthn` | `section-${string} tel-extension` | `section-${string} tel-extension webauthn` | `section-${string} tel-local` | `section-${string} tel-local webauthn` | `section-${string} tel-local-prefix` | `section-${string} tel-local-prefix webauthn` | `section-${string} tel-local-suffix` | `section-${string} tel-local-suffix webauthn` | `section-${string} tel-national` | `section-${string} tel-national webauthn` | `section-${string} home email` | `section-${string} home email webauthn` | `section-${string} home tel` | `section-${string} home tel webauthn` | `section-${string} home tel-area-code` | `section-${string} home tel-area-code webauthn` | `section-${string} home tel-country-code` | `section-${string} home tel-country-code webauthn` | `section-${string} home tel-extension` | `section-${string} home tel-extension webauthn` | `section-${string} home tel-local` | `section-${string} home tel-local webauthn` | `section-${string} home tel-local-prefix` | `section-${string} home tel-local-prefix webauthn` | `section-${string} home tel-local-suffix` | `section-${string} home tel-local-suffix webauthn` | `section-${string} home tel-national` | `section-${string} home tel-national webauthn` | `section-${string} mobile email` | `section-${string} mobile email webauthn` | `section-${string} mobile tel` | `section-${string} mobile tel webauthn` | `section-${string} mobile tel-area-code` | `section-${string} mobile tel-area-code webauthn` | `section-${string} mobile tel-country-code` | `section-${string} mobile tel-country-code webauthn` | `section-${string} mobile tel-extension` | `section-${string} mobile tel-extension webauthn` | `section-${string} mobile tel-local` | `section-${string} mobile tel-local webauthn` | `section-${string} mobile tel-local-prefix` | `section-${string} mobile tel-local-prefix webauthn` | `section-${string} mobile tel-local-suffix` | `section-${string} mobile tel-local-suffix webauthn` | `section-${string} mobile tel-national` | `section-${string} mobile tel-national webauthn` | `section-${string} work email` | `section-${string} work email webauthn` | `section-${string} work tel` | `section-${string} work tel webauthn` | `section-${string} work tel-area-code` | `section-${string} work tel-area-code webauthn` | `section-${string} work tel-country-code` | `section-${string} work tel-country-code webauthn` | `section-${string} work tel-extension` | `section-${string} work tel-extension webauthn` | `section-${string} work tel-local` | `section-${string} work tel-local webauthn` | `section-${string} work tel-local-prefix` | `section-${string} work tel-local-prefix webauthn` | `section-${string} work tel-local-suffix` | `section-${string} work tel-local-suffix webauthn` | `section-${string} work tel-national` | `section-${string} work tel-national webauthn` | `section-${string} billing name` | `section-${string} billing name webauthn` | `section-${string} billing additional-name` | `section-${string} billing additional-name webauthn` | `section-${string} billing address-level1` | `section-${string} billing address-level1 webauthn` | `section-${string} billing address-level2` | `section-${string} billing address-level2 webauthn` | `section-${string} billing address-level3` | `section-${string} billing address-level3 webauthn` | `section-${string} billing address-level4` | `section-${string} billing address-level4 webauthn` | `section-${string} billing address-line1` | `section-${string} billing address-line1 webauthn` | `section-${string} billing address-line2` | `section-${string} billing address-line2 webauthn` | `section-${string} billing address-line3` | `section-${string} billing address-line3 webauthn` | `section-${string} billing bday-day` | `section-${string} billing bday-day webauthn` | `section-${string} billing bday-month` | `section-${string} billing bday-month webauthn` | `section-${string} billing bday-year` | `section-${string} billing bday-year webauthn` | `section-${string} billing cc-csc` | `section-${string} billing cc-csc webauthn` | `section-${string} billing cc-exp` | `section-${string} billing cc-exp webauthn` | `section-${string} billing cc-exp-month` | `section-${string} billing cc-exp-month webauthn` | `section-${string} billing cc-exp-year` | `section-${string} billing cc-exp-year webauthn` | `section-${string} billing cc-family-name` | `section-${string} billing cc-family-name webauthn` | `section-${string} billing cc-given-name` | `section-${string} billing cc-given-name webauthn` | `section-${string} billing cc-name` | `section-${string} billing cc-name webauthn` | `section-${string} billing cc-number` | `section-${string} billing cc-number webauthn` | `section-${string} billing cc-type` | `section-${string} billing cc-type webauthn` | `section-${string} billing country` | `section-${string} billing country webauthn` | `section-${string} billing country-name` | `section-${string} billing country-name webauthn` | `section-${string} billing current-password` | `section-${string} billing current-password webauthn` | `section-${string} billing family-name` | `section-${string} billing family-name webauthn` | `section-${string} billing given-name` | `section-${string} billing given-name webauthn` | `section-${string} billing honorific-prefix` | `section-${string} billing honorific-prefix webauthn` | `section-${string} billing honorific-suffix` | `section-${string} billing honorific-suffix webauthn` | `section-${string} billing new-password` | `section-${string} billing new-password webauthn` | `section-${string} billing one-time-code` | `section-${string} billing one-time-code webauthn` | `section-${string} billing organization` | `section-${string} billing organization webauthn` | `section-${string} billing postal-code` | `section-${string} billing postal-code webauthn` | `section-${string} billing street-address` | `section-${string} billing street-address webauthn` | `section-${string} billing transaction-amount` | `section-${string} billing transaction-amount webauthn` | `section-${string} billing transaction-currency` | `section-${string} billing transaction-currency webauthn` | `section-${string} billing username` | `section-${string} billing username webauthn` | `section-${string} billing email` | `section-${string} billing email webauthn` | `section-${string} billing tel` | `section-${string} billing tel webauthn` | `section-${string} billing tel-area-code` | `section-${string} billing tel-area-code webauthn` | `section-${string} billing tel-country-code` | `section-${string} billing tel-country-code webauthn` | `section-${string} billing tel-extension` | `section-${string} billing tel-extension webauthn` | `section-${string} billing tel-local` | `section-${string} billing tel-local webauthn` | `section-${string} billing tel-local-prefix` | `section-${string} billing tel-local-prefix webauthn` | `section-${string} billing tel-local-suffix` | `section-${string} billing tel-local-suffix webauthn` | `section-${string} billing tel-national` | `section-${string} billing tel-national webauthn` | `section-${string} billing home email` | `section-${string} billing home email webauthn` | `section-${string} billing home tel` | `section-${string} billing home tel webauthn` | `section-${string} billing home tel-area-code` | `section-${string} billing home tel-area-code webauthn` | `section-${string} billing home tel-country-code` | `section-${string} billing home tel-country-code webauthn` | `section-${string} billing home tel-extension` | `section-${string} billing home tel-extension webauthn` | `section-${string} billing home tel-local` | `section-${string} billing home tel-local webauthn` | `section-${string} billing home tel-local-prefix` | `section-${string} billing home tel-local-prefix webauthn` | `section-${string} billing home tel-local-suffix` | `section-${string} billing home tel-local-suffix webauthn` | `section-${string} billing home tel-national` | `section-${string} billing home tel-national webauthn` | `section-${string} billing mobile email` | `section-${string} billing mobile email webauthn` | `section-${string} billing mobile tel` | `section-${string} billing mobile tel webauthn` | `section-${string} billing mobile tel-area-code` | `section-${string} billing mobile tel-area-code webauthn` | `section-${string} billing mobile tel-country-code` | `section-${string} billing mobile tel-country-code webauthn` | `section-${string} billing mobile tel-extension` | `section-${string} billing mobile tel-extension webauthn` | `section-${string} billing mobile tel-local` | `section-${string} billing mobile tel-local webauthn` | `section-${string} billing mobile tel-local-prefix` | `section-${string} billing mobile tel-local-prefix webauthn` | `section-${string} billing mobile tel-local-suffix` | `section-${string} billing mobile tel-local-suffix webauthn` | `section-${string} billing mobile tel-national` | `section-${string} billing mobile tel-national webauthn` | `section-${string} billing work email` | `section-${string} billing work email webauthn` | `section-${string} billing work tel` | `section-${string} billing work tel webauthn` | `section-${string} billing work tel-area-code` | `section-${string} billing work tel-area-code webauthn` | `section-${string} billing work tel-country-code` | `section-${string} billing work tel-country-code webauthn` | `section-${string} billing work tel-extension` | `section-${string} billing work tel-extension webauthn` | `section-${string} billing work tel-local` | `section-${string} billing work tel-local webauthn` | `section-${string} billing work tel-local-prefix` | `section-${string} billing work tel-local-prefix webauthn` | `section-${string} billing work tel-local-suffix` | `section-${string} billing work tel-local-suffix webauthn` | `section-${string} billing work tel-national` | `section-${string} billing work tel-national webauthn` | `section-${string} shipping name` | `section-${string} shipping name webauthn` | `section-${string} shipping additional-name` | `section-${string} shipping additional-name webauthn` | `section-${string} shipping address-level1` | `section-${string} shipping address-level1 webauthn` | `section-${string} shipping address-level2` | `section-${string} shipping address-level2 webauthn` | `section-${string} shipping address-level3` | `section-${string} shipping address-level3 webauthn` | `section-${string} shipping address-level4` | `section-${string} shipping address-level4 webauthn` | `section-${string} shipping address-line1` | `section-${string} shipping address-line1 webauthn` | `section-${string} shipping address-line2` | `section-${string} shipping address-line2 webauthn` | `section-${string} shipping address-line3` | `section-${string} shipping address-line3 webauthn` | `section-${string} shipping bday-day` | `section-${string} shipping bday-day webauthn` | `section-${string} shipping bday-month` | `section-${string} shipping bday-month webauthn` | `section-${string} shipping bday-year` | `section-${string} shipping bday-year webauthn` | `section-${string} shipping cc-csc` | `section-${string} shipping cc-csc webauthn` | `section-${string} shipping cc-exp` | `section-${string} shipping cc-exp webauthn` | `section-${string} shipping cc-exp-month` | `section-${string} shipping cc-exp-month webauthn` | `section-${string} shipping cc-exp-year` | `section-${string} shipping cc-exp-year webauthn` | `section-${string} shipping cc-family-name` | `section-${string} shipping cc-family-name webauthn` | `section-${string} shipping cc-given-name` | `section-${string} shipping cc-given-name webauthn` | `section-${string} shipping cc-name` | `section-${string} shipping cc-name webauthn` | `section-${string} shipping cc-number` | `section-${string} shipping cc-number webauthn` | `section-${string} shipping cc-type` | `section-${string} shipping cc-type webauthn` | `section-${string} shipping country` | `section-${string} shipping country webauthn` | `section-${string} shipping country-name` | `section-${string} shipping country-name webauthn` | `section-${string} shipping current-password` | `section-${string} shipping current-password webauthn` | `section-${string} shipping family-name` | `section-${string} shipping family-name webauthn` | `section-${string} shipping given-name` | `section-${string} shipping given-name webauthn` | `section-${string} shipping honorific-prefix` | `section-${string} shipping honorific-prefix webauthn` | `section-${string} shipping honorific-suffix` | `section-${string} shipping honorific-suffix webauthn` | `section-${string} shipping new-password` | `section-${string} shipping new-password webauthn` | `section-${string} shipping one-time-code` | `section-${string} shipping one-time-code webauthn` | `section-${string} shipping organization` | `section-${string} shipping organization webauthn` | `section-${string} shipping postal-code` | `section-${string} shipping postal-code webauthn` | `section-${string} shipping street-address` | `section-${string} shipping street-address webauthn` | `section-${string} shipping transaction-amount` | `section-${string} shipping transaction-amount webauthn` | `section-${string} shipping transaction-currency` | `section-${string} shipping transaction-currency webauthn` | `section-${string} shipping username` | `section-${string} shipping username webauthn` | `section-${string} shipping email` | `section-${string} shipping email webauthn` | `section-${string} shipping tel` | `section-${string} shipping tel webauthn` | `section-${string} shipping tel-area-code` | `section-${string} shipping tel-area-code webauthn` | `section-${string} shipping tel-country-code` | `section-${string} shipping tel-country-code webauthn` | `section-${string} shipping tel-extension` | `section-${string} shipping tel-extension webauthn` | `section-${string} shipping tel-local` | `section-${string} shipping tel-local webauthn` | `section-${string} shipping tel-local-prefix` | `section-${string} shipping tel-local-prefix webauthn` | `section-${string} shipping tel-local-suffix` | `section-${string} shipping tel-local-suffix webauthn` | `section-${string} shipping tel-national` | `section-${string} shipping tel-national webauthn` | `section-${string} shipping home email` | `section-${string} shipping home email webauthn` | `section-${string} shipping home tel` | `section-${string} shipping home tel webauthn` | `section-${string} shipping home tel-area-code` | `section-${string} shipping home tel-area-code webauthn` | `section-${string} shipping home tel-country-code` | `section-${string} shipping home tel-country-code webauthn` | `section-${string} shipping home tel-extension` | `section-${string} shipping home tel-extension webauthn` | `section-${string} shipping home tel-local` | `section-${string} shipping home tel-local webauthn` | `section-${string} shipping home tel-local-prefix` | `section-${string} shipping home tel-local-prefix webauthn` | `section-${string} shipping home tel-local-suffix` | `section-${string} shipping home tel-local-suffix webauthn` | `section-${string} shipping home tel-national` | `section-${string} shipping home tel-national webauthn` | `section-${string} shipping mobile email` | `section-${string} shipping mobile email webauthn` | `section-${string} shipping mobile tel` | `section-${string} shipping mobile tel webauthn` | `section-${string} shipping mobile tel-area-code` | `section-${string} shipping mobile tel-area-code webauthn` | `section-${string} shipping mobile tel-country-code` | `section-${string} shipping mobile tel-country-code webauthn` | `section-${string} shipping mobile tel-extension` | `section-${string} shipping mobile tel-extension webauthn` | `section-${string} shipping mobile tel-local` | `section-${string} shipping mobile tel-local webauthn` | `section-${string} shipping mobile tel-local-prefix` | `section-${string} shipping mobile tel-local-prefix webauthn` | `section-${string} shipping mobile tel-local-suffix` | `section-${string} shipping mobile tel-local-suffix webauthn` | `section-${string} shipping mobile tel-national` | `section-${string} shipping mobile tel-national webauthn` | `section-${string} shipping work email` | `section-${string} shipping work email webauthn` | `section-${string} shipping work tel` | `section-${string} shipping work tel webauthn` | `section-${string} shipping work tel-area-code` | `section-${string} shipping work tel-area-code webauthn` | `section-${string} shipping work tel-country-code` | `section-${string} shipping work tel-country-code webauthn` | `section-${string} shipping work tel-extension` | `section-${string} shipping work tel-extension webauthn` | `section-${string} shipping work tel-local` | `section-${string} shipping work tel-local webauthn` | `section-${string} shipping work tel-local-prefix` | `section-${string} shipping work tel-local-prefix webauthn` | `section-${string} shipping work tel-local-suffix` | `section-${string} shipping work tel-local-suffix webauthn` | `section-${string} shipping work tel-national` | `section-${string} shipping work tel-national webauthn`) | (() => AutoFill))[], unknown, unknown, "off", boolean>;
-    readonly formatter: {
-        readonly type: PropType<Function>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly parser: {
-        readonly type: PropType<Function>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly placeholder: {
-        readonly type: PropType<string>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly form: {
-        readonly type: PropType<string>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly readonly: BooleanConstructor;
-    readonly floatLabel: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly clearable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly clearIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly showPassword: BooleanConstructor;
-    readonly showWordLimit: BooleanConstructor;
-    readonly wordLimitPosition: EpPropFinalized<StringConstructor, "inside" | "outside", unknown, "inside", boolean>;
-    readonly suffixIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly prefixIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly containerRole: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
-    readonly tabindex: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, 0, boolean>;
-    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly inputStyle: EpPropFinalized<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly autofocus: BooleanConstructor;
-    readonly rows: EpPropFinalized<NumberConstructor, unknown, unknown, 2, boolean>;
-}>> & {
-    "onUpdate:modelValue"?: ((value: InputDownValue) => any) | undefined;
-    onChange?: ((value: InputDownValue) => any) | undefined;
-    onFocus?: ((event: FocusEvent) => any) | undefined;
-    onBlur?: ((event: FocusEvent) => any) | undefined;
-    onInput?: ((value: InputDownValue) => any) | undefined;
-    onSelect?: ((option: InputDownOption) => any) | undefined;
-    onClear?: (() => any) | undefined;
-}, {
-    readonly disabled: boolean;
-    readonly tabindex: EpPropMergeType<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown>;
-    readonly id: string;
-    readonly type: string;
-    readonly modelValue: EpPropMergeType<(new (...args: any[]) => string | number) | (() => InputDownValue) | ((new (...args: any[]) => string | number) | (() => InputDownValue))[], unknown, unknown>;
-    readonly placement: EpPropMergeType<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], "top" | "bottom" | "top-start" | "top-end" | "bottom-start" | "bottom-end", unknown>;
-    readonly options: InputDownOption[];
-    readonly readonly: boolean;
-    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly alwaysShowSuffix: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly modelModifiers: InputModelModifiers;
-    readonly autosize: InputAutoSize;
-    readonly autocomplete: AutoFill;
-    readonly floatLabel: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly clearable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly wordLimitPosition: EpPropMergeType<StringConstructor, "inside" | "outside", unknown>;
-    readonly containerRole: string;
-    readonly validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly inputStyle: StyleValue;
-    readonly rows: number;
-    readonly inputmode: EpPropMergeType<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown>;
-    readonly isHoverSuffix: boolean;
-    readonly expand: boolean;
-    readonly showPassword: boolean;
-    readonly showWordLimit: boolean;
-    readonly autofocus: boolean;
-    readonly valueKey: string;
-    readonly labelKey: string;
-}>;
-declare const __VLS_component_49: DefineComponent<{
-    readonly inputmode: EpPropFinalized<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown, undefined, boolean>;
-    readonly align: EpPropFinalized<(new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right") | ((new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right"))[], unknown, unknown, "center", boolean>;
-    readonly disabledScientific: BooleanConstructor;
-    readonly ariaLabel: StringConstructor;
-    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
-    readonly step: EpPropFinalized<NumberConstructor, unknown, unknown, 1, boolean>;
-    readonly stepStrictly: BooleanConstructor;
-    readonly max: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
-    readonly min: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
-    readonly modelValue: {
-        readonly type: PropType<any>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly readonly: BooleanConstructor;
-    readonly disabled: BooleanConstructor;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly controls: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly controlsPosition: EpPropFinalized<StringConstructor, "" | "right", unknown, "", boolean>;
-    readonly valueOnClear: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor,
-        null
-    ], unknown, unknown, null, boolean>;
-    readonly name: StringConstructor;
-    readonly placeholder: StringConstructor;
-    readonly precision: {
-        readonly type: PropType<number>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-}, {
-    /** @description get focus the input component */
-    focus: () => void;
-    /** @description remove focus the input component */
-    blur: () => void;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    focus: (e: FocusEvent) => void;
-    "update:modelValue": (val: number | undefined) => void;
-    change: (cur: number | undefined, prev: number | undefined) => void;
-    input: (val: number | null | undefined) => void;
-    blur: (e: FocusEvent) => void;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly inputmode: EpPropFinalized<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown, undefined, boolean>;
-    readonly align: EpPropFinalized<(new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right") | ((new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right"))[], unknown, unknown, "center", boolean>;
-    readonly disabledScientific: BooleanConstructor;
-    readonly ariaLabel: StringConstructor;
-    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
-    readonly step: EpPropFinalized<NumberConstructor, unknown, unknown, 1, boolean>;
-    readonly stepStrictly: BooleanConstructor;
-    readonly max: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
-    readonly min: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
-    readonly modelValue: {
-        readonly type: PropType<any>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly readonly: BooleanConstructor;
-    readonly disabled: BooleanConstructor;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly controls: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly controlsPosition: EpPropFinalized<StringConstructor, "" | "right", unknown, "", boolean>;
-    readonly valueOnClear: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor,
-        null
-    ], unknown, unknown, null, boolean>;
-    readonly name: StringConstructor;
-    readonly placeholder: StringConstructor;
-    readonly precision: {
-        readonly type: PropType<number>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-}>> & {
-    "onUpdate:modelValue"?: ((val: number | undefined) => any) | undefined;
-    onChange?: ((cur: number | undefined, prev: number | undefined) => any) | undefined;
-    onFocus?: ((e: FocusEvent) => any) | undefined;
-    onBlur?: ((e: FocusEvent) => any) | undefined;
-    onInput?: ((val: number | null | undefined) => any) | undefined;
-}, {
-    readonly disabled: boolean;
-    readonly id: string;
-    readonly valueOnClear: any;
-    readonly readonly: boolean;
-    readonly min: number;
-    readonly max: number;
-    readonly validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly inputmode: EpPropMergeType<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown>;
-    readonly align: EpPropMergeType<(new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right") | ((new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right"))[], unknown, unknown>;
-    readonly step: number;
-    readonly controls: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly controlsPosition: EpPropMergeType<StringConstructor, "" | "right", unknown>;
-    readonly disabledScientific: boolean;
-    readonly stepStrictly: boolean;
 }>;
 declare const __VLS_component_5: DefineComponent<{
     showArrow: BooleanConstructor;
@@ -5650,6 +5498,651 @@ declare const __VLS_component_5: DefineComponent<{
     showArrow: boolean;
 }>;
 declare const __VLS_component_50: DefineComponent<{
+    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number) | (() => InputDownValue) | ((new (...args: any[]) => string | number) | (() => InputDownValue))[], unknown, unknown, "", boolean>;
+    readonly options: EpPropFinalized<(new (...args: any[]) => InputDownOption[]) | (() => InputDownOption[]) | ((new (...args: any[]) => InputDownOption[]) | (() => InputDownOption[]))[], unknown, unknown, () => never[], boolean>;
+    readonly valueKey: EpPropFinalized<StringConstructor, unknown, unknown, "value", boolean>;
+    readonly labelKey: EpPropFinalized<StringConstructor, unknown, unknown, "label", boolean>;
+    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], "top" | "bottom" | "top-start" | "top-end" | "bottom-start" | "bottom-end", unknown, "bottom-start", boolean>;
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly appendTo: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly popperClass: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly inputmode: EpPropFinalized<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown, undefined, boolean>;
+    readonly name: StringConstructor;
+    readonly ariaLabel: StringConstructor;
+    readonly isHoverSuffix: BooleanConstructor;
+    readonly alwaysShowSuffix: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly expand: BooleanConstructor;
+    readonly disabled: BooleanConstructor;
+    readonly modelModifiers: EpPropFinalized<(new (...args: any[]) => InputModelModifiers) | (() => InputModelModifiers) | ((new (...args: any[]) => InputModelModifiers) | (() => InputModelModifiers))[], unknown, unknown, () => {}, boolean>;
+    readonly maxlength: {
+        readonly type: PropType<EpPropMergeType<readonly [
+            StringConstructor,
+            NumberConstructor
+        ], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly minlength: {
+        readonly type: PropType<EpPropMergeType<readonly [
+            StringConstructor,
+            NumberConstructor
+        ], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly type: EpPropFinalized<StringConstructor, unknown, unknown, "text", boolean>;
+    readonly unit: StringConstructor;
+    readonly inputType: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "error" | "warning" | "info", unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly infoTip: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly resize: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "none" | "both" | "horizontal" | "vertical", unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly autosize: EpPropFinalized<(new (...args: any[]) => boolean | {
+        minRows?: number;
+        maxRows?: number;
+    }) | (() => InputAutoSize) | ((new (...args: any[]) => boolean | {
+        minRows?: number;
+        maxRows?: number;
+    }) | (() => InputAutoSize))[], unknown, unknown, false, boolean>;
+    readonly autocomplete: EpPropFinalized<(new (...args: any[]) => "" | "name" | "email" | "off" | "on" | "additional-name" | "address-level1" | "address-level2" | "address-level3" | "address-level4" | "address-line1" | "address-line2" | "address-line3" | "bday-day" | "bday-month" | "bday-year" | "cc-csc" | "cc-exp" | "cc-exp-month" | "cc-exp-year" | "cc-family-name" | "cc-given-name" | "cc-name" | "cc-number" | "cc-type" | "country" | "country-name" | "current-password" | "family-name" | "given-name" | "honorific-prefix" | "honorific-suffix" | "new-password" | "one-time-code" | "organization" | "postal-code" | "street-address" | "transaction-amount" | "transaction-currency" | "username" | "tel" | "tel-area-code" | "tel-country-code" | "tel-extension" | "tel-local" | "tel-local-prefix" | "tel-local-suffix" | "tel-national" | "home email" | "home tel" | "home tel-area-code" | "home tel-country-code" | "home tel-extension" | "home tel-local" | "home tel-local-prefix" | "home tel-local-suffix" | "home tel-national" | "mobile email" | "mobile tel" | "mobile tel-area-code" | "mobile tel-country-code" | "mobile tel-extension" | "mobile tel-local" | "mobile tel-local-prefix" | "mobile tel-local-suffix" | "mobile tel-national" | "work email" | "work tel" | "work tel-area-code" | "work tel-country-code" | "work tel-extension" | "work tel-local" | "work tel-local-prefix" | "work tel-local-suffix" | "work tel-national" | "name webauthn" | "additional-name webauthn" | "address-level1 webauthn" | "address-level2 webauthn" | "address-level3 webauthn" | "address-level4 webauthn" | "address-line1 webauthn" | "address-line2 webauthn" | "address-line3 webauthn" | "bday-day webauthn" | "bday-month webauthn" | "bday-year webauthn" | "cc-csc webauthn" | "cc-exp webauthn" | "cc-exp-month webauthn" | "cc-exp-year webauthn" | "cc-family-name webauthn" | "cc-given-name webauthn" | "cc-name webauthn" | "cc-number webauthn" | "cc-type webauthn" | "country webauthn" | "country-name webauthn" | "current-password webauthn" | "family-name webauthn" | "given-name webauthn" | "honorific-prefix webauthn" | "honorific-suffix webauthn" | "new-password webauthn" | "one-time-code webauthn" | "organization webauthn" | "postal-code webauthn" | "street-address webauthn" | "transaction-amount webauthn" | "transaction-currency webauthn" | "username webauthn" | "email webauthn" | "tel webauthn" | "tel-area-code webauthn" | "tel-country-code webauthn" | "tel-extension webauthn" | "tel-local webauthn" | "tel-local-prefix webauthn" | "tel-local-suffix webauthn" | "tel-national webauthn" | "home email webauthn" | "home tel webauthn" | "home tel-area-code webauthn" | "home tel-country-code webauthn" | "home tel-extension webauthn" | "home tel-local webauthn" | "home tel-local-prefix webauthn" | "home tel-local-suffix webauthn" | "home tel-national webauthn" | "mobile email webauthn" | "mobile tel webauthn" | "mobile tel-area-code webauthn" | "mobile tel-country-code webauthn" | "mobile tel-extension webauthn" | "mobile tel-local webauthn" | "mobile tel-local-prefix webauthn" | "mobile tel-local-suffix webauthn" | "mobile tel-national webauthn" | "work email webauthn" | "work tel webauthn" | "work tel-area-code webauthn" | "work tel-country-code webauthn" | "work tel-extension webauthn" | "work tel-local webauthn" | "work tel-local-prefix webauthn" | "work tel-local-suffix webauthn" | "work tel-national webauthn" | "billing name" | "billing name webauthn" | "billing additional-name" | "billing additional-name webauthn" | "billing address-level1" | "billing address-level1 webauthn" | "billing address-level2" | "billing address-level2 webauthn" | "billing address-level3" | "billing address-level3 webauthn" | "billing address-level4" | "billing address-level4 webauthn" | "billing address-line1" | "billing address-line1 webauthn" | "billing address-line2" | "billing address-line2 webauthn" | "billing address-line3" | "billing address-line3 webauthn" | "billing bday-day" | "billing bday-day webauthn" | "billing bday-month" | "billing bday-month webauthn" | "billing bday-year" | "billing bday-year webauthn" | "billing cc-csc" | "billing cc-csc webauthn" | "billing cc-exp" | "billing cc-exp webauthn" | "billing cc-exp-month" | "billing cc-exp-month webauthn" | "billing cc-exp-year" | "billing cc-exp-year webauthn" | "billing cc-family-name" | "billing cc-family-name webauthn" | "billing cc-given-name" | "billing cc-given-name webauthn" | "billing cc-name" | "billing cc-name webauthn" | "billing cc-number" | "billing cc-number webauthn" | "billing cc-type" | "billing cc-type webauthn" | "billing country" | "billing country webauthn" | "billing country-name" | "billing country-name webauthn" | "billing current-password" | "billing current-password webauthn" | "billing family-name" | "billing family-name webauthn" | "billing given-name" | "billing given-name webauthn" | "billing honorific-prefix" | "billing honorific-prefix webauthn" | "billing honorific-suffix" | "billing honorific-suffix webauthn" | "billing new-password" | "billing new-password webauthn" | "billing one-time-code" | "billing one-time-code webauthn" | "billing organization" | "billing organization webauthn" | "billing postal-code" | "billing postal-code webauthn" | "billing street-address" | "billing street-address webauthn" | "billing transaction-amount" | "billing transaction-amount webauthn" | "billing transaction-currency" | "billing transaction-currency webauthn" | "billing username" | "billing username webauthn" | "billing email" | "billing email webauthn" | "billing tel" | "billing tel webauthn" | "billing tel-area-code" | "billing tel-area-code webauthn" | "billing tel-country-code" | "billing tel-country-code webauthn" | "billing tel-extension" | "billing tel-extension webauthn" | "billing tel-local" | "billing tel-local webauthn" | "billing tel-local-prefix" | "billing tel-local-prefix webauthn" | "billing tel-local-suffix" | "billing tel-local-suffix webauthn" | "billing tel-national" | "billing tel-national webauthn" | "billing home email" | "billing home email webauthn" | "billing home tel" | "billing home tel webauthn" | "billing home tel-area-code" | "billing home tel-area-code webauthn" | "billing home tel-country-code" | "billing home tel-country-code webauthn" | "billing home tel-extension" | "billing home tel-extension webauthn" | "billing home tel-local" | "billing home tel-local webauthn" | "billing home tel-local-prefix" | "billing home tel-local-prefix webauthn" | "billing home tel-local-suffix" | "billing home tel-local-suffix webauthn" | "billing home tel-national" | "billing home tel-national webauthn" | "billing mobile email" | "billing mobile email webauthn" | "billing mobile tel" | "billing mobile tel webauthn" | "billing mobile tel-area-code" | "billing mobile tel-area-code webauthn" | "billing mobile tel-country-code" | "billing mobile tel-country-code webauthn" | "billing mobile tel-extension" | "billing mobile tel-extension webauthn" | "billing mobile tel-local" | "billing mobile tel-local webauthn" | "billing mobile tel-local-prefix" | "billing mobile tel-local-prefix webauthn" | "billing mobile tel-local-suffix" | "billing mobile tel-local-suffix webauthn" | "billing mobile tel-national" | "billing mobile tel-national webauthn" | "billing work email" | "billing work email webauthn" | "billing work tel" | "billing work tel webauthn" | "billing work tel-area-code" | "billing work tel-area-code webauthn" | "billing work tel-country-code" | "billing work tel-country-code webauthn" | "billing work tel-extension" | "billing work tel-extension webauthn" | "billing work tel-local" | "billing work tel-local webauthn" | "billing work tel-local-prefix" | "billing work tel-local-prefix webauthn" | "billing work tel-local-suffix" | "billing work tel-local-suffix webauthn" | "billing work tel-national" | "billing work tel-national webauthn" | "shipping name" | "shipping name webauthn" | "shipping additional-name" | "shipping additional-name webauthn" | "shipping address-level1" | "shipping address-level1 webauthn" | "shipping address-level2" | "shipping address-level2 webauthn" | "shipping address-level3" | "shipping address-level3 webauthn" | "shipping address-level4" | "shipping address-level4 webauthn" | "shipping address-line1" | "shipping address-line1 webauthn" | "shipping address-line2" | "shipping address-line2 webauthn" | "shipping address-line3" | "shipping address-line3 webauthn" | "shipping bday-day" | "shipping bday-day webauthn" | "shipping bday-month" | "shipping bday-month webauthn" | "shipping bday-year" | "shipping bday-year webauthn" | "shipping cc-csc" | "shipping cc-csc webauthn" | "shipping cc-exp" | "shipping cc-exp webauthn" | "shipping cc-exp-month" | "shipping cc-exp-month webauthn" | "shipping cc-exp-year" | "shipping cc-exp-year webauthn" | "shipping cc-family-name" | "shipping cc-family-name webauthn" | "shipping cc-given-name" | "shipping cc-given-name webauthn" | "shipping cc-name" | "shipping cc-name webauthn" | "shipping cc-number" | "shipping cc-number webauthn" | "shipping cc-type" | "shipping cc-type webauthn" | "shipping country" | "shipping country webauthn" | "shipping country-name" | "shipping country-name webauthn" | "shipping current-password" | "shipping current-password webauthn" | "shipping family-name" | "shipping family-name webauthn" | "shipping given-name" | "shipping given-name webauthn" | "shipping honorific-prefix" | "shipping honorific-prefix webauthn" | "shipping honorific-suffix" | "shipping honorific-suffix webauthn" | "shipping new-password" | "shipping new-password webauthn" | "shipping one-time-code" | "shipping one-time-code webauthn" | "shipping organization" | "shipping organization webauthn" | "shipping postal-code" | "shipping postal-code webauthn" | "shipping street-address" | "shipping street-address webauthn" | "shipping transaction-amount" | "shipping transaction-amount webauthn" | "shipping transaction-currency" | "shipping transaction-currency webauthn" | "shipping username" | "shipping username webauthn" | "shipping email" | "shipping email webauthn" | "shipping tel" | "shipping tel webauthn" | "shipping tel-area-code" | "shipping tel-area-code webauthn" | "shipping tel-country-code" | "shipping tel-country-code webauthn" | "shipping tel-extension" | "shipping tel-extension webauthn" | "shipping tel-local" | "shipping tel-local webauthn" | "shipping tel-local-prefix" | "shipping tel-local-prefix webauthn" | "shipping tel-local-suffix" | "shipping tel-local-suffix webauthn" | "shipping tel-national" | "shipping tel-national webauthn" | "shipping home email" | "shipping home email webauthn" | "shipping home tel" | "shipping home tel webauthn" | "shipping home tel-area-code" | "shipping home tel-area-code webauthn" | "shipping home tel-country-code" | "shipping home tel-country-code webauthn" | "shipping home tel-extension" | "shipping home tel-extension webauthn" | "shipping home tel-local" | "shipping home tel-local webauthn" | "shipping home tel-local-prefix" | "shipping home tel-local-prefix webauthn" | "shipping home tel-local-suffix" | "shipping home tel-local-suffix webauthn" | "shipping home tel-national" | "shipping home tel-national webauthn" | "shipping mobile email" | "shipping mobile email webauthn" | "shipping mobile tel" | "shipping mobile tel webauthn" | "shipping mobile tel-area-code" | "shipping mobile tel-area-code webauthn" | "shipping mobile tel-country-code" | "shipping mobile tel-country-code webauthn" | "shipping mobile tel-extension" | "shipping mobile tel-extension webauthn" | "shipping mobile tel-local" | "shipping mobile tel-local webauthn" | "shipping mobile tel-local-prefix" | "shipping mobile tel-local-prefix webauthn" | "shipping mobile tel-local-suffix" | "shipping mobile tel-local-suffix webauthn" | "shipping mobile tel-national" | "shipping mobile tel-national webauthn" | "shipping work email" | "shipping work email webauthn" | "shipping work tel" | "shipping work tel webauthn" | "shipping work tel-area-code" | "shipping work tel-area-code webauthn" | "shipping work tel-country-code" | "shipping work tel-country-code webauthn" | "shipping work tel-extension" | "shipping work tel-extension webauthn" | "shipping work tel-local" | "shipping work tel-local webauthn" | "shipping work tel-local-prefix" | "shipping work tel-local-prefix webauthn" | "shipping work tel-local-suffix" | "shipping work tel-local-suffix webauthn" | "shipping work tel-national" | "shipping work tel-national webauthn" | `section-${string} name` | `section-${string} name webauthn` | `section-${string} additional-name` | `section-${string} additional-name webauthn` | `section-${string} address-level1` | `section-${string} address-level1 webauthn` | `section-${string} address-level2` | `section-${string} address-level2 webauthn` | `section-${string} address-level3` | `section-${string} address-level3 webauthn` | `section-${string} address-level4` | `section-${string} address-level4 webauthn` | `section-${string} address-line1` | `section-${string} address-line1 webauthn` | `section-${string} address-line2` | `section-${string} address-line2 webauthn` | `section-${string} address-line3` | `section-${string} address-line3 webauthn` | `section-${string} bday-day` | `section-${string} bday-day webauthn` | `section-${string} bday-month` | `section-${string} bday-month webauthn` | `section-${string} bday-year` | `section-${string} bday-year webauthn` | `section-${string} cc-csc` | `section-${string} cc-csc webauthn` | `section-${string} cc-exp` | `section-${string} cc-exp webauthn` | `section-${string} cc-exp-month` | `section-${string} cc-exp-month webauthn` | `section-${string} cc-exp-year` | `section-${string} cc-exp-year webauthn` | `section-${string} cc-family-name` | `section-${string} cc-family-name webauthn` | `section-${string} cc-given-name` | `section-${string} cc-given-name webauthn` | `section-${string} cc-name` | `section-${string} cc-name webauthn` | `section-${string} cc-number` | `section-${string} cc-number webauthn` | `section-${string} cc-type` | `section-${string} cc-type webauthn` | `section-${string} country` | `section-${string} country webauthn` | `section-${string} country-name` | `section-${string} country-name webauthn` | `section-${string} current-password` | `section-${string} current-password webauthn` | `section-${string} family-name` | `section-${string} family-name webauthn` | `section-${string} given-name` | `section-${string} given-name webauthn` | `section-${string} honorific-prefix` | `section-${string} honorific-prefix webauthn` | `section-${string} honorific-suffix` | `section-${string} honorific-suffix webauthn` | `section-${string} new-password` | `section-${string} new-password webauthn` | `section-${string} one-time-code` | `section-${string} one-time-code webauthn` | `section-${string} organization` | `section-${string} organization webauthn` | `section-${string} postal-code` | `section-${string} postal-code webauthn` | `section-${string} street-address` | `section-${string} street-address webauthn` | `section-${string} transaction-amount` | `section-${string} transaction-amount webauthn` | `section-${string} transaction-currency` | `section-${string} transaction-currency webauthn` | `section-${string} username` | `section-${string} username webauthn` | `section-${string} email` | `section-${string} email webauthn` | `section-${string} tel` | `section-${string} tel webauthn` | `section-${string} tel-area-code` | `section-${string} tel-area-code webauthn` | `section-${string} tel-country-code` | `section-${string} tel-country-code webauthn` | `section-${string} tel-extension` | `section-${string} tel-extension webauthn` | `section-${string} tel-local` | `section-${string} tel-local webauthn` | `section-${string} tel-local-prefix` | `section-${string} tel-local-prefix webauthn` | `section-${string} tel-local-suffix` | `section-${string} tel-local-suffix webauthn` | `section-${string} tel-national` | `section-${string} tel-national webauthn` | `section-${string} home email` | `section-${string} home email webauthn` | `section-${string} home tel` | `section-${string} home tel webauthn` | `section-${string} home tel-area-code` | `section-${string} home tel-area-code webauthn` | `section-${string} home tel-country-code` | `section-${string} home tel-country-code webauthn` | `section-${string} home tel-extension` | `section-${string} home tel-extension webauthn` | `section-${string} home tel-local` | `section-${string} home tel-local webauthn` | `section-${string} home tel-local-prefix` | `section-${string} home tel-local-prefix webauthn` | `section-${string} home tel-local-suffix` | `section-${string} home tel-local-suffix webauthn` | `section-${string} home tel-national` | `section-${string} home tel-national webauthn` | `section-${string} mobile email` | `section-${string} mobile email webauthn` | `section-${string} mobile tel` | `section-${string} mobile tel webauthn` | `section-${string} mobile tel-area-code` | `section-${string} mobile tel-area-code webauthn` | `section-${string} mobile tel-country-code` | `section-${string} mobile tel-country-code webauthn` | `section-${string} mobile tel-extension` | `section-${string} mobile tel-extension webauthn` | `section-${string} mobile tel-local` | `section-${string} mobile tel-local webauthn` | `section-${string} mobile tel-local-prefix` | `section-${string} mobile tel-local-prefix webauthn` | `section-${string} mobile tel-local-suffix` | `section-${string} mobile tel-local-suffix webauthn` | `section-${string} mobile tel-national` | `section-${string} mobile tel-national webauthn` | `section-${string} work email` | `section-${string} work email webauthn` | `section-${string} work tel` | `section-${string} work tel webauthn` | `section-${string} work tel-area-code` | `section-${string} work tel-area-code webauthn` | `section-${string} work tel-country-code` | `section-${string} work tel-country-code webauthn` | `section-${string} work tel-extension` | `section-${string} work tel-extension webauthn` | `section-${string} work tel-local` | `section-${string} work tel-local webauthn` | `section-${string} work tel-local-prefix` | `section-${string} work tel-local-prefix webauthn` | `section-${string} work tel-local-suffix` | `section-${string} work tel-local-suffix webauthn` | `section-${string} work tel-national` | `section-${string} work tel-national webauthn` | `section-${string} billing name` | `section-${string} billing name webauthn` | `section-${string} billing additional-name` | `section-${string} billing additional-name webauthn` | `section-${string} billing address-level1` | `section-${string} billing address-level1 webauthn` | `section-${string} billing address-level2` | `section-${string} billing address-level2 webauthn` | `section-${string} billing address-level3` | `section-${string} billing address-level3 webauthn` | `section-${string} billing address-level4` | `section-${string} billing address-level4 webauthn` | `section-${string} billing address-line1` | `section-${string} billing address-line1 webauthn` | `section-${string} billing address-line2` | `section-${string} billing address-line2 webauthn` | `section-${string} billing address-line3` | `section-${string} billing address-line3 webauthn` | `section-${string} billing bday-day` | `section-${string} billing bday-day webauthn` | `section-${string} billing bday-month` | `section-${string} billing bday-month webauthn` | `section-${string} billing bday-year` | `section-${string} billing bday-year webauthn` | `section-${string} billing cc-csc` | `section-${string} billing cc-csc webauthn` | `section-${string} billing cc-exp` | `section-${string} billing cc-exp webauthn` | `section-${string} billing cc-exp-month` | `section-${string} billing cc-exp-month webauthn` | `section-${string} billing cc-exp-year` | `section-${string} billing cc-exp-year webauthn` | `section-${string} billing cc-family-name` | `section-${string} billing cc-family-name webauthn` | `section-${string} billing cc-given-name` | `section-${string} billing cc-given-name webauthn` | `section-${string} billing cc-name` | `section-${string} billing cc-name webauthn` | `section-${string} billing cc-number` | `section-${string} billing cc-number webauthn` | `section-${string} billing cc-type` | `section-${string} billing cc-type webauthn` | `section-${string} billing country` | `section-${string} billing country webauthn` | `section-${string} billing country-name` | `section-${string} billing country-name webauthn` | `section-${string} billing current-password` | `section-${string} billing current-password webauthn` | `section-${string} billing family-name` | `section-${string} billing family-name webauthn` | `section-${string} billing given-name` | `section-${string} billing given-name webauthn` | `section-${string} billing honorific-prefix` | `section-${string} billing honorific-prefix webauthn` | `section-${string} billing honorific-suffix` | `section-${string} billing honorific-suffix webauthn` | `section-${string} billing new-password` | `section-${string} billing new-password webauthn` | `section-${string} billing one-time-code` | `section-${string} billing one-time-code webauthn` | `section-${string} billing organization` | `section-${string} billing organization webauthn` | `section-${string} billing postal-code` | `section-${string} billing postal-code webauthn` | `section-${string} billing street-address` | `section-${string} billing street-address webauthn` | `section-${string} billing transaction-amount` | `section-${string} billing transaction-amount webauthn` | `section-${string} billing transaction-currency` | `section-${string} billing transaction-currency webauthn` | `section-${string} billing username` | `section-${string} billing username webauthn` | `section-${string} billing email` | `section-${string} billing email webauthn` | `section-${string} billing tel` | `section-${string} billing tel webauthn` | `section-${string} billing tel-area-code` | `section-${string} billing tel-area-code webauthn` | `section-${string} billing tel-country-code` | `section-${string} billing tel-country-code webauthn` | `section-${string} billing tel-extension` | `section-${string} billing tel-extension webauthn` | `section-${string} billing tel-local` | `section-${string} billing tel-local webauthn` | `section-${string} billing tel-local-prefix` | `section-${string} billing tel-local-prefix webauthn` | `section-${string} billing tel-local-suffix` | `section-${string} billing tel-local-suffix webauthn` | `section-${string} billing tel-national` | `section-${string} billing tel-national webauthn` | `section-${string} billing home email` | `section-${string} billing home email webauthn` | `section-${string} billing home tel` | `section-${string} billing home tel webauthn` | `section-${string} billing home tel-area-code` | `section-${string} billing home tel-area-code webauthn` | `section-${string} billing home tel-country-code` | `section-${string} billing home tel-country-code webauthn` | `section-${string} billing home tel-extension` | `section-${string} billing home tel-extension webauthn` | `section-${string} billing home tel-local` | `section-${string} billing home tel-local webauthn` | `section-${string} billing home tel-local-prefix` | `section-${string} billing home tel-local-prefix webauthn` | `section-${string} billing home tel-local-suffix` | `section-${string} billing home tel-local-suffix webauthn` | `section-${string} billing home tel-national` | `section-${string} billing home tel-national webauthn` | `section-${string} billing mobile email` | `section-${string} billing mobile email webauthn` | `section-${string} billing mobile tel` | `section-${string} billing mobile tel webauthn` | `section-${string} billing mobile tel-area-code` | `section-${string} billing mobile tel-area-code webauthn` | `section-${string} billing mobile tel-country-code` | `section-${string} billing mobile tel-country-code webauthn` | `section-${string} billing mobile tel-extension` | `section-${string} billing mobile tel-extension webauthn` | `section-${string} billing mobile tel-local` | `section-${string} billing mobile tel-local webauthn` | `section-${string} billing mobile tel-local-prefix` | `section-${string} billing mobile tel-local-prefix webauthn` | `section-${string} billing mobile tel-local-suffix` | `section-${string} billing mobile tel-local-suffix webauthn` | `section-${string} billing mobile tel-national` | `section-${string} billing mobile tel-national webauthn` | `section-${string} billing work email` | `section-${string} billing work email webauthn` | `section-${string} billing work tel` | `section-${string} billing work tel webauthn` | `section-${string} billing work tel-area-code` | `section-${string} billing work tel-area-code webauthn` | `section-${string} billing work tel-country-code` | `section-${string} billing work tel-country-code webauthn` | `section-${string} billing work tel-extension` | `section-${string} billing work tel-extension webauthn` | `section-${string} billing work tel-local` | `section-${string} billing work tel-local webauthn` | `section-${string} billing work tel-local-prefix` | `section-${string} billing work tel-local-prefix webauthn` | `section-${string} billing work tel-local-suffix` | `section-${string} billing work tel-local-suffix webauthn` | `section-${string} billing work tel-national` | `section-${string} billing work tel-national webauthn` | `section-${string} shipping name` | `section-${string} shipping name webauthn` | `section-${string} shipping additional-name` | `section-${string} shipping additional-name webauthn` | `section-${string} shipping address-level1` | `section-${string} shipping address-level1 webauthn` | `section-${string} shipping address-level2` | `section-${string} shipping address-level2 webauthn` | `section-${string} shipping address-level3` | `section-${string} shipping address-level3 webauthn` | `section-${string} shipping address-level4` | `section-${string} shipping address-level4 webauthn` | `section-${string} shipping address-line1` | `section-${string} shipping address-line1 webauthn` | `section-${string} shipping address-line2` | `section-${string} shipping address-line2 webauthn` | `section-${string} shipping address-line3` | `section-${string} shipping address-line3 webauthn` | `section-${string} shipping bday-day` | `section-${string} shipping bday-day webauthn` | `section-${string} shipping bday-month` | `section-${string} shipping bday-month webauthn` | `section-${string} shipping bday-year` | `section-${string} shipping bday-year webauthn` | `section-${string} shipping cc-csc` | `section-${string} shipping cc-csc webauthn` | `section-${string} shipping cc-exp` | `section-${string} shipping cc-exp webauthn` | `section-${string} shipping cc-exp-month` | `section-${string} shipping cc-exp-month webauthn` | `section-${string} shipping cc-exp-year` | `section-${string} shipping cc-exp-year webauthn` | `section-${string} shipping cc-family-name` | `section-${string} shipping cc-family-name webauthn` | `section-${string} shipping cc-given-name` | `section-${string} shipping cc-given-name webauthn` | `section-${string} shipping cc-name` | `section-${string} shipping cc-name webauthn` | `section-${string} shipping cc-number` | `section-${string} shipping cc-number webauthn` | `section-${string} shipping cc-type` | `section-${string} shipping cc-type webauthn` | `section-${string} shipping country` | `section-${string} shipping country webauthn` | `section-${string} shipping country-name` | `section-${string} shipping country-name webauthn` | `section-${string} shipping current-password` | `section-${string} shipping current-password webauthn` | `section-${string} shipping family-name` | `section-${string} shipping family-name webauthn` | `section-${string} shipping given-name` | `section-${string} shipping given-name webauthn` | `section-${string} shipping honorific-prefix` | `section-${string} shipping honorific-prefix webauthn` | `section-${string} shipping honorific-suffix` | `section-${string} shipping honorific-suffix webauthn` | `section-${string} shipping new-password` | `section-${string} shipping new-password webauthn` | `section-${string} shipping one-time-code` | `section-${string} shipping one-time-code webauthn` | `section-${string} shipping organization` | `section-${string} shipping organization webauthn` | `section-${string} shipping postal-code` | `section-${string} shipping postal-code webauthn` | `section-${string} shipping street-address` | `section-${string} shipping street-address webauthn` | `section-${string} shipping transaction-amount` | `section-${string} shipping transaction-amount webauthn` | `section-${string} shipping transaction-currency` | `section-${string} shipping transaction-currency webauthn` | `section-${string} shipping username` | `section-${string} shipping username webauthn` | `section-${string} shipping email` | `section-${string} shipping email webauthn` | `section-${string} shipping tel` | `section-${string} shipping tel webauthn` | `section-${string} shipping tel-area-code` | `section-${string} shipping tel-area-code webauthn` | `section-${string} shipping tel-country-code` | `section-${string} shipping tel-country-code webauthn` | `section-${string} shipping tel-extension` | `section-${string} shipping tel-extension webauthn` | `section-${string} shipping tel-local` | `section-${string} shipping tel-local webauthn` | `section-${string} shipping tel-local-prefix` | `section-${string} shipping tel-local-prefix webauthn` | `section-${string} shipping tel-local-suffix` | `section-${string} shipping tel-local-suffix webauthn` | `section-${string} shipping tel-national` | `section-${string} shipping tel-national webauthn` | `section-${string} shipping home email` | `section-${string} shipping home email webauthn` | `section-${string} shipping home tel` | `section-${string} shipping home tel webauthn` | `section-${string} shipping home tel-area-code` | `section-${string} shipping home tel-area-code webauthn` | `section-${string} shipping home tel-country-code` | `section-${string} shipping home tel-country-code webauthn` | `section-${string} shipping home tel-extension` | `section-${string} shipping home tel-extension webauthn` | `section-${string} shipping home tel-local` | `section-${string} shipping home tel-local webauthn` | `section-${string} shipping home tel-local-prefix` | `section-${string} shipping home tel-local-prefix webauthn` | `section-${string} shipping home tel-local-suffix` | `section-${string} shipping home tel-local-suffix webauthn` | `section-${string} shipping home tel-national` | `section-${string} shipping home tel-national webauthn` | `section-${string} shipping mobile email` | `section-${string} shipping mobile email webauthn` | `section-${string} shipping mobile tel` | `section-${string} shipping mobile tel webauthn` | `section-${string} shipping mobile tel-area-code` | `section-${string} shipping mobile tel-area-code webauthn` | `section-${string} shipping mobile tel-country-code` | `section-${string} shipping mobile tel-country-code webauthn` | `section-${string} shipping mobile tel-extension` | `section-${string} shipping mobile tel-extension webauthn` | `section-${string} shipping mobile tel-local` | `section-${string} shipping mobile tel-local webauthn` | `section-${string} shipping mobile tel-local-prefix` | `section-${string} shipping mobile tel-local-prefix webauthn` | `section-${string} shipping mobile tel-local-suffix` | `section-${string} shipping mobile tel-local-suffix webauthn` | `section-${string} shipping mobile tel-national` | `section-${string} shipping mobile tel-national webauthn` | `section-${string} shipping work email` | `section-${string} shipping work email webauthn` | `section-${string} shipping work tel` | `section-${string} shipping work tel webauthn` | `section-${string} shipping work tel-area-code` | `section-${string} shipping work tel-area-code webauthn` | `section-${string} shipping work tel-country-code` | `section-${string} shipping work tel-country-code webauthn` | `section-${string} shipping work tel-extension` | `section-${string} shipping work tel-extension webauthn` | `section-${string} shipping work tel-local` | `section-${string} shipping work tel-local webauthn` | `section-${string} shipping work tel-local-prefix` | `section-${string} shipping work tel-local-prefix webauthn` | `section-${string} shipping work tel-local-suffix` | `section-${string} shipping work tel-local-suffix webauthn` | `section-${string} shipping work tel-national` | `section-${string} shipping work tel-national webauthn`) | (() => AutoFill) | ((new (...args: any[]) => "" | "name" | "email" | "off" | "on" | "additional-name" | "address-level1" | "address-level2" | "address-level3" | "address-level4" | "address-line1" | "address-line2" | "address-line3" | "bday-day" | "bday-month" | "bday-year" | "cc-csc" | "cc-exp" | "cc-exp-month" | "cc-exp-year" | "cc-family-name" | "cc-given-name" | "cc-name" | "cc-number" | "cc-type" | "country" | "country-name" | "current-password" | "family-name" | "given-name" | "honorific-prefix" | "honorific-suffix" | "new-password" | "one-time-code" | "organization" | "postal-code" | "street-address" | "transaction-amount" | "transaction-currency" | "username" | "tel" | "tel-area-code" | "tel-country-code" | "tel-extension" | "tel-local" | "tel-local-prefix" | "tel-local-suffix" | "tel-national" | "home email" | "home tel" | "home tel-area-code" | "home tel-country-code" | "home tel-extension" | "home tel-local" | "home tel-local-prefix" | "home tel-local-suffix" | "home tel-national" | "mobile email" | "mobile tel" | "mobile tel-area-code" | "mobile tel-country-code" | "mobile tel-extension" | "mobile tel-local" | "mobile tel-local-prefix" | "mobile tel-local-suffix" | "mobile tel-national" | "work email" | "work tel" | "work tel-area-code" | "work tel-country-code" | "work tel-extension" | "work tel-local" | "work tel-local-prefix" | "work tel-local-suffix" | "work tel-national" | "name webauthn" | "additional-name webauthn" | "address-level1 webauthn" | "address-level2 webauthn" | "address-level3 webauthn" | "address-level4 webauthn" | "address-line1 webauthn" | "address-line2 webauthn" | "address-line3 webauthn" | "bday-day webauthn" | "bday-month webauthn" | "bday-year webauthn" | "cc-csc webauthn" | "cc-exp webauthn" | "cc-exp-month webauthn" | "cc-exp-year webauthn" | "cc-family-name webauthn" | "cc-given-name webauthn" | "cc-name webauthn" | "cc-number webauthn" | "cc-type webauthn" | "country webauthn" | "country-name webauthn" | "current-password webauthn" | "family-name webauthn" | "given-name webauthn" | "honorific-prefix webauthn" | "honorific-suffix webauthn" | "new-password webauthn" | "one-time-code webauthn" | "organization webauthn" | "postal-code webauthn" | "street-address webauthn" | "transaction-amount webauthn" | "transaction-currency webauthn" | "username webauthn" | "email webauthn" | "tel webauthn" | "tel-area-code webauthn" | "tel-country-code webauthn" | "tel-extension webauthn" | "tel-local webauthn" | "tel-local-prefix webauthn" | "tel-local-suffix webauthn" | "tel-national webauthn" | "home email webauthn" | "home tel webauthn" | "home tel-area-code webauthn" | "home tel-country-code webauthn" | "home tel-extension webauthn" | "home tel-local webauthn" | "home tel-local-prefix webauthn" | "home tel-local-suffix webauthn" | "home tel-national webauthn" | "mobile email webauthn" | "mobile tel webauthn" | "mobile tel-area-code webauthn" | "mobile tel-country-code webauthn" | "mobile tel-extension webauthn" | "mobile tel-local webauthn" | "mobile tel-local-prefix webauthn" | "mobile tel-local-suffix webauthn" | "mobile tel-national webauthn" | "work email webauthn" | "work tel webauthn" | "work tel-area-code webauthn" | "work tel-country-code webauthn" | "work tel-extension webauthn" | "work tel-local webauthn" | "work tel-local-prefix webauthn" | "work tel-local-suffix webauthn" | "work tel-national webauthn" | "billing name" | "billing name webauthn" | "billing additional-name" | "billing additional-name webauthn" | "billing address-level1" | "billing address-level1 webauthn" | "billing address-level2" | "billing address-level2 webauthn" | "billing address-level3" | "billing address-level3 webauthn" | "billing address-level4" | "billing address-level4 webauthn" | "billing address-line1" | "billing address-line1 webauthn" | "billing address-line2" | "billing address-line2 webauthn" | "billing address-line3" | "billing address-line3 webauthn" | "billing bday-day" | "billing bday-day webauthn" | "billing bday-month" | "billing bday-month webauthn" | "billing bday-year" | "billing bday-year webauthn" | "billing cc-csc" | "billing cc-csc webauthn" | "billing cc-exp" | "billing cc-exp webauthn" | "billing cc-exp-month" | "billing cc-exp-month webauthn" | "billing cc-exp-year" | "billing cc-exp-year webauthn" | "billing cc-family-name" | "billing cc-family-name webauthn" | "billing cc-given-name" | "billing cc-given-name webauthn" | "billing cc-name" | "billing cc-name webauthn" | "billing cc-number" | "billing cc-number webauthn" | "billing cc-type" | "billing cc-type webauthn" | "billing country" | "billing country webauthn" | "billing country-name" | "billing country-name webauthn" | "billing current-password" | "billing current-password webauthn" | "billing family-name" | "billing family-name webauthn" | "billing given-name" | "billing given-name webauthn" | "billing honorific-prefix" | "billing honorific-prefix webauthn" | "billing honorific-suffix" | "billing honorific-suffix webauthn" | "billing new-password" | "billing new-password webauthn" | "billing one-time-code" | "billing one-time-code webauthn" | "billing organization" | "billing organization webauthn" | "billing postal-code" | "billing postal-code webauthn" | "billing street-address" | "billing street-address webauthn" | "billing transaction-amount" | "billing transaction-amount webauthn" | "billing transaction-currency" | "billing transaction-currency webauthn" | "billing username" | "billing username webauthn" | "billing email" | "billing email webauthn" | "billing tel" | "billing tel webauthn" | "billing tel-area-code" | "billing tel-area-code webauthn" | "billing tel-country-code" | "billing tel-country-code webauthn" | "billing tel-extension" | "billing tel-extension webauthn" | "billing tel-local" | "billing tel-local webauthn" | "billing tel-local-prefix" | "billing tel-local-prefix webauthn" | "billing tel-local-suffix" | "billing tel-local-suffix webauthn" | "billing tel-national" | "billing tel-national webauthn" | "billing home email" | "billing home email webauthn" | "billing home tel" | "billing home tel webauthn" | "billing home tel-area-code" | "billing home tel-area-code webauthn" | "billing home tel-country-code" | "billing home tel-country-code webauthn" | "billing home tel-extension" | "billing home tel-extension webauthn" | "billing home tel-local" | "billing home tel-local webauthn" | "billing home tel-local-prefix" | "billing home tel-local-prefix webauthn" | "billing home tel-local-suffix" | "billing home tel-local-suffix webauthn" | "billing home tel-national" | "billing home tel-national webauthn" | "billing mobile email" | "billing mobile email webauthn" | "billing mobile tel" | "billing mobile tel webauthn" | "billing mobile tel-area-code" | "billing mobile tel-area-code webauthn" | "billing mobile tel-country-code" | "billing mobile tel-country-code webauthn" | "billing mobile tel-extension" | "billing mobile tel-extension webauthn" | "billing mobile tel-local" | "billing mobile tel-local webauthn" | "billing mobile tel-local-prefix" | "billing mobile tel-local-prefix webauthn" | "billing mobile tel-local-suffix" | "billing mobile tel-local-suffix webauthn" | "billing mobile tel-national" | "billing mobile tel-national webauthn" | "billing work email" | "billing work email webauthn" | "billing work tel" | "billing work tel webauthn" | "billing work tel-area-code" | "billing work tel-area-code webauthn" | "billing work tel-country-code" | "billing work tel-country-code webauthn" | "billing work tel-extension" | "billing work tel-extension webauthn" | "billing work tel-local" | "billing work tel-local webauthn" | "billing work tel-local-prefix" | "billing work tel-local-prefix webauthn" | "billing work tel-local-suffix" | "billing work tel-local-suffix webauthn" | "billing work tel-national" | "billing work tel-national webauthn" | "shipping name" | "shipping name webauthn" | "shipping additional-name" | "shipping additional-name webauthn" | "shipping address-level1" | "shipping address-level1 webauthn" | "shipping address-level2" | "shipping address-level2 webauthn" | "shipping address-level3" | "shipping address-level3 webauthn" | "shipping address-level4" | "shipping address-level4 webauthn" | "shipping address-line1" | "shipping address-line1 webauthn" | "shipping address-line2" | "shipping address-line2 webauthn" | "shipping address-line3" | "shipping address-line3 webauthn" | "shipping bday-day" | "shipping bday-day webauthn" | "shipping bday-month" | "shipping bday-month webauthn" | "shipping bday-year" | "shipping bday-year webauthn" | "shipping cc-csc" | "shipping cc-csc webauthn" | "shipping cc-exp" | "shipping cc-exp webauthn" | "shipping cc-exp-month" | "shipping cc-exp-month webauthn" | "shipping cc-exp-year" | "shipping cc-exp-year webauthn" | "shipping cc-family-name" | "shipping cc-family-name webauthn" | "shipping cc-given-name" | "shipping cc-given-name webauthn" | "shipping cc-name" | "shipping cc-name webauthn" | "shipping cc-number" | "shipping cc-number webauthn" | "shipping cc-type" | "shipping cc-type webauthn" | "shipping country" | "shipping country webauthn" | "shipping country-name" | "shipping country-name webauthn" | "shipping current-password" | "shipping current-password webauthn" | "shipping family-name" | "shipping family-name webauthn" | "shipping given-name" | "shipping given-name webauthn" | "shipping honorific-prefix" | "shipping honorific-prefix webauthn" | "shipping honorific-suffix" | "shipping honorific-suffix webauthn" | "shipping new-password" | "shipping new-password webauthn" | "shipping one-time-code" | "shipping one-time-code webauthn" | "shipping organization" | "shipping organization webauthn" | "shipping postal-code" | "shipping postal-code webauthn" | "shipping street-address" | "shipping street-address webauthn" | "shipping transaction-amount" | "shipping transaction-amount webauthn" | "shipping transaction-currency" | "shipping transaction-currency webauthn" | "shipping username" | "shipping username webauthn" | "shipping email" | "shipping email webauthn" | "shipping tel" | "shipping tel webauthn" | "shipping tel-area-code" | "shipping tel-area-code webauthn" | "shipping tel-country-code" | "shipping tel-country-code webauthn" | "shipping tel-extension" | "shipping tel-extension webauthn" | "shipping tel-local" | "shipping tel-local webauthn" | "shipping tel-local-prefix" | "shipping tel-local-prefix webauthn" | "shipping tel-local-suffix" | "shipping tel-local-suffix webauthn" | "shipping tel-national" | "shipping tel-national webauthn" | "shipping home email" | "shipping home email webauthn" | "shipping home tel" | "shipping home tel webauthn" | "shipping home tel-area-code" | "shipping home tel-area-code webauthn" | "shipping home tel-country-code" | "shipping home tel-country-code webauthn" | "shipping home tel-extension" | "shipping home tel-extension webauthn" | "shipping home tel-local" | "shipping home tel-local webauthn" | "shipping home tel-local-prefix" | "shipping home tel-local-prefix webauthn" | "shipping home tel-local-suffix" | "shipping home tel-local-suffix webauthn" | "shipping home tel-national" | "shipping home tel-national webauthn" | "shipping mobile email" | "shipping mobile email webauthn" | "shipping mobile tel" | "shipping mobile tel webauthn" | "shipping mobile tel-area-code" | "shipping mobile tel-area-code webauthn" | "shipping mobile tel-country-code" | "shipping mobile tel-country-code webauthn" | "shipping mobile tel-extension" | "shipping mobile tel-extension webauthn" | "shipping mobile tel-local" | "shipping mobile tel-local webauthn" | "shipping mobile tel-local-prefix" | "shipping mobile tel-local-prefix webauthn" | "shipping mobile tel-local-suffix" | "shipping mobile tel-local-suffix webauthn" | "shipping mobile tel-national" | "shipping mobile tel-national webauthn" | "shipping work email" | "shipping work email webauthn" | "shipping work tel" | "shipping work tel webauthn" | "shipping work tel-area-code" | "shipping work tel-area-code webauthn" | "shipping work tel-country-code" | "shipping work tel-country-code webauthn" | "shipping work tel-extension" | "shipping work tel-extension webauthn" | "shipping work tel-local" | "shipping work tel-local webauthn" | "shipping work tel-local-prefix" | "shipping work tel-local-prefix webauthn" | "shipping work tel-local-suffix" | "shipping work tel-local-suffix webauthn" | "shipping work tel-national" | "shipping work tel-national webauthn" | `section-${string} name` | `section-${string} name webauthn` | `section-${string} additional-name` | `section-${string} additional-name webauthn` | `section-${string} address-level1` | `section-${string} address-level1 webauthn` | `section-${string} address-level2` | `section-${string} address-level2 webauthn` | `section-${string} address-level3` | `section-${string} address-level3 webauthn` | `section-${string} address-level4` | `section-${string} address-level4 webauthn` | `section-${string} address-line1` | `section-${string} address-line1 webauthn` | `section-${string} address-line2` | `section-${string} address-line2 webauthn` | `section-${string} address-line3` | `section-${string} address-line3 webauthn` | `section-${string} bday-day` | `section-${string} bday-day webauthn` | `section-${string} bday-month` | `section-${string} bday-month webauthn` | `section-${string} bday-year` | `section-${string} bday-year webauthn` | `section-${string} cc-csc` | `section-${string} cc-csc webauthn` | `section-${string} cc-exp` | `section-${string} cc-exp webauthn` | `section-${string} cc-exp-month` | `section-${string} cc-exp-month webauthn` | `section-${string} cc-exp-year` | `section-${string} cc-exp-year webauthn` | `section-${string} cc-family-name` | `section-${string} cc-family-name webauthn` | `section-${string} cc-given-name` | `section-${string} cc-given-name webauthn` | `section-${string} cc-name` | `section-${string} cc-name webauthn` | `section-${string} cc-number` | `section-${string} cc-number webauthn` | `section-${string} cc-type` | `section-${string} cc-type webauthn` | `section-${string} country` | `section-${string} country webauthn` | `section-${string} country-name` | `section-${string} country-name webauthn` | `section-${string} current-password` | `section-${string} current-password webauthn` | `section-${string} family-name` | `section-${string} family-name webauthn` | `section-${string} given-name` | `section-${string} given-name webauthn` | `section-${string} honorific-prefix` | `section-${string} honorific-prefix webauthn` | `section-${string} honorific-suffix` | `section-${string} honorific-suffix webauthn` | `section-${string} new-password` | `section-${string} new-password webauthn` | `section-${string} one-time-code` | `section-${string} one-time-code webauthn` | `section-${string} organization` | `section-${string} organization webauthn` | `section-${string} postal-code` | `section-${string} postal-code webauthn` | `section-${string} street-address` | `section-${string} street-address webauthn` | `section-${string} transaction-amount` | `section-${string} transaction-amount webauthn` | `section-${string} transaction-currency` | `section-${string} transaction-currency webauthn` | `section-${string} username` | `section-${string} username webauthn` | `section-${string} email` | `section-${string} email webauthn` | `section-${string} tel` | `section-${string} tel webauthn` | `section-${string} tel-area-code` | `section-${string} tel-area-code webauthn` | `section-${string} tel-country-code` | `section-${string} tel-country-code webauthn` | `section-${string} tel-extension` | `section-${string} tel-extension webauthn` | `section-${string} tel-local` | `section-${string} tel-local webauthn` | `section-${string} tel-local-prefix` | `section-${string} tel-local-prefix webauthn` | `section-${string} tel-local-suffix` | `section-${string} tel-local-suffix webauthn` | `section-${string} tel-national` | `section-${string} tel-national webauthn` | `section-${string} home email` | `section-${string} home email webauthn` | `section-${string} home tel` | `section-${string} home tel webauthn` | `section-${string} home tel-area-code` | `section-${string} home tel-area-code webauthn` | `section-${string} home tel-country-code` | `section-${string} home tel-country-code webauthn` | `section-${string} home tel-extension` | `section-${string} home tel-extension webauthn` | `section-${string} home tel-local` | `section-${string} home tel-local webauthn` | `section-${string} home tel-local-prefix` | `section-${string} home tel-local-prefix webauthn` | `section-${string} home tel-local-suffix` | `section-${string} home tel-local-suffix webauthn` | `section-${string} home tel-national` | `section-${string} home tel-national webauthn` | `section-${string} mobile email` | `section-${string} mobile email webauthn` | `section-${string} mobile tel` | `section-${string} mobile tel webauthn` | `section-${string} mobile tel-area-code` | `section-${string} mobile tel-area-code webauthn` | `section-${string} mobile tel-country-code` | `section-${string} mobile tel-country-code webauthn` | `section-${string} mobile tel-extension` | `section-${string} mobile tel-extension webauthn` | `section-${string} mobile tel-local` | `section-${string} mobile tel-local webauthn` | `section-${string} mobile tel-local-prefix` | `section-${string} mobile tel-local-prefix webauthn` | `section-${string} mobile tel-local-suffix` | `section-${string} mobile tel-local-suffix webauthn` | `section-${string} mobile tel-national` | `section-${string} mobile tel-national webauthn` | `section-${string} work email` | `section-${string} work email webauthn` | `section-${string} work tel` | `section-${string} work tel webauthn` | `section-${string} work tel-area-code` | `section-${string} work tel-area-code webauthn` | `section-${string} work tel-country-code` | `section-${string} work tel-country-code webauthn` | `section-${string} work tel-extension` | `section-${string} work tel-extension webauthn` | `section-${string} work tel-local` | `section-${string} work tel-local webauthn` | `section-${string} work tel-local-prefix` | `section-${string} work tel-local-prefix webauthn` | `section-${string} work tel-local-suffix` | `section-${string} work tel-local-suffix webauthn` | `section-${string} work tel-national` | `section-${string} work tel-national webauthn` | `section-${string} billing name` | `section-${string} billing name webauthn` | `section-${string} billing additional-name` | `section-${string} billing additional-name webauthn` | `section-${string} billing address-level1` | `section-${string} billing address-level1 webauthn` | `section-${string} billing address-level2` | `section-${string} billing address-level2 webauthn` | `section-${string} billing address-level3` | `section-${string} billing address-level3 webauthn` | `section-${string} billing address-level4` | `section-${string} billing address-level4 webauthn` | `section-${string} billing address-line1` | `section-${string} billing address-line1 webauthn` | `section-${string} billing address-line2` | `section-${string} billing address-line2 webauthn` | `section-${string} billing address-line3` | `section-${string} billing address-line3 webauthn` | `section-${string} billing bday-day` | `section-${string} billing bday-day webauthn` | `section-${string} billing bday-month` | `section-${string} billing bday-month webauthn` | `section-${string} billing bday-year` | `section-${string} billing bday-year webauthn` | `section-${string} billing cc-csc` | `section-${string} billing cc-csc webauthn` | `section-${string} billing cc-exp` | `section-${string} billing cc-exp webauthn` | `section-${string} billing cc-exp-month` | `section-${string} billing cc-exp-month webauthn` | `section-${string} billing cc-exp-year` | `section-${string} billing cc-exp-year webauthn` | `section-${string} billing cc-family-name` | `section-${string} billing cc-family-name webauthn` | `section-${string} billing cc-given-name` | `section-${string} billing cc-given-name webauthn` | `section-${string} billing cc-name` | `section-${string} billing cc-name webauthn` | `section-${string} billing cc-number` | `section-${string} billing cc-number webauthn` | `section-${string} billing cc-type` | `section-${string} billing cc-type webauthn` | `section-${string} billing country` | `section-${string} billing country webauthn` | `section-${string} billing country-name` | `section-${string} billing country-name webauthn` | `section-${string} billing current-password` | `section-${string} billing current-password webauthn` | `section-${string} billing family-name` | `section-${string} billing family-name webauthn` | `section-${string} billing given-name` | `section-${string} billing given-name webauthn` | `section-${string} billing honorific-prefix` | `section-${string} billing honorific-prefix webauthn` | `section-${string} billing honorific-suffix` | `section-${string} billing honorific-suffix webauthn` | `section-${string} billing new-password` | `section-${string} billing new-password webauthn` | `section-${string} billing one-time-code` | `section-${string} billing one-time-code webauthn` | `section-${string} billing organization` | `section-${string} billing organization webauthn` | `section-${string} billing postal-code` | `section-${string} billing postal-code webauthn` | `section-${string} billing street-address` | `section-${string} billing street-address webauthn` | `section-${string} billing transaction-amount` | `section-${string} billing transaction-amount webauthn` | `section-${string} billing transaction-currency` | `section-${string} billing transaction-currency webauthn` | `section-${string} billing username` | `section-${string} billing username webauthn` | `section-${string} billing email` | `section-${string} billing email webauthn` | `section-${string} billing tel` | `section-${string} billing tel webauthn` | `section-${string} billing tel-area-code` | `section-${string} billing tel-area-code webauthn` | `section-${string} billing tel-country-code` | `section-${string} billing tel-country-code webauthn` | `section-${string} billing tel-extension` | `section-${string} billing tel-extension webauthn` | `section-${string} billing tel-local` | `section-${string} billing tel-local webauthn` | `section-${string} billing tel-local-prefix` | `section-${string} billing tel-local-prefix webauthn` | `section-${string} billing tel-local-suffix` | `section-${string} billing tel-local-suffix webauthn` | `section-${string} billing tel-national` | `section-${string} billing tel-national webauthn` | `section-${string} billing home email` | `section-${string} billing home email webauthn` | `section-${string} billing home tel` | `section-${string} billing home tel webauthn` | `section-${string} billing home tel-area-code` | `section-${string} billing home tel-area-code webauthn` | `section-${string} billing home tel-country-code` | `section-${string} billing home tel-country-code webauthn` | `section-${string} billing home tel-extension` | `section-${string} billing home tel-extension webauthn` | `section-${string} billing home tel-local` | `section-${string} billing home tel-local webauthn` | `section-${string} billing home tel-local-prefix` | `section-${string} billing home tel-local-prefix webauthn` | `section-${string} billing home tel-local-suffix` | `section-${string} billing home tel-local-suffix webauthn` | `section-${string} billing home tel-national` | `section-${string} billing home tel-national webauthn` | `section-${string} billing mobile email` | `section-${string} billing mobile email webauthn` | `section-${string} billing mobile tel` | `section-${string} billing mobile tel webauthn` | `section-${string} billing mobile tel-area-code` | `section-${string} billing mobile tel-area-code webauthn` | `section-${string} billing mobile tel-country-code` | `section-${string} billing mobile tel-country-code webauthn` | `section-${string} billing mobile tel-extension` | `section-${string} billing mobile tel-extension webauthn` | `section-${string} billing mobile tel-local` | `section-${string} billing mobile tel-local webauthn` | `section-${string} billing mobile tel-local-prefix` | `section-${string} billing mobile tel-local-prefix webauthn` | `section-${string} billing mobile tel-local-suffix` | `section-${string} billing mobile tel-local-suffix webauthn` | `section-${string} billing mobile tel-national` | `section-${string} billing mobile tel-national webauthn` | `section-${string} billing work email` | `section-${string} billing work email webauthn` | `section-${string} billing work tel` | `section-${string} billing work tel webauthn` | `section-${string} billing work tel-area-code` | `section-${string} billing work tel-area-code webauthn` | `section-${string} billing work tel-country-code` | `section-${string} billing work tel-country-code webauthn` | `section-${string} billing work tel-extension` | `section-${string} billing work tel-extension webauthn` | `section-${string} billing work tel-local` | `section-${string} billing work tel-local webauthn` | `section-${string} billing work tel-local-prefix` | `section-${string} billing work tel-local-prefix webauthn` | `section-${string} billing work tel-local-suffix` | `section-${string} billing work tel-local-suffix webauthn` | `section-${string} billing work tel-national` | `section-${string} billing work tel-national webauthn` | `section-${string} shipping name` | `section-${string} shipping name webauthn` | `section-${string} shipping additional-name` | `section-${string} shipping additional-name webauthn` | `section-${string} shipping address-level1` | `section-${string} shipping address-level1 webauthn` | `section-${string} shipping address-level2` | `section-${string} shipping address-level2 webauthn` | `section-${string} shipping address-level3` | `section-${string} shipping address-level3 webauthn` | `section-${string} shipping address-level4` | `section-${string} shipping address-level4 webauthn` | `section-${string} shipping address-line1` | `section-${string} shipping address-line1 webauthn` | `section-${string} shipping address-line2` | `section-${string} shipping address-line2 webauthn` | `section-${string} shipping address-line3` | `section-${string} shipping address-line3 webauthn` | `section-${string} shipping bday-day` | `section-${string} shipping bday-day webauthn` | `section-${string} shipping bday-month` | `section-${string} shipping bday-month webauthn` | `section-${string} shipping bday-year` | `section-${string} shipping bday-year webauthn` | `section-${string} shipping cc-csc` | `section-${string} shipping cc-csc webauthn` | `section-${string} shipping cc-exp` | `section-${string} shipping cc-exp webauthn` | `section-${string} shipping cc-exp-month` | `section-${string} shipping cc-exp-month webauthn` | `section-${string} shipping cc-exp-year` | `section-${string} shipping cc-exp-year webauthn` | `section-${string} shipping cc-family-name` | `section-${string} shipping cc-family-name webauthn` | `section-${string} shipping cc-given-name` | `section-${string} shipping cc-given-name webauthn` | `section-${string} shipping cc-name` | `section-${string} shipping cc-name webauthn` | `section-${string} shipping cc-number` | `section-${string} shipping cc-number webauthn` | `section-${string} shipping cc-type` | `section-${string} shipping cc-type webauthn` | `section-${string} shipping country` | `section-${string} shipping country webauthn` | `section-${string} shipping country-name` | `section-${string} shipping country-name webauthn` | `section-${string} shipping current-password` | `section-${string} shipping current-password webauthn` | `section-${string} shipping family-name` | `section-${string} shipping family-name webauthn` | `section-${string} shipping given-name` | `section-${string} shipping given-name webauthn` | `section-${string} shipping honorific-prefix` | `section-${string} shipping honorific-prefix webauthn` | `section-${string} shipping honorific-suffix` | `section-${string} shipping honorific-suffix webauthn` | `section-${string} shipping new-password` | `section-${string} shipping new-password webauthn` | `section-${string} shipping one-time-code` | `section-${string} shipping one-time-code webauthn` | `section-${string} shipping organization` | `section-${string} shipping organization webauthn` | `section-${string} shipping postal-code` | `section-${string} shipping postal-code webauthn` | `section-${string} shipping street-address` | `section-${string} shipping street-address webauthn` | `section-${string} shipping transaction-amount` | `section-${string} shipping transaction-amount webauthn` | `section-${string} shipping transaction-currency` | `section-${string} shipping transaction-currency webauthn` | `section-${string} shipping username` | `section-${string} shipping username webauthn` | `section-${string} shipping email` | `section-${string} shipping email webauthn` | `section-${string} shipping tel` | `section-${string} shipping tel webauthn` | `section-${string} shipping tel-area-code` | `section-${string} shipping tel-area-code webauthn` | `section-${string} shipping tel-country-code` | `section-${string} shipping tel-country-code webauthn` | `section-${string} shipping tel-extension` | `section-${string} shipping tel-extension webauthn` | `section-${string} shipping tel-local` | `section-${string} shipping tel-local webauthn` | `section-${string} shipping tel-local-prefix` | `section-${string} shipping tel-local-prefix webauthn` | `section-${string} shipping tel-local-suffix` | `section-${string} shipping tel-local-suffix webauthn` | `section-${string} shipping tel-national` | `section-${string} shipping tel-national webauthn` | `section-${string} shipping home email` | `section-${string} shipping home email webauthn` | `section-${string} shipping home tel` | `section-${string} shipping home tel webauthn` | `section-${string} shipping home tel-area-code` | `section-${string} shipping home tel-area-code webauthn` | `section-${string} shipping home tel-country-code` | `section-${string} shipping home tel-country-code webauthn` | `section-${string} shipping home tel-extension` | `section-${string} shipping home tel-extension webauthn` | `section-${string} shipping home tel-local` | `section-${string} shipping home tel-local webauthn` | `section-${string} shipping home tel-local-prefix` | `section-${string} shipping home tel-local-prefix webauthn` | `section-${string} shipping home tel-local-suffix` | `section-${string} shipping home tel-local-suffix webauthn` | `section-${string} shipping home tel-national` | `section-${string} shipping home tel-national webauthn` | `section-${string} shipping mobile email` | `section-${string} shipping mobile email webauthn` | `section-${string} shipping mobile tel` | `section-${string} shipping mobile tel webauthn` | `section-${string} shipping mobile tel-area-code` | `section-${string} shipping mobile tel-area-code webauthn` | `section-${string} shipping mobile tel-country-code` | `section-${string} shipping mobile tel-country-code webauthn` | `section-${string} shipping mobile tel-extension` | `section-${string} shipping mobile tel-extension webauthn` | `section-${string} shipping mobile tel-local` | `section-${string} shipping mobile tel-local webauthn` | `section-${string} shipping mobile tel-local-prefix` | `section-${string} shipping mobile tel-local-prefix webauthn` | `section-${string} shipping mobile tel-local-suffix` | `section-${string} shipping mobile tel-local-suffix webauthn` | `section-${string} shipping mobile tel-national` | `section-${string} shipping mobile tel-national webauthn` | `section-${string} shipping work email` | `section-${string} shipping work email webauthn` | `section-${string} shipping work tel` | `section-${string} shipping work tel webauthn` | `section-${string} shipping work tel-area-code` | `section-${string} shipping work tel-area-code webauthn` | `section-${string} shipping work tel-country-code` | `section-${string} shipping work tel-country-code webauthn` | `section-${string} shipping work tel-extension` | `section-${string} shipping work tel-extension webauthn` | `section-${string} shipping work tel-local` | `section-${string} shipping work tel-local webauthn` | `section-${string} shipping work tel-local-prefix` | `section-${string} shipping work tel-local-prefix webauthn` | `section-${string} shipping work tel-local-suffix` | `section-${string} shipping work tel-local-suffix webauthn` | `section-${string} shipping work tel-national` | `section-${string} shipping work tel-national webauthn`) | (() => AutoFill))[], unknown, unknown, "off", boolean>;
+    readonly formatter: {
+        readonly type: PropType<Function>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly parser: {
+        readonly type: PropType<Function>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly placeholder: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly form: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly readonly: BooleanConstructor;
+    readonly floatLabel: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly clearable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly clearIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly showPassword: BooleanConstructor;
+    readonly showWordLimit: BooleanConstructor;
+    readonly wordLimitPosition: EpPropFinalized<StringConstructor, "inside" | "outside", unknown, "inside", boolean>;
+    readonly suffixIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly prefixIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly containerRole: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
+    readonly tabindex: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, 0, boolean>;
+    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly inputStyle: EpPropFinalized<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly autofocus: BooleanConstructor;
+    readonly rows: EpPropFinalized<NumberConstructor, unknown, unknown, 2, boolean>;
+}, {
+    autocompleteRef: Ref<AutocompleteInstance | undefined>;
+    focus: () => void | undefined;
+    blur: () => void | undefined;
+    close: () => void;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    select: (option: InputDownOption) => void;
+    focus: (event: FocusEvent) => void;
+    "update:modelValue": (value: InputDownValue) => void;
+    change: (value: InputDownValue) => void;
+    input: (value: InputDownValue) => void;
+    clear: () => void;
+    blur: (event: FocusEvent) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number) | (() => InputDownValue) | ((new (...args: any[]) => string | number) | (() => InputDownValue))[], unknown, unknown, "", boolean>;
+    readonly options: EpPropFinalized<(new (...args: any[]) => InputDownOption[]) | (() => InputDownOption[]) | ((new (...args: any[]) => InputDownOption[]) | (() => InputDownOption[]))[], unknown, unknown, () => never[], boolean>;
+    readonly valueKey: EpPropFinalized<StringConstructor, unknown, unknown, "value", boolean>;
+    readonly labelKey: EpPropFinalized<StringConstructor, unknown, unknown, "label", boolean>;
+    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], "top" | "bottom" | "top-start" | "top-end" | "bottom-start" | "bottom-end", unknown, "bottom-start", boolean>;
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly appendTo: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly popperClass: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly inputmode: EpPropFinalized<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown, undefined, boolean>;
+    readonly name: StringConstructor;
+    readonly ariaLabel: StringConstructor;
+    readonly isHoverSuffix: BooleanConstructor;
+    readonly alwaysShowSuffix: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly expand: BooleanConstructor;
+    readonly disabled: BooleanConstructor;
+    readonly modelModifiers: EpPropFinalized<(new (...args: any[]) => InputModelModifiers) | (() => InputModelModifiers) | ((new (...args: any[]) => InputModelModifiers) | (() => InputModelModifiers))[], unknown, unknown, () => {}, boolean>;
+    readonly maxlength: {
+        readonly type: PropType<EpPropMergeType<readonly [
+            StringConstructor,
+            NumberConstructor
+        ], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly minlength: {
+        readonly type: PropType<EpPropMergeType<readonly [
+            StringConstructor,
+            NumberConstructor
+        ], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly type: EpPropFinalized<StringConstructor, unknown, unknown, "text", boolean>;
+    readonly unit: StringConstructor;
+    readonly inputType: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "error" | "warning" | "info", unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly infoTip: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly resize: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "none" | "both" | "horizontal" | "vertical", unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly autosize: EpPropFinalized<(new (...args: any[]) => boolean | {
+        minRows?: number;
+        maxRows?: number;
+    }) | (() => InputAutoSize) | ((new (...args: any[]) => boolean | {
+        minRows?: number;
+        maxRows?: number;
+    }) | (() => InputAutoSize))[], unknown, unknown, false, boolean>;
+    readonly autocomplete: EpPropFinalized<(new (...args: any[]) => "" | "name" | "email" | "off" | "on" | "additional-name" | "address-level1" | "address-level2" | "address-level3" | "address-level4" | "address-line1" | "address-line2" | "address-line3" | "bday-day" | "bday-month" | "bday-year" | "cc-csc" | "cc-exp" | "cc-exp-month" | "cc-exp-year" | "cc-family-name" | "cc-given-name" | "cc-name" | "cc-number" | "cc-type" | "country" | "country-name" | "current-password" | "family-name" | "given-name" | "honorific-prefix" | "honorific-suffix" | "new-password" | "one-time-code" | "organization" | "postal-code" | "street-address" | "transaction-amount" | "transaction-currency" | "username" | "tel" | "tel-area-code" | "tel-country-code" | "tel-extension" | "tel-local" | "tel-local-prefix" | "tel-local-suffix" | "tel-national" | "home email" | "home tel" | "home tel-area-code" | "home tel-country-code" | "home tel-extension" | "home tel-local" | "home tel-local-prefix" | "home tel-local-suffix" | "home tel-national" | "mobile email" | "mobile tel" | "mobile tel-area-code" | "mobile tel-country-code" | "mobile tel-extension" | "mobile tel-local" | "mobile tel-local-prefix" | "mobile tel-local-suffix" | "mobile tel-national" | "work email" | "work tel" | "work tel-area-code" | "work tel-country-code" | "work tel-extension" | "work tel-local" | "work tel-local-prefix" | "work tel-local-suffix" | "work tel-national" | "name webauthn" | "additional-name webauthn" | "address-level1 webauthn" | "address-level2 webauthn" | "address-level3 webauthn" | "address-level4 webauthn" | "address-line1 webauthn" | "address-line2 webauthn" | "address-line3 webauthn" | "bday-day webauthn" | "bday-month webauthn" | "bday-year webauthn" | "cc-csc webauthn" | "cc-exp webauthn" | "cc-exp-month webauthn" | "cc-exp-year webauthn" | "cc-family-name webauthn" | "cc-given-name webauthn" | "cc-name webauthn" | "cc-number webauthn" | "cc-type webauthn" | "country webauthn" | "country-name webauthn" | "current-password webauthn" | "family-name webauthn" | "given-name webauthn" | "honorific-prefix webauthn" | "honorific-suffix webauthn" | "new-password webauthn" | "one-time-code webauthn" | "organization webauthn" | "postal-code webauthn" | "street-address webauthn" | "transaction-amount webauthn" | "transaction-currency webauthn" | "username webauthn" | "email webauthn" | "tel webauthn" | "tel-area-code webauthn" | "tel-country-code webauthn" | "tel-extension webauthn" | "tel-local webauthn" | "tel-local-prefix webauthn" | "tel-local-suffix webauthn" | "tel-national webauthn" | "home email webauthn" | "home tel webauthn" | "home tel-area-code webauthn" | "home tel-country-code webauthn" | "home tel-extension webauthn" | "home tel-local webauthn" | "home tel-local-prefix webauthn" | "home tel-local-suffix webauthn" | "home tel-national webauthn" | "mobile email webauthn" | "mobile tel webauthn" | "mobile tel-area-code webauthn" | "mobile tel-country-code webauthn" | "mobile tel-extension webauthn" | "mobile tel-local webauthn" | "mobile tel-local-prefix webauthn" | "mobile tel-local-suffix webauthn" | "mobile tel-national webauthn" | "work email webauthn" | "work tel webauthn" | "work tel-area-code webauthn" | "work tel-country-code webauthn" | "work tel-extension webauthn" | "work tel-local webauthn" | "work tel-local-prefix webauthn" | "work tel-local-suffix webauthn" | "work tel-national webauthn" | "billing name" | "billing name webauthn" | "billing additional-name" | "billing additional-name webauthn" | "billing address-level1" | "billing address-level1 webauthn" | "billing address-level2" | "billing address-level2 webauthn" | "billing address-level3" | "billing address-level3 webauthn" | "billing address-level4" | "billing address-level4 webauthn" | "billing address-line1" | "billing address-line1 webauthn" | "billing address-line2" | "billing address-line2 webauthn" | "billing address-line3" | "billing address-line3 webauthn" | "billing bday-day" | "billing bday-day webauthn" | "billing bday-month" | "billing bday-month webauthn" | "billing bday-year" | "billing bday-year webauthn" | "billing cc-csc" | "billing cc-csc webauthn" | "billing cc-exp" | "billing cc-exp webauthn" | "billing cc-exp-month" | "billing cc-exp-month webauthn" | "billing cc-exp-year" | "billing cc-exp-year webauthn" | "billing cc-family-name" | "billing cc-family-name webauthn" | "billing cc-given-name" | "billing cc-given-name webauthn" | "billing cc-name" | "billing cc-name webauthn" | "billing cc-number" | "billing cc-number webauthn" | "billing cc-type" | "billing cc-type webauthn" | "billing country" | "billing country webauthn" | "billing country-name" | "billing country-name webauthn" | "billing current-password" | "billing current-password webauthn" | "billing family-name" | "billing family-name webauthn" | "billing given-name" | "billing given-name webauthn" | "billing honorific-prefix" | "billing honorific-prefix webauthn" | "billing honorific-suffix" | "billing honorific-suffix webauthn" | "billing new-password" | "billing new-password webauthn" | "billing one-time-code" | "billing one-time-code webauthn" | "billing organization" | "billing organization webauthn" | "billing postal-code" | "billing postal-code webauthn" | "billing street-address" | "billing street-address webauthn" | "billing transaction-amount" | "billing transaction-amount webauthn" | "billing transaction-currency" | "billing transaction-currency webauthn" | "billing username" | "billing username webauthn" | "billing email" | "billing email webauthn" | "billing tel" | "billing tel webauthn" | "billing tel-area-code" | "billing tel-area-code webauthn" | "billing tel-country-code" | "billing tel-country-code webauthn" | "billing tel-extension" | "billing tel-extension webauthn" | "billing tel-local" | "billing tel-local webauthn" | "billing tel-local-prefix" | "billing tel-local-prefix webauthn" | "billing tel-local-suffix" | "billing tel-local-suffix webauthn" | "billing tel-national" | "billing tel-national webauthn" | "billing home email" | "billing home email webauthn" | "billing home tel" | "billing home tel webauthn" | "billing home tel-area-code" | "billing home tel-area-code webauthn" | "billing home tel-country-code" | "billing home tel-country-code webauthn" | "billing home tel-extension" | "billing home tel-extension webauthn" | "billing home tel-local" | "billing home tel-local webauthn" | "billing home tel-local-prefix" | "billing home tel-local-prefix webauthn" | "billing home tel-local-suffix" | "billing home tel-local-suffix webauthn" | "billing home tel-national" | "billing home tel-national webauthn" | "billing mobile email" | "billing mobile email webauthn" | "billing mobile tel" | "billing mobile tel webauthn" | "billing mobile tel-area-code" | "billing mobile tel-area-code webauthn" | "billing mobile tel-country-code" | "billing mobile tel-country-code webauthn" | "billing mobile tel-extension" | "billing mobile tel-extension webauthn" | "billing mobile tel-local" | "billing mobile tel-local webauthn" | "billing mobile tel-local-prefix" | "billing mobile tel-local-prefix webauthn" | "billing mobile tel-local-suffix" | "billing mobile tel-local-suffix webauthn" | "billing mobile tel-national" | "billing mobile tel-national webauthn" | "billing work email" | "billing work email webauthn" | "billing work tel" | "billing work tel webauthn" | "billing work tel-area-code" | "billing work tel-area-code webauthn" | "billing work tel-country-code" | "billing work tel-country-code webauthn" | "billing work tel-extension" | "billing work tel-extension webauthn" | "billing work tel-local" | "billing work tel-local webauthn" | "billing work tel-local-prefix" | "billing work tel-local-prefix webauthn" | "billing work tel-local-suffix" | "billing work tel-local-suffix webauthn" | "billing work tel-national" | "billing work tel-national webauthn" | "shipping name" | "shipping name webauthn" | "shipping additional-name" | "shipping additional-name webauthn" | "shipping address-level1" | "shipping address-level1 webauthn" | "shipping address-level2" | "shipping address-level2 webauthn" | "shipping address-level3" | "shipping address-level3 webauthn" | "shipping address-level4" | "shipping address-level4 webauthn" | "shipping address-line1" | "shipping address-line1 webauthn" | "shipping address-line2" | "shipping address-line2 webauthn" | "shipping address-line3" | "shipping address-line3 webauthn" | "shipping bday-day" | "shipping bday-day webauthn" | "shipping bday-month" | "shipping bday-month webauthn" | "shipping bday-year" | "shipping bday-year webauthn" | "shipping cc-csc" | "shipping cc-csc webauthn" | "shipping cc-exp" | "shipping cc-exp webauthn" | "shipping cc-exp-month" | "shipping cc-exp-month webauthn" | "shipping cc-exp-year" | "shipping cc-exp-year webauthn" | "shipping cc-family-name" | "shipping cc-family-name webauthn" | "shipping cc-given-name" | "shipping cc-given-name webauthn" | "shipping cc-name" | "shipping cc-name webauthn" | "shipping cc-number" | "shipping cc-number webauthn" | "shipping cc-type" | "shipping cc-type webauthn" | "shipping country" | "shipping country webauthn" | "shipping country-name" | "shipping country-name webauthn" | "shipping current-password" | "shipping current-password webauthn" | "shipping family-name" | "shipping family-name webauthn" | "shipping given-name" | "shipping given-name webauthn" | "shipping honorific-prefix" | "shipping honorific-prefix webauthn" | "shipping honorific-suffix" | "shipping honorific-suffix webauthn" | "shipping new-password" | "shipping new-password webauthn" | "shipping one-time-code" | "shipping one-time-code webauthn" | "shipping organization" | "shipping organization webauthn" | "shipping postal-code" | "shipping postal-code webauthn" | "shipping street-address" | "shipping street-address webauthn" | "shipping transaction-amount" | "shipping transaction-amount webauthn" | "shipping transaction-currency" | "shipping transaction-currency webauthn" | "shipping username" | "shipping username webauthn" | "shipping email" | "shipping email webauthn" | "shipping tel" | "shipping tel webauthn" | "shipping tel-area-code" | "shipping tel-area-code webauthn" | "shipping tel-country-code" | "shipping tel-country-code webauthn" | "shipping tel-extension" | "shipping tel-extension webauthn" | "shipping tel-local" | "shipping tel-local webauthn" | "shipping tel-local-prefix" | "shipping tel-local-prefix webauthn" | "shipping tel-local-suffix" | "shipping tel-local-suffix webauthn" | "shipping tel-national" | "shipping tel-national webauthn" | "shipping home email" | "shipping home email webauthn" | "shipping home tel" | "shipping home tel webauthn" | "shipping home tel-area-code" | "shipping home tel-area-code webauthn" | "shipping home tel-country-code" | "shipping home tel-country-code webauthn" | "shipping home tel-extension" | "shipping home tel-extension webauthn" | "shipping home tel-local" | "shipping home tel-local webauthn" | "shipping home tel-local-prefix" | "shipping home tel-local-prefix webauthn" | "shipping home tel-local-suffix" | "shipping home tel-local-suffix webauthn" | "shipping home tel-national" | "shipping home tel-national webauthn" | "shipping mobile email" | "shipping mobile email webauthn" | "shipping mobile tel" | "shipping mobile tel webauthn" | "shipping mobile tel-area-code" | "shipping mobile tel-area-code webauthn" | "shipping mobile tel-country-code" | "shipping mobile tel-country-code webauthn" | "shipping mobile tel-extension" | "shipping mobile tel-extension webauthn" | "shipping mobile tel-local" | "shipping mobile tel-local webauthn" | "shipping mobile tel-local-prefix" | "shipping mobile tel-local-prefix webauthn" | "shipping mobile tel-local-suffix" | "shipping mobile tel-local-suffix webauthn" | "shipping mobile tel-national" | "shipping mobile tel-national webauthn" | "shipping work email" | "shipping work email webauthn" | "shipping work tel" | "shipping work tel webauthn" | "shipping work tel-area-code" | "shipping work tel-area-code webauthn" | "shipping work tel-country-code" | "shipping work tel-country-code webauthn" | "shipping work tel-extension" | "shipping work tel-extension webauthn" | "shipping work tel-local" | "shipping work tel-local webauthn" | "shipping work tel-local-prefix" | "shipping work tel-local-prefix webauthn" | "shipping work tel-local-suffix" | "shipping work tel-local-suffix webauthn" | "shipping work tel-national" | "shipping work tel-national webauthn" | `section-${string} name` | `section-${string} name webauthn` | `section-${string} additional-name` | `section-${string} additional-name webauthn` | `section-${string} address-level1` | `section-${string} address-level1 webauthn` | `section-${string} address-level2` | `section-${string} address-level2 webauthn` | `section-${string} address-level3` | `section-${string} address-level3 webauthn` | `section-${string} address-level4` | `section-${string} address-level4 webauthn` | `section-${string} address-line1` | `section-${string} address-line1 webauthn` | `section-${string} address-line2` | `section-${string} address-line2 webauthn` | `section-${string} address-line3` | `section-${string} address-line3 webauthn` | `section-${string} bday-day` | `section-${string} bday-day webauthn` | `section-${string} bday-month` | `section-${string} bday-month webauthn` | `section-${string} bday-year` | `section-${string} bday-year webauthn` | `section-${string} cc-csc` | `section-${string} cc-csc webauthn` | `section-${string} cc-exp` | `section-${string} cc-exp webauthn` | `section-${string} cc-exp-month` | `section-${string} cc-exp-month webauthn` | `section-${string} cc-exp-year` | `section-${string} cc-exp-year webauthn` | `section-${string} cc-family-name` | `section-${string} cc-family-name webauthn` | `section-${string} cc-given-name` | `section-${string} cc-given-name webauthn` | `section-${string} cc-name` | `section-${string} cc-name webauthn` | `section-${string} cc-number` | `section-${string} cc-number webauthn` | `section-${string} cc-type` | `section-${string} cc-type webauthn` | `section-${string} country` | `section-${string} country webauthn` | `section-${string} country-name` | `section-${string} country-name webauthn` | `section-${string} current-password` | `section-${string} current-password webauthn` | `section-${string} family-name` | `section-${string} family-name webauthn` | `section-${string} given-name` | `section-${string} given-name webauthn` | `section-${string} honorific-prefix` | `section-${string} honorific-prefix webauthn` | `section-${string} honorific-suffix` | `section-${string} honorific-suffix webauthn` | `section-${string} new-password` | `section-${string} new-password webauthn` | `section-${string} one-time-code` | `section-${string} one-time-code webauthn` | `section-${string} organization` | `section-${string} organization webauthn` | `section-${string} postal-code` | `section-${string} postal-code webauthn` | `section-${string} street-address` | `section-${string} street-address webauthn` | `section-${string} transaction-amount` | `section-${string} transaction-amount webauthn` | `section-${string} transaction-currency` | `section-${string} transaction-currency webauthn` | `section-${string} username` | `section-${string} username webauthn` | `section-${string} email` | `section-${string} email webauthn` | `section-${string} tel` | `section-${string} tel webauthn` | `section-${string} tel-area-code` | `section-${string} tel-area-code webauthn` | `section-${string} tel-country-code` | `section-${string} tel-country-code webauthn` | `section-${string} tel-extension` | `section-${string} tel-extension webauthn` | `section-${string} tel-local` | `section-${string} tel-local webauthn` | `section-${string} tel-local-prefix` | `section-${string} tel-local-prefix webauthn` | `section-${string} tel-local-suffix` | `section-${string} tel-local-suffix webauthn` | `section-${string} tel-national` | `section-${string} tel-national webauthn` | `section-${string} home email` | `section-${string} home email webauthn` | `section-${string} home tel` | `section-${string} home tel webauthn` | `section-${string} home tel-area-code` | `section-${string} home tel-area-code webauthn` | `section-${string} home tel-country-code` | `section-${string} home tel-country-code webauthn` | `section-${string} home tel-extension` | `section-${string} home tel-extension webauthn` | `section-${string} home tel-local` | `section-${string} home tel-local webauthn` | `section-${string} home tel-local-prefix` | `section-${string} home tel-local-prefix webauthn` | `section-${string} home tel-local-suffix` | `section-${string} home tel-local-suffix webauthn` | `section-${string} home tel-national` | `section-${string} home tel-national webauthn` | `section-${string} mobile email` | `section-${string} mobile email webauthn` | `section-${string} mobile tel` | `section-${string} mobile tel webauthn` | `section-${string} mobile tel-area-code` | `section-${string} mobile tel-area-code webauthn` | `section-${string} mobile tel-country-code` | `section-${string} mobile tel-country-code webauthn` | `section-${string} mobile tel-extension` | `section-${string} mobile tel-extension webauthn` | `section-${string} mobile tel-local` | `section-${string} mobile tel-local webauthn` | `section-${string} mobile tel-local-prefix` | `section-${string} mobile tel-local-prefix webauthn` | `section-${string} mobile tel-local-suffix` | `section-${string} mobile tel-local-suffix webauthn` | `section-${string} mobile tel-national` | `section-${string} mobile tel-national webauthn` | `section-${string} work email` | `section-${string} work email webauthn` | `section-${string} work tel` | `section-${string} work tel webauthn` | `section-${string} work tel-area-code` | `section-${string} work tel-area-code webauthn` | `section-${string} work tel-country-code` | `section-${string} work tel-country-code webauthn` | `section-${string} work tel-extension` | `section-${string} work tel-extension webauthn` | `section-${string} work tel-local` | `section-${string} work tel-local webauthn` | `section-${string} work tel-local-prefix` | `section-${string} work tel-local-prefix webauthn` | `section-${string} work tel-local-suffix` | `section-${string} work tel-local-suffix webauthn` | `section-${string} work tel-national` | `section-${string} work tel-national webauthn` | `section-${string} billing name` | `section-${string} billing name webauthn` | `section-${string} billing additional-name` | `section-${string} billing additional-name webauthn` | `section-${string} billing address-level1` | `section-${string} billing address-level1 webauthn` | `section-${string} billing address-level2` | `section-${string} billing address-level2 webauthn` | `section-${string} billing address-level3` | `section-${string} billing address-level3 webauthn` | `section-${string} billing address-level4` | `section-${string} billing address-level4 webauthn` | `section-${string} billing address-line1` | `section-${string} billing address-line1 webauthn` | `section-${string} billing address-line2` | `section-${string} billing address-line2 webauthn` | `section-${string} billing address-line3` | `section-${string} billing address-line3 webauthn` | `section-${string} billing bday-day` | `section-${string} billing bday-day webauthn` | `section-${string} billing bday-month` | `section-${string} billing bday-month webauthn` | `section-${string} billing bday-year` | `section-${string} billing bday-year webauthn` | `section-${string} billing cc-csc` | `section-${string} billing cc-csc webauthn` | `section-${string} billing cc-exp` | `section-${string} billing cc-exp webauthn` | `section-${string} billing cc-exp-month` | `section-${string} billing cc-exp-month webauthn` | `section-${string} billing cc-exp-year` | `section-${string} billing cc-exp-year webauthn` | `section-${string} billing cc-family-name` | `section-${string} billing cc-family-name webauthn` | `section-${string} billing cc-given-name` | `section-${string} billing cc-given-name webauthn` | `section-${string} billing cc-name` | `section-${string} billing cc-name webauthn` | `section-${string} billing cc-number` | `section-${string} billing cc-number webauthn` | `section-${string} billing cc-type` | `section-${string} billing cc-type webauthn` | `section-${string} billing country` | `section-${string} billing country webauthn` | `section-${string} billing country-name` | `section-${string} billing country-name webauthn` | `section-${string} billing current-password` | `section-${string} billing current-password webauthn` | `section-${string} billing family-name` | `section-${string} billing family-name webauthn` | `section-${string} billing given-name` | `section-${string} billing given-name webauthn` | `section-${string} billing honorific-prefix` | `section-${string} billing honorific-prefix webauthn` | `section-${string} billing honorific-suffix` | `section-${string} billing honorific-suffix webauthn` | `section-${string} billing new-password` | `section-${string} billing new-password webauthn` | `section-${string} billing one-time-code` | `section-${string} billing one-time-code webauthn` | `section-${string} billing organization` | `section-${string} billing organization webauthn` | `section-${string} billing postal-code` | `section-${string} billing postal-code webauthn` | `section-${string} billing street-address` | `section-${string} billing street-address webauthn` | `section-${string} billing transaction-amount` | `section-${string} billing transaction-amount webauthn` | `section-${string} billing transaction-currency` | `section-${string} billing transaction-currency webauthn` | `section-${string} billing username` | `section-${string} billing username webauthn` | `section-${string} billing email` | `section-${string} billing email webauthn` | `section-${string} billing tel` | `section-${string} billing tel webauthn` | `section-${string} billing tel-area-code` | `section-${string} billing tel-area-code webauthn` | `section-${string} billing tel-country-code` | `section-${string} billing tel-country-code webauthn` | `section-${string} billing tel-extension` | `section-${string} billing tel-extension webauthn` | `section-${string} billing tel-local` | `section-${string} billing tel-local webauthn` | `section-${string} billing tel-local-prefix` | `section-${string} billing tel-local-prefix webauthn` | `section-${string} billing tel-local-suffix` | `section-${string} billing tel-local-suffix webauthn` | `section-${string} billing tel-national` | `section-${string} billing tel-national webauthn` | `section-${string} billing home email` | `section-${string} billing home email webauthn` | `section-${string} billing home tel` | `section-${string} billing home tel webauthn` | `section-${string} billing home tel-area-code` | `section-${string} billing home tel-area-code webauthn` | `section-${string} billing home tel-country-code` | `section-${string} billing home tel-country-code webauthn` | `section-${string} billing home tel-extension` | `section-${string} billing home tel-extension webauthn` | `section-${string} billing home tel-local` | `section-${string} billing home tel-local webauthn` | `section-${string} billing home tel-local-prefix` | `section-${string} billing home tel-local-prefix webauthn` | `section-${string} billing home tel-local-suffix` | `section-${string} billing home tel-local-suffix webauthn` | `section-${string} billing home tel-national` | `section-${string} billing home tel-national webauthn` | `section-${string} billing mobile email` | `section-${string} billing mobile email webauthn` | `section-${string} billing mobile tel` | `section-${string} billing mobile tel webauthn` | `section-${string} billing mobile tel-area-code` | `section-${string} billing mobile tel-area-code webauthn` | `section-${string} billing mobile tel-country-code` | `section-${string} billing mobile tel-country-code webauthn` | `section-${string} billing mobile tel-extension` | `section-${string} billing mobile tel-extension webauthn` | `section-${string} billing mobile tel-local` | `section-${string} billing mobile tel-local webauthn` | `section-${string} billing mobile tel-local-prefix` | `section-${string} billing mobile tel-local-prefix webauthn` | `section-${string} billing mobile tel-local-suffix` | `section-${string} billing mobile tel-local-suffix webauthn` | `section-${string} billing mobile tel-national` | `section-${string} billing mobile tel-national webauthn` | `section-${string} billing work email` | `section-${string} billing work email webauthn` | `section-${string} billing work tel` | `section-${string} billing work tel webauthn` | `section-${string} billing work tel-area-code` | `section-${string} billing work tel-area-code webauthn` | `section-${string} billing work tel-country-code` | `section-${string} billing work tel-country-code webauthn` | `section-${string} billing work tel-extension` | `section-${string} billing work tel-extension webauthn` | `section-${string} billing work tel-local` | `section-${string} billing work tel-local webauthn` | `section-${string} billing work tel-local-prefix` | `section-${string} billing work tel-local-prefix webauthn` | `section-${string} billing work tel-local-suffix` | `section-${string} billing work tel-local-suffix webauthn` | `section-${string} billing work tel-national` | `section-${string} billing work tel-national webauthn` | `section-${string} shipping name` | `section-${string} shipping name webauthn` | `section-${string} shipping additional-name` | `section-${string} shipping additional-name webauthn` | `section-${string} shipping address-level1` | `section-${string} shipping address-level1 webauthn` | `section-${string} shipping address-level2` | `section-${string} shipping address-level2 webauthn` | `section-${string} shipping address-level3` | `section-${string} shipping address-level3 webauthn` | `section-${string} shipping address-level4` | `section-${string} shipping address-level4 webauthn` | `section-${string} shipping address-line1` | `section-${string} shipping address-line1 webauthn` | `section-${string} shipping address-line2` | `section-${string} shipping address-line2 webauthn` | `section-${string} shipping address-line3` | `section-${string} shipping address-line3 webauthn` | `section-${string} shipping bday-day` | `section-${string} shipping bday-day webauthn` | `section-${string} shipping bday-month` | `section-${string} shipping bday-month webauthn` | `section-${string} shipping bday-year` | `section-${string} shipping bday-year webauthn` | `section-${string} shipping cc-csc` | `section-${string} shipping cc-csc webauthn` | `section-${string} shipping cc-exp` | `section-${string} shipping cc-exp webauthn` | `section-${string} shipping cc-exp-month` | `section-${string} shipping cc-exp-month webauthn` | `section-${string} shipping cc-exp-year` | `section-${string} shipping cc-exp-year webauthn` | `section-${string} shipping cc-family-name` | `section-${string} shipping cc-family-name webauthn` | `section-${string} shipping cc-given-name` | `section-${string} shipping cc-given-name webauthn` | `section-${string} shipping cc-name` | `section-${string} shipping cc-name webauthn` | `section-${string} shipping cc-number` | `section-${string} shipping cc-number webauthn` | `section-${string} shipping cc-type` | `section-${string} shipping cc-type webauthn` | `section-${string} shipping country` | `section-${string} shipping country webauthn` | `section-${string} shipping country-name` | `section-${string} shipping country-name webauthn` | `section-${string} shipping current-password` | `section-${string} shipping current-password webauthn` | `section-${string} shipping family-name` | `section-${string} shipping family-name webauthn` | `section-${string} shipping given-name` | `section-${string} shipping given-name webauthn` | `section-${string} shipping honorific-prefix` | `section-${string} shipping honorific-prefix webauthn` | `section-${string} shipping honorific-suffix` | `section-${string} shipping honorific-suffix webauthn` | `section-${string} shipping new-password` | `section-${string} shipping new-password webauthn` | `section-${string} shipping one-time-code` | `section-${string} shipping one-time-code webauthn` | `section-${string} shipping organization` | `section-${string} shipping organization webauthn` | `section-${string} shipping postal-code` | `section-${string} shipping postal-code webauthn` | `section-${string} shipping street-address` | `section-${string} shipping street-address webauthn` | `section-${string} shipping transaction-amount` | `section-${string} shipping transaction-amount webauthn` | `section-${string} shipping transaction-currency` | `section-${string} shipping transaction-currency webauthn` | `section-${string} shipping username` | `section-${string} shipping username webauthn` | `section-${string} shipping email` | `section-${string} shipping email webauthn` | `section-${string} shipping tel` | `section-${string} shipping tel webauthn` | `section-${string} shipping tel-area-code` | `section-${string} shipping tel-area-code webauthn` | `section-${string} shipping tel-country-code` | `section-${string} shipping tel-country-code webauthn` | `section-${string} shipping tel-extension` | `section-${string} shipping tel-extension webauthn` | `section-${string} shipping tel-local` | `section-${string} shipping tel-local webauthn` | `section-${string} shipping tel-local-prefix` | `section-${string} shipping tel-local-prefix webauthn` | `section-${string} shipping tel-local-suffix` | `section-${string} shipping tel-local-suffix webauthn` | `section-${string} shipping tel-national` | `section-${string} shipping tel-national webauthn` | `section-${string} shipping home email` | `section-${string} shipping home email webauthn` | `section-${string} shipping home tel` | `section-${string} shipping home tel webauthn` | `section-${string} shipping home tel-area-code` | `section-${string} shipping home tel-area-code webauthn` | `section-${string} shipping home tel-country-code` | `section-${string} shipping home tel-country-code webauthn` | `section-${string} shipping home tel-extension` | `section-${string} shipping home tel-extension webauthn` | `section-${string} shipping home tel-local` | `section-${string} shipping home tel-local webauthn` | `section-${string} shipping home tel-local-prefix` | `section-${string} shipping home tel-local-prefix webauthn` | `section-${string} shipping home tel-local-suffix` | `section-${string} shipping home tel-local-suffix webauthn` | `section-${string} shipping home tel-national` | `section-${string} shipping home tel-national webauthn` | `section-${string} shipping mobile email` | `section-${string} shipping mobile email webauthn` | `section-${string} shipping mobile tel` | `section-${string} shipping mobile tel webauthn` | `section-${string} shipping mobile tel-area-code` | `section-${string} shipping mobile tel-area-code webauthn` | `section-${string} shipping mobile tel-country-code` | `section-${string} shipping mobile tel-country-code webauthn` | `section-${string} shipping mobile tel-extension` | `section-${string} shipping mobile tel-extension webauthn` | `section-${string} shipping mobile tel-local` | `section-${string} shipping mobile tel-local webauthn` | `section-${string} shipping mobile tel-local-prefix` | `section-${string} shipping mobile tel-local-prefix webauthn` | `section-${string} shipping mobile tel-local-suffix` | `section-${string} shipping mobile tel-local-suffix webauthn` | `section-${string} shipping mobile tel-national` | `section-${string} shipping mobile tel-national webauthn` | `section-${string} shipping work email` | `section-${string} shipping work email webauthn` | `section-${string} shipping work tel` | `section-${string} shipping work tel webauthn` | `section-${string} shipping work tel-area-code` | `section-${string} shipping work tel-area-code webauthn` | `section-${string} shipping work tel-country-code` | `section-${string} shipping work tel-country-code webauthn` | `section-${string} shipping work tel-extension` | `section-${string} shipping work tel-extension webauthn` | `section-${string} shipping work tel-local` | `section-${string} shipping work tel-local webauthn` | `section-${string} shipping work tel-local-prefix` | `section-${string} shipping work tel-local-prefix webauthn` | `section-${string} shipping work tel-local-suffix` | `section-${string} shipping work tel-local-suffix webauthn` | `section-${string} shipping work tel-national` | `section-${string} shipping work tel-national webauthn`) | (() => AutoFill) | ((new (...args: any[]) => "" | "name" | "email" | "off" | "on" | "additional-name" | "address-level1" | "address-level2" | "address-level3" | "address-level4" | "address-line1" | "address-line2" | "address-line3" | "bday-day" | "bday-month" | "bday-year" | "cc-csc" | "cc-exp" | "cc-exp-month" | "cc-exp-year" | "cc-family-name" | "cc-given-name" | "cc-name" | "cc-number" | "cc-type" | "country" | "country-name" | "current-password" | "family-name" | "given-name" | "honorific-prefix" | "honorific-suffix" | "new-password" | "one-time-code" | "organization" | "postal-code" | "street-address" | "transaction-amount" | "transaction-currency" | "username" | "tel" | "tel-area-code" | "tel-country-code" | "tel-extension" | "tel-local" | "tel-local-prefix" | "tel-local-suffix" | "tel-national" | "home email" | "home tel" | "home tel-area-code" | "home tel-country-code" | "home tel-extension" | "home tel-local" | "home tel-local-prefix" | "home tel-local-suffix" | "home tel-national" | "mobile email" | "mobile tel" | "mobile tel-area-code" | "mobile tel-country-code" | "mobile tel-extension" | "mobile tel-local" | "mobile tel-local-prefix" | "mobile tel-local-suffix" | "mobile tel-national" | "work email" | "work tel" | "work tel-area-code" | "work tel-country-code" | "work tel-extension" | "work tel-local" | "work tel-local-prefix" | "work tel-local-suffix" | "work tel-national" | "name webauthn" | "additional-name webauthn" | "address-level1 webauthn" | "address-level2 webauthn" | "address-level3 webauthn" | "address-level4 webauthn" | "address-line1 webauthn" | "address-line2 webauthn" | "address-line3 webauthn" | "bday-day webauthn" | "bday-month webauthn" | "bday-year webauthn" | "cc-csc webauthn" | "cc-exp webauthn" | "cc-exp-month webauthn" | "cc-exp-year webauthn" | "cc-family-name webauthn" | "cc-given-name webauthn" | "cc-name webauthn" | "cc-number webauthn" | "cc-type webauthn" | "country webauthn" | "country-name webauthn" | "current-password webauthn" | "family-name webauthn" | "given-name webauthn" | "honorific-prefix webauthn" | "honorific-suffix webauthn" | "new-password webauthn" | "one-time-code webauthn" | "organization webauthn" | "postal-code webauthn" | "street-address webauthn" | "transaction-amount webauthn" | "transaction-currency webauthn" | "username webauthn" | "email webauthn" | "tel webauthn" | "tel-area-code webauthn" | "tel-country-code webauthn" | "tel-extension webauthn" | "tel-local webauthn" | "tel-local-prefix webauthn" | "tel-local-suffix webauthn" | "tel-national webauthn" | "home email webauthn" | "home tel webauthn" | "home tel-area-code webauthn" | "home tel-country-code webauthn" | "home tel-extension webauthn" | "home tel-local webauthn" | "home tel-local-prefix webauthn" | "home tel-local-suffix webauthn" | "home tel-national webauthn" | "mobile email webauthn" | "mobile tel webauthn" | "mobile tel-area-code webauthn" | "mobile tel-country-code webauthn" | "mobile tel-extension webauthn" | "mobile tel-local webauthn" | "mobile tel-local-prefix webauthn" | "mobile tel-local-suffix webauthn" | "mobile tel-national webauthn" | "work email webauthn" | "work tel webauthn" | "work tel-area-code webauthn" | "work tel-country-code webauthn" | "work tel-extension webauthn" | "work tel-local webauthn" | "work tel-local-prefix webauthn" | "work tel-local-suffix webauthn" | "work tel-national webauthn" | "billing name" | "billing name webauthn" | "billing additional-name" | "billing additional-name webauthn" | "billing address-level1" | "billing address-level1 webauthn" | "billing address-level2" | "billing address-level2 webauthn" | "billing address-level3" | "billing address-level3 webauthn" | "billing address-level4" | "billing address-level4 webauthn" | "billing address-line1" | "billing address-line1 webauthn" | "billing address-line2" | "billing address-line2 webauthn" | "billing address-line3" | "billing address-line3 webauthn" | "billing bday-day" | "billing bday-day webauthn" | "billing bday-month" | "billing bday-month webauthn" | "billing bday-year" | "billing bday-year webauthn" | "billing cc-csc" | "billing cc-csc webauthn" | "billing cc-exp" | "billing cc-exp webauthn" | "billing cc-exp-month" | "billing cc-exp-month webauthn" | "billing cc-exp-year" | "billing cc-exp-year webauthn" | "billing cc-family-name" | "billing cc-family-name webauthn" | "billing cc-given-name" | "billing cc-given-name webauthn" | "billing cc-name" | "billing cc-name webauthn" | "billing cc-number" | "billing cc-number webauthn" | "billing cc-type" | "billing cc-type webauthn" | "billing country" | "billing country webauthn" | "billing country-name" | "billing country-name webauthn" | "billing current-password" | "billing current-password webauthn" | "billing family-name" | "billing family-name webauthn" | "billing given-name" | "billing given-name webauthn" | "billing honorific-prefix" | "billing honorific-prefix webauthn" | "billing honorific-suffix" | "billing honorific-suffix webauthn" | "billing new-password" | "billing new-password webauthn" | "billing one-time-code" | "billing one-time-code webauthn" | "billing organization" | "billing organization webauthn" | "billing postal-code" | "billing postal-code webauthn" | "billing street-address" | "billing street-address webauthn" | "billing transaction-amount" | "billing transaction-amount webauthn" | "billing transaction-currency" | "billing transaction-currency webauthn" | "billing username" | "billing username webauthn" | "billing email" | "billing email webauthn" | "billing tel" | "billing tel webauthn" | "billing tel-area-code" | "billing tel-area-code webauthn" | "billing tel-country-code" | "billing tel-country-code webauthn" | "billing tel-extension" | "billing tel-extension webauthn" | "billing tel-local" | "billing tel-local webauthn" | "billing tel-local-prefix" | "billing tel-local-prefix webauthn" | "billing tel-local-suffix" | "billing tel-local-suffix webauthn" | "billing tel-national" | "billing tel-national webauthn" | "billing home email" | "billing home email webauthn" | "billing home tel" | "billing home tel webauthn" | "billing home tel-area-code" | "billing home tel-area-code webauthn" | "billing home tel-country-code" | "billing home tel-country-code webauthn" | "billing home tel-extension" | "billing home tel-extension webauthn" | "billing home tel-local" | "billing home tel-local webauthn" | "billing home tel-local-prefix" | "billing home tel-local-prefix webauthn" | "billing home tel-local-suffix" | "billing home tel-local-suffix webauthn" | "billing home tel-national" | "billing home tel-national webauthn" | "billing mobile email" | "billing mobile email webauthn" | "billing mobile tel" | "billing mobile tel webauthn" | "billing mobile tel-area-code" | "billing mobile tel-area-code webauthn" | "billing mobile tel-country-code" | "billing mobile tel-country-code webauthn" | "billing mobile tel-extension" | "billing mobile tel-extension webauthn" | "billing mobile tel-local" | "billing mobile tel-local webauthn" | "billing mobile tel-local-prefix" | "billing mobile tel-local-prefix webauthn" | "billing mobile tel-local-suffix" | "billing mobile tel-local-suffix webauthn" | "billing mobile tel-national" | "billing mobile tel-national webauthn" | "billing work email" | "billing work email webauthn" | "billing work tel" | "billing work tel webauthn" | "billing work tel-area-code" | "billing work tel-area-code webauthn" | "billing work tel-country-code" | "billing work tel-country-code webauthn" | "billing work tel-extension" | "billing work tel-extension webauthn" | "billing work tel-local" | "billing work tel-local webauthn" | "billing work tel-local-prefix" | "billing work tel-local-prefix webauthn" | "billing work tel-local-suffix" | "billing work tel-local-suffix webauthn" | "billing work tel-national" | "billing work tel-national webauthn" | "shipping name" | "shipping name webauthn" | "shipping additional-name" | "shipping additional-name webauthn" | "shipping address-level1" | "shipping address-level1 webauthn" | "shipping address-level2" | "shipping address-level2 webauthn" | "shipping address-level3" | "shipping address-level3 webauthn" | "shipping address-level4" | "shipping address-level4 webauthn" | "shipping address-line1" | "shipping address-line1 webauthn" | "shipping address-line2" | "shipping address-line2 webauthn" | "shipping address-line3" | "shipping address-line3 webauthn" | "shipping bday-day" | "shipping bday-day webauthn" | "shipping bday-month" | "shipping bday-month webauthn" | "shipping bday-year" | "shipping bday-year webauthn" | "shipping cc-csc" | "shipping cc-csc webauthn" | "shipping cc-exp" | "shipping cc-exp webauthn" | "shipping cc-exp-month" | "shipping cc-exp-month webauthn" | "shipping cc-exp-year" | "shipping cc-exp-year webauthn" | "shipping cc-family-name" | "shipping cc-family-name webauthn" | "shipping cc-given-name" | "shipping cc-given-name webauthn" | "shipping cc-name" | "shipping cc-name webauthn" | "shipping cc-number" | "shipping cc-number webauthn" | "shipping cc-type" | "shipping cc-type webauthn" | "shipping country" | "shipping country webauthn" | "shipping country-name" | "shipping country-name webauthn" | "shipping current-password" | "shipping current-password webauthn" | "shipping family-name" | "shipping family-name webauthn" | "shipping given-name" | "shipping given-name webauthn" | "shipping honorific-prefix" | "shipping honorific-prefix webauthn" | "shipping honorific-suffix" | "shipping honorific-suffix webauthn" | "shipping new-password" | "shipping new-password webauthn" | "shipping one-time-code" | "shipping one-time-code webauthn" | "shipping organization" | "shipping organization webauthn" | "shipping postal-code" | "shipping postal-code webauthn" | "shipping street-address" | "shipping street-address webauthn" | "shipping transaction-amount" | "shipping transaction-amount webauthn" | "shipping transaction-currency" | "shipping transaction-currency webauthn" | "shipping username" | "shipping username webauthn" | "shipping email" | "shipping email webauthn" | "shipping tel" | "shipping tel webauthn" | "shipping tel-area-code" | "shipping tel-area-code webauthn" | "shipping tel-country-code" | "shipping tel-country-code webauthn" | "shipping tel-extension" | "shipping tel-extension webauthn" | "shipping tel-local" | "shipping tel-local webauthn" | "shipping tel-local-prefix" | "shipping tel-local-prefix webauthn" | "shipping tel-local-suffix" | "shipping tel-local-suffix webauthn" | "shipping tel-national" | "shipping tel-national webauthn" | "shipping home email" | "shipping home email webauthn" | "shipping home tel" | "shipping home tel webauthn" | "shipping home tel-area-code" | "shipping home tel-area-code webauthn" | "shipping home tel-country-code" | "shipping home tel-country-code webauthn" | "shipping home tel-extension" | "shipping home tel-extension webauthn" | "shipping home tel-local" | "shipping home tel-local webauthn" | "shipping home tel-local-prefix" | "shipping home tel-local-prefix webauthn" | "shipping home tel-local-suffix" | "shipping home tel-local-suffix webauthn" | "shipping home tel-national" | "shipping home tel-national webauthn" | "shipping mobile email" | "shipping mobile email webauthn" | "shipping mobile tel" | "shipping mobile tel webauthn" | "shipping mobile tel-area-code" | "shipping mobile tel-area-code webauthn" | "shipping mobile tel-country-code" | "shipping mobile tel-country-code webauthn" | "shipping mobile tel-extension" | "shipping mobile tel-extension webauthn" | "shipping mobile tel-local" | "shipping mobile tel-local webauthn" | "shipping mobile tel-local-prefix" | "shipping mobile tel-local-prefix webauthn" | "shipping mobile tel-local-suffix" | "shipping mobile tel-local-suffix webauthn" | "shipping mobile tel-national" | "shipping mobile tel-national webauthn" | "shipping work email" | "shipping work email webauthn" | "shipping work tel" | "shipping work tel webauthn" | "shipping work tel-area-code" | "shipping work tel-area-code webauthn" | "shipping work tel-country-code" | "shipping work tel-country-code webauthn" | "shipping work tel-extension" | "shipping work tel-extension webauthn" | "shipping work tel-local" | "shipping work tel-local webauthn" | "shipping work tel-local-prefix" | "shipping work tel-local-prefix webauthn" | "shipping work tel-local-suffix" | "shipping work tel-local-suffix webauthn" | "shipping work tel-national" | "shipping work tel-national webauthn" | `section-${string} name` | `section-${string} name webauthn` | `section-${string} additional-name` | `section-${string} additional-name webauthn` | `section-${string} address-level1` | `section-${string} address-level1 webauthn` | `section-${string} address-level2` | `section-${string} address-level2 webauthn` | `section-${string} address-level3` | `section-${string} address-level3 webauthn` | `section-${string} address-level4` | `section-${string} address-level4 webauthn` | `section-${string} address-line1` | `section-${string} address-line1 webauthn` | `section-${string} address-line2` | `section-${string} address-line2 webauthn` | `section-${string} address-line3` | `section-${string} address-line3 webauthn` | `section-${string} bday-day` | `section-${string} bday-day webauthn` | `section-${string} bday-month` | `section-${string} bday-month webauthn` | `section-${string} bday-year` | `section-${string} bday-year webauthn` | `section-${string} cc-csc` | `section-${string} cc-csc webauthn` | `section-${string} cc-exp` | `section-${string} cc-exp webauthn` | `section-${string} cc-exp-month` | `section-${string} cc-exp-month webauthn` | `section-${string} cc-exp-year` | `section-${string} cc-exp-year webauthn` | `section-${string} cc-family-name` | `section-${string} cc-family-name webauthn` | `section-${string} cc-given-name` | `section-${string} cc-given-name webauthn` | `section-${string} cc-name` | `section-${string} cc-name webauthn` | `section-${string} cc-number` | `section-${string} cc-number webauthn` | `section-${string} cc-type` | `section-${string} cc-type webauthn` | `section-${string} country` | `section-${string} country webauthn` | `section-${string} country-name` | `section-${string} country-name webauthn` | `section-${string} current-password` | `section-${string} current-password webauthn` | `section-${string} family-name` | `section-${string} family-name webauthn` | `section-${string} given-name` | `section-${string} given-name webauthn` | `section-${string} honorific-prefix` | `section-${string} honorific-prefix webauthn` | `section-${string} honorific-suffix` | `section-${string} honorific-suffix webauthn` | `section-${string} new-password` | `section-${string} new-password webauthn` | `section-${string} one-time-code` | `section-${string} one-time-code webauthn` | `section-${string} organization` | `section-${string} organization webauthn` | `section-${string} postal-code` | `section-${string} postal-code webauthn` | `section-${string} street-address` | `section-${string} street-address webauthn` | `section-${string} transaction-amount` | `section-${string} transaction-amount webauthn` | `section-${string} transaction-currency` | `section-${string} transaction-currency webauthn` | `section-${string} username` | `section-${string} username webauthn` | `section-${string} email` | `section-${string} email webauthn` | `section-${string} tel` | `section-${string} tel webauthn` | `section-${string} tel-area-code` | `section-${string} tel-area-code webauthn` | `section-${string} tel-country-code` | `section-${string} tel-country-code webauthn` | `section-${string} tel-extension` | `section-${string} tel-extension webauthn` | `section-${string} tel-local` | `section-${string} tel-local webauthn` | `section-${string} tel-local-prefix` | `section-${string} tel-local-prefix webauthn` | `section-${string} tel-local-suffix` | `section-${string} tel-local-suffix webauthn` | `section-${string} tel-national` | `section-${string} tel-national webauthn` | `section-${string} home email` | `section-${string} home email webauthn` | `section-${string} home tel` | `section-${string} home tel webauthn` | `section-${string} home tel-area-code` | `section-${string} home tel-area-code webauthn` | `section-${string} home tel-country-code` | `section-${string} home tel-country-code webauthn` | `section-${string} home tel-extension` | `section-${string} home tel-extension webauthn` | `section-${string} home tel-local` | `section-${string} home tel-local webauthn` | `section-${string} home tel-local-prefix` | `section-${string} home tel-local-prefix webauthn` | `section-${string} home tel-local-suffix` | `section-${string} home tel-local-suffix webauthn` | `section-${string} home tel-national` | `section-${string} home tel-national webauthn` | `section-${string} mobile email` | `section-${string} mobile email webauthn` | `section-${string} mobile tel` | `section-${string} mobile tel webauthn` | `section-${string} mobile tel-area-code` | `section-${string} mobile tel-area-code webauthn` | `section-${string} mobile tel-country-code` | `section-${string} mobile tel-country-code webauthn` | `section-${string} mobile tel-extension` | `section-${string} mobile tel-extension webauthn` | `section-${string} mobile tel-local` | `section-${string} mobile tel-local webauthn` | `section-${string} mobile tel-local-prefix` | `section-${string} mobile tel-local-prefix webauthn` | `section-${string} mobile tel-local-suffix` | `section-${string} mobile tel-local-suffix webauthn` | `section-${string} mobile tel-national` | `section-${string} mobile tel-national webauthn` | `section-${string} work email` | `section-${string} work email webauthn` | `section-${string} work tel` | `section-${string} work tel webauthn` | `section-${string} work tel-area-code` | `section-${string} work tel-area-code webauthn` | `section-${string} work tel-country-code` | `section-${string} work tel-country-code webauthn` | `section-${string} work tel-extension` | `section-${string} work tel-extension webauthn` | `section-${string} work tel-local` | `section-${string} work tel-local webauthn` | `section-${string} work tel-local-prefix` | `section-${string} work tel-local-prefix webauthn` | `section-${string} work tel-local-suffix` | `section-${string} work tel-local-suffix webauthn` | `section-${string} work tel-national` | `section-${string} work tel-national webauthn` | `section-${string} billing name` | `section-${string} billing name webauthn` | `section-${string} billing additional-name` | `section-${string} billing additional-name webauthn` | `section-${string} billing address-level1` | `section-${string} billing address-level1 webauthn` | `section-${string} billing address-level2` | `section-${string} billing address-level2 webauthn` | `section-${string} billing address-level3` | `section-${string} billing address-level3 webauthn` | `section-${string} billing address-level4` | `section-${string} billing address-level4 webauthn` | `section-${string} billing address-line1` | `section-${string} billing address-line1 webauthn` | `section-${string} billing address-line2` | `section-${string} billing address-line2 webauthn` | `section-${string} billing address-line3` | `section-${string} billing address-line3 webauthn` | `section-${string} billing bday-day` | `section-${string} billing bday-day webauthn` | `section-${string} billing bday-month` | `section-${string} billing bday-month webauthn` | `section-${string} billing bday-year` | `section-${string} billing bday-year webauthn` | `section-${string} billing cc-csc` | `section-${string} billing cc-csc webauthn` | `section-${string} billing cc-exp` | `section-${string} billing cc-exp webauthn` | `section-${string} billing cc-exp-month` | `section-${string} billing cc-exp-month webauthn` | `section-${string} billing cc-exp-year` | `section-${string} billing cc-exp-year webauthn` | `section-${string} billing cc-family-name` | `section-${string} billing cc-family-name webauthn` | `section-${string} billing cc-given-name` | `section-${string} billing cc-given-name webauthn` | `section-${string} billing cc-name` | `section-${string} billing cc-name webauthn` | `section-${string} billing cc-number` | `section-${string} billing cc-number webauthn` | `section-${string} billing cc-type` | `section-${string} billing cc-type webauthn` | `section-${string} billing country` | `section-${string} billing country webauthn` | `section-${string} billing country-name` | `section-${string} billing country-name webauthn` | `section-${string} billing current-password` | `section-${string} billing current-password webauthn` | `section-${string} billing family-name` | `section-${string} billing family-name webauthn` | `section-${string} billing given-name` | `section-${string} billing given-name webauthn` | `section-${string} billing honorific-prefix` | `section-${string} billing honorific-prefix webauthn` | `section-${string} billing honorific-suffix` | `section-${string} billing honorific-suffix webauthn` | `section-${string} billing new-password` | `section-${string} billing new-password webauthn` | `section-${string} billing one-time-code` | `section-${string} billing one-time-code webauthn` | `section-${string} billing organization` | `section-${string} billing organization webauthn` | `section-${string} billing postal-code` | `section-${string} billing postal-code webauthn` | `section-${string} billing street-address` | `section-${string} billing street-address webauthn` | `section-${string} billing transaction-amount` | `section-${string} billing transaction-amount webauthn` | `section-${string} billing transaction-currency` | `section-${string} billing transaction-currency webauthn` | `section-${string} billing username` | `section-${string} billing username webauthn` | `section-${string} billing email` | `section-${string} billing email webauthn` | `section-${string} billing tel` | `section-${string} billing tel webauthn` | `section-${string} billing tel-area-code` | `section-${string} billing tel-area-code webauthn` | `section-${string} billing tel-country-code` | `section-${string} billing tel-country-code webauthn` | `section-${string} billing tel-extension` | `section-${string} billing tel-extension webauthn` | `section-${string} billing tel-local` | `section-${string} billing tel-local webauthn` | `section-${string} billing tel-local-prefix` | `section-${string} billing tel-local-prefix webauthn` | `section-${string} billing tel-local-suffix` | `section-${string} billing tel-local-suffix webauthn` | `section-${string} billing tel-national` | `section-${string} billing tel-national webauthn` | `section-${string} billing home email` | `section-${string} billing home email webauthn` | `section-${string} billing home tel` | `section-${string} billing home tel webauthn` | `section-${string} billing home tel-area-code` | `section-${string} billing home tel-area-code webauthn` | `section-${string} billing home tel-country-code` | `section-${string} billing home tel-country-code webauthn` | `section-${string} billing home tel-extension` | `section-${string} billing home tel-extension webauthn` | `section-${string} billing home tel-local` | `section-${string} billing home tel-local webauthn` | `section-${string} billing home tel-local-prefix` | `section-${string} billing home tel-local-prefix webauthn` | `section-${string} billing home tel-local-suffix` | `section-${string} billing home tel-local-suffix webauthn` | `section-${string} billing home tel-national` | `section-${string} billing home tel-national webauthn` | `section-${string} billing mobile email` | `section-${string} billing mobile email webauthn` | `section-${string} billing mobile tel` | `section-${string} billing mobile tel webauthn` | `section-${string} billing mobile tel-area-code` | `section-${string} billing mobile tel-area-code webauthn` | `section-${string} billing mobile tel-country-code` | `section-${string} billing mobile tel-country-code webauthn` | `section-${string} billing mobile tel-extension` | `section-${string} billing mobile tel-extension webauthn` | `section-${string} billing mobile tel-local` | `section-${string} billing mobile tel-local webauthn` | `section-${string} billing mobile tel-local-prefix` | `section-${string} billing mobile tel-local-prefix webauthn` | `section-${string} billing mobile tel-local-suffix` | `section-${string} billing mobile tel-local-suffix webauthn` | `section-${string} billing mobile tel-national` | `section-${string} billing mobile tel-national webauthn` | `section-${string} billing work email` | `section-${string} billing work email webauthn` | `section-${string} billing work tel` | `section-${string} billing work tel webauthn` | `section-${string} billing work tel-area-code` | `section-${string} billing work tel-area-code webauthn` | `section-${string} billing work tel-country-code` | `section-${string} billing work tel-country-code webauthn` | `section-${string} billing work tel-extension` | `section-${string} billing work tel-extension webauthn` | `section-${string} billing work tel-local` | `section-${string} billing work tel-local webauthn` | `section-${string} billing work tel-local-prefix` | `section-${string} billing work tel-local-prefix webauthn` | `section-${string} billing work tel-local-suffix` | `section-${string} billing work tel-local-suffix webauthn` | `section-${string} billing work tel-national` | `section-${string} billing work tel-national webauthn` | `section-${string} shipping name` | `section-${string} shipping name webauthn` | `section-${string} shipping additional-name` | `section-${string} shipping additional-name webauthn` | `section-${string} shipping address-level1` | `section-${string} shipping address-level1 webauthn` | `section-${string} shipping address-level2` | `section-${string} shipping address-level2 webauthn` | `section-${string} shipping address-level3` | `section-${string} shipping address-level3 webauthn` | `section-${string} shipping address-level4` | `section-${string} shipping address-level4 webauthn` | `section-${string} shipping address-line1` | `section-${string} shipping address-line1 webauthn` | `section-${string} shipping address-line2` | `section-${string} shipping address-line2 webauthn` | `section-${string} shipping address-line3` | `section-${string} shipping address-line3 webauthn` | `section-${string} shipping bday-day` | `section-${string} shipping bday-day webauthn` | `section-${string} shipping bday-month` | `section-${string} shipping bday-month webauthn` | `section-${string} shipping bday-year` | `section-${string} shipping bday-year webauthn` | `section-${string} shipping cc-csc` | `section-${string} shipping cc-csc webauthn` | `section-${string} shipping cc-exp` | `section-${string} shipping cc-exp webauthn` | `section-${string} shipping cc-exp-month` | `section-${string} shipping cc-exp-month webauthn` | `section-${string} shipping cc-exp-year` | `section-${string} shipping cc-exp-year webauthn` | `section-${string} shipping cc-family-name` | `section-${string} shipping cc-family-name webauthn` | `section-${string} shipping cc-given-name` | `section-${string} shipping cc-given-name webauthn` | `section-${string} shipping cc-name` | `section-${string} shipping cc-name webauthn` | `section-${string} shipping cc-number` | `section-${string} shipping cc-number webauthn` | `section-${string} shipping cc-type` | `section-${string} shipping cc-type webauthn` | `section-${string} shipping country` | `section-${string} shipping country webauthn` | `section-${string} shipping country-name` | `section-${string} shipping country-name webauthn` | `section-${string} shipping current-password` | `section-${string} shipping current-password webauthn` | `section-${string} shipping family-name` | `section-${string} shipping family-name webauthn` | `section-${string} shipping given-name` | `section-${string} shipping given-name webauthn` | `section-${string} shipping honorific-prefix` | `section-${string} shipping honorific-prefix webauthn` | `section-${string} shipping honorific-suffix` | `section-${string} shipping honorific-suffix webauthn` | `section-${string} shipping new-password` | `section-${string} shipping new-password webauthn` | `section-${string} shipping one-time-code` | `section-${string} shipping one-time-code webauthn` | `section-${string} shipping organization` | `section-${string} shipping organization webauthn` | `section-${string} shipping postal-code` | `section-${string} shipping postal-code webauthn` | `section-${string} shipping street-address` | `section-${string} shipping street-address webauthn` | `section-${string} shipping transaction-amount` | `section-${string} shipping transaction-amount webauthn` | `section-${string} shipping transaction-currency` | `section-${string} shipping transaction-currency webauthn` | `section-${string} shipping username` | `section-${string} shipping username webauthn` | `section-${string} shipping email` | `section-${string} shipping email webauthn` | `section-${string} shipping tel` | `section-${string} shipping tel webauthn` | `section-${string} shipping tel-area-code` | `section-${string} shipping tel-area-code webauthn` | `section-${string} shipping tel-country-code` | `section-${string} shipping tel-country-code webauthn` | `section-${string} shipping tel-extension` | `section-${string} shipping tel-extension webauthn` | `section-${string} shipping tel-local` | `section-${string} shipping tel-local webauthn` | `section-${string} shipping tel-local-prefix` | `section-${string} shipping tel-local-prefix webauthn` | `section-${string} shipping tel-local-suffix` | `section-${string} shipping tel-local-suffix webauthn` | `section-${string} shipping tel-national` | `section-${string} shipping tel-national webauthn` | `section-${string} shipping home email` | `section-${string} shipping home email webauthn` | `section-${string} shipping home tel` | `section-${string} shipping home tel webauthn` | `section-${string} shipping home tel-area-code` | `section-${string} shipping home tel-area-code webauthn` | `section-${string} shipping home tel-country-code` | `section-${string} shipping home tel-country-code webauthn` | `section-${string} shipping home tel-extension` | `section-${string} shipping home tel-extension webauthn` | `section-${string} shipping home tel-local` | `section-${string} shipping home tel-local webauthn` | `section-${string} shipping home tel-local-prefix` | `section-${string} shipping home tel-local-prefix webauthn` | `section-${string} shipping home tel-local-suffix` | `section-${string} shipping home tel-local-suffix webauthn` | `section-${string} shipping home tel-national` | `section-${string} shipping home tel-national webauthn` | `section-${string} shipping mobile email` | `section-${string} shipping mobile email webauthn` | `section-${string} shipping mobile tel` | `section-${string} shipping mobile tel webauthn` | `section-${string} shipping mobile tel-area-code` | `section-${string} shipping mobile tel-area-code webauthn` | `section-${string} shipping mobile tel-country-code` | `section-${string} shipping mobile tel-country-code webauthn` | `section-${string} shipping mobile tel-extension` | `section-${string} shipping mobile tel-extension webauthn` | `section-${string} shipping mobile tel-local` | `section-${string} shipping mobile tel-local webauthn` | `section-${string} shipping mobile tel-local-prefix` | `section-${string} shipping mobile tel-local-prefix webauthn` | `section-${string} shipping mobile tel-local-suffix` | `section-${string} shipping mobile tel-local-suffix webauthn` | `section-${string} shipping mobile tel-national` | `section-${string} shipping mobile tel-national webauthn` | `section-${string} shipping work email` | `section-${string} shipping work email webauthn` | `section-${string} shipping work tel` | `section-${string} shipping work tel webauthn` | `section-${string} shipping work tel-area-code` | `section-${string} shipping work tel-area-code webauthn` | `section-${string} shipping work tel-country-code` | `section-${string} shipping work tel-country-code webauthn` | `section-${string} shipping work tel-extension` | `section-${string} shipping work tel-extension webauthn` | `section-${string} shipping work tel-local` | `section-${string} shipping work tel-local webauthn` | `section-${string} shipping work tel-local-prefix` | `section-${string} shipping work tel-local-prefix webauthn` | `section-${string} shipping work tel-local-suffix` | `section-${string} shipping work tel-local-suffix webauthn` | `section-${string} shipping work tel-national` | `section-${string} shipping work tel-national webauthn`) | (() => AutoFill))[], unknown, unknown, "off", boolean>;
+    readonly formatter: {
+        readonly type: PropType<Function>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly parser: {
+        readonly type: PropType<Function>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly placeholder: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly form: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly readonly: BooleanConstructor;
+    readonly floatLabel: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly clearable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly clearIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly showPassword: BooleanConstructor;
+    readonly showWordLimit: BooleanConstructor;
+    readonly wordLimitPosition: EpPropFinalized<StringConstructor, "inside" | "outside", unknown, "inside", boolean>;
+    readonly suffixIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly prefixIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly containerRole: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
+    readonly tabindex: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, 0, boolean>;
+    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly inputStyle: EpPropFinalized<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly autofocus: BooleanConstructor;
+    readonly rows: EpPropFinalized<NumberConstructor, unknown, unknown, 2, boolean>;
+}>> & {
+    "onUpdate:modelValue"?: ((value: InputDownValue) => any) | undefined;
+    onChange?: ((value: InputDownValue) => any) | undefined;
+    onFocus?: ((event: FocusEvent) => any) | undefined;
+    onBlur?: ((event: FocusEvent) => any) | undefined;
+    onInput?: ((value: InputDownValue) => any) | undefined;
+    onSelect?: ((option: InputDownOption) => any) | undefined;
+    onClear?: (() => any) | undefined;
+}, {
+    readonly disabled: boolean;
+    readonly tabindex: EpPropMergeType<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown>;
+    readonly id: string;
+    readonly type: string;
+    readonly modelValue: EpPropMergeType<(new (...args: any[]) => string | number) | (() => InputDownValue) | ((new (...args: any[]) => string | number) | (() => InputDownValue))[], unknown, unknown>;
+    readonly placement: EpPropMergeType<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], "top" | "bottom" | "top-start" | "top-end" | "bottom-start" | "bottom-end", unknown>;
+    readonly options: InputDownOption[];
+    readonly readonly: boolean;
+    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly alwaysShowSuffix: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly modelModifiers: InputModelModifiers;
+    readonly autosize: InputAutoSize;
+    readonly autocomplete: AutoFill;
+    readonly floatLabel: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly clearable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly wordLimitPosition: EpPropMergeType<StringConstructor, "inside" | "outside", unknown>;
+    readonly containerRole: string;
+    readonly validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly inputStyle: StyleValue;
+    readonly rows: number;
+    readonly inputmode: EpPropMergeType<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown>;
+    readonly isHoverSuffix: boolean;
+    readonly expand: boolean;
+    readonly showPassword: boolean;
+    readonly showWordLimit: boolean;
+    readonly autofocus: boolean;
+    readonly valueKey: string;
+    readonly labelKey: string;
+}>;
+declare const __VLS_component_51: DefineComponent<{
+    readonly inputmode: EpPropFinalized<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown, undefined, boolean>;
+    readonly align: EpPropFinalized<(new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right") | ((new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right"))[], unknown, unknown, "center", boolean>;
+    readonly disabledScientific: BooleanConstructor;
+    readonly ariaLabel: StringConstructor;
+    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
+    readonly step: EpPropFinalized<NumberConstructor, unknown, unknown, 1, boolean>;
+    readonly stepStrictly: BooleanConstructor;
+    readonly max: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    readonly min: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    readonly modelValue: {
+        readonly type: PropType<any>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly readonly: BooleanConstructor;
+    readonly disabled: BooleanConstructor;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly controls: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly controlsPosition: EpPropFinalized<StringConstructor, "" | "right", unknown, "", boolean>;
+    readonly valueOnClear: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor,
+        null
+    ], unknown, unknown, null, boolean>;
+    readonly name: StringConstructor;
+    readonly placeholder: StringConstructor;
+    readonly precision: {
+        readonly type: PropType<number>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+}, {
+    /** @description get focus the input component */
+    focus: () => void;
+    /** @description remove focus the input component */
+    blur: () => void;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    focus: (e: FocusEvent) => void;
+    "update:modelValue": (val: number | undefined) => void;
+    change: (cur: number | undefined, prev: number | undefined) => void;
+    input: (val: number | null | undefined) => void;
+    blur: (e: FocusEvent) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly inputmode: EpPropFinalized<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown, undefined, boolean>;
+    readonly align: EpPropFinalized<(new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right") | ((new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right"))[], unknown, unknown, "center", boolean>;
+    readonly disabledScientific: BooleanConstructor;
+    readonly ariaLabel: StringConstructor;
+    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
+    readonly step: EpPropFinalized<NumberConstructor, unknown, unknown, 1, boolean>;
+    readonly stepStrictly: BooleanConstructor;
+    readonly max: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    readonly min: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    readonly modelValue: {
+        readonly type: PropType<any>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly readonly: BooleanConstructor;
+    readonly disabled: BooleanConstructor;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly controls: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly controlsPosition: EpPropFinalized<StringConstructor, "" | "right", unknown, "", boolean>;
+    readonly valueOnClear: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor,
+        null
+    ], unknown, unknown, null, boolean>;
+    readonly name: StringConstructor;
+    readonly placeholder: StringConstructor;
+    readonly precision: {
+        readonly type: PropType<number>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+}>> & {
+    "onUpdate:modelValue"?: ((val: number | undefined) => any) | undefined;
+    onChange?: ((cur: number | undefined, prev: number | undefined) => any) | undefined;
+    onFocus?: ((e: FocusEvent) => any) | undefined;
+    onBlur?: ((e: FocusEvent) => any) | undefined;
+    onInput?: ((val: number | null | undefined) => any) | undefined;
+}, {
+    readonly disabled: boolean;
+    readonly id: string;
+    readonly valueOnClear: any;
+    readonly readonly: boolean;
+    readonly min: number;
+    readonly max: number;
+    readonly validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly inputmode: EpPropMergeType<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown>;
+    readonly align: EpPropMergeType<(new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right") | ((new (...args: any[]) => "center" | "left" | "right") | (() => "center" | "left" | "right"))[], unknown, unknown>;
+    readonly step: number;
+    readonly controls: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly controlsPosition: EpPropMergeType<StringConstructor, "" | "right", unknown>;
+    readonly disabledScientific: boolean;
+    readonly stepStrictly: boolean;
+}>;
+declare const __VLS_component_52: DefineComponent<{
     readonly modelValue: {
         readonly type: PropType<string[]>;
         readonly required: false;
@@ -5824,18 +6317,18 @@ declare const __VLS_component_50: DefineComponent<{
     readonly validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly autofocus: boolean;
     readonly draggable: boolean;
-    readonly collapseTags: boolean;
     readonly maxCollapseTags: number;
-    readonly collapseTagsTooltip: boolean;
     readonly tagType: EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
     readonly tagEffect: EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>;
+    readonly collapseTags: boolean;
+    readonly collapseTagsTooltip: boolean;
     readonly delimiter: EpPropMergeType<readonly [
         StringConstructor,
         RegExpConstructor
     ], unknown, unknown>;
     readonly saveOnBlur: EpPropMergeType<BooleanConstructor, unknown, unknown>;
 }>;
-declare const __VLS_component_51: DefineComponent<{
+declare const __VLS_component_53: DefineComponent<{
     readonly type: EpPropFinalized<StringConstructor, "default" | "primary" | "success" | "warning" | "info" | "danger", unknown, undefined, boolean>;
     readonly underline: EpPropFinalized<readonly [
         BooleanConstructor,
@@ -5879,7 +6372,7 @@ declare const __VLS_component_51: DefineComponent<{
     readonly target: string;
     readonly href: string;
 }>;
-declare const __VLS_component_52: DefineComponent<{
+declare const __VLS_component_54: DefineComponent<{
     readonly index: EpPropFinalized<(new (...args: any[]) => string) | (() => string | null) | ((new (...args: any[]) => string) | (() => string | null))[], unknown, unknown, null, boolean>;
     readonly route: {
         readonly type: PropType<EpPropMergeType<(new (...args: any[]) => RouteLocationRaw & {}) | (() => RouteLocationRaw) | ((new (...args: any[]) => RouteLocationRaw & {}) | (() => RouteLocationRaw))[], unknown, unknown>>;
@@ -5946,12 +6439,12 @@ declare const __VLS_component_52: DefineComponent<{
     readonly disabled: boolean;
     readonly index: EpPropMergeType<(new (...args: any[]) => string) | (() => string | null) | ((new (...args: any[]) => string) | (() => string | null))[], unknown, unknown>;
 }>;
-declare const __VLS_component_53: DefineComponent<{
+declare const __VLS_component_55: DefineComponent<{
     readonly title: StringConstructor;
 }, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
     readonly title: StringConstructor;
 }>>, {}>;
-declare const __VLS_component_54: DefineComponent<{
+declare const __VLS_component_56: DefineComponent<{
     readonly icon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
     readonly title: StringConstructor;
     readonly content: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
@@ -5967,7 +6460,7 @@ declare const __VLS_component_54: DefineComponent<{
     readonly content: string;
     readonly icon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
 }>;
-declare const __VLS_component_55: DefineComponent<{
+declare const __VLS_component_57: DefineComponent<{
     readonly title: StringConstructor;
     readonly confirmButtonText: StringConstructor;
     readonly cancelButtonText: StringConstructor;
@@ -6052,7 +6545,7 @@ declare const __VLS_component_55: DefineComponent<{
     readonly cancelButtonType: EpPropMergeType<StringConstructor, "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
     readonly hideIcon: boolean;
 }>;
-declare const __VLS_component_56: DefineComponent<{
+declare const __VLS_component_58: DefineComponent<{
     readonly virtualRef: {
         readonly type: PropType<Measurable>;
         readonly required: false;
@@ -6165,7 +6658,7 @@ declare const __VLS_component_56: DefineComponent<{
     readonly open: boolean;
     readonly virtualTriggering: boolean;
 }>;
-declare const __VLS_component_57: DefineComponent<{
+declare const __VLS_component_59: DefineComponent<{
     readonly type: EpPropFinalized<StringConstructor, "circle" | "line" | "dashboard", unknown, "line", boolean>;
     readonly percentage: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
     readonly status: EpPropFinalized<StringConstructor, "" | "success" | "warning" | "exception", unknown, "", boolean>;
@@ -6227,7 +6720,20 @@ declare const __VLS_component_57: DefineComponent<{
     readonly striped: boolean;
     readonly stripedFlow: boolean;
 }>;
-declare const __VLS_component_58: DefineComponent<{
+declare const __VLS_component_6: DefineComponent<{
+    readonly role: EpPropFinalized<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown, "tooltip", boolean>;
+}, {
+    triggerRef: Ref<Measurable | undefined>;
+    contentRef: Ref<HTMLElement | undefined>;
+    popperInstanceRef: Ref<Instance_2 | undefined>;
+    referenceRef: Ref<Measurable | undefined>;
+    role: ComputedRef<string>;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly role: EpPropFinalized<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown, "tooltip", boolean>;
+}>>, {
+    readonly role: EpPropMergeType<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown>;
+}>;
+declare const __VLS_component_60: DefineComponent<{
     readonly error: BooleanConstructor;
     readonly border: BooleanConstructor;
     readonly modelValue: EpPropFinalized<(BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown, undefined, boolean>;
@@ -6270,7 +6776,7 @@ declare const __VLS_component_58: DefineComponent<{
     readonly name: string;
     readonly modelValue: EpPropMergeType<(BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>;
 }>;
-declare const __VLS_component_59: DefineComponent<{
+declare const __VLS_component_61: DefineComponent<{
     readonly modelValue: EpPropFinalized<(BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown, undefined, boolean>;
     readonly size: {
         readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
@@ -6301,20 +6807,7 @@ declare const __VLS_component_59: DefineComponent<{
     readonly name: string;
     readonly modelValue: EpPropMergeType<(BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>;
 }>;
-declare const __VLS_component_6: DefineComponent<{
-    readonly role: EpPropFinalized<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown, "tooltip", boolean>;
-}, {
-    triggerRef: Ref<Measurable | undefined>;
-    contentRef: Ref<HTMLElement | undefined>;
-    popperInstanceRef: Ref<Instance_2 | undefined>;
-    referenceRef: Ref<Measurable | undefined>;
-    role: ComputedRef<string>;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly role: EpPropFinalized<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown, "tooltip", boolean>;
-}>>, {
-    readonly role: EpPropMergeType<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown>;
-}>;
-declare const __VLS_component_60: DefineComponent<{
+declare const __VLS_component_62: DefineComponent<{
     readonly ariaLabel: StringConstructor;
     readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
     readonly size: {
@@ -6392,7 +6885,7 @@ declare const __VLS_component_60: DefineComponent<{
     readonly validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly textColor: string;
 }>;
-declare const __VLS_component_61: DefineComponent<{
+declare const __VLS_component_63: DefineComponent<{
     readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly subTitle: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly icon: EpPropFinalized<StringConstructor, "error" | "primary" | "success" | "warning" | "info", unknown, "info", boolean>;
@@ -6405,7 +6898,7 @@ declare const __VLS_component_61: DefineComponent<{
     readonly icon: EpPropMergeType<StringConstructor, "error" | "primary" | "success" | "warning" | "info", unknown>;
     readonly subTitle: string;
 }>;
-declare const __VLS_component_62: DefineComponent<{
+declare const __VLS_component_64: DefineComponent<{
     readonly tag: EpPropFinalized<StringConstructor, unknown, unknown, "div", boolean>;
     readonly gutter: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
     readonly justify: EpPropFinalized<StringConstructor, "center" | "end" | "space-around" | "space-between" | "space-evenly" | "start", unknown, "start", boolean>;
@@ -6430,150 +6923,7 @@ declare const __VLS_component_62: DefineComponent<{
     readonly tag: string;
     readonly gutter: number;
 }>;
-declare const __VLS_component_63: DefineComponent<{
-    readonly ariaLabel: StringConstructor;
-    readonly ariaOrientation: {
-        readonly type: PropType<string>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly distance: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly height: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, "", boolean>;
-    readonly maxHeight: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, "", boolean>;
-    readonly native: BooleanConstructor;
-    readonly wrapStyle: EpPropFinalized<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown, "", boolean>;
-    readonly wrapClass: EpPropFinalized<readonly [
-        StringConstructor,
-        ArrayConstructor
-    ], unknown, unknown, "", boolean>;
-    readonly viewClass: EpPropFinalized<readonly [
-        StringConstructor,
-        ArrayConstructor
-    ], unknown, unknown, "", boolean>;
-    readonly viewStyle: EpPropFinalized<readonly [
-        StringConstructor,
-        ArrayConstructor,
-        ObjectConstructor
-    ], unknown, unknown, "", boolean>;
-    readonly noresize: BooleanConstructor;
-    readonly tag: EpPropFinalized<StringConstructor, unknown, unknown, "div", boolean>;
-    readonly always: BooleanConstructor;
-    readonly minSize: EpPropFinalized<NumberConstructor, unknown, unknown, 20, boolean>;
-    readonly tabindex: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, undefined, boolean>;
-    readonly id: StringConstructor;
-    readonly role: StringConstructor;
-}, {
-    /** @description scrollbar wrap ref */
-    wrapRef: Ref<HTMLDivElement | undefined>;
-    /** @description update scrollbar state manually */
-    update: () => void;
-    /** @description scrolls to a particular set of coordinates */
-    scrollTo: typeof scrollTo_2;
-    /** @description set distance to scroll top */
-    setScrollTop: (value: number) => void;
-    /** @description set distance to scroll left */
-    setScrollLeft: (value: number) => void;
-    /** @description handle scroll event */
-    handleScroll: () => void;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    scroll: (args_0: {
-        scrollTop: number;
-        scrollLeft: number;
-    }) => void;
-    "end-reached": (direction: ScrollbarDirection) => void;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly ariaLabel: StringConstructor;
-    readonly ariaOrientation: {
-        readonly type: PropType<string>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly distance: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly height: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, "", boolean>;
-    readonly maxHeight: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, "", boolean>;
-    readonly native: BooleanConstructor;
-    readonly wrapStyle: EpPropFinalized<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown, "", boolean>;
-    readonly wrapClass: EpPropFinalized<readonly [
-        StringConstructor,
-        ArrayConstructor
-    ], unknown, unknown, "", boolean>;
-    readonly viewClass: EpPropFinalized<readonly [
-        StringConstructor,
-        ArrayConstructor
-    ], unknown, unknown, "", boolean>;
-    readonly viewStyle: EpPropFinalized<readonly [
-        StringConstructor,
-        ArrayConstructor,
-        ObjectConstructor
-    ], unknown, unknown, "", boolean>;
-    readonly noresize: BooleanConstructor;
-    readonly tag: EpPropFinalized<StringConstructor, unknown, unknown, "div", boolean>;
-    readonly always: BooleanConstructor;
-    readonly minSize: EpPropFinalized<NumberConstructor, unknown, unknown, 20, boolean>;
-    readonly tabindex: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, undefined, boolean>;
-    readonly id: StringConstructor;
-    readonly role: StringConstructor;
-}>> & {
-    onScroll?: ((args_0: {
-        scrollTop: number;
-        scrollLeft: number;
-    }) => any) | undefined;
-    "onEnd-reached"?: ((direction: ScrollbarDirection) => any) | undefined;
-}, {
-    readonly tabindex: EpPropMergeType<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown>;
-    readonly height: EpPropMergeType<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown>;
-    readonly maxHeight: EpPropMergeType<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown>;
-    readonly always: boolean;
-    readonly minSize: number;
-    readonly distance: number;
-    readonly wrapStyle: StyleValue;
-    readonly wrapClass: EpPropMergeType<readonly [
-        StringConstructor,
-        ArrayConstructor
-    ], unknown, unknown>;
-    readonly viewClass: EpPropMergeType<readonly [
-        StringConstructor,
-        ArrayConstructor
-    ], unknown, unknown>;
-    readonly viewStyle: EpPropMergeType<readonly [
-        StringConstructor,
-        ArrayConstructor,
-        ObjectConstructor
-    ], unknown, unknown>;
-    readonly tag: string;
-    readonly native: boolean;
-    readonly noresize: boolean;
-}>;
-declare const __VLS_component_64: DefineComponent<{
+declare const __VLS_component_65: DefineComponent<{
     readonly animated: BooleanConstructor;
     readonly count: EpPropFinalized<NumberConstructor, unknown, unknown, 1, boolean>;
     readonly rows: EpPropFinalized<NumberConstructor, unknown, unknown, 3, boolean>;
@@ -6620,7 +6970,7 @@ declare const __VLS_component_64: DefineComponent<{
     readonly count: number;
     readonly animated: boolean;
 }>;
-declare const __VLS_component_65: DefineComponent<{
+declare const __VLS_component_66: DefineComponent<{
     readonly decimalSeparator: EpPropFinalized<StringConstructor, unknown, unknown, ".", boolean>;
     readonly groupSeparator: EpPropFinalized<StringConstructor, unknown, unknown, ",", boolean>;
     readonly precision: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
@@ -6661,7 +7011,7 @@ declare const __VLS_component_65: DefineComponent<{
     readonly groupSeparator: string;
     readonly precision: number;
 }>;
-declare const __VLS_component_66: DefineComponent<{
+declare const __VLS_component_67: DefineComponent<{
     readonly space: EpPropFinalized<readonly [
         NumberConstructor,
         StringConstructor
@@ -6717,7 +7067,7 @@ declare const __VLS_component_66: DefineComponent<{
     readonly finishStatus: EpPropMergeType<StringConstructor, "wait" | "error" | "finish" | "success" | "process", unknown>;
     readonly processStatus: EpPropMergeType<StringConstructor, "wait" | "error" | "finish" | "success" | "process", unknown>;
 }>;
-declare const __VLS_component_67: DefineComponent<{
+declare const __VLS_component_68: DefineComponent<{
     readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly icon: {
         readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
@@ -6742,7 +7092,7 @@ declare const __VLS_component_67: DefineComponent<{
     readonly description: string;
     readonly status: EpPropMergeType<StringConstructor, "" | "wait" | "error" | "finish" | "success" | "process", unknown>;
 }>;
-declare const __VLS_component_68: DefineComponent<{
+declare const __VLS_component_69: DefineComponent<{
     readonly ariaLabel: StringConstructor;
     readonly modelValue: EpPropFinalized<readonly [
         BooleanConstructor,
@@ -6934,109 +7284,6 @@ declare const __VLS_component_68: DefineComponent<{
         NumberConstructor
     ], unknown, unknown>;
     readonly inlinePrompt: boolean;
-}>;
-declare const __VLS_component_69: DefineComponent<{
-    cellData: {
-        type: PropType<{
-            row: DefaultRow;
-            cellIndex: number;
-            rowIndex: number;
-        }>;
-        required: true;
-    };
-    property: {
-        type: StringConstructor;
-        required: true;
-    };
-    displayKey: StringConstructor;
-    clearable: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-    isNumber: {
-        type: PropType<NumericLimit>;
-        default: boolean;
-    };
-    editor: {
-        type: PropType<"input" | "select">;
-        default: string;
-    };
-    inputProps: {
-        type: PropType<Record<string, any>>;
-        default: () => {};
-    };
-    selectProps: {
-        type: PropType<Record<string, any>>;
-        default: () => {};
-    };
-    selectKey: {
-        type: PropType<string[]>;
-        default: () => string[];
-    };
-    options: {
-        type: PropType<any[]>;
-        default: () => never[];
-    };
-}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    change: (...args: any[]) => void;
-    blur: (...args: any[]) => void;
-    "visible-change": (...args: any[]) => void;
-    "on-submit": (...args: any[]) => void;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    cellData: {
-        type: PropType<{
-            row: DefaultRow;
-            cellIndex: number;
-            rowIndex: number;
-        }>;
-        required: true;
-    };
-    property: {
-        type: StringConstructor;
-        required: true;
-    };
-    displayKey: StringConstructor;
-    clearable: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-    isNumber: {
-        type: PropType<NumericLimit>;
-        default: boolean;
-    };
-    editor: {
-        type: PropType<"input" | "select">;
-        default: string;
-    };
-    inputProps: {
-        type: PropType<Record<string, any>>;
-        default: () => {};
-    };
-    selectProps: {
-        type: PropType<Record<string, any>>;
-        default: () => {};
-    };
-    selectKey: {
-        type: PropType<string[]>;
-        default: () => string[];
-    };
-    options: {
-        type: PropType<any[]>;
-        default: () => never[];
-    };
-}>> & {
-    onChange?: ((...args: any[]) => any) | undefined;
-    onBlur?: ((...args: any[]) => any) | undefined;
-    "onVisible-change"?: ((...args: any[]) => any) | undefined;
-    "onOn-submit"?: ((...args: any[]) => any) | undefined;
-}, {
-    options: any[];
-    clearable: boolean;
-    editor: "input" | "select";
-    isNumber: NumericLimit;
-    inputProps: Record<string, any>;
-    selectProps: Record<string, any>;
-    selectKey: string[];
 }>;
 declare const __VLS_component_7: DefineComponent<{
     readonly ariaLabel: StringConstructor;
@@ -7626,6 +7873,109 @@ declare const __VLS_component_7: DefineComponent<{
     readonly locked: boolean;
 }>;
 declare const __VLS_component_70: DefineComponent<{
+    cellData: {
+        type: PropType<{
+            row: DefaultRow;
+            cellIndex: number;
+            rowIndex: number;
+        }>;
+        required: true;
+    };
+    property: {
+        type: StringConstructor;
+        required: true;
+    };
+    displayKey: StringConstructor;
+    clearable: {
+        type: BooleanConstructor;
+        default: boolean;
+    };
+    isNumber: {
+        type: PropType<NumericLimit>;
+        default: boolean;
+    };
+    editor: {
+        type: PropType<"input" | "select">;
+        default: string;
+    };
+    inputProps: {
+        type: PropType<Record<string, any>>;
+        default: () => {};
+    };
+    selectProps: {
+        type: PropType<Record<string, any>>;
+        default: () => {};
+    };
+    selectKey: {
+        type: PropType<string[]>;
+        default: () => string[];
+    };
+    options: {
+        type: PropType<any[]>;
+        default: () => never[];
+    };
+}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    change: (...args: any[]) => void;
+    blur: (...args: any[]) => void;
+    "visible-change": (...args: any[]) => void;
+    "on-submit": (...args: any[]) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    cellData: {
+        type: PropType<{
+            row: DefaultRow;
+            cellIndex: number;
+            rowIndex: number;
+        }>;
+        required: true;
+    };
+    property: {
+        type: StringConstructor;
+        required: true;
+    };
+    displayKey: StringConstructor;
+    clearable: {
+        type: BooleanConstructor;
+        default: boolean;
+    };
+    isNumber: {
+        type: PropType<NumericLimit>;
+        default: boolean;
+    };
+    editor: {
+        type: PropType<"input" | "select">;
+        default: string;
+    };
+    inputProps: {
+        type: PropType<Record<string, any>>;
+        default: () => {};
+    };
+    selectProps: {
+        type: PropType<Record<string, any>>;
+        default: () => {};
+    };
+    selectKey: {
+        type: PropType<string[]>;
+        default: () => string[];
+    };
+    options: {
+        type: PropType<any[]>;
+        default: () => never[];
+    };
+}>> & {
+    onChange?: ((...args: any[]) => any) | undefined;
+    onBlur?: ((...args: any[]) => any) | undefined;
+    "onVisible-change"?: ((...args: any[]) => any) | undefined;
+    "onOn-submit"?: ((...args: any[]) => any) | undefined;
+}, {
+    options: any[];
+    clearable: boolean;
+    selectProps: Record<string, any>;
+    editor: "input" | "select";
+    isNumber: NumericLimit;
+    inputProps: Record<string, any>;
+    selectKey: string[];
+}>;
+declare const __VLS_component_71: DefineComponent<{
     row: {
         type: PropType<DefaultRow>;
         required: true;
@@ -7660,7 +8010,7 @@ declare const __VLS_component_70: DefineComponent<{
 }, {
     beforeSave: (payload: DefaultRow) => Promise<void> | void;
 }>;
-declare const __VLS_component_71: DefineComponent<{
+declare const __VLS_component_72: DefineComponent<{
     readonly tabPaneClass: {
         readonly type: PropType<string>;
         readonly required: false;
@@ -7706,7 +8056,7 @@ declare const __VLS_component_71: DefineComponent<{
     readonly closable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly lazy: boolean;
 }>;
-declare const __VLS_component_72: DefineComponent<{
+declare const __VLS_component_73: DefineComponent<{
     readonly type: EpPropFinalized<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown, "primary", boolean>;
     readonly closable: BooleanConstructor;
     readonly disableTransitions: BooleanConstructor;
@@ -7748,7 +8098,7 @@ declare const __VLS_component_72: DefineComponent<{
     readonly disableTransitions: boolean;
     readonly hit: boolean;
 }>;
-declare const __VLS_component_73: DefineComponent<{
+declare const __VLS_component_74: DefineComponent<{
     readonly type: EpPropFinalized<StringConstructor, "" | "primary" | "success" | "warning" | "info" | "danger", unknown, "", boolean>;
     readonly size: EpPropFinalized<StringConstructor, "" | "small" | "default" | "large", unknown, "", boolean>;
     readonly truncated: BooleanConstructor;
@@ -7782,7 +8132,7 @@ declare const __VLS_component_73: DefineComponent<{
     readonly tag: string;
     readonly truncated: boolean;
 }>;
-declare const __VLS_component_74: DefineComponent<{
+declare const __VLS_component_75: DefineComponent<{
     readonly allowPartialRange: BooleanConstructor;
     readonly showNow: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
     readonly showFooter: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
@@ -7945,9 +8295,9 @@ declare const __VLS_component_74: DefineComponent<{
     clear: (...args: any[]) => void;
     blur: (...args: any[]) => void;
     keydown: (...args: any[]) => void;
+    "visible-change": (...args: any[]) => void;
     "calendar-change": (...args: any[]) => void;
     "panel-change": (...args: any[]) => void;
-    "visible-change": (...args: any[]) => void;
 }, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
     readonly allowPartialRange: BooleanConstructor;
     readonly showNow: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
@@ -8090,9 +8440,9 @@ declare const __VLS_component_74: DefineComponent<{
     onBlur?: ((...args: any[]) => any) | undefined;
     onKeydown?: ((...args: any[]) => any) | undefined;
     onClear?: ((...args: any[]) => any) | undefined;
+    "onVisible-change"?: ((...args: any[]) => any) | undefined;
     "onCalendar-change"?: ((...args: any[]) => any) | undefined;
     "onPanel-change"?: ((...args: any[]) => any) | undefined;
-    "onVisible-change"?: ((...args: any[]) => any) | undefined;
 }, {
     readonly disabled: boolean;
     readonly tabindex: EpPropMergeType<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown>;
@@ -8123,7 +8473,7 @@ declare const __VLS_component_74: DefineComponent<{
     readonly isRange: boolean;
     readonly allowPartialRange: boolean;
 }>;
-declare const __VLS_component_75: DefineComponent<{
+declare const __VLS_component_76: DefineComponent<{
     readonly timestamp: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly hideTimestamp: BooleanConstructor;
     readonly center: BooleanConstructor;
@@ -8163,7 +8513,7 @@ declare const __VLS_component_75: DefineComponent<{
     readonly hideTimestamp: boolean;
     readonly hollow: boolean;
 }>;
-declare const __VLS_component_76: DefineComponent<{
+declare const __VLS_component_77: DefineComponent<{
     readonly data: EpPropFinalized<(new (...args: any[]) => TransferDataItem[]) | (() => TransferDataItem[]) | ((new (...args: any[]) => TransferDataItem[]) | (() => TransferDataItem[]))[], unknown, unknown, () => never[], boolean>;
     readonly titles: EpPropFinalized<(new (...args: any[]) => [
         string,
@@ -8305,7 +8655,7 @@ declare const __VLS_component_76: DefineComponent<{
     readonly rightDefaultChecked: TransferKey[];
     readonly targetOrder: EpPropMergeType<StringConstructor, "push" | "unshift" | "original", unknown>;
 }>;
-declare const __VLS_component_77: DefineComponent<{
+declare const __VLS_component_78: DefineComponent<{
     readonly data: EpPropFinalized<(new (...args: any[]) => TransferDataItem[]) | (() => TransferDataItem[]) | ((new (...args: any[]) => TransferDataItem[]) | (() => TransferDataItem[]))[], unknown, unknown, () => never[], boolean>;
     readonly optionRender: {
         readonly type: PropType<(option: TransferDataItem) => VNode | VNode[]>;
@@ -8367,7 +8717,7 @@ declare const __VLS_component_77: DefineComponent<{
     readonly filterable: boolean;
     readonly defaultChecked: TransferKey[];
 }>;
-declare const __VLS_component_78: DefineComponent<{
+declare const __VLS_component_79: DefineComponent<{
     readonly data: EpPropFinalized<(new (...args: any[]) => TreeData_3) | (() => TreeData_3) | ((new (...args: any[]) => TreeData_3) | (() => TreeData_3))[], unknown, unknown, () => [
     ], boolean>;
     readonly emptyText: {
@@ -8437,8 +8787,8 @@ declare const __VLS_component_78: DefineComponent<{
     scrollToNode: (key: TreeKey_2, strategy?: Alignment) => void;
     scrollTo: (offset: number) => void;
 }, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    check: (data: TreeNodeData, checkedInfo: CheckedInfo_2) => void;
     "current-change": (data: TreeNodeData, node: TreeNode_3) => void;
+    check: (data: TreeNodeData, checkedInfo: CheckedInfo_2) => void;
     "node-drop": (data: TreeNodeData, node: TreeNode_3, e: DragEvent) => void;
     "node-expand": (data: TreeNodeData, node: TreeNode_3) => void;
     "check-change": (data: TreeNodeData, checked: boolean) => void;
@@ -8508,287 +8858,19 @@ declare const __VLS_component_78: DefineComponent<{
     readonly data: TreeData_3;
     readonly height: number;
     readonly props: TreeOptionProps_2;
+    readonly perfMode: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly scrollbarAlwaysOn: boolean;
+    readonly itemSize: number;
     readonly checkStrictly: boolean;
     readonly checkOnClickNode: boolean;
     readonly checkOnClickLeaf: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly accordion: boolean;
-    readonly perfMode: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly scrollbarAlwaysOn: boolean;
-    readonly itemSize: number;
     readonly indent: number;
     readonly defaultCheckedKeys: TreeKey_2[];
     readonly defaultExpandedKeys: TreeKey_2[];
     readonly showCheckbox: boolean;
     readonly expandOnClickNode: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly highlightCurrent: boolean;
-}>;
-declare const __VLS_component_79: DefineComponent<{
-    readonly beforeUpload: EpPropFinalized<(new (...args: any[]) => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | (() => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | {
-        (): (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | (() => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | {
-        (): (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly beforeRemove: {
-        readonly type: PropType<(uploadFile: UploadFile, uploadFiles: UploadFiles) => Awaitable<boolean>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly onRemove: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onChange: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | {
-        (): (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | {
-        (): (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onPreview: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile) => void) | (() => (uploadFile: UploadFile) => void) | {
-        (): (uploadFile: UploadFile) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (uploadFile: UploadFile) => void) | (() => (uploadFile: UploadFile) => void) | {
-        (): (uploadFile: UploadFile) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onSuccess: EpPropFinalized<(new (...args: any[]) => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onProgress: EpPropFinalized<(new (...args: any[]) => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onError: EpPropFinalized<(new (...args: any[]) => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onExceed: EpPropFinalized<(new (...args: any[]) => (files: File[], uploadFiles: UploadUserFile[]) => void) | (() => (files: File[], uploadFiles: UploadUserFile[]) => void) | {
-        (): (files: File[], uploadFiles: UploadUserFile[]) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (files: File[], uploadFiles: UploadUserFile[]) => void) | (() => (files: File[], uploadFiles: UploadUserFile[]) => void) | {
-        (): (files: File[], uploadFiles: UploadUserFile[]) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly crossorigin: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "" | "anonymous" | "use-credentials") | (() => "" | "anonymous" | "use-credentials") | ((new (...args: any[]) => "" | "anonymous" | "use-credentials") | (() => "" | "anonymous" | "use-credentials"))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly action: EpPropFinalized<StringConstructor, unknown, unknown, "#", boolean>;
-    readonly headers: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Record<string, any> | Headers) | (() => Record<string, any> | Headers) | ((new (...args: any[]) => Record<string, any> | Headers) | (() => Record<string, any> | Headers))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly method: EpPropFinalized<StringConstructor, unknown, unknown, "post", boolean>;
-    readonly data: EpPropFinalized<(new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | ((new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly multiple: BooleanConstructor;
-    readonly name: EpPropFinalized<StringConstructor, unknown, unknown, "file", boolean>;
-    readonly drag: BooleanConstructor;
-    readonly dragClickable: BooleanConstructor;
-    readonly withCredentials: BooleanConstructor;
-    readonly showFileList: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly accept: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly fileList: EpPropFinalized<(new (...args: any[]) => UploadUserFile[]) | (() => UploadUserFile[]) | ((new (...args: any[]) => UploadUserFile[]) | (() => UploadUserFile[]))[], unknown, unknown, () => [
-    ], boolean>;
-    readonly autoUpload: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly listType: EpPropFinalized<StringConstructor, "picture" | "text" | "picture-card", unknown, "text", boolean>;
-    readonly httpRequest: EpPropFinalized<(new (...args: any[]) => UploadRequestHandler) | (() => UploadRequestHandler) | {
-        (): UploadRequestHandler;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => UploadRequestHandler) | (() => UploadRequestHandler) | {
-        (): UploadRequestHandler;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, UploadRequestHandler, boolean>;
-    readonly disabled: BooleanConstructor;
-    readonly limit: NumberConstructor;
-}, {
-    /** @description cancel upload request */
-    abort: (file: UploadFile) => void;
-    /** @description upload the file list manually */
-    submit: () => void;
-    /** @description clear the file list  */
-    clearFiles: (states?: UploadStatus[]) => void;
-    /** @description select the file manually */
-    handleStart: (rawFile: UploadRawFile, isEnd: boolean) => void;
-    /** @description remove the file manually */
-    handleRemove: (file: UploadFile | UploadRawFile) => void;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly beforeUpload: EpPropFinalized<(new (...args: any[]) => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | (() => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | {
-        (): (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | (() => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | {
-        (): (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly beforeRemove: {
-        readonly type: PropType<(uploadFile: UploadFile, uploadFiles: UploadFiles) => Awaitable<boolean>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly onRemove: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onChange: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | {
-        (): (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | {
-        (): (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onPreview: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile) => void) | (() => (uploadFile: UploadFile) => void) | {
-        (): (uploadFile: UploadFile) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (uploadFile: UploadFile) => void) | (() => (uploadFile: UploadFile) => void) | {
-        (): (uploadFile: UploadFile) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onSuccess: EpPropFinalized<(new (...args: any[]) => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onProgress: EpPropFinalized<(new (...args: any[]) => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onError: EpPropFinalized<(new (...args: any[]) => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
-        (): (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly onExceed: EpPropFinalized<(new (...args: any[]) => (files: File[], uploadFiles: UploadUserFile[]) => void) | (() => (files: File[], uploadFiles: UploadUserFile[]) => void) | {
-        (): (files: File[], uploadFiles: UploadUserFile[]) => void;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => (files: File[], uploadFiles: UploadUserFile[]) => void) | (() => (files: File[], uploadFiles: UploadUserFile[]) => void) | {
-        (): (files: File[], uploadFiles: UploadUserFile[]) => void;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, () => void, boolean>;
-    readonly crossorigin: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "" | "anonymous" | "use-credentials") | (() => "" | "anonymous" | "use-credentials") | ((new (...args: any[]) => "" | "anonymous" | "use-credentials") | (() => "" | "anonymous" | "use-credentials"))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly action: EpPropFinalized<StringConstructor, unknown, unknown, "#", boolean>;
-    readonly headers: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Record<string, any> | Headers) | (() => Record<string, any> | Headers) | ((new (...args: any[]) => Record<string, any> | Headers) | (() => Record<string, any> | Headers))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly method: EpPropFinalized<StringConstructor, unknown, unknown, "post", boolean>;
-    readonly data: EpPropFinalized<(new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | ((new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)))[], unknown, unknown, () => Mutable<{}>, boolean>;
-    readonly multiple: BooleanConstructor;
-    readonly name: EpPropFinalized<StringConstructor, unknown, unknown, "file", boolean>;
-    readonly drag: BooleanConstructor;
-    readonly dragClickable: BooleanConstructor;
-    readonly withCredentials: BooleanConstructor;
-    readonly showFileList: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly accept: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly fileList: EpPropFinalized<(new (...args: any[]) => UploadUserFile[]) | (() => UploadUserFile[]) | ((new (...args: any[]) => UploadUserFile[]) | (() => UploadUserFile[]))[], unknown, unknown, () => [
-    ], boolean>;
-    readonly autoUpload: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly listType: EpPropFinalized<StringConstructor, "picture" | "text" | "picture-card", unknown, "text", boolean>;
-    readonly httpRequest: EpPropFinalized<(new (...args: any[]) => UploadRequestHandler) | (() => UploadRequestHandler) | {
-        (): UploadRequestHandler;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => UploadRequestHandler) | (() => UploadRequestHandler) | {
-        (): UploadRequestHandler;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, UploadRequestHandler, boolean>;
-    readonly disabled: BooleanConstructor;
-    readonly limit: NumberConstructor;
-}>>, {
-    readonly data: EpPropMergeType<(new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | ((new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)))[], unknown, unknown>;
-    readonly disabled: boolean;
-    readonly drag: boolean;
-    readonly multiple: boolean;
-    readonly name: string;
-    readonly onChange: (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void;
-    readonly onError: (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-    readonly onProgress: (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-    readonly method: string;
-    readonly action: string;
-    readonly accept: string;
-    readonly withCredentials: boolean;
-    readonly showFileList: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly fileList: UploadUserFile[];
-    readonly autoUpload: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly listType: EpPropMergeType<StringConstructor, "picture" | "text" | "picture-card", unknown>;
-    readonly httpRequest: UploadRequestHandler;
-    readonly dragClickable: boolean;
-    readonly beforeUpload: (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>;
-    readonly onRemove: (uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-    readonly onPreview: (uploadFile: UploadFile) => void;
-    readonly onSuccess: (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
-    readonly onExceed: (files: File[], uploadFiles: UploadUserFile[]) => void;
 }>;
 declare const __VLS_component_8: DefineComponent<{
     readonly loop: BooleanConstructor;
@@ -9346,6 +9428,274 @@ declare const __VLS_component_80: DefineComponent<{
         new (): any;
         readonly prototype: any;
     })[], unknown, unknown, () => void, boolean>;
+    readonly beforeRemove: {
+        readonly type: PropType<(uploadFile: UploadFile, uploadFiles: UploadFiles) => Awaitable<boolean>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly onRemove: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onChange: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | {
+        (): (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | {
+        (): (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onPreview: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile) => void) | (() => (uploadFile: UploadFile) => void) | {
+        (): (uploadFile: UploadFile) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (uploadFile: UploadFile) => void) | (() => (uploadFile: UploadFile) => void) | {
+        (): (uploadFile: UploadFile) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onSuccess: EpPropFinalized<(new (...args: any[]) => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onProgress: EpPropFinalized<(new (...args: any[]) => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onError: EpPropFinalized<(new (...args: any[]) => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onExceed: EpPropFinalized<(new (...args: any[]) => (files: File[], uploadFiles: UploadUserFile[]) => void) | (() => (files: File[], uploadFiles: UploadUserFile[]) => void) | {
+        (): (files: File[], uploadFiles: UploadUserFile[]) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (files: File[], uploadFiles: UploadUserFile[]) => void) | (() => (files: File[], uploadFiles: UploadUserFile[]) => void) | {
+        (): (files: File[], uploadFiles: UploadUserFile[]) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly crossorigin: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "" | "anonymous" | "use-credentials") | (() => "" | "anonymous" | "use-credentials") | ((new (...args: any[]) => "" | "anonymous" | "use-credentials") | (() => "" | "anonymous" | "use-credentials"))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly action: EpPropFinalized<StringConstructor, unknown, unknown, "#", boolean>;
+    readonly headers: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Record<string, any> | Headers) | (() => Record<string, any> | Headers) | ((new (...args: any[]) => Record<string, any> | Headers) | (() => Record<string, any> | Headers))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly method: EpPropFinalized<StringConstructor, unknown, unknown, "post", boolean>;
+    readonly data: EpPropFinalized<(new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | ((new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly multiple: BooleanConstructor;
+    readonly name: EpPropFinalized<StringConstructor, unknown, unknown, "file", boolean>;
+    readonly drag: BooleanConstructor;
+    readonly dragClickable: BooleanConstructor;
+    readonly withCredentials: BooleanConstructor;
+    readonly showFileList: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly accept: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly fileList: EpPropFinalized<(new (...args: any[]) => UploadUserFile[]) | (() => UploadUserFile[]) | ((new (...args: any[]) => UploadUserFile[]) | (() => UploadUserFile[]))[], unknown, unknown, () => [
+    ], boolean>;
+    readonly autoUpload: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly listType: EpPropFinalized<StringConstructor, "picture" | "text" | "picture-card", unknown, "text", boolean>;
+    readonly httpRequest: EpPropFinalized<(new (...args: any[]) => UploadRequestHandler) | (() => UploadRequestHandler) | {
+        (): UploadRequestHandler;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => UploadRequestHandler) | (() => UploadRequestHandler) | {
+        (): UploadRequestHandler;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, UploadRequestHandler, boolean>;
+    readonly disabled: BooleanConstructor;
+    readonly limit: NumberConstructor;
+}, {
+    /** @description cancel upload request */
+    abort: (file: UploadFile) => void;
+    /** @description upload the file list manually */
+    submit: () => void;
+    /** @description clear the file list  */
+    clearFiles: (states?: UploadStatus[]) => void;
+    /** @description select the file manually */
+    handleStart: (rawFile: UploadRawFile, isEnd: boolean) => void;
+    /** @description remove the file manually */
+    handleRemove: (file: UploadFile | UploadRawFile) => void;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly beforeUpload: EpPropFinalized<(new (...args: any[]) => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | (() => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | {
+        (): (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | (() => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | {
+        (): (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly beforeRemove: {
+        readonly type: PropType<(uploadFile: UploadFile, uploadFiles: UploadFiles) => Awaitable<boolean>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly onRemove: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onChange: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | {
+        (): (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | (() => (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void) | {
+        (): (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onPreview: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile) => void) | (() => (uploadFile: UploadFile) => void) | {
+        (): (uploadFile: UploadFile) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (uploadFile: UploadFile) => void) | (() => (uploadFile: UploadFile) => void) | {
+        (): (uploadFile: UploadFile) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onSuccess: EpPropFinalized<(new (...args: any[]) => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onProgress: EpPropFinalized<(new (...args: any[]) => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onError: EpPropFinalized<(new (...args: any[]) => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | (() => (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void) | {
+        (): (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly onExceed: EpPropFinalized<(new (...args: any[]) => (files: File[], uploadFiles: UploadUserFile[]) => void) | (() => (files: File[], uploadFiles: UploadUserFile[]) => void) | {
+        (): (files: File[], uploadFiles: UploadUserFile[]) => void;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (files: File[], uploadFiles: UploadUserFile[]) => void) | (() => (files: File[], uploadFiles: UploadUserFile[]) => void) | {
+        (): (files: File[], uploadFiles: UploadUserFile[]) => void;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
+    readonly crossorigin: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "" | "anonymous" | "use-credentials") | (() => "" | "anonymous" | "use-credentials") | ((new (...args: any[]) => "" | "anonymous" | "use-credentials") | (() => "" | "anonymous" | "use-credentials"))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly action: EpPropFinalized<StringConstructor, unknown, unknown, "#", boolean>;
+    readonly headers: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Record<string, any> | Headers) | (() => Record<string, any> | Headers) | ((new (...args: any[]) => Record<string, any> | Headers) | (() => Record<string, any> | Headers))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly method: EpPropFinalized<StringConstructor, unknown, unknown, "post", boolean>;
+    readonly data: EpPropFinalized<(new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | ((new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)))[], unknown, unknown, () => Mutable<{}>, boolean>;
+    readonly multiple: BooleanConstructor;
+    readonly name: EpPropFinalized<StringConstructor, unknown, unknown, "file", boolean>;
+    readonly drag: BooleanConstructor;
+    readonly dragClickable: BooleanConstructor;
+    readonly withCredentials: BooleanConstructor;
+    readonly showFileList: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly accept: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly fileList: EpPropFinalized<(new (...args: any[]) => UploadUserFile[]) | (() => UploadUserFile[]) | ((new (...args: any[]) => UploadUserFile[]) | (() => UploadUserFile[]))[], unknown, unknown, () => [
+    ], boolean>;
+    readonly autoUpload: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly listType: EpPropFinalized<StringConstructor, "picture" | "text" | "picture-card", unknown, "text", boolean>;
+    readonly httpRequest: EpPropFinalized<(new (...args: any[]) => UploadRequestHandler) | (() => UploadRequestHandler) | {
+        (): UploadRequestHandler;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => UploadRequestHandler) | (() => UploadRequestHandler) | {
+        (): UploadRequestHandler;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, UploadRequestHandler, boolean>;
+    readonly disabled: BooleanConstructor;
+    readonly limit: NumberConstructor;
+}>>, {
+    readonly data: EpPropMergeType<(new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | ((new (...args: any[]) => Mutable<Record<string, any>> | Promise<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)) | (() => Awaitable<Mutable<Record<string, any>>> | ((rawFile: UploadRawFile) => Awaitable<UploadData>)))[], unknown, unknown>;
+    readonly disabled: boolean;
+    readonly drag: boolean;
+    readonly multiple: boolean;
+    readonly name: string;
+    readonly onChange: (uploadFile: UploadFile, uploadFiles: UploadFiles, isEnd?: boolean) => void;
+    readonly onError: (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+    readonly onProgress: (evt: UploadProgressEvent, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+    readonly method: string;
+    readonly action: string;
+    readonly accept: string;
+    readonly withCredentials: boolean;
+    readonly showFileList: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly fileList: UploadUserFile[];
+    readonly autoUpload: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly listType: EpPropMergeType<StringConstructor, "picture" | "text" | "picture-card", unknown>;
+    readonly httpRequest: UploadRequestHandler;
+    readonly dragClickable: boolean;
+    readonly beforeUpload: (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>;
+    readonly onRemove: (uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+    readonly onPreview: (uploadFile: UploadFile) => void;
+    readonly onSuccess: (response: any, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
+    readonly onExceed: (files: File[], uploadFiles: UploadUserFile[]) => void;
+}>;
+declare const __VLS_component_81: DefineComponent<{
+    readonly beforeUpload: EpPropFinalized<(new (...args: any[]) => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | (() => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | {
+        (): (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | (() => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | {
+        (): (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, () => void, boolean>;
     readonly onRemove: EpPropFinalized<(new (...args: any[]) => (file: UploadFile | UploadRawFile) => void) | (() => (file: UploadFile | UploadRawFile) => void) | {
         (): (file: UploadFile | UploadRawFile) => void;
         new (): any;
@@ -9553,7 +9903,7 @@ declare const __VLS_component_80: DefineComponent<{
     readonly onExceed: (files: File[], uploadFiles: UploadUserFile[]) => void;
     readonly onStart: (rawFile: UploadRawFile, isEnd: boolean) => void;
 }>;
-declare const __VLS_component_81: DefineComponent<{
+declare const __VLS_component_82: DefineComponent<{
     readonly files: EpPropFinalized<(new (...args: any[]) => UploadFiles) | (() => UploadFiles) | ((new (...args: any[]) => UploadFiles) | (() => UploadFiles))[], unknown, unknown, () => never[], boolean>;
     readonly disabled: BooleanConstructor;
     readonly handlePreview: EpPropFinalized<(new (...args: any[]) => (uploadFile: UploadFile) => void) | (() => (uploadFile: UploadFile) => void) | {
@@ -9601,7 +9951,7 @@ declare const __VLS_component_81: DefineComponent<{
     readonly files: UploadFiles;
     readonly handlePreview: (uploadFile: UploadFile) => void;
 }>;
-declare const __VLS_component_82: DefineComponent<{
+declare const __VLS_component_83: DefineComponent<{
     readonly disabled: BooleanConstructor;
 }, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
     file: (file: File[]) => void;
@@ -9612,7 +9962,7 @@ declare const __VLS_component_82: DefineComponent<{
 }, {
     readonly disabled: boolean;
 }>;
-declare const __VLS_component_83: DefineComponent<{
+declare const __VLS_component_84: DefineComponent<{
     readonly zIndex: EpPropFinalized<NumberConstructor, unknown, unknown, 9, boolean>;
     readonly rotate: EpPropFinalized<NumberConstructor, unknown, unknown, -22, boolean>;
     readonly width: NumberConstructor;
@@ -9691,7 +10041,7 @@ declare const __VLS_component_83: DefineComponent<{
         number
     ];
 }>;
-declare const __VLS_component_84: DefineComponent<{
+declare const __VLS_component_85: DefineComponent<{
     modelValue: BooleanConstructor;
     current: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
     showArrow: BooleanConstructor;
@@ -9810,7 +10160,7 @@ declare const __VLS_component_84: DefineComponent<{
     current: number;
     targetAreaClickable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
 }>;
-declare const __VLS_component_85: DefineComponent<{
+declare const __VLS_component_86: DefineComponent<{
     target: {
         readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement | (() => HTMLElement | null)) | (() => string | HTMLElement | (() => HTMLElement | null) | null) | ((new (...args: any[]) => string | HTMLElement | (() => HTMLElement | null)) | (() => string | HTMLElement | (() => HTMLElement | null) | null))[], unknown, unknown>>;
         readonly required: false;
@@ -9921,7 +10271,7 @@ declare const __VLS_component_85: DefineComponent<{
     showArrow: boolean;
     showClose: EpPropMergeType<BooleanConstructor, unknown, unknown>;
 }>;
-declare const __VLS_component_86: DefineComponent<{
+declare const __VLS_component_87: DefineComponent<{
     container: {
         readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement | Window) | (() => string | HTMLElement | Window | null) | ((new (...args: any[]) => string | HTMLElement | Window) | (() => string | HTMLElement | Window | null))[], unknown, unknown>>;
         readonly required: false;
@@ -9966,14 +10316,14 @@ declare const __VLS_component_86: DefineComponent<{
     bound: number;
     selectScrollTop: boolean;
 }>;
-declare const __VLS_component_87: DefineComponent<{
+declare const __VLS_component_88: DefineComponent<{
     title: StringConstructor;
     href: StringConstructor;
 }, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
     title: StringConstructor;
     href: StringConstructor;
 }>>, {}>;
-declare const __VLS_component_88: DefineComponent<{
+declare const __VLS_component_89: DefineComponent<{
     ariaLabel: StringConstructor;
     direction: EpPropFinalized<(new (...args: any[]) => "horizontal" | "vertical") | (() => "horizontal" | "vertical") | ((new (...args: any[]) => "horizontal" | "vertical") | (() => "horizontal" | "vertical"))[], unknown, unknown, string, boolean>;
     options: EpPropFinalized<(new (...args: any[]) => Option_3[]) | (() => Option_3[]) | ((new (...args: any[]) => Option_3[]) | (() => Option_3[]))[], unknown, unknown, () => never[], boolean>;
@@ -10022,7 +10372,52 @@ declare const __VLS_component_88: DefineComponent<{
     options: Option_3[];
     validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
 }>;
-declare const __VLS_component_89: DefineComponent<{
+declare const __VLS_component_9: DefineComponent<{
+    readonly size: EpPropFinalized<readonly [
+        NumberConstructor,
+        StringConstructor
+    ], "" | "small" | "default" | "large", number, "", boolean>;
+    readonly shape: EpPropFinalized<StringConstructor, "circle" | "square", unknown, "circle", boolean>;
+    readonly icon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly src: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly alt: StringConstructor;
+    readonly srcSet: StringConstructor;
+    readonly fit: EpPropFinalized<(new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty) | ((new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty))[], unknown, unknown, "cover", boolean>;
+}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    error: (evt: Event) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly size: EpPropFinalized<readonly [
+        NumberConstructor,
+        StringConstructor
+    ], "" | "small" | "default" | "large", number, "", boolean>;
+    readonly shape: EpPropFinalized<StringConstructor, "circle" | "square", unknown, "circle", boolean>;
+    readonly icon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly src: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly alt: StringConstructor;
+    readonly srcSet: StringConstructor;
+    readonly fit: EpPropFinalized<(new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty) | ((new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty))[], unknown, unknown, "cover", boolean>;
+}>> & {
+    onError?: ((evt: Event) => any) | undefined;
+}, {
+    readonly size: EpPropMergeType<readonly [
+        NumberConstructor,
+        StringConstructor
+    ], "" | "small" | "default" | "large", number>;
+    readonly shape: EpPropMergeType<StringConstructor, "circle" | "square", unknown>;
+    readonly src: string;
+    readonly fit: EpPropMergeType<(new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty) | ((new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty))[], unknown, unknown>;
+}>;
+declare const __VLS_component_90: DefineComponent<{
     options: EpPropFinalized<(new (...args: any[]) => MentionOption[]) | (() => MentionOption[]) | ((new (...args: any[]) => MentionOption[]) | (() => MentionOption[]))[], unknown, unknown, () => never[], boolean>;
     prefix: EpPropFinalized<(new (...args: any[]) => string | string[]) | (() => string | string[]) | ((new (...args: any[]) => string | string[]) | (() => string | string[]))[], unknown, unknown, string, boolean>;
     split: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
@@ -10570,52 +10965,7 @@ declare const __VLS_component_89: DefineComponent<{
     filterOption: EpPropMergeType<(new (...args: any[]) => false | ((pattern: string, option: MentionOption) => boolean)) | (() => false | ((pattern: string, option: MentionOption) => boolean)) | ((new (...args: any[]) => false | ((pattern: string, option: MentionOption) => boolean)) | (() => false | ((pattern: string, option: MentionOption) => boolean)))[], unknown, unknown>;
     whole: boolean;
 }>;
-declare const __VLS_component_9: DefineComponent<{
-    readonly size: EpPropFinalized<readonly [
-        NumberConstructor,
-        StringConstructor
-    ], "" | "small" | "default" | "large", number, "", boolean>;
-    readonly shape: EpPropFinalized<StringConstructor, "circle" | "square", unknown, "circle", boolean>;
-    readonly icon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly src: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly alt: StringConstructor;
-    readonly srcSet: StringConstructor;
-    readonly fit: EpPropFinalized<(new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty) | ((new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty))[], unknown, unknown, "cover", boolean>;
-}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    error: (evt: Event) => void;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly size: EpPropFinalized<readonly [
-        NumberConstructor,
-        StringConstructor
-    ], "" | "small" | "default" | "large", number, "", boolean>;
-    readonly shape: EpPropFinalized<StringConstructor, "circle" | "square", unknown, "circle", boolean>;
-    readonly icon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly src: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly alt: StringConstructor;
-    readonly srcSet: StringConstructor;
-    readonly fit: EpPropFinalized<(new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty) | ((new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty))[], unknown, unknown, "cover", boolean>;
-}>> & {
-    onError?: ((evt: Event) => any) | undefined;
-}, {
-    readonly size: EpPropMergeType<readonly [
-        NumberConstructor,
-        StringConstructor
-    ], "" | "small" | "default" | "large", number>;
-    readonly shape: EpPropMergeType<StringConstructor, "circle" | "square", unknown>;
-    readonly src: string;
-    readonly fit: EpPropMergeType<(new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty) | ((new (...args: any[]) => "fill" | "contain" | "-moz-initial" | "inherit" | "initial" | "revert" | "unset" | "none" | "cover" | "scale-down") | (() => ObjectFitProperty))[], unknown, unknown>;
-}>;
-declare const __VLS_component_90: DefineComponent<{
+declare const __VLS_component_91: DefineComponent<{
     readonly layout: EpPropFinalized<StringConstructor, "horizontal" | "vertical", unknown, "horizontal", boolean>;
     readonly lazy: BooleanConstructor;
 }, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
@@ -10635,7 +10985,7 @@ declare const __VLS_component_90: DefineComponent<{
     readonly layout: EpPropMergeType<StringConstructor, "horizontal" | "vertical", unknown>;
     readonly lazy: boolean;
 }>;
-declare const __VLS_component_91: DefineComponent<{
+declare const __VLS_component_92: DefineComponent<{
     readonly min: {
         readonly type: PropType<EpPropMergeType<readonly [
             StringConstructor,
@@ -10703,7 +11053,7 @@ declare const __VLS_component_91: DefineComponent<{
     readonly resizable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly collapsible: boolean;
 }>;
-declare const __VLS_component_92: DefineComponent<{
+declare const __VLS_component_93: DefineComponent<{
     readonly customClass: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly center: EpPropFinalized<BooleanConstructor, unknown, unknown, false, boolean>;
     readonly alert: EpPropFinalized<BooleanConstructor, unknown, unknown, false, boolean>;
@@ -10818,7 +11168,7 @@ declare const __VLS_component_92: DefineComponent<{
     readonly repeatNum: number;
     readonly onLabelClick: Function;
 }>;
-declare const __VLS_component_93: DefineComponent<{
+declare const __VLS_component_94: DefineComponent<{
     readonly customClass: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
     readonly dangerouslyUseHTMLString: BooleanConstructor;
     readonly duration: EpPropFinalized<NumberConstructor, unknown, unknown, 4500, boolean>;
@@ -10947,7 +11297,7 @@ declare const __VLS_component_93: DefineComponent<{
     readonly dangerouslyUseHTMLString: boolean;
     readonly onLabelClick: Function;
 }>;
-declare const __VLS_component_94: DefineComponent<{
+declare const __VLS_component_95: DefineComponent<{
     readonly trigger: EpPropFinalized<(new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>) | ((new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>))[], unknown, unknown, "hover", boolean>;
     readonly triggerKeys: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => string[], boolean>;
     readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], unknown, unknown, "bottom", boolean>;
@@ -11353,6 +11703,23 @@ declare function __VLS_template_15(): {
     default?(_: {}): any;
 };
 declare function __VLS_template_16(): {
+    default?(_: {}): any;
+};
+declare function __VLS_template_17(): {
+    default?(_: {
+        label: any;
+        value: any;
+        option: any;
+        visible: boolean;
+        disabled: boolean;
+    }): any;
+    prefix?(_: {}): any;
+    header?(_: {}): any;
+    footer?(_: {}): any;
+    empty?(_: {}): any;
+    loading?(_: {}): any;
+};
+declare function __VLS_template_18(): {
     header?(_: {
         date: string;
     }): any;
@@ -11373,7 +11740,7 @@ declare function __VLS_template_16(): {
         };
     }): any;
 };
-declare function __VLS_template_17(): {
+declare function __VLS_template_19(): {
     "date-cell"?(_: {
         data: {
             isSelected: boolean;
@@ -11383,28 +11750,28 @@ declare function __VLS_template_17(): {
         };
     }): any;
 };
-declare function __VLS_template_18(): {
-    header?(_: {}): any;
-    default?(_: {}): any;
-    footer?(_: {}): any;
-};
-declare function __VLS_template_19(): {
-    default?(_: {}): any;
-};
 declare function __VLS_template_2(): {
     title?(_: {}): any;
     default?(_: {}): any;
 };
 declare function __VLS_template_20(): {
+    header?(_: {}): any;
     default?(_: {}): any;
+    footer?(_: {}): any;
 };
 declare function __VLS_template_21(): {
-    empty?(_: {}): any;
+    default?(_: {}): any;
 };
 declare function __VLS_template_22(): {
-    empty?(_: {}): any;
+    default?(_: {}): any;
 };
 declare function __VLS_template_23(): {
+    empty?(_: {}): any;
+};
+declare function __VLS_template_24(): {
+    empty?(_: {}): any;
+};
+declare function __VLS_template_25(): {
     prefix?(_: {}): any;
     tag?(_: {
         data: {
@@ -11544,12 +11911,6 @@ declare function __VLS_template_23(): {
     }): any;
     footer?(_: {}): any;
 };
-declare function __VLS_template_24(): {
-    default?(_: {}): any;
-};
-declare function __VLS_template_25(): {
-    default?(_: {}): any;
-};
 declare function __VLS_template_26(): {
     default?(_: {}): any;
 };
@@ -11575,18 +11936,18 @@ declare function __VLS_template_3(): {
     append?(_: {}): any;
 };
 declare function __VLS_template_30(): {
-    title?(_: {
-        isActive: boolean | undefined;
-    }): any;
-    icon?(_: {
-        isActive: boolean | undefined;
-    }): any;
     default?(_: {}): any;
 };
 declare function __VLS_template_31(): {
     default?(_: {}): any;
 };
 declare function __VLS_template_32(): {
+    title?(_: {
+        isActive: boolean | undefined;
+    }): any;
+    icon?(_: {
+        isActive: boolean | undefined;
+    }): any;
     default?(_: {}): any;
 };
 declare function __VLS_template_33(): {
@@ -11601,26 +11962,19 @@ declare function __VLS_template_35(): {
 declare function __VLS_template_36(): {
     default?(_: {}): any;
 };
-declare function __VLS_template_37(): Partial<Record<NonNullable<string | number>, (_: {}) => any>>;
-declare function __VLS_template_38(): {
-    title?(_: {}): any;
-    extra?(_: {}): any;
-};
-declare function __VLS_template_39(): {
-    header?(_: {
-        close: () => void;
-        titleId: string;
-        titleClass: string;
-    }): any;
-    title?(_: {}): any;
+declare function __VLS_template_37(): {
     default?(_: {}): any;
-    footer?(_: {}): any;
 };
+declare function __VLS_template_38(): {
+    default?(_: {}): any;
+};
+declare function __VLS_template_39(): Partial<Record<NonNullable<string | number>, (_: {}) => any>>;
 declare function __VLS_template_4(): {
     default?(_: {}): any;
 };
 declare function __VLS_template_40(): {
-    default?(_: {}): any;
+    title?(_: {}): any;
+    extra?(_: {}): any;
 };
 declare function __VLS_template_41(): {
     header?(_: {
@@ -11633,14 +11987,27 @@ declare function __VLS_template_41(): {
     footer?(_: {}): any;
 };
 declare function __VLS_template_42(): {
+    default?(_: {}): any;
+};
+declare function __VLS_template_43(): {
+    header?(_: {
+        close: () => void;
+        titleId: string;
+        titleClass: string;
+    }): any;
+    title?(_: {}): any;
+    default?(_: {}): any;
+    footer?(_: {}): any;
+};
+declare function __VLS_template_44(): {
     image?(_: {}): any;
     description?(_: {}): any;
     default?(_: {}): any;
 };
-declare function __VLS_template_43(): {
+declare function __VLS_template_45(): {
     default?(_: {}): any;
 };
-declare function __VLS_template_44(): {
+declare function __VLS_template_46(): {
     label?(_: {
         label: string;
     }): any;
@@ -11649,10 +12016,10 @@ declare function __VLS_template_44(): {
         error: string;
     }): any;
 };
-declare function __VLS_template_45(): {
+declare function __VLS_template_47(): {
     default?(_: {}): any;
 };
-declare function __VLS_template_46(): {
+declare function __VLS_template_48(): {
     error?(_: {}): any;
     placeholder?(_: {}): any;
     viewer?(_: {}): any;
@@ -11673,7 +12040,7 @@ declare function __VLS_template_46(): {
         src: string;
     }): any;
 };
-declare function __VLS_template_47(): {
+declare function __VLS_template_49(): {
     progress?(_: {
         activeIndex: number;
         total: number;
@@ -11692,7 +12059,10 @@ declare function __VLS_template_47(): {
     }): any;
     default?(_: {}): any;
 };
-declare function __VLS_template_48(): {
+declare function __VLS_template_5(): {
+    default?(_: {}): any;
+};
+declare function __VLS_template_50(): {
     option?(_: {
         item: Record<string, any>;
         selected: boolean;
@@ -11702,16 +12072,13 @@ declare function __VLS_template_48(): {
     prefix?(_: {}): any;
     suffix?(_: {}): any;
 };
-declare function __VLS_template_49(): {
+declare function __VLS_template_51(): {
     "decrease-icon"?(_: {}): any;
     "increase-icon"?(_: {}): any;
     prefix?(_: {}): any;
     suffix?(_: {}): any;
 };
-declare function __VLS_template_5(): {
-    default?(_: {}): any;
-};
-declare function __VLS_template_50(): {
+declare function __VLS_template_52(): {
     prefix?(_: {}): any;
     tag?(_: {
         value: string;
@@ -11723,21 +12090,21 @@ declare function __VLS_template_50(): {
     }): any;
     suffix?(_: {}): any;
 };
-declare function __VLS_template_51(): {
+declare function __VLS_template_53(): {
     default?(_: {}): any;
     icon?(_: {}): any;
 };
-declare function __VLS_template_52(): {
-    title?(_: {}): any;
-    title?(_: {}): any;
-    default?(_: {}): any;
-    default?(_: {}): any;
-};
-declare function __VLS_template_53(): {
-    title?(_: {}): any;
-    default?(_: {}): any;
-};
 declare function __VLS_template_54(): {
+    title?(_: {}): any;
+    title?(_: {}): any;
+    default?(_: {}): any;
+    default?(_: {}): any;
+};
+declare function __VLS_template_55(): {
+    title?(_: {}): any;
+    default?(_: {}): any;
+};
+declare function __VLS_template_56(): {
     breadcrumb?(_: {}): any;
     icon?(_: {}): any;
     title?(_: {}): any;
@@ -11745,29 +12112,23 @@ declare function __VLS_template_54(): {
     extra?(_: {}): any;
     default?(_: {}): any;
 };
-declare function __VLS_template_55(): {
+declare function __VLS_template_57(): {
     actions?(_: {
         confirm: (e: MouseEvent) => void;
         cancel: (e: MouseEvent) => void;
     }): any;
     reference?(_: {}): any;
 };
-declare function __VLS_template_56(): {
-    default?(_: {}): any;
-};
-declare function __VLS_template_57(): {
-    default?(_: {
-        percentage: number;
-    }): any;
-    default?(_: {
-        percentage: number;
-    }): any;
-};
 declare function __VLS_template_58(): {
     default?(_: {}): any;
 };
 declare function __VLS_template_59(): {
-    default?(_: {}): any;
+    default?(_: {
+        percentage: number;
+    }): any;
+    default?(_: {
+        percentage: number;
+    }): any;
 };
 declare function __VLS_template_6(): {
     default?(_: {}): any;
@@ -11776,18 +12137,21 @@ declare function __VLS_template_60(): {
     default?(_: {}): any;
 };
 declare function __VLS_template_61(): {
-    icon?(_: {}): any;
-    title?(_: {}): any;
-    "sub-title"?(_: {}): any;
-    extra?(_: {}): any;
+    default?(_: {}): any;
 };
 declare function __VLS_template_62(): {
     default?(_: {}): any;
 };
 declare function __VLS_template_63(): {
-    default?(_: {}): any;
+    icon?(_: {}): any;
+    title?(_: {}): any;
+    "sub-title"?(_: {}): any;
+    extra?(_: {}): any;
 };
 declare function __VLS_template_64(): {
+    default?(_: {}): any;
+};
+declare function __VLS_template_65(): {
     template?(_: {
         key: number;
     }): any;
@@ -11795,24 +12159,28 @@ declare function __VLS_template_64(): {
         [x: string]: unknown;
     }): any;
 };
-declare function __VLS_template_65(): {
+declare function __VLS_template_66(): {
     title?(_: {}): any;
     prefix?(_: {}): any;
     suffix?(_: {}): any;
 };
-declare function __VLS_template_66(): {
+declare function __VLS_template_67(): {
     default?(_: {}): any;
 };
-declare function __VLS_template_67(): {
+declare function __VLS_template_68(): {
     icon?(_: {}): any;
     title?(_: {}): any;
     description?(_: {}): any;
 };
-declare function __VLS_template_68(): {
+declare function __VLS_template_69(): {
     "active-action"?(_: {}): any;
     "inactive-action"?(_: {}): any;
 };
-declare function __VLS_template_69(): {
+declare function __VLS_template_7(): {
+    default?(_: {}): any;
+    content?(_: {}): any;
+};
+declare function __VLS_template_70(): {
     editor?(_: {
         modelValue: any;
         value: any;
@@ -11832,24 +12200,20 @@ declare function __VLS_template_69(): {
         submitEditing: (value?: any) => void;
     }): any;
 };
-declare function __VLS_template_7(): {
-    default?(_: {}): any;
-    content?(_: {}): any;
-};
-declare function __VLS_template_70(): {
-    default?(_: {}): any;
-};
 declare function __VLS_template_71(): {
     default?(_: {}): any;
 };
 declare function __VLS_template_72(): {
     default?(_: {}): any;
-    default?(_: {}): any;
 };
 declare function __VLS_template_73(): {
     default?(_: {}): any;
+    default?(_: {}): any;
 };
 declare function __VLS_template_74(): {
+    default?(_: {}): any;
+};
+declare function __VLS_template_75(): {
     open?(_: {}): any;
     "range-separator"?(_: {}): any;
     default?(_: {
@@ -11881,24 +12245,36 @@ declare function __VLS_template_74(): {
         onPick: any;
     }): any;
 };
-declare function __VLS_template_75(): {
+declare function __VLS_template_76(): {
     dot?(_: {}): any;
     default?(_: {}): any;
 };
-declare function __VLS_template_76(): {
+declare function __VLS_template_77(): {
     empty?(_: {}): any;
     default?(_: {}): any;
 };
-declare function __VLS_template_77(): {
+declare function __VLS_template_78(): {
     "left-empty"?(_: {}): any;
     "left-footer"?(_: {}): any;
     "right-empty"?(_: {}): any;
     "right-footer"?(_: {}): any;
 };
-declare function __VLS_template_78(): {
+declare function __VLS_template_79(): {
     empty?(_: {}): any;
 };
-declare function __VLS_template_79(): {
+declare function __VLS_template_8(): {
+    prepend?(_: {}): any;
+    append?(_: {}): any;
+    prefix?(_: {}): any;
+    suffix?(_: {}): any;
+    header?(_: {}): any;
+    loading?(_: {}): any;
+    default?(_: {
+        item: Record<string, any>;
+    }): any;
+    footer?(_: {}): any;
+};
+declare function __VLS_template_80(): {
     file?(_: {
         file: UploadFile;
         index: number;
@@ -11914,77 +12290,65 @@ declare function __VLS_template_79(): {
     default?(_: {}): any;
     tip?(_: {}): any;
 };
-declare function __VLS_template_8(): {
-    prepend?(_: {}): any;
-    append?(_: {}): any;
-    prefix?(_: {}): any;
-    suffix?(_: {}): any;
-    header?(_: {}): any;
-    loading?(_: {}): any;
-    default?(_: {
-        item: Record<string, any>;
-    }): any;
-    footer?(_: {}): any;
-};
-declare function __VLS_template_80(): {
-    default?(_: {}): any;
-    default?(_: {}): any;
-};
 declare function __VLS_template_81(): {
+    default?(_: {}): any;
+    default?(_: {}): any;
+};
+declare function __VLS_template_82(): {
     default?(_: {
         file: UploadFile;
         index: number;
     }): any;
     append?(_: {}): any;
 };
-declare function __VLS_template_82(): {
-    default?(_: {}): any;
-};
 declare function __VLS_template_83(): {
     default?(_: {}): any;
 };
 declare function __VLS_template_84(): {
+    default?(_: {}): any;
+};
+declare function __VLS_template_85(): {
     default?(_: {}): any;
     indicators?(_: {
         current: number;
         total: number;
     }): any;
 };
-declare function __VLS_template_85(): {
-    header?(_: {}): any;
-    default?(_: {}): any;
-};
 declare function __VLS_template_86(): {
+    header?(_: {}): any;
     default?(_: {}): any;
 };
 declare function __VLS_template_87(): {
     default?(_: {}): any;
-    "sub-link"?(_: {}): any;
 };
 declare function __VLS_template_88(): {
+    default?(_: {}): any;
+    "sub-link"?(_: {}): any;
+};
+declare function __VLS_template_89(): {
     default?(_: {
         item: any;
     }): any;
 };
-declare function __VLS_template_89(): Partial<Record<NonNullable<string | number>, (_: any) => any>> & Partial<Record<NonNullable<string | number>, (_: any) => any>>;
 declare function __VLS_template_9(): {
     default?(_: {}): any;
 };
-declare function __VLS_template_90(): {
-    default?(_: {}): any;
-};
+declare function __VLS_template_90(): Partial<Record<NonNullable<string | number>, (_: any) => any>> & Partial<Record<NonNullable<string | number>, (_: any) => any>>;
 declare function __VLS_template_91(): {
     default?(_: {}): any;
-    "start-collapsible"?(_: {}): any;
-    "end-collapsible"?(_: {}): any;
 };
 declare function __VLS_template_92(): {
     default?(_: {}): any;
+    "start-collapsible"?(_: {}): any;
+    "end-collapsible"?(_: {}): any;
 };
 declare function __VLS_template_93(): {
     default?(_: {}): any;
 };
 declare function __VLS_template_94(): {
+    default?(_: {}): any;
+};
+declare function __VLS_template_95(): {
     reference?(_: {}): any;
     default?(_: {}): any;
 };
@@ -12458,6 +12822,11 @@ declare type __VLS_WithTemplateSlots_94<T, S> = T & {
         $slots: S;
     };
 };
+declare type __VLS_WithTemplateSlots_95<T, S> = T & {
+    new (): {
+        $slots: S;
+    };
+};
 export declare type Action = "confirm" | "close" | "cancel";
 declare type ActiveEditableCell<T extends DefaultRow> = Nullable<{
     row: T;
@@ -12518,7 +12887,7 @@ export declare const anchorEmits: {
     change: (href: string) => boolean;
     click: (e: MouseEvent, href?: string) => boolean;
 };
-export declare type AnchorInstance = InstanceType<typeof _default_109> & unknown;
+export declare type AnchorInstance = InstanceType<typeof _default_110> & unknown;
 export declare type AnchorProps = ExtractPropTypes<typeof anchorProps>;
 export declare const anchorProps: {
     container: {
@@ -12566,7 +12935,7 @@ export declare type ArrowMiddlewareProps = {
     arrowRef: Ref<HTMLElement | null | undefined>;
     padding?: number | SideObject_2;
 };
-export declare type AsideInstance = InstanceType<typeof _default_35> & unknown;
+export declare type AsideInstance = InstanceType<typeof _default_38> & unknown;
 export declare type AutocompleteData = Record<string, any>[];
 export declare type AutocompleteEmits = typeof autocompleteEmits;
 export declare const autocompleteEmits: {
@@ -13091,6 +13460,165 @@ export declare const buttonProps: {
     readonly tag: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, "button", boolean>;
 };
 export declare type ButtonPropsPublic = __ExtractPublicPropTypes<typeof buttonProps>;
+export declare type ButtonSelectEmits = typeof buttonSelectEmits;
+export declare const buttonSelectEmits: Pick<{
+    "update:modelValue": (val: SelectProps["modelValue"]) => boolean;
+    change: (val: SelectProps["modelValue"]) => boolean;
+    "option-select": (option: SelectOptionProxy, val: SelectProps["modelValue"]) => boolean;
+    "select-all": (val: SelectProps["modelValue"]) => boolean;
+    "popup-scroll": ({ scrollTop, scrollLeft, }: {
+        scrollTop: number;
+        scrollLeft: number;
+    }) => boolean;
+    "remove-tag": (val: unknown) => boolean;
+    "visible-change": (visible: boolean) => boolean;
+    focus: (evt: FocusEvent) => boolean;
+    blur: (evt: FocusEvent) => boolean;
+    clear: () => boolean;
+}, "focus" | "update:modelValue" | "change" | "blur" | "option-select" | "visible-change" | "popup-scroll">;
+export declare type ButtonSelectInstance = InstanceType<typeof _default_16> & unknown;
+export declare type ButtonSelectProps = ExtractPropTypes<typeof buttonSelectProps>;
+export declare const buttonSelectProps: {
+    modelValue: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Record<string, any>) | (() => ButtonSelectValue) | ((new (...args: any[]) => string | number | boolean | Record<string, any>) | (() => ButtonSelectValue))[], unknown, unknown, undefined, boolean>;
+    prefix: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    fitInputWidth: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    disabled: BooleanConstructor;
+    tabindex: EpPropFinalized<(NumberConstructor | StringConstructor)[], unknown, unknown, number, boolean>;
+    offset: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    multiple: BooleanConstructor;
+    id: StringConstructor;
+    props: EpPropFinalized<(new (...args: any[]) => Props_2) | (() => Props_2) | ((new (...args: any[]) => Props_2) | (() => Props_2))[], unknown, unknown, () => Required<Props_2>, boolean>;
+    name: StringConstructor;
+    loading: BooleanConstructor;
+    placeholder: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], Placement, unknown, string, boolean>;
+    options: {
+        readonly type: PropType<Record<string, any>[]>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    effect: EpPropFinalized<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown, string, boolean>;
+    ariaLabel: StringConstructor;
+    valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
+    emptyValues: ArrayConstructor;
+    labelSuffix: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    fallbackPlacements: EpPropFinalized<(new (...args: any[]) => Placement[]) | (() => Placement[]) | ((new (...args: any[]) => Placement[]) | (() => Placement[]))[], unknown, unknown, string[], boolean>;
+    popperOptions: EpPropFinalized<(new (...args: any[]) => Partial<Options>) | (() => Partial<Options>) | ((new (...args: any[]) => Partial<Options>) | (() => Partial<Options>))[], unknown, unknown, () => Partial<Options>, boolean>;
+    popperClass: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    appendTo: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    showArrow: BooleanConstructor;
+    inputType: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    autocomplete: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    floatLabel: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    clearable: BooleanConstructor;
+    clearIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    suffixIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    expand: BooleanConstructor;
+    valueKey: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    debounce: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    filterMethod: {
+        readonly type: PropType<(query: string) => void>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    filterable: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    haveAll: {
+        readonly type: PropType<string>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    maxCollapseTags: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    showOptionTooltip: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    beforeChange: {
+        readonly type: PropType<(value: OptionValue | OptionValue[] | null | undefined, oldValue: OptionValue | OptionValue[] | null | undefined) => Awaitable<boolean>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    multipleLimit: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    selectAllExcludedValues: EpPropFinalized<(new (...args: any[]) => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | ((new (...args: any[]) => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]) | (() => EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[]))[], unknown, unknown, () => never[], boolean>;
+    showSelectAll: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    remoteMethod: {
+        readonly type: PropType<(query: string) => void>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    reserveKeyword: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
+    tagType: {
+        default: string;
+        type: PropType<EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>>;
+        required: false;
+        validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    tagEffect: {
+        default: string;
+        type: PropType<EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>>;
+        required: false;
+        validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    allowCreate: BooleanConstructor;
+    automaticDropdown: BooleanConstructor;
+    collapseTags: BooleanConstructor;
+    collapseTagsTooltip: BooleanConstructor;
+    defaultFirstOption: BooleanConstructor;
+    loadingText: StringConstructor;
+    noDataText: StringConstructor;
+    noMatchText: StringConstructor;
+    remote: BooleanConstructor;
+    addItem: BooleanConstructor;
+    filterMaxLength: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
+    addShowTip: StringConstructor;
+    optionWidth: EpPropFinalized<(NumberConstructor | StringConstructor)[], unknown, unknown, undefined, boolean>;
+    remoteShowSuffix: BooleanConstructor;
+};
+export declare type ButtonSelectPropsPublic = __ExtractPublicPropTypes<typeof buttonSelectProps>;
+export declare type ButtonSelectValue = Exclude<SelectProps["modelValue"], unknown[]>;
 export declare type ButtonType = ButtonProps["type"];
 export declare const buttonTypes: readonly [
     "default",
@@ -13112,7 +13640,7 @@ export declare const calendarEmits: {
     "update:modelValue": (value: Date) => boolean;
     input: (value: Date) => boolean;
 };
-export declare type CalendarInstance = InstanceType<typeof _default_16> & unknown;
+export declare type CalendarInstance = InstanceType<typeof _default_19> & unknown;
 export declare type CalendarProps = ExtractPropTypes<typeof calendarProps>;
 export declare const calendarProps: {
     readonly modelValue: {
@@ -13137,7 +13665,7 @@ export declare interface CardConfigContext {
     shadow?: string;
 }
 export declare const cardContextKey: InjectionKey<CardConfigContext>;
-export declare type CardInstance = InstanceType<typeof _default_18> & unknown;
+export declare type CardInstance = InstanceType<typeof _default_21> & unknown;
 export declare type CardProps = ExtractPropTypes<typeof cardProps>;
 export declare const cardProps: {
     readonly header: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
@@ -13172,7 +13700,7 @@ export declare const carouselEmits: {
      */
     change: (current: number, prev: number) => boolean;
 };
-export declare type CarouselInstance = InstanceType<typeof _default_19> & unknown;
+export declare type CarouselInstance = InstanceType<typeof _default_22> & unknown;
 export declare type CarouselItemContext = {
     props: CarouselItemProps;
     states: CarouselItemStates;
@@ -13180,7 +13708,7 @@ export declare type CarouselItemContext = {
     getVnode: () => VNode;
     translateItem: (index: number, activeIndex: number, oldIndex?: number) => void;
 };
-export declare type CarouselItemInstance = InstanceType<typeof _default_20> & unknown;
+export declare type CarouselItemInstance = InstanceType<typeof _default_23> & unknown;
 export declare type CarouselItemProps = ExtractPropTypes<typeof carouselItemProps>;
 export declare const carouselItemProps: {
     readonly name: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
@@ -13229,8 +13757,8 @@ export declare const cascaderEmits: {
     expandChange: (val: CascaderValue) => boolean;
     removeTag: (val: CascaderNode["valueByOption"]) => boolean;
 };
-export declare type CascaderInstance = InstanceType<typeof _default_21> & unknown;
-export declare type CascaderMenuInstance = InstanceType<typeof _default_23> & unknown;
+export declare type CascaderInstance = InstanceType<typeof _default_24> & unknown;
+export declare type CascaderMenuInstance = InstanceType<typeof _default_26> & unknown;
 export declare class CascaderNode {
     readonly data: CascaderOption;
     readonly config: CascaderConfig;
@@ -13293,7 +13821,7 @@ export declare const cascaderPanelEmits: {
     close: () => boolean;
     "expand-change": (value: CascaderNodePathValue) => CascaderNodePathValue;
 };
-export declare type CascaderPanelInstance = InstanceType<typeof _default_22> & unknown;
+export declare type CascaderPanelInstance = InstanceType<typeof _default_25> & unknown;
 export declare const cascaderPanelProps: {
     border: EpPropFinalized<BooleanConstructor, unknown, unknown, boolean, boolean>;
     renderLabel: {
@@ -13557,7 +14085,7 @@ export declare const checkboxGroupEmits: {
     "update:modelValue": (val: CheckboxGroupValueType) => boolean;
     change: (val: CheckboxValueType[]) => boolean;
 };
-export declare type CheckboxGroupInstance = InstanceType<typeof _default_27> & unknown;
+export declare type CheckboxGroupInstance = InstanceType<typeof _default_30> & unknown;
 export declare type CheckboxGroupProps = ExtractPropTypes<typeof checkboxGroupProps>;
 export declare const checkboxGroupProps: {
     readonly ariaLabel: StringConstructor;
@@ -13586,7 +14114,7 @@ export declare const checkboxGroupProps: {
 };
 export declare type CheckboxGroupPropsPublic = __ExtractPublicPropTypes<typeof checkboxGroupProps>;
 export declare type CheckboxGroupValueType = Exclude<CheckboxValueType, boolean>[];
-export declare type CheckboxInstance = InstanceType<typeof _default_25> & unknown;
+export declare type CheckboxInstance = InstanceType<typeof _default_28> & unknown;
 export declare type CheckboxOption = CheckboxPropsPublic & Record<string, any>;
 declare type CheckboxOptionProps = {
     value?: string;
@@ -13721,7 +14249,7 @@ export declare const checkTagEmits: {
     "update:checked": (value: boolean) => boolean;
     change: (value: boolean) => boolean;
 };
-export declare type CheckTagInstance = InstanceType<typeof _default_24> & unknown;
+export declare type CheckTagInstance = InstanceType<typeof _default_27> & unknown;
 export declare type CheckTagProps = ExtractPropTypes<typeof checkTagProps>;
 export declare const checkTagProps: {
     readonly checked: BooleanConstructor;
@@ -13750,7 +14278,7 @@ declare function clickHandler(): void;
 export declare const ClickOutside: ObjectDirective;
 declare function close_2(): void;
 declare function close_3(): void;
-export declare type ColInstance = InstanceType<typeof _default_28> & unknown;
+export declare type ColInstance = InstanceType<typeof _default_31> & unknown;
 export declare type CollapseActiveName = string | number;
 export declare interface CollapseContext {
     activeNames: Ref<CollapseActiveName[]>;
@@ -13763,8 +14291,8 @@ export declare const collapseEmits: {
     change: (value: CollapseModelValue) => value is string | number | CollapseActiveName[];
 };
 export declare type CollapseIconPositionType = "left" | "right";
-export declare type CollapseInstance = InstanceType<typeof _default_29> & unknown;
-export declare type CollapseItemInstance = InstanceType<typeof _default_30> & unknown;
+export declare type CollapseInstance = InstanceType<typeof _default_32> & unknown;
+export declare type CollapseItemInstance = InstanceType<typeof _default_33> & unknown;
 export declare type CollapseItemProps = ExtractPropTypes<typeof collapseItemProps>;
 export declare const collapseItemProps: {
     readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
@@ -13828,7 +14356,7 @@ export declare const colorPickerEmits: {
     focus: (evt: FocusEvent) => boolean;
     blur: (evt: FocusEvent) => boolean;
 };
-export declare type ColorPickerInstance = InstanceType<typeof _default_32> & unknown;
+export declare type ColorPickerInstance = InstanceType<typeof _default_35> & unknown;
 export declare type ColorPickerProps = ExtractPropTypes<typeof colorPickerProps>;
 export declare const colorPickerProps: {
     readonly ariaLabel: StringConstructor;
@@ -14074,7 +14602,7 @@ declare type ColumnTriggerState = Omit<ColumnInsertParams<any>, "event"> & {
     left: number;
 };
 declare type ColumnWidth = number | string;
-export declare const CommonPicker: __VLS_WithTemplateSlots_74<typeof __VLS_component_74, ReturnType<typeof __VLS_template_74>>;
+export declare const CommonPicker: __VLS_WithTemplateSlots_75<typeof __VLS_component_75, ReturnType<typeof __VLS_template_75>>;
 declare type CommonPickerContext = ReturnType<typeof useCommonPicker>;
 declare type CommonPickerEmits = (event: "update:modelValue" | "calendar-change" | "panel-change", ...args: any[]) => void;
 declare interface CommonPickerProps {
@@ -14418,13 +14946,13 @@ export declare const configProviderProps: {
     readonly namespace: EpPropFinalized<StringConstructor, unknown, unknown, "el", boolean>;
 };
 export declare type ConfigProviderPropsPublic = __ExtractPublicPropTypes<typeof configProviderProps>;
-export declare type ContainerInstance = InstanceType<typeof _default_34> & unknown;
+export declare type ContainerInstance = InstanceType<typeof _default_37> & unknown;
 export declare type CountdownEmits = typeof countdownEmits;
 export declare const countdownEmits: {
     finish: () => boolean;
     change: (value: number) => boolean;
 };
-export declare type CountdownInstance = InstanceType<typeof _default_39> & unknown;
+export declare type CountdownInstance = InstanceType<typeof _default_42> & unknown;
 export declare type CountdownProps = ExtractPropTypes<typeof countdownProps>;
 export declare const countdownProps: {
     readonly format: EpPropFinalized<StringConstructor, unknown, unknown, "HH:mm:ss", boolean>;
@@ -14896,7 +15424,7 @@ export declare const datePickTypes: readonly [
     "monthrange",
     "yearrange"
 ];
-export declare type DateTableInstance = InstanceType<typeof _default_17> & unknown;
+export declare type DateTableInstance = InstanceType<typeof _default_20> & unknown;
 export { dayjs };
 export declare type DayOrDays = SingleOrRange<Dayjs>;
 export declare const dayOrDaysToDate: (dayOrDays: DayOrDays) => DateOrDates;
@@ -14906,1084 +15434,70 @@ declare const _default: {
 };
 export default _default;
 declare const _default_10: __VLS_WithTemplateSlots_10<typeof __VLS_component_10, ReturnType<typeof __VLS_template_10>>;
-declare const _default_100: DefineComponent<any, () => VNode<RendererNode, RendererElement, {
-    [key: string]: any;
-}>, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<any>, {} | {
-    [x: string]: any;
-}>;
-declare const _default_101: __VLS_WithTemplateSlots_78<typeof __VLS_component_78, ReturnType<typeof __VLS_template_78>>;
-declare const _default_102: __VLS_WithTemplateSlots_79<typeof __VLS_component_79, ReturnType<typeof __VLS_template_79>>;
-declare const _default_103: __VLS_WithTemplateSlots_80<typeof __VLS_component_80, ReturnType<typeof __VLS_template_80>>;
-declare const _default_104: __VLS_WithTemplateSlots_81<typeof __VLS_component_81, ReturnType<typeof __VLS_template_81>>;
-declare const _default_105: __VLS_WithTemplateSlots_82<typeof __VLS_component_82, ReturnType<typeof __VLS_template_82>>;
-declare const _default_106: __VLS_WithTemplateSlots_83<typeof __VLS_component_83, ReturnType<typeof __VLS_template_83>>;
-declare const _default_107: __VLS_WithTemplateSlots_84<typeof __VLS_component_84, ReturnType<typeof __VLS_template_84>>;
-declare const _default_108: __VLS_WithTemplateSlots_85<typeof __VLS_component_85, ReturnType<typeof __VLS_template_85>>;
-declare const _default_109: __VLS_WithTemplateSlots_86<typeof __VLS_component_86, ReturnType<typeof __VLS_template_86>>;
-declare const _default_11: __VLS_WithTemplateSlots_11<typeof __VLS_component_11, ReturnType<typeof __VLS_template_11>>;
-declare const _default_110: __VLS_WithTemplateSlots_87<typeof __VLS_component_87, ReturnType<typeof __VLS_template_87>>;
-declare const _default_111: __VLS_WithTemplateSlots_88<typeof __VLS_component_88, ReturnType<typeof __VLS_template_88>>;
-declare const _default_112: __VLS_WithTemplateSlots_89<typeof __VLS_component_89, ReturnType<typeof __VLS_template_89>>;
-declare const _default_113: __VLS_WithTemplateSlots_90<typeof __VLS_component_90, ReturnType<typeof __VLS_template_90>>;
-declare const _default_114: __VLS_WithTemplateSlots_91<typeof __VLS_component_91, ReturnType<typeof __VLS_template_91>>;
-declare const _default_115: __VLS_WithTemplateSlots_92<typeof __VLS_component_92, ReturnType<typeof __VLS_template_92>>;
-declare const _default_116: __VLS_WithTemplateSlots_93<typeof __VLS_component_93, ReturnType<typeof __VLS_template_93>>;
-declare const _default_117: ObjectDirective;
-declare const _default_118: __VLS_WithTemplateSlots_94<typeof __VLS_component_94, ReturnType<typeof __VLS_template_94>>;
-declare const _default_12: __VLS_WithTemplateSlots_12<typeof __VLS_component_12, ReturnType<typeof __VLS_template_12>>;
-declare const _default_13: __VLS_WithTemplateSlots_13<typeof __VLS_component_13, ReturnType<typeof __VLS_template_13>>;
-declare const _default_14: __VLS_WithTemplateSlots_14<typeof __VLS_component_14, ReturnType<typeof __VLS_template_14>>;
-declare const _default_15: __VLS_WithTemplateSlots_15<typeof __VLS_component_15, ReturnType<typeof __VLS_template_15>>;
-declare const _default_16: __VLS_WithTemplateSlots_16<typeof __VLS_component_16, ReturnType<typeof __VLS_template_16>>;
-declare const _default_17: __VLS_WithTemplateSlots_17<typeof __VLS_component_17, ReturnType<typeof __VLS_template_17>>;
-declare const _default_18: __VLS_WithTemplateSlots_18<typeof __VLS_component_18, ReturnType<typeof __VLS_template_18>>;
-declare const _default_19: __VLS_WithTemplateSlots_19<typeof __VLS_component_19, ReturnType<typeof __VLS_template_19>>;
-declare const _default_2: __VLS_WithTemplateSlots<typeof __VLS_component, ReturnType<typeof __VLS_template>>;
-declare const _default_20: __VLS_WithTemplateSlots_20<typeof __VLS_component_20, ReturnType<typeof __VLS_template_20>>;
-declare const _default_21: __VLS_WithTemplateSlots_21<typeof __VLS_component_21, ReturnType<typeof __VLS_template_23>>;
-declare const _default_22: __VLS_WithTemplateSlots_22<typeof __VLS_component_22, ReturnType<typeof __VLS_template_22>>;
-declare const _default_23: __VLS_WithTemplateSlots_23<typeof __VLS_component_23, ReturnType<typeof __VLS_template_21>>;
-declare const _default_24: __VLS_WithTemplateSlots_24<typeof __VLS_component_24, ReturnType<typeof __VLS_template_24>>;
-declare const _default_25: __VLS_WithTemplateSlots_25<typeof __VLS_component_25, ReturnType<typeof __VLS_template_25>>;
-declare const _default_26: __VLS_WithTemplateSlots_26<typeof __VLS_component_26, ReturnType<typeof __VLS_template_26>>;
-declare const _default_27: __VLS_WithTemplateSlots_27<typeof __VLS_component_27, ReturnType<typeof __VLS_template_27>>;
-declare const _default_28: __VLS_WithTemplateSlots_28<typeof __VLS_component_28, ReturnType<typeof __VLS_template_28>>;
-declare const _default_29: __VLS_WithTemplateSlots_29<typeof __VLS_component_29, ReturnType<typeof __VLS_template_29>>;
-declare const _default_3: __VLS_WithTemplateSlots_2<typeof __VLS_component_2, ReturnType<typeof __VLS_template_2>>;
-declare const _default_30: __VLS_WithTemplateSlots_30<typeof __VLS_component_30, ReturnType<typeof __VLS_template_30>>;
-declare const _default_31: __VLS_WithTemplateSlots_31<typeof __VLS_component_31, ReturnType<typeof __VLS_template_31>>;
-declare const _default_32: DefineComponent<{
-    readonly ariaLabel: StringConstructor;
-    readonly emptyValues: ArrayConstructor;
-    readonly valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
-    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string) | (() => string | null) | ((new (...args: any[]) => string) | (() => string | null))[], unknown, unknown, undefined, boolean>;
-    readonly id: StringConstructor;
-    readonly showAlpha: BooleanConstructor;
-    readonly colorFormat: StringConstructor;
-    readonly disabled: BooleanConstructor;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+declare const _default_100: DefineComponent<{
+    data: {
+        type: PropType<TreeData>;
+        default: () => never[];
     };
-    readonly popperClass: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+    emptyText: {
+        type: StringConstructor;
     };
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+    renderAfterExpand: {
+        type: BooleanConstructor;
+        default: boolean;
     };
-    readonly tabindex: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, 0, boolean>;
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly appendTo: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+    nodeKey: StringConstructor;
+    checkStrictly: BooleanConstructor;
+    defaultExpandAll: BooleanConstructor;
+    expandOnClickNode: {
+        type: BooleanConstructor;
+        default: boolean;
     };
-    readonly predefine: {
-        readonly type: PropType<string[]>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+    checkOnClickNode: BooleanConstructor;
+    checkOnClickLeaf: {
+        type: BooleanConstructor;
+        default: boolean;
     };
-    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-}, {
-    /**
-    * @description current color object
-    */
-    color: Color;
-    /**
-    * @description manually show ColorPicker
-    */
-    show: typeof show;
-    /**
-    * @description manually hide ColorPicker
-    */
-    hide: typeof hide;
-    /**
-    * @description focus the input element
-    */
-    focus: typeof focus_2;
-    /**
-    * @description blur the input element
-    */
-    blur: typeof blur_2;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    focus: (evt: FocusEvent) => void;
-    "update:modelValue": (val: string | null) => void;
-    change: (val: string | null) => void;
-    blur: (evt: FocusEvent) => void;
-    activeChange: (val: string | null) => void;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly ariaLabel: StringConstructor;
-    readonly emptyValues: ArrayConstructor;
-    readonly valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
-    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string) | (() => string | null) | ((new (...args: any[]) => string) | (() => string | null))[], unknown, unknown, undefined, boolean>;
-    readonly id: StringConstructor;
-    readonly showAlpha: BooleanConstructor;
-    readonly colorFormat: StringConstructor;
-    readonly disabled: BooleanConstructor;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+    checkDescendants: BooleanConstructor;
+    autoExpandParent: {
+        type: BooleanConstructor;
+        default: boolean;
     };
-    readonly popperClass: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+    defaultCheckedKeys: PropType<TreeComponentProps["defaultCheckedKeys"]>;
+    defaultExpandedKeys: PropType<TreeComponentProps["defaultExpandedKeys"]>;
+    currentNodeKey: PropType<string | number>;
+    renderContent: {
+        type: PropType<RenderContentFunction>;
     };
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+    showCheckbox: BooleanConstructor;
+    draggable: BooleanConstructor;
+    allowDrag: {
+        type: PropType<AllowDragFunction>;
     };
-    readonly tabindex: EpPropFinalized<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, 0, boolean>;
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly appendTo: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+    allowDrop: {
+        type: PropType<AllowDropFunction>;
     };
-    readonly predefine: {
-        readonly type: PropType<string[]>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-}>> & {
-    "onUpdate:modelValue"?: ((val: string | null) => any) | undefined;
-    onChange?: ((val: string | null) => any) | undefined;
-    onFocus?: ((evt: FocusEvent) => any) | undefined;
-    onBlur?: ((evt: FocusEvent) => any) | undefined;
-    onActiveChange?: ((val: string | null) => any) | undefined;
-}, {
-    readonly disabled: boolean;
-    readonly tabindex: EpPropMergeType<readonly [
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown>;
-    readonly modelValue: EpPropMergeType<(new (...args: any[]) => string) | (() => string | null) | ((new (...args: any[]) => string) | (() => string | null))[], unknown, unknown>;
-    readonly valueOnClear: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown>;
-    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly persistent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly showAlpha: boolean;
-}>;
-declare const _default_33: {
-    name: string;
-    el: {
-        breadcrumb: {
+    props: {
+        type: PropType<TreeComponentProps["props"]>;
+        default: () => {
+            children: string;
             label: string;
-        };
-        colorpicker: {
-            confirm: string;
-            clear: string;
-            defaultLabel: string;
-            description: string;
-            alphaLabel: string;
-            alphaDescription: string;
-            hueLabel: string;
-            hueDescription: string;
-            svLabel: string;
-            svDescription: string;
-            predefineDescription: string;
-        };
-        datepicker: {
-            now: string;
-            today: string;
-            cancel: string;
-            clear: string;
-            confirm: string;
-            dateTablePrompt: string;
-            monthTablePrompt: string;
-            yearTablePrompt: string;
-            selectedDate: string;
-            selectDate: string;
-            selectTime: string;
-            startDate: string;
-            startTime: string;
-            endDate: string;
-            endTime: string;
-            prevYear: string;
-            nextYear: string;
-            prevMonth: string;
-            nextMonth: string;
-            year: string;
-            month1: string;
-            month2: string;
-            month3: string;
-            month4: string;
-            month5: string;
-            month6: string;
-            month7: string;
-            month8: string;
-            month9: string;
-            month10: string;
-            month11: string;
-            month12: string;
-            weeks: {
-                sun: string;
-                mon: string;
-                tue: string;
-                wed: string;
-                thu: string;
-                fri: string;
-                sat: string;
-            };
-            weeksFull: {
-                sun: string;
-                mon: string;
-                tue: string;
-                wed: string;
-                thu: string;
-                fri: string;
-                sat: string;
-            };
-            months: {
-                jan: string;
-                feb: string;
-                mar: string;
-                apr: string;
-                may: string;
-                jun: string;
-                jul: string;
-                aug: string;
-                sep: string;
-                oct: string;
-                nov: string;
-                dec: string;
-            };
-        };
-        inputNumber: {
-            decrease: string;
-            increase: string;
-        };
-        select: {
-            loading: string;
-            noMatch: string;
-            noData: string;
-            placeholder: string;
-        };
-        mention: {
-            loading: string;
-        };
-        dropdown: {
-            toggleDropdown: string;
-        };
-        cascader: {
-            noMatch: string;
-            loading: string;
-            placeholder: string;
-            noData: string;
-        };
-        pagination: {
-            goto: string;
-            pagesize: string;
-            total: string;
-            pageClassifier: string;
-            page: string;
-            prev: string;
-            next: string;
-            currentPage: string;
-            prevPages: string;
-            nextPages: string;
-            deprecationWarning: string;
-        };
-        dialog: {
-            close: string;
-        };
-        drawer: {
-            close: string;
-        };
-        messagebox: {
-            title: string;
-            confirm: string;
-            cancel: string;
-            error: string;
-            close: string;
-        };
-        upload: {
-            deleteTip: string;
-            delete: string;
-            preview: string;
-            continue: string;
-        };
-        slider: {
-            defaultLabel: string;
-            defaultRangeStartLabel: string;
-            defaultRangeEndLabel: string;
-        };
-        table: {
-            emptyText: string;
-            confirmFilter: string;
-            resetFilter: string;
-            clearFilter: string;
-            sumText: string;
-        };
-        tour: {
-            next: string;
-            previous: string;
-            finish: string;
-            close: string;
-        };
-        tree: {
-            emptyText: string;
-        };
-        transfer: {
-            noMatch: string;
-            noData: string;
-            titles: string[];
-            filterPlaceholder: string;
-            noCheckedFormat: string;
-            hasCheckedFormat: string;
-        };
-        image: {
-            error: string;
-        };
-        pageHeader: {
-            title: string;
-        };
-        popconfirm: {
-            confirmButtonText: string;
-            cancelButtonText: string;
-        };
-        carousel: {
-            leftArrow: string;
-            rightArrow: string;
-            indicator: string;
+            disabled: string;
         };
     };
-};
-declare const _default_34: __VLS_WithTemplateSlots_32<typeof __VLS_component_32, ReturnType<typeof __VLS_template_32>>;
-declare const _default_35: __VLS_WithTemplateSlots_33<typeof __VLS_component_33, ReturnType<typeof __VLS_template_33>>;
-declare const _default_36: __VLS_WithTemplateSlots_34<typeof __VLS_component_34, ReturnType<typeof __VLS_template_34>>;
-declare const _default_37: __VLS_WithTemplateSlots_35<typeof __VLS_component_35, ReturnType<typeof __VLS_template_35>>;
-declare const _default_38: __VLS_WithTemplateSlots_36<typeof __VLS_component_36, ReturnType<typeof __VLS_template_36>>;
-declare const _default_39: __VLS_WithTemplateSlots_37<typeof __VLS_component_37, ReturnType<typeof __VLS_template_37>>;
-declare const _default_4: __VLS_WithTemplateSlots_3<typeof __VLS_component_3, ReturnType<typeof __VLS_template_8>>;
-declare const _default_40: DefineComponent<{
-    readonly rangePickType: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "end" | "start") | (() => "end" | "start") | ((new (...args: any[]) => "end" | "start") | (() => "end" | "start"))[], "end" | "start", unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+    lazy: BooleanConstructor;
+    highlightCurrent: BooleanConstructor;
+    load: PropType<TreeComponentProps["load"]>;
+    filterNodeMethod: PropType<TreeComponentProps["filterNodeMethod"]>;
+    accordion: BooleanConstructor;
+    indent: {
+        type: NumberConstructor;
+        default: number;
     };
-    readonly type: EpPropFinalized<(new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType) | ((new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType))[], unknown, unknown, "date", boolean>;
-    readonly typeList: EpPropFinalized<{
-        (arrayLength: number): SelectType[];
-        (...items: SelectType[]): SelectType[];
-        new (arrayLength: number): SelectType[];
-        new (...items: SelectType[]): SelectType[];
-        isArray(arg: any): arg is any[];
-        readonly prototype: any[];
-        from<T>(arrayLike: ArrayLike<T>): T[];
-        from<T, U>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => U, thisArg?: any): U[];
-        from<T>(iterable: Iterable<T> | ArrayLike<T>): T[];
-        from<T, U>(iterable: Iterable<T> | ArrayLike<T>, mapfn: (v: T, k: number) => U, thisArg?: any): U[];
-        of<T>(...items: T[]): T[];
-        readonly [Symbol.species]: ArrayConstructor;
-    }, unknown, unknown, () => never[], boolean>;
-    readonly showNow: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly showFooter: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly showWeekNumber: BooleanConstructor;
-    readonly ariaLabel: StringConstructor;
-    readonly emptyValues: ArrayConstructor;
-    readonly valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
-    readonly disabledDate: {
-        readonly type: PropType<Function>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+    icon: {
+        type: PropType<string | Component>;
     };
-    readonly cellClassName: {
-        readonly type: PropType<Function>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly shortcuts: EpPropFinalized<ArrayConstructor, unknown, unknown, () => never[], boolean>;
-    readonly arrowControl: BooleanConstructor;
-    readonly tabindex: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, 0, boolean>;
-    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly unlinkPanels: BooleanConstructor;
-    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], Placement, unknown, "bottom", boolean>;
-    readonly fallbackPlacements: EpPropFinalized<(new (...args: any[]) => Placement[]) | (() => Placement[]) | ((new (...args: any[]) => Placement[]) | (() => Placement[]))[], unknown, unknown, readonly [
-        "bottom",
-        "top",
-        "right",
-        "left"
-    ], boolean>;
-    readonly disabledHours: {
-        readonly type: PropType<GetDisabledHours>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly disabledMinutes: {
-        readonly type: PropType<GetDisabledMinutes>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly disabledSeconds: {
-        readonly type: PropType<GetDisabledSeconds>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly automaticDropdown: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly id: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | [
-            string,
-            string
-        ]) | (() => SingleOrRange<string>) | ((new (...args: any[]) => string | [
-            string,
-            string
-        ]) | (() => SingleOrRange<string>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly name: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | [
-            string,
-            string
-        ]) | (() => SingleOrRange<string>) | ((new (...args: any[]) => string | [
-            string,
-            string
-        ]) | (() => SingleOrRange<string>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly cycle: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly settDefaultDate: StringConstructor;
-    readonly floatLabel: StringConstructor;
-    readonly cycleType: StringConstructor;
-    readonly isOk: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly popperClass: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly format: StringConstructor;
-    readonly valueFormat: StringConstructor;
-    readonly dateFormat: StringConstructor;
-    readonly timeFormat: StringConstructor;
-    readonly clearable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly clearIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly editable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly prefixIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, "", boolean>;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly readonly: BooleanConstructor;
-    readonly disabled: BooleanConstructor;
-    readonly placeholder: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly popperOptions: EpPropFinalized<(new (...args: any[]) => Partial<Options>) | (() => Partial<Options>) | ((new (...args: any[]) => Partial<Options>) | (() => Partial<Options>))[], unknown, unknown, () => {}, boolean>;
-    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType) | ((new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType))[], unknown, unknown, "", boolean>;
-    readonly rangeSeparator: EpPropFinalized<StringConstructor, unknown, unknown, "-", boolean>;
-    readonly startPlaceholder: StringConstructor;
-    readonly endPlaceholder: StringConstructor;
-    readonly defaultValue: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Date | [
-            Date,
-            Date
-        ]) | (() => SingleOrRange<Date>) | ((new (...args: any[]) => Date | [
-            Date,
-            Date
-        ]) | (() => SingleOrRange<Date>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly defaultTime: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Date | [
-            Date,
-            Date
-        ]) | (() => SingleOrRange<Date>) | ((new (...args: any[]) => Date | [
-            Date,
-            Date
-        ]) | (() => SingleOrRange<Date>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly isRange: BooleanConstructor;
-}, () => JSX.Element, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, "update:modelValue"[], "update:modelValue", VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly rangePickType: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "end" | "start") | (() => "end" | "start") | ((new (...args: any[]) => "end" | "start") | (() => "end" | "start"))[], "end" | "start", unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly type: EpPropFinalized<(new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType) | ((new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType))[], unknown, unknown, "date", boolean>;
-    readonly typeList: EpPropFinalized<{
-        (arrayLength: number): SelectType[];
-        (...items: SelectType[]): SelectType[];
-        new (arrayLength: number): SelectType[];
-        new (...items: SelectType[]): SelectType[];
-        isArray(arg: any): arg is any[];
-        readonly prototype: any[];
-        from<T>(arrayLike: ArrayLike<T>): T[];
-        from<T, U>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => U, thisArg?: any): U[];
-        from<T>(iterable: Iterable<T> | ArrayLike<T>): T[];
-        from<T, U>(iterable: Iterable<T> | ArrayLike<T>, mapfn: (v: T, k: number) => U, thisArg?: any): U[];
-        of<T>(...items: T[]): T[];
-        readonly [Symbol.species]: ArrayConstructor;
-    }, unknown, unknown, () => never[], boolean>;
-    readonly showNow: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly showFooter: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly showWeekNumber: BooleanConstructor;
-    readonly ariaLabel: StringConstructor;
-    readonly emptyValues: ArrayConstructor;
-    readonly valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
-    readonly disabledDate: {
-        readonly type: PropType<Function>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly cellClassName: {
-        readonly type: PropType<Function>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly shortcuts: EpPropFinalized<ArrayConstructor, unknown, unknown, () => never[], boolean>;
-    readonly arrowControl: BooleanConstructor;
-    readonly tabindex: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, 0, boolean>;
-    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly unlinkPanels: BooleanConstructor;
-    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], Placement, unknown, "bottom", boolean>;
-    readonly fallbackPlacements: EpPropFinalized<(new (...args: any[]) => Placement[]) | (() => Placement[]) | ((new (...args: any[]) => Placement[]) | (() => Placement[]))[], unknown, unknown, readonly [
-        "bottom",
-        "top",
-        "right",
-        "left"
-    ], boolean>;
-    readonly disabledHours: {
-        readonly type: PropType<GetDisabledHours>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly disabledMinutes: {
-        readonly type: PropType<GetDisabledMinutes>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly disabledSeconds: {
-        readonly type: PropType<GetDisabledSeconds>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly automaticDropdown: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly id: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | [
-            string,
-            string
-        ]) | (() => SingleOrRange<string>) | ((new (...args: any[]) => string | [
-            string,
-            string
-        ]) | (() => SingleOrRange<string>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly name: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | [
-            string,
-            string
-        ]) | (() => SingleOrRange<string>) | ((new (...args: any[]) => string | [
-            string,
-            string
-        ]) | (() => SingleOrRange<string>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly cycle: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly settDefaultDate: StringConstructor;
-    readonly floatLabel: StringConstructor;
-    readonly cycleType: StringConstructor;
-    readonly isOk: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly popperClass: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly format: StringConstructor;
-    readonly valueFormat: StringConstructor;
-    readonly dateFormat: StringConstructor;
-    readonly timeFormat: StringConstructor;
-    readonly clearable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly clearIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly editable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly prefixIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, "", boolean>;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly readonly: BooleanConstructor;
-    readonly disabled: BooleanConstructor;
-    readonly placeholder: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly popperOptions: EpPropFinalized<(new (...args: any[]) => Partial<Options>) | (() => Partial<Options>) | ((new (...args: any[]) => Partial<Options>) | (() => Partial<Options>))[], unknown, unknown, () => {}, boolean>;
-    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType) | ((new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType))[], unknown, unknown, "", boolean>;
-    readonly rangeSeparator: EpPropFinalized<StringConstructor, unknown, unknown, "-", boolean>;
-    readonly startPlaceholder: StringConstructor;
-    readonly endPlaceholder: StringConstructor;
-    readonly defaultValue: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Date | [
-            Date,
-            Date
-        ]) | (() => SingleOrRange<Date>) | ((new (...args: any[]) => Date | [
-            Date,
-            Date
-        ]) | (() => SingleOrRange<Date>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly defaultTime: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Date | [
-            Date,
-            Date
-        ]) | (() => SingleOrRange<Date>) | ((new (...args: any[]) => Date | [
-            Date,
-            Date
-        ]) | (() => SingleOrRange<Date>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly isRange: BooleanConstructor;
-}>> & {
-    "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
 }, {
-    readonly disabled: boolean;
-    readonly tabindex: EpPropMergeType<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown>;
-    readonly type: EpPropMergeType<(new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType) | ((new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType))[], unknown, unknown>;
-    readonly placeholder: string;
-    readonly modelValue: EpPropMergeType<(new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType) | ((new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType))[], unknown, unknown>;
-    readonly placement: EpPropMergeType<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], Placement, unknown>;
-    readonly valueOnClear: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown>;
-    readonly readonly: boolean;
-    readonly fallbackPlacements: Placement[];
-    readonly popperOptions: Partial<Options>;
-    readonly popperClass: string;
-    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly clearable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly prefixIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
-    readonly validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly automaticDropdown: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly cycle: number;
-    readonly isOk: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly editable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly rangeSeparator: string;
-    readonly shortcuts: unknown[];
-    readonly showNow: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly showFooter: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly showWeekNumber: boolean;
-    readonly arrowControl: boolean;
-    readonly unlinkPanels: boolean;
-    readonly isRange: boolean;
-    readonly typeList: SelectType[];
-}>;
-declare const _default_41: __VLS_WithTemplateSlots_38<typeof __VLS_component_38, ReturnType<typeof __VLS_template_38>>;
-declare const _default_42: __VLS_WithTemplateSlots_39<typeof __VLS_component_39, ReturnType<typeof __VLS_template_39>>;
-declare const _default_43: __VLS_WithTemplateSlots_40<typeof __VLS_component_40, ReturnType<typeof __VLS_template_40>>;
-declare const _default_44: __VLS_WithTemplateSlots_41<typeof __VLS_component_41, ReturnType<typeof __VLS_template_41>>;
-declare const _default_45: DefineComponent<{
-    readonly trigger: EpPropFinalized<(new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>) | ((new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>))[], unknown, unknown, "hover", boolean>;
-    readonly triggerKeys: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => string[], boolean>;
-    readonly virtualTriggering: BooleanConstructor;
-    readonly virtualRef: {
-        readonly type: PropType<Measurable>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly effect: {
-        readonly default: "light";
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        readonly __epPropKey: true;
-    };
-    readonly type: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger") | (() => EpPropMergeType<StringConstructor, "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger", unknown>) | ((new (...args: any[]) => "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger") | (() => EpPropMergeType<StringConstructor, "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger", unknown>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], unknown, unknown, "bottom", boolean>;
-    readonly popperOptions: EpPropFinalized<(new (...args: any[]) => Partial<Options>) | (() => Partial<Options>) | ((new (...args: any[]) => Partial<Options>) | (() => Partial<Options>))[], unknown, unknown, () => {}, boolean>;
-    readonly id: StringConstructor;
-    readonly size: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly splitButton: BooleanConstructor;
-    readonly hideOnClick: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly loop: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly showArrow: {
-        readonly type: PropType<EpPropMergeType<BooleanConstructor, unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly showTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 150, boolean>;
-    readonly hideTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 150, boolean>;
-    readonly tabindex: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, 0, boolean>;
-    readonly maxHeight: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, "", boolean>;
-    readonly popperClass: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly disabled: BooleanConstructor;
-    readonly role: EpPropFinalized<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown, "menu", boolean>;
-    readonly buttonProps: {
-        readonly type: PropType<Partial<ButtonProps>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly appendTo: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-}, {
-    t: Translator;
     ns: {
         namespace: ComputedRef<string>;
         b: (blockSuffix?: string) => string;
@@ -16002,933 +15516,499 @@ declare const _default_45: DefineComponent<{
         cssVarBlock: (object: Record<string, string>) => Record<string, string>;
         cssVarBlockName: (name: string) => string;
     };
-    scrollbar: Ref<null>;
-    wrapStyle: ComputedRef<CSSProperties>;
-    dropdownTriggerKls: ComputedRef<string[]>;
-    dropdownSize: ComputedRef<"" | "small" | "default" | "large">;
-    triggerId: ComputedRef<string>;
-    currentTabId: Ref<string | null>;
-    handleCurrentTabIdChange: (id: string) => void;
-    handlerMainButtonClick: (event: MouseEvent) => void;
-    handleClose: () => void;
-    handleOpen: () => void;
-    handleBeforeShowTooltip: () => void;
-    handleShowTooltip: (event?: Event) => void;
-    handleBeforeHideTooltip: () => void;
-    popperRef: Ref<TooltipInstance | undefined>;
-    contentRef: Ref<HTMLElement | undefined>;
-    triggeringElementRef: Ref<any>;
-    referenceElementRef: Ref<any>;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, ("click" | "visible-change" | "command")[], "click" | "visible-change" | "command", VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly trigger: EpPropFinalized<(new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>) | ((new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>))[], unknown, unknown, "hover", boolean>;
-    readonly triggerKeys: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => string[], boolean>;
-    readonly virtualTriggering: BooleanConstructor;
-    readonly virtualRef: {
-        readonly type: PropType<Measurable>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly effect: {
-        readonly default: "light";
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        readonly __epPropKey: true;
-    };
-    readonly type: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger") | (() => EpPropMergeType<StringConstructor, "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger", unknown>) | ((new (...args: any[]) => "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger") | (() => EpPropMergeType<StringConstructor, "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger", unknown>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], unknown, unknown, "bottom", boolean>;
-    readonly popperOptions: EpPropFinalized<(new (...args: any[]) => Partial<Options>) | (() => Partial<Options>) | ((new (...args: any[]) => Partial<Options>) | (() => Partial<Options>))[], unknown, unknown, () => {}, boolean>;
-    readonly id: StringConstructor;
-    readonly size: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly splitButton: BooleanConstructor;
-    readonly hideOnClick: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly loop: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly showArrow: {
-        readonly type: PropType<EpPropMergeType<BooleanConstructor, unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly showTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 150, boolean>;
-    readonly hideTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 150, boolean>;
-    readonly tabindex: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, 0, boolean>;
-    readonly maxHeight: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, "", boolean>;
-    readonly popperClass: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | (string | {
-            [x: string]: boolean;
-        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly disabled: BooleanConstructor;
-    readonly role: EpPropFinalized<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown, "menu", boolean>;
-    readonly buttonProps: {
-        readonly type: PropType<Partial<ButtonProps>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly appendTo: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-}>> & {
-    onClick?: ((...args: any[]) => any) | undefined;
-    "onVisible-change"?: ((...args: any[]) => any) | undefined;
-    onCommand?: ((...args: any[]) => any) | undefined;
-}, {
-    readonly disabled: boolean;
-    readonly tabindex: EpPropMergeType<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown>;
-    readonly maxHeight: EpPropMergeType<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown>;
-    readonly size: string;
-    readonly placement: EpPropMergeType<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], unknown, unknown>;
-    readonly effect: EpPropMergeType<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown>;
-    readonly role: EpPropMergeType<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown>;
-    readonly trigger: EpPropMergeType<(new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>) | ((new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>))[], unknown, unknown>;
-    readonly virtualTriggering: boolean;
-    readonly loop: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly popperOptions: Partial<Options>;
-    readonly triggerKeys: string[];
-    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly persistent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly hideOnClick: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly showTimeout: number;
-    readonly hideTimeout: number;
-    readonly splitButton: boolean;
-}>;
-declare const _default_46: DefineComponent<{
-    readonly command: EpPropFinalized<readonly [
-        ObjectConstructor,
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, () => {}, boolean>;
-    readonly disabled: BooleanConstructor;
-    readonly divided: BooleanConstructor;
-    readonly textValue: StringConstructor;
-    readonly icon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-}, {
-    handleClick: (event: PointerEvent) => void;
-    handlePointerMove: (event: PointerEvent) => void;
-    handlePointerLeave: (event: PointerEvent) => void;
-    propsAndAttrs: ComputedRef<{
-        disabled: boolean;
-        icon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown> | undefined;
-        onClick: ((...args: any[]) => any) | undefined;
-        onPointermove: ((...args: any[]) => any) | undefined;
-        onPointerleave: ((...args: any[]) => any) | undefined;
-        command: EpPropMergeType<readonly [
-            ObjectConstructor,
-            StringConstructor,
-            NumberConstructor
-        ], unknown, unknown>;
-        divided: boolean;
-        textValue: string | undefined;
+    store: Ref<{
+        currentNode: {
+            id: number;
+            text: string | null;
+            checked: boolean;
+            indeterminate: boolean;
+            data: TreeNodeData;
+            expanded: boolean;
+            parent: any | null;
+            visible: boolean;
+            isCurrent: boolean;
+            store: any;
+            isLeafByUser: boolean | undefined;
+            isLeaf: boolean | undefined;
+            canFocus: boolean;
+            level: number;
+            loaded: boolean;
+            childNodes: any[];
+            loading: boolean;
+            initialize: () => void;
+            setData: (data: TreeNodeData) => void;
+            readonly label: string;
+            readonly key: TreeKey | null | undefined;
+            readonly disabled: boolean;
+            readonly nextSibling: any | null;
+            readonly previousSibling: any | null;
+            contains: (target: Node_2, deep?: boolean) => boolean;
+            remove: () => void;
+            insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
+            insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
+            insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
+            removeChild: (child: Node_2) => void;
+            removeChildByData: (data: TreeNodeData | null) => void;
+            expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
+            doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
+            collapse: () => void;
+            shouldLoadData: () => boolean;
+            updateLeafState: () => void;
+            setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
+            getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
+            updateChildren: () => void;
+            loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
+            eachNode: (callback: (node: Node_2) => void) => void;
+            reInitChecked: () => void;
+        } | null;
+        currentNodeKey: TreeKey | null;
+        nodesMap: TreeStoreNodesMap;
+        root: {
+            id: number;
+            text: string | null;
+            checked: boolean;
+            indeterminate: boolean;
+            data: TreeNodeData;
+            expanded: boolean;
+            parent: any | null;
+            visible: boolean;
+            isCurrent: boolean;
+            store: any;
+            isLeafByUser: boolean | undefined;
+            isLeaf: boolean | undefined;
+            canFocus: boolean;
+            level: number;
+            loaded: boolean;
+            childNodes: any[];
+            loading: boolean;
+            initialize: () => void;
+            setData: (data: TreeNodeData) => void;
+            readonly label: string;
+            readonly key: TreeKey | null | undefined;
+            readonly disabled: boolean;
+            readonly nextSibling: any | null;
+            readonly previousSibling: any | null;
+            contains: (target: Node_2, deep?: boolean) => boolean;
+            remove: () => void;
+            insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
+            insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
+            insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
+            removeChild: (child: Node_2) => void;
+            removeChildByData: (data: TreeNodeData | null) => void;
+            expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
+            doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
+            collapse: () => void;
+            shouldLoadData: () => boolean;
+            updateLeafState: () => void;
+            setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
+            getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
+            updateChildren: () => void;
+            loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
+            eachNode: (callback: (node: Node_2) => void) => void;
+            reInitChecked: () => void;
+        };
+        data: TreeNodeData[];
+        lazy: boolean;
+        load?: LoadFunction | undefined;
+        filterNodeMethod?: FilterNodeMethodFunction | undefined;
+        key: TreeKey;
+        defaultCheckedKeys?: TreeKey[] | undefined;
+        checkStrictly: boolean;
+        defaultExpandedKeys?: TreeKey[] | undefined;
+        autoExpandParent: boolean;
+        defaultExpandAll: boolean;
+        checkDescendants: boolean;
+        props: {
+            children?: string | undefined;
+            label?: (string | ((data: TreeNodeData, node: Node_2) => string)) | undefined;
+            disabled?: (string | ((data: TreeNodeData, node: Node_2) => boolean)) | undefined;
+            isLeaf?: (string | ((data: TreeNodeData, node: Node_2) => boolean)) | undefined;
+            class?: ((data: TreeNodeData, node: Node_2) => string | {
+                [key: string]: boolean;
+            }) | undefined;
+        };
+        initialize: () => void;
+        filter: (value: FilterValue) => void;
+        setData: (newVal: TreeData) => void;
+        getNode: (data: TreeKey | TreeNodeData | Node_2) => Node_2;
+        insertBefore: (data: TreeNodeData, refData: TreeKey | TreeNodeData | Node_2) => void;
+        insertAfter: (data: TreeNodeData, refData: TreeKey | TreeNodeData | Node_2) => void;
+        remove: (data: TreeNodeData | Node_2) => void;
+        append: (data: TreeNodeData, parentData: TreeNodeData | TreeKey | Node_2) => void;
+        _initDefaultCheckedNodes: () => void;
+        _initDefaultCheckedNode: (node: Node_2) => void;
+        setDefaultCheckedKey: (newVal: TreeKey[]) => void;
+        registerNode: (node: Node_2) => void;
+        deregisterNode: (node: Node_2) => void;
+        getCheckedNodes: (leafOnly?: boolean, includeHalfChecked?: boolean) => TreeNodeData[];
+        getCheckedKeys: (leafOnly?: boolean) => TreeKey[];
+        getHalfCheckedNodes: () => TreeNodeData[];
+        getHalfCheckedKeys: () => TreeKey[];
+        _getAllNodes: () => Node_2[];
+        updateChildren: (key: TreeKey, data: TreeData) => void;
+        _setCheckedKeys: (key: TreeKey, leafOnly: boolean | undefined, checkedKeys: {
+            [key: string]: boolean;
+        }) => void;
+        setCheckedNodes: (array: Node_2[], leafOnly?: boolean) => void;
+        setCheckedKeys: (keys: TreeKey[], leafOnly?: boolean) => void;
+        setDefaultExpandedKeys: (keys: TreeKey[]) => void;
+        setChecked: (data: TreeKey | TreeNodeData, checked: boolean, deep: boolean) => void;
+        getCurrentNode: () => Node_2 | null;
+        setCurrentNode: (currentNode: Node_2) => void;
+        setUserCurrentNode: (node: Node_2, shouldAutoExpandParent?: boolean) => void;
+        setCurrentNodeKey: (key: TreeKey | null, shouldAutoExpandParent?: boolean) => void;
     }>;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, ("click" | "pointerleave" | "pointermove")[], "click" | "pointerleave" | "pointermove", VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly command: EpPropFinalized<readonly [
-        ObjectConstructor,
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown, () => {}, boolean>;
-    readonly disabled: BooleanConstructor;
-    readonly divided: BooleanConstructor;
-    readonly textValue: StringConstructor;
-    readonly icon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-}>> & {
-    onClick?: ((...args: any[]) => any) | undefined;
-    onPointermove?: ((...args: any[]) => any) | undefined;
-    onPointerleave?: ((...args: any[]) => any) | undefined;
-}, {
-    readonly disabled: boolean;
-    readonly command: EpPropMergeType<readonly [
-        ObjectConstructor,
-        StringConstructor,
-        NumberConstructor
-    ], unknown, unknown>;
-    readonly divided: boolean;
-}>;
-declare const _default_47: DefineComponent<{
-    onKeydown: {
-        readonly type: PropType<(e: KeyboardEvent) => void>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-}, {
-    size: ComputedRef<string> | undefined;
-    rovingFocusGroupRootStyle: Ref<StyleValue>;
-    dropdownKls: ComputedRef<string[]>;
-    role: ComputedRef<EpPropMergeType<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown>>;
-    triggerId: ComputedRef<string>;
-    dropdownListWrapperRef: (el: Element | ComponentPublicInstance | null) => void;
-    handleKeydown: (event: KeyboardEvent) => void;
-    onBlur: (e: Event) => void;
-    handleFocus: (e: FocusEvent) => void;
-    onMousedown: (e: Event) => void;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    onKeydown: {
-        readonly type: PropType<(e: KeyboardEvent) => void>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-}>>, {}>;
-declare const _default_48: __VLS_WithTemplateSlots_42<typeof __VLS_component_42, ReturnType<typeof __VLS_template_42>>;
-declare const _default_49: __VLS_WithTemplateSlots_43<typeof __VLS_component_43, ReturnType<typeof __VLS_template_43>>;
-declare const _default_5: __VLS_WithTemplateSlots_4<typeof __VLS_component_4, ReturnType<typeof __VLS_template_3>>;
-declare const _default_50: __VLS_WithTemplateSlots_44<typeof __VLS_component_44, ReturnType<typeof __VLS_template_44>>;
-declare const _default_51: __VLS_WithTemplateSlots_45<typeof __VLS_component_45, ReturnType<typeof __VLS_template_45>>;
-declare const _default_52: __VLS_WithTemplateSlots_46<typeof __VLS_component_46, ReturnType<typeof __VLS_template_46>>;
-declare const _default_53: __VLS_WithTemplateSlots_47<typeof __VLS_component_47, ReturnType<typeof __VLS_template_47>>;
-declare const _default_54: __VLS_WithTemplateSlots_48<typeof __VLS_component_48, ReturnType<typeof __VLS_template_48>>;
-declare const _default_55: DefineComponent<{
-    readonly layout: EpPropFinalized<(new (...args: any[]) => [
-        "input",
-        "select"
-    ] | [
-        "select",
-        "select"
-    ] | [
-        "select",
-        "input"
-    ] | [
-        "input",
-        "input"
-    ]) | (() => InputSelectLayout) | ((new (...args: any[]) => [
-        "input",
-        "select"
-    ] | [
-        "select",
-        "select"
-    ] | [
-        "select",
-        "input"
-    ] | [
-        "input",
-        "input"
-    ]) | (() => InputSelectLayout))[], unknown, InputSelectLayout, () => InputSelectLayout, boolean>;
-    readonly leftValue: EpPropFinalized<(new (...args: any[]) => any) | (() => any) | {
-        (): any;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => any) | (() => any) | {
-        (): any;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, undefined, boolean>;
-    readonly rightValue: EpPropFinalized<(new (...args: any[]) => any) | (() => any) | {
-        (): any;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => any) | (() => any) | {
-        (): any;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, undefined, boolean>;
-    readonly leftProps: EpPropFinalized<(new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps) | ((new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps))[], unknown, unknown, () => {}, boolean>;
-    readonly rightProps: EpPropFinalized<(new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps) | ((new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps))[], unknown, unknown, () => {}, boolean>;
-    readonly leftFormItemProps: {
-        readonly type: PropType<Partial<Pick<FormItemProps, "prop" | "required" | "error" | "alwaysShowError" | "rules" | "validateStatus" | "showMessage">>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly rightFormItemProps: {
-        readonly type: PropType<Partial<Pick<FormItemProps, "prop" | "required" | "error" | "alwaysShowError" | "rules" | "validateStatus" | "showMessage">>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly leftDirectives: EpPropFinalized<(new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments) | ((new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments))[], unknown, unknown, () => never[], boolean>;
-    readonly rightDirectives: EpPropFinalized<(new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments) | ((new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments))[], unknown, unknown, () => never[], boolean>;
-}, () => VNode<RendererNode, RendererElement, {
-    [key: string]: any;
-}>, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    "update:leftValue": (_value: InputSelectValue) => boolean;
-    "update:rightValue": (_value: InputSelectValue) => boolean;
-    "left-change": (_value: InputSelectValue) => boolean;
-    "right-change": (_value: InputSelectValue) => boolean;
-    "left-focus": (event: FocusEvent) => boolean;
-    "right-focus": (event: FocusEvent) => boolean;
-    "left-blur": (event: FocusEvent) => boolean;
-    "right-blur": (event: FocusEvent) => boolean;
-    "left-clear": () => boolean;
-    "right-clear": () => boolean;
-    "left-visible-change": (visible: boolean) => boolean;
-    "right-visible-change": (visible: boolean) => boolean;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly layout: EpPropFinalized<(new (...args: any[]) => [
-        "input",
-        "select"
-    ] | [
-        "select",
-        "select"
-    ] | [
-        "select",
-        "input"
-    ] | [
-        "input",
-        "input"
-    ]) | (() => InputSelectLayout) | ((new (...args: any[]) => [
-        "input",
-        "select"
-    ] | [
-        "select",
-        "select"
-    ] | [
-        "select",
-        "input"
-    ] | [
-        "input",
-        "input"
-    ]) | (() => InputSelectLayout))[], unknown, InputSelectLayout, () => InputSelectLayout, boolean>;
-    readonly leftValue: EpPropFinalized<(new (...args: any[]) => any) | (() => any) | {
-        (): any;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => any) | (() => any) | {
-        (): any;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, undefined, boolean>;
-    readonly rightValue: EpPropFinalized<(new (...args: any[]) => any) | (() => any) | {
-        (): any;
-        new (): any;
-        readonly prototype: any;
-    } | ((new (...args: any[]) => any) | (() => any) | {
-        (): any;
-        new (): any;
-        readonly prototype: any;
-    })[], unknown, unknown, undefined, boolean>;
-    readonly leftProps: EpPropFinalized<(new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps) | ((new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps))[], unknown, unknown, () => {}, boolean>;
-    readonly rightProps: EpPropFinalized<(new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps) | ((new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps))[], unknown, unknown, () => {}, boolean>;
-    readonly leftFormItemProps: {
-        readonly type: PropType<Partial<Pick<FormItemProps, "prop" | "required" | "error" | "alwaysShowError" | "rules" | "validateStatus" | "showMessage">>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly rightFormItemProps: {
-        readonly type: PropType<Partial<Pick<FormItemProps, "prop" | "required" | "error" | "alwaysShowError" | "rules" | "validateStatus" | "showMessage">>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly leftDirectives: EpPropFinalized<(new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments) | ((new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments))[], unknown, unknown, () => never[], boolean>;
-    readonly rightDirectives: EpPropFinalized<(new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments) | ((new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments))[], unknown, unknown, () => never[], boolean>;
-}>> & {
-    "onUpdate:leftValue"?: ((_value: any) => any) | undefined;
-    "onUpdate:rightValue"?: ((_value: any) => any) | undefined;
-    "onLeft-change"?: ((_value: any) => any) | undefined;
-    "onRight-change"?: ((_value: any) => any) | undefined;
-    "onLeft-focus"?: ((event: FocusEvent) => any) | undefined;
-    "onRight-focus"?: ((event: FocusEvent) => any) | undefined;
-    "onLeft-blur"?: ((event: FocusEvent) => any) | undefined;
-    "onRight-blur"?: ((event: FocusEvent) => any) | undefined;
-    "onLeft-clear"?: (() => any) | undefined;
-    "onRight-clear"?: (() => any) | undefined;
-    "onLeft-visible-change"?: ((visible: boolean) => any) | undefined;
-    "onRight-visible-change"?: ((visible: boolean) => any) | undefined;
-}, {
-    readonly layout: EpPropMergeType<(new (...args: any[]) => [
-        "input",
-        "select"
-    ] | [
-        "select",
-        "select"
-    ] | [
-        "select",
-        "input"
-    ] | [
-        "input",
-        "input"
-    ]) | (() => InputSelectLayout) | ((new (...args: any[]) => [
-        "input",
-        "select"
-    ] | [
-        "select",
-        "select"
-    ] | [
-        "select",
-        "input"
-    ] | [
-        "input",
-        "input"
-    ]) | (() => InputSelectLayout))[], unknown, InputSelectLayout>;
-    readonly leftValue: any;
-    readonly rightValue: any;
-    readonly leftProps: InputSelectControlProps;
-    readonly rightProps: InputSelectControlProps;
-    readonly leftDirectives: DirectiveArguments;
-    readonly rightDirectives: DirectiveArguments;
-}>;
-declare const _default_56: __VLS_WithTemplateSlots_49<typeof __VLS_component_49, ReturnType<typeof __VLS_template_49>>;
-declare const _default_57: __VLS_WithTemplateSlots_50<typeof __VLS_component_50, ReturnType<typeof __VLS_template_50>>;
-declare const _default_58: __VLS_WithTemplateSlots_51<typeof __VLS_component_51, ReturnType<typeof __VLS_template_51>>;
-declare const _default_59: DefineComponent<{
-    readonly mode: EpPropFinalized<StringConstructor, "horizontal" | "vertical", unknown, "vertical", boolean>;
-    readonly defaultActive: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly defaultOpeneds: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => [
-    ], boolean>;
-    readonly uniqueOpened: BooleanConstructor;
-    readonly router: BooleanConstructor;
-    readonly menuTrigger: EpPropFinalized<StringConstructor, "click" | "hover", unknown, "hover", boolean>;
-    readonly collapse: BooleanConstructor;
-    readonly backgroundColor: StringConstructor;
-    readonly textColor: StringConstructor;
-    readonly activeTextColor: StringConstructor;
-    readonly closeOnClickOutside: BooleanConstructor;
-    readonly collapseTransition: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly ellipsis: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly popperOffset: EpPropFinalized<NumberConstructor, unknown, unknown, 6, boolean>;
-    readonly ellipsisIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
-    readonly popperEffect: EpPropFinalized<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown, "dark", boolean>;
-    readonly popperClass: StringConstructor;
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly showTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 300, boolean>;
-    readonly hideTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 300, boolean>;
-    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-}, () => VNode<RendererNode, RendererElement, {
-    [key: string]: any;
-}>, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    close: (index: string, indexPath: string[]) => boolean;
-    open: (index: string, indexPath: string[]) => boolean;
-    select: (index: string, indexPath: string[], item: MenuItemClicked, routerResult?: Promise<void | NavigationFailure>) => boolean;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly mode: EpPropFinalized<StringConstructor, "horizontal" | "vertical", unknown, "vertical", boolean>;
-    readonly defaultActive: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly defaultOpeneds: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => [
-    ], boolean>;
-    readonly uniqueOpened: BooleanConstructor;
-    readonly router: BooleanConstructor;
-    readonly menuTrigger: EpPropFinalized<StringConstructor, "click" | "hover", unknown, "hover", boolean>;
-    readonly collapse: BooleanConstructor;
-    readonly backgroundColor: StringConstructor;
-    readonly textColor: StringConstructor;
-    readonly activeTextColor: StringConstructor;
-    readonly closeOnClickOutside: BooleanConstructor;
-    readonly collapseTransition: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly ellipsis: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly popperOffset: EpPropFinalized<NumberConstructor, unknown, unknown, 6, boolean>;
-    readonly ellipsisIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
-    readonly popperEffect: EpPropFinalized<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown, "dark", boolean>;
-    readonly popperClass: StringConstructor;
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly showTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 300, boolean>;
-    readonly hideTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 300, boolean>;
-    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-}>> & {
-    onSelect?: ((index: string, indexPath: string[], item: MenuItemClicked, routerResult?: Promise<void | NavigationFailure> | undefined) => any) | undefined;
-    onOpen?: ((index: string, indexPath: string[]) => any) | undefined;
-    onClose?: ((index: string, indexPath: string[]) => any) | undefined;
-}, {
-    readonly ellipsis: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly collapse: boolean;
-    readonly mode: EpPropMergeType<StringConstructor, "horizontal" | "vertical", unknown>;
-    readonly persistent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly showTimeout: number;
-    readonly hideTimeout: number;
-    readonly defaultActive: string;
-    readonly defaultOpeneds: string[];
-    readonly menuTrigger: EpPropMergeType<StringConstructor, "click" | "hover", unknown>;
-    readonly collapseTransition: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly popperOffset: number;
-    readonly ellipsisIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
-    readonly popperEffect: EpPropMergeType<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown>;
-    readonly uniqueOpened: boolean;
-    readonly router: boolean;
-    readonly closeOnClickOutside: boolean;
-}>;
-declare const _default_6: __VLS_WithTemplateSlots_5<typeof __VLS_component_5, ReturnType<typeof __VLS_template_7>>;
-declare const _default_60: __VLS_WithTemplateSlots_52<typeof __VLS_component_52, ReturnType<typeof __VLS_template_52>>;
-declare const _default_61: __VLS_WithTemplateSlots_53<typeof __VLS_component_53, ReturnType<typeof __VLS_template_53>>;
-declare const _default_62: DefineComponent<{
-    readonly index: {
-        readonly type: PropType<string>;
-        readonly required: true;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly showTimeout: NumberConstructor;
-    readonly hideTimeout: NumberConstructor;
-    readonly popperClass: StringConstructor;
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly disabled: BooleanConstructor;
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
-    readonly popperOffset: NumberConstructor;
-    readonly expandCloseIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly expandOpenIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly collapseCloseIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly collapseOpenIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-}, () => VNode<RendererNode, RendererElement, {
-    [key: string]: any;
-}>, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly index: {
-        readonly type: PropType<string>;
-        readonly required: true;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly showTimeout: NumberConstructor;
-    readonly hideTimeout: NumberConstructor;
-    readonly popperClass: StringConstructor;
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly disabled: BooleanConstructor;
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
-    readonly popperOffset: NumberConstructor;
-    readonly expandCloseIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly expandOpenIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly collapseCloseIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly collapseOpenIcon: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-}>>, {
-    readonly disabled: boolean;
-    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-}>;
-declare const _default_63: __VLS_WithTemplateSlots_54<typeof __VLS_component_54, ReturnType<typeof __VLS_template_54>>;
-declare const _default_64: DefineComponent<{
-    readonly pageSize: NumberConstructor;
-    readonly defaultPageSize: NumberConstructor;
-    readonly total: NumberConstructor;
-    readonly pageCount: NumberConstructor;
-    readonly pagerCount: EpPropFinalized<NumberConstructor, unknown, unknown, 7, boolean>;
-    readonly currentPage: NumberConstructor;
-    readonly defaultCurrentPage: NumberConstructor;
-    readonly layout: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
-    readonly pageSizes: EpPropFinalized<(new (...args: any[]) => number[]) | (() => number[]) | ((new (...args: any[]) => number[]) | (() => number[]))[], unknown, unknown, () => [
-        10,
-        20,
-        30,
-        40,
-        50,
-        100
-    ], boolean>;
-    readonly popperClass: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly prevText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly prevIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
-    readonly nextText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly nextIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly small: BooleanConstructor;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly background: BooleanConstructor;
-    readonly disabled: BooleanConstructor;
-    readonly hideOnSinglePage: BooleanConstructor;
-    readonly appendSizeTo: StringConstructor;
-}, () => VNode<RendererNode, RendererElement, {
-    [key: string]: any;
-}> | null, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    "update:current-page": (val: number) => boolean;
-    "update:page-size": (val: number) => boolean;
-    "size-change": (val: number) => boolean;
-    change: (currentPage: number, pageSize: number) => boolean;
-    "current-change": (val: number) => boolean;
-    "prev-click": (val: number) => boolean;
-    "next-click": (val: number) => boolean;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly pageSize: NumberConstructor;
-    readonly defaultPageSize: NumberConstructor;
-    readonly total: NumberConstructor;
-    readonly pageCount: NumberConstructor;
-    readonly pagerCount: EpPropFinalized<NumberConstructor, unknown, unknown, 7, boolean>;
-    readonly currentPage: NumberConstructor;
-    readonly defaultCurrentPage: NumberConstructor;
-    readonly layout: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
-    readonly pageSizes: EpPropFinalized<(new (...args: any[]) => number[]) | (() => number[]) | ((new (...args: any[]) => number[]) | (() => number[]))[], unknown, unknown, () => [
-        10,
-        20,
-        30,
-        40,
-        50,
-        100
-    ], boolean>;
-    readonly popperClass: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly popperStyle: {
-        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly prevText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly prevIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
-    readonly nextText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly nextIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
-    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
-    readonly small: BooleanConstructor;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly background: BooleanConstructor;
-    readonly disabled: BooleanConstructor;
-    readonly hideOnSinglePage: BooleanConstructor;
-    readonly appendSizeTo: StringConstructor;
-}>> & {
-    onChange?: ((currentPage: number, pageSize: number) => any) | undefined;
-    "onCurrent-change"?: ((val: number) => any) | undefined;
-    "onUpdate:current-page"?: ((val: number) => any) | undefined;
-    "onUpdate:page-size"?: ((val: number) => any) | undefined;
-    "onSize-change"?: ((val: number) => any) | undefined;
-    "onPrev-click"?: ((val: number) => any) | undefined;
-    "onNext-click"?: ((val: number) => any) | undefined;
-}, {
-    readonly small: boolean;
-    readonly disabled: boolean;
-    readonly background: boolean;
-    readonly layout: string;
-    readonly popperClass: string;
-    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly prevText: string;
-    readonly prevIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
-    readonly nextText: string;
-    readonly nextIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
-    readonly pageSizes: number[];
-    readonly pagerCount: number;
-    readonly hideOnSinglePage: boolean;
-}>;
-declare const _default_65: __VLS_WithTemplateSlots_55<typeof __VLS_component_55, ReturnType<typeof __VLS_template_55>>;
-declare const _default_66: __VLS_WithTemplateSlots_57<typeof __VLS_component_57, ReturnType<typeof __VLS_template_57>>;
-declare const _default_67: __VLS_WithTemplateSlots_58<typeof __VLS_component_58, ReturnType<typeof __VLS_template_58>>;
-declare const _default_68: __VLS_WithTemplateSlots_59<typeof __VLS_component_59, ReturnType<typeof __VLS_template_59>>;
-declare const _default_69: __VLS_WithTemplateSlots_60<typeof __VLS_component_60, ReturnType<typeof __VLS_template_60>>;
-declare const _default_7: __VLS_WithTemplateSlots_6<typeof __VLS_component_6, ReturnType<typeof __VLS_template_4>>;
-declare const _default_70: DefineComponent<{
-    readonly ariaLabel: StringConstructor;
-    readonly modelValue: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
-    readonly lowThreshold: EpPropFinalized<NumberConstructor, unknown, unknown, 2, boolean>;
-    readonly highThreshold: EpPropFinalized<NumberConstructor, unknown, unknown, 4, boolean>;
-    readonly max: EpPropFinalized<NumberConstructor, unknown, unknown, 5, boolean>;
-    readonly colors: EpPropFinalized<(new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>) | ((new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>))[], unknown, unknown, () => [
-        "",
-        "",
-        ""
-    ], boolean>;
-    readonly voidColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly disabledVoidColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly icons: EpPropFinalized<(new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>) | ((new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>))[], unknown, unknown, () => [
-        Component,
-        Component,
-        Component
-    ], boolean>;
-    readonly voidIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => Component, boolean>;
-    readonly disabledVoidIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => Component, boolean>;
-    readonly disabled: BooleanConstructor;
-    readonly allowHalf: BooleanConstructor;
-    readonly showText: BooleanConstructor;
-    readonly showScore: BooleanConstructor;
-    readonly textColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly texts: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => [
-        "Extremely bad",
-        "Disappointed",
-        "Fair",
-        "Satisfied",
-        "Surprise"
-    ], boolean>;
-    readonly scoreTemplate: EpPropFinalized<StringConstructor, unknown, unknown, "{value}", boolean>;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly clearable: BooleanConstructor;
-}, {
-    /** @description set current value */
-    setCurrentValue: typeof setCurrentValue;
-    /** @description reset current value */
-    resetCurrentValue: typeof resetCurrentValue;
+    root: Ref<{
+        id: number;
+        text: string | null;
+        checked: boolean;
+        indeterminate: boolean;
+        data: TreeNodeData;
+        expanded: boolean;
+        parent: any | null;
+        visible: boolean;
+        isCurrent: boolean;
+        store: any;
+        isLeafByUser: boolean | undefined;
+        isLeaf: boolean | undefined;
+        canFocus: boolean;
+        level: number;
+        loaded: boolean;
+        childNodes: any[];
+        loading: boolean;
+        initialize: () => void;
+        setData: (data: TreeNodeData) => void;
+        readonly label: string;
+        readonly key: TreeKey | null | undefined;
+        readonly disabled: boolean;
+        readonly nextSibling: any | null;
+        readonly previousSibling: any | null;
+        contains: (target: Node_2, deep?: boolean) => boolean;
+        remove: () => void;
+        insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
+        insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
+        insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
+        removeChild: (child: Node_2) => void;
+        removeChildByData: (data: TreeNodeData | null) => void;
+        expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
+        doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
+        collapse: () => void;
+        shouldLoadData: () => boolean;
+        updateLeafState: () => void;
+        setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
+        getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
+        updateChildren: () => void;
+        loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
+        eachNode: (callback: (node: Node_2) => void) => void;
+        reInitChecked: () => void;
+    }>;
+    currentNode: Ref<{
+        id: number;
+        text: string | null;
+        checked: boolean;
+        indeterminate: boolean;
+        data: TreeNodeData;
+        expanded: boolean;
+        parent: any | null;
+        visible: boolean;
+        isCurrent: boolean;
+        store: any;
+        isLeafByUser: boolean | undefined;
+        isLeaf: boolean | undefined;
+        canFocus: boolean;
+        level: number;
+        loaded: boolean;
+        childNodes: any[];
+        loading: boolean;
+        initialize: () => void;
+        setData: (data: TreeNodeData) => void;
+        readonly label: string;
+        readonly key: TreeKey | null | undefined;
+        readonly disabled: boolean;
+        readonly nextSibling: any | null;
+        readonly previousSibling: any | null;
+        contains: (target: Node_2, deep?: boolean) => boolean;
+        remove: () => void;
+        insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
+        insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
+        insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
+        removeChild: (child: Node_2) => void;
+        removeChildByData: (data: TreeNodeData | null) => void;
+        expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
+        doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
+        collapse: () => void;
+        shouldLoadData: () => boolean;
+        updateLeafState: () => void;
+        setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
+        getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
+        updateChildren: () => void;
+        loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
+        eachNode: (callback: (node: Node_2) => void) => void;
+        reInitChecked: () => void;
+    } | null>;
+    dragState: Ref<{
+        allowDrop: boolean;
+        dropType: NodeDropType | null;
+        draggingNode: {
+            node: {
+                id: number;
+                text: string | null;
+                checked: boolean;
+                indeterminate: boolean;
+                data: TreeNodeData;
+                expanded: boolean;
+                parent: any | null;
+                visible: boolean;
+                isCurrent: boolean;
+                store: any;
+                isLeafByUser: boolean | undefined;
+                isLeaf: boolean | undefined;
+                canFocus: boolean;
+                level: number;
+                loaded: boolean;
+                childNodes: any[];
+                loading: boolean;
+                initialize: () => void;
+                setData: (data: TreeNodeData) => void;
+                readonly label: string;
+                readonly key: TreeKey | null | undefined;
+                readonly disabled: boolean;
+                readonly nextSibling: any | null;
+                readonly previousSibling: any | null;
+                contains: (target: Node_2, deep?: boolean) => boolean;
+                remove: () => void;
+                insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
+                insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
+                insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
+                removeChild: (child: Node_2) => void;
+                removeChildByData: (data: TreeNodeData | null) => void;
+                expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
+                doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
+                collapse: () => void;
+                shouldLoadData: () => boolean;
+                updateLeafState: () => void;
+                setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
+                getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
+                updateChildren: () => void;
+                loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
+                eachNode: (callback: (node: Node_2) => void) => void;
+                reInitChecked: () => void;
+            };
+            $el?: HTMLElement | undefined;
+        } | null;
+        showDropIndicator: boolean;
+        dropNode: {
+            node: {
+                id: number;
+                text: string | null;
+                checked: boolean;
+                indeterminate: boolean;
+                data: TreeNodeData;
+                expanded: boolean;
+                parent: any | null;
+                visible: boolean;
+                isCurrent: boolean;
+                store: any;
+                isLeafByUser: boolean | undefined;
+                isLeaf: boolean | undefined;
+                canFocus: boolean;
+                level: number;
+                loaded: boolean;
+                childNodes: any[];
+                loading: boolean;
+                initialize: () => void;
+                setData: (data: TreeNodeData) => void;
+                readonly label: string;
+                readonly key: TreeKey | null | undefined;
+                readonly disabled: boolean;
+                readonly nextSibling: any | null;
+                readonly previousSibling: any | null;
+                contains: (target: Node_2, deep?: boolean) => boolean;
+                remove: () => void;
+                insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
+                insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
+                insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
+                removeChild: (child: Node_2) => void;
+                removeChildByData: (data: TreeNodeData | null) => void;
+                expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
+                doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
+                collapse: () => void;
+                shouldLoadData: () => boolean;
+                updateLeafState: () => void;
+                setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
+                getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
+                updateChildren: () => void;
+                loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
+                eachNode: (callback: (node: Node_2) => void) => void;
+                reInitChecked: () => void;
+            };
+            $el?: HTMLElement | undefined;
+        } | null;
+    }>;
+    el$: Ref<Nullable<HTMLElement>>;
+    dropIndicator$: Ref<Nullable<HTMLElement>>;
+    isEmpty: ComputedRef<boolean>;
+    filter: (value: FilterValue) => void;
+    getNodeKey: (node: Node_2) => any;
+    getNodePath: (data: TreeKey | TreeNodeData) => TreeNodeData[];
+    getCheckedNodes: (leafOnly?: boolean, includeHalfChecked?: boolean) => TreeNodeData[];
+    getCheckedKeys: (leafOnly?: boolean) => TreeKey[];
+    getCurrentNode: () => TreeNodeData | null;
+    getCurrentKey: () => TreeKey | null;
+    setCheckedNodes: (nodes: Node_2[], leafOnly?: boolean) => void;
+    setCheckedKeys: (keys: TreeKey[], leafOnly?: boolean) => void;
+    setChecked: (data: TreeKey | TreeNodeData, checked: boolean, deep: boolean) => void;
+    getHalfCheckedNodes: () => TreeNodeData[];
+    getHalfCheckedKeys: () => TreeKey[];
+    setCurrentNode: (node: Node_2, shouldAutoExpandParent?: boolean) => void;
+    setCurrentKey: (key?: TreeKey | null, shouldAutoExpandParent?: boolean) => void;
+    t: Translator;
+    getNode: (data: TreeKey | TreeNodeData) => Node_2;
+    remove: (data: TreeNodeData | Node_2) => void;
+    append: (data: TreeNodeData, parentNode: TreeNodeData | TreeKey | Node_2) => void;
+    insertBefore: (data: TreeNodeData, refNode: TreeKey | TreeNodeData | Node_2) => void;
+    insertAfter: (data: TreeNodeData, refNode: TreeKey | TreeNodeData | Node_2) => void;
+    handleNodeExpand: (nodeData: TreeNodeData, node: Node_2, instance: ComponentInternalInstance) => void;
+    updateKeyChildren: (key: TreeKey, data: TreeData) => void;
 }, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    "update:modelValue": (value: number) => void;
-    change: (value: number) => void;
+    "check-change": (data: any, checked: boolean, indeterminate: boolean) => any;
+    "current-change": (data: any | null, node: Node_2 | null) => boolean;
+    "node-click": (data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null, evt: MouseEvent) => any;
+    "node-contextmenu": (evt: Event, data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any;
+    "node-collapse": (data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any;
+    "node-expand": (data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any;
+    check: (data: any, checkedInfo: CheckedInfo) => any;
+    "node-drag-start": (node: Node_2, evt: DragEvent) => DragEvent;
+    "node-drag-end": (draggingNode: Node_2, dropNode: Node_2 | null, dropType: NodeDropType, evt: DragEvent) => DragEvent;
+    "node-drop": (draggingNode: Node_2, dropNode: Node_2, dropType: Exclude<NodeDropType, "none">, evt: DragEvent) => DragEvent;
+    "node-drag-leave": (draggingNode: Node_2, oldDropNode: Node_2, evt: DragEvent) => DragEvent;
+    "node-drag-enter": (draggingNode: Node_2, dropNode: Node_2, evt: DragEvent) => DragEvent;
+    "node-drag-over": (draggingNode: Node_2, dropNode: Node_2, evt: DragEvent) => DragEvent;
 }, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly ariaLabel: StringConstructor;
-    readonly modelValue: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
-    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
-    readonly lowThreshold: EpPropFinalized<NumberConstructor, unknown, unknown, 2, boolean>;
-    readonly highThreshold: EpPropFinalized<NumberConstructor, unknown, unknown, 4, boolean>;
-    readonly max: EpPropFinalized<NumberConstructor, unknown, unknown, 5, boolean>;
-    readonly colors: EpPropFinalized<(new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>) | ((new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>))[], unknown, unknown, () => [
-        "",
-        "",
-        ""
-    ], boolean>;
-    readonly voidColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly disabledVoidColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly icons: EpPropFinalized<(new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>) | ((new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>))[], unknown, unknown, () => [
-        Component,
-        Component,
-        Component
-    ], boolean>;
-    readonly voidIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => Component, boolean>;
-    readonly disabledVoidIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => Component, boolean>;
-    readonly disabled: BooleanConstructor;
-    readonly allowHalf: BooleanConstructor;
-    readonly showText: BooleanConstructor;
-    readonly showScore: BooleanConstructor;
-    readonly textColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
-    readonly texts: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => [
-        "Extremely bad",
-        "Disappointed",
-        "Fair",
-        "Satisfied",
-        "Surprise"
-    ], boolean>;
-    readonly scoreTemplate: EpPropFinalized<StringConstructor, unknown, unknown, "{value}", boolean>;
-    readonly size: {
-        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
-        readonly required: false;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
+    data: {
+        type: PropType<TreeData>;
+        default: () => never[];
     };
-    readonly clearable: BooleanConstructor;
+    emptyText: {
+        type: StringConstructor;
+    };
+    renderAfterExpand: {
+        type: BooleanConstructor;
+        default: boolean;
+    };
+    nodeKey: StringConstructor;
+    checkStrictly: BooleanConstructor;
+    defaultExpandAll: BooleanConstructor;
+    expandOnClickNode: {
+        type: BooleanConstructor;
+        default: boolean;
+    };
+    checkOnClickNode: BooleanConstructor;
+    checkOnClickLeaf: {
+        type: BooleanConstructor;
+        default: boolean;
+    };
+    checkDescendants: BooleanConstructor;
+    autoExpandParent: {
+        type: BooleanConstructor;
+        default: boolean;
+    };
+    defaultCheckedKeys: PropType<TreeComponentProps["defaultCheckedKeys"]>;
+    defaultExpandedKeys: PropType<TreeComponentProps["defaultExpandedKeys"]>;
+    currentNodeKey: PropType<string | number>;
+    renderContent: {
+        type: PropType<RenderContentFunction>;
+    };
+    showCheckbox: BooleanConstructor;
+    draggable: BooleanConstructor;
+    allowDrag: {
+        type: PropType<AllowDragFunction>;
+    };
+    allowDrop: {
+        type: PropType<AllowDropFunction>;
+    };
+    props: {
+        type: PropType<TreeComponentProps["props"]>;
+        default: () => {
+            children: string;
+            label: string;
+            disabled: string;
+        };
+    };
+    lazy: BooleanConstructor;
+    highlightCurrent: BooleanConstructor;
+    load: PropType<TreeComponentProps["load"]>;
+    filterNodeMethod: PropType<TreeComponentProps["filterNodeMethod"]>;
+    accordion: BooleanConstructor;
+    indent: {
+        type: NumberConstructor;
+        default: number;
+    };
+    icon: {
+        type: PropType<string | Component>;
+    };
 }>> & {
-    "onUpdate:modelValue"?: ((value: number) => any) | undefined;
-    onChange?: ((value: number) => any) | undefined;
+    "onCurrent-change"?: ((data: any, node: Node_2 | null) => any) | undefined;
+    "onNode-expand"?: ((data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any) | undefined;
+    onCheck?: ((data: any, checkedInfo: CheckedInfo) => any) | undefined;
+    "onCheck-change"?: ((data: any, checked: boolean, indeterminate: boolean) => any) | undefined;
+    "onNode-click"?: ((data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null, evt: MouseEvent) => any) | undefined;
+    "onNode-contextmenu"?: ((evt: Event, data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any) | undefined;
+    "onNode-collapse"?: ((data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any) | undefined;
+    "onNode-drag-start"?: ((node: Node_2, evt: DragEvent) => any) | undefined;
+    "onNode-drag-end"?: ((draggingNode: Node_2, dropNode: Node_2 | null, dropType: NodeDropType, evt: DragEvent) => any) | undefined;
+    "onNode-drop"?: ((draggingNode: Node_2, dropNode: Node_2, dropType: "after" | "before" | "inner", evt: DragEvent) => any) | undefined;
+    "onNode-drag-leave"?: ((draggingNode: Node_2, oldDropNode: Node_2, evt: DragEvent) => any) | undefined;
+    "onNode-drag-enter"?: ((draggingNode: Node_2, dropNode: Node_2, evt: DragEvent) => any) | undefined;
+    "onNode-drag-over"?: ((draggingNode: Node_2, dropNode: Node_2, evt: DragEvent) => any) | undefined;
 }, {
-    readonly disabled: boolean;
-    readonly id: string;
-    readonly modelValue: number;
-    readonly max: number;
-    readonly clearable: boolean;
-    readonly textColor: string;
-    readonly colors: EpPropMergeType<(new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>) | ((new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>))[], unknown, unknown>;
-    readonly showText: boolean;
-    readonly lowThreshold: number;
-    readonly highThreshold: number;
-    readonly voidColor: string;
-    readonly disabledVoidColor: string;
-    readonly icons: EpPropMergeType<(new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>) | ((new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>))[], unknown, unknown>;
-    readonly voidIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
-    readonly disabledVoidIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
-    readonly texts: string[];
-    readonly scoreTemplate: string;
-    readonly allowHalf: boolean;
-    readonly showScore: boolean;
+    data: TreeData;
+    props: TreeOptionProps;
+    lazy: boolean;
+    draggable: boolean;
+    checkStrictly: boolean;
+    checkOnClickNode: boolean;
+    checkOnClickLeaf: boolean;
+    accordion: boolean;
+    defaultExpandAll: boolean;
+    indent: number;
+    autoExpandParent: boolean;
+    checkDescendants: boolean;
+    renderAfterExpand: boolean;
+    showCheckbox: boolean;
+    expandOnClickNode: boolean;
+    highlightCurrent: boolean;
 }>;
-declare const _default_71: __VLS_WithTemplateSlots_61<typeof __VLS_component_61, ReturnType<typeof __VLS_template_61>>;
-declare const _default_72: __VLS_WithTemplateSlots_62<typeof __VLS_component_62, ReturnType<typeof __VLS_template_62>>;
-declare const _default_73: __VLS_WithTemplateSlots_63<typeof __VLS_component_63, ReturnType<typeof __VLS_template_63>>;
-declare const _default_74: DefineComponent<{
-    readonly vertical: BooleanConstructor;
-    readonly size: StringConstructor;
-    readonly move: NumberConstructor;
-    readonly ratio: {
-        readonly type: PropType<number>;
-        readonly required: true;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly always: BooleanConstructor;
-}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    readonly vertical: BooleanConstructor;
-    readonly size: StringConstructor;
-    readonly move: NumberConstructor;
-    readonly ratio: {
-        readonly type: PropType<number>;
-        readonly required: true;
-        readonly validator: ((val: unknown) => boolean) | undefined;
-        __epPropKey: true;
-    };
-    readonly always: BooleanConstructor;
-}>>, {
-    readonly always: boolean;
-    readonly vertical: boolean;
+declare const _default_101: DefineComponent<any, () => VNode<RendererNode, RendererElement, {
+    [key: string]: any;
+}>, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<any>, {} | {
+    [x: string]: any;
 }>;
-declare const _default_75: DefineComponent<{
+declare const _default_102: __VLS_WithTemplateSlots_79<typeof __VLS_component_79, ReturnType<typeof __VLS_template_79>>;
+declare const _default_103: __VLS_WithTemplateSlots_80<typeof __VLS_component_80, ReturnType<typeof __VLS_template_80>>;
+declare const _default_104: __VLS_WithTemplateSlots_81<typeof __VLS_component_81, ReturnType<typeof __VLS_template_81>>;
+declare const _default_105: __VLS_WithTemplateSlots_82<typeof __VLS_component_82, ReturnType<typeof __VLS_template_82>>;
+declare const _default_106: __VLS_WithTemplateSlots_83<typeof __VLS_component_83, ReturnType<typeof __VLS_template_83>>;
+declare const _default_107: __VLS_WithTemplateSlots_84<typeof __VLS_component_84, ReturnType<typeof __VLS_template_84>>;
+declare const _default_108: __VLS_WithTemplateSlots_85<typeof __VLS_component_85, ReturnType<typeof __VLS_template_85>>;
+declare const _default_109: __VLS_WithTemplateSlots_86<typeof __VLS_component_86, ReturnType<typeof __VLS_template_86>>;
+declare const _default_11: __VLS_WithTemplateSlots_11<typeof __VLS_component_11, ReturnType<typeof __VLS_template_11>>;
+declare const _default_110: __VLS_WithTemplateSlots_87<typeof __VLS_component_87, ReturnType<typeof __VLS_template_87>>;
+declare const _default_111: __VLS_WithTemplateSlots_88<typeof __VLS_component_88, ReturnType<typeof __VLS_template_88>>;
+declare const _default_112: __VLS_WithTemplateSlots_89<typeof __VLS_component_89, ReturnType<typeof __VLS_template_89>>;
+declare const _default_113: __VLS_WithTemplateSlots_90<typeof __VLS_component_90, ReturnType<typeof __VLS_template_90>>;
+declare const _default_114: __VLS_WithTemplateSlots_91<typeof __VLS_component_91, ReturnType<typeof __VLS_template_91>>;
+declare const _default_115: __VLS_WithTemplateSlots_92<typeof __VLS_component_92, ReturnType<typeof __VLS_template_92>>;
+declare const _default_116: __VLS_WithTemplateSlots_93<typeof __VLS_component_93, ReturnType<typeof __VLS_template_93>>;
+declare const _default_117: __VLS_WithTemplateSlots_94<typeof __VLS_component_94, ReturnType<typeof __VLS_template_94>>;
+declare const _default_118: ObjectDirective;
+declare const _default_119: __VLS_WithTemplateSlots_95<typeof __VLS_component_95, ReturnType<typeof __VLS_template_95>>;
+declare const _default_12: __VLS_WithTemplateSlots_12<typeof __VLS_component_12, ReturnType<typeof __VLS_template_12>>;
+declare const _default_13: __VLS_WithTemplateSlots_13<typeof __VLS_component_13, ReturnType<typeof __VLS_template_13>>;
+declare const _default_14: __VLS_WithTemplateSlots_14<typeof __VLS_component_14, ReturnType<typeof __VLS_template_14>>;
+declare const _default_15: __VLS_WithTemplateSlots_15<typeof __VLS_component_15, ReturnType<typeof __VLS_template_15>>;
+declare const _default_16: __VLS_WithTemplateSlots_16<typeof __VLS_component_16, ReturnType<typeof __VLS_template_17>>;
+declare const _default_17: DefineComponent<{
     ariaLabel: StringConstructor;
     emptyValues: ArrayConstructor;
     valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
@@ -17343,7 +16423,7 @@ declare const _default_75: DefineComponent<{
     menuRef: Ref<HTMLElement | undefined>;
     tagMenuRef: Ref<HTMLElement | undefined>;
     collapseItemRef: Ref<HTMLElement | undefined>;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, ("focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "visible-change" | "option-select" | "remove-tag" | "popup-scroll" | "add-item")[], "focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "visible-change" | "option-select" | "remove-tag" | "popup-scroll" | "add-item", VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, ("focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "option-select" | "remove-tag" | "visible-change" | "popup-scroll" | "add-item")[], "focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "option-select" | "remove-tag" | "visible-change" | "popup-scroll" | "add-item", VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
     ariaLabel: StringConstructor;
     emptyValues: ArrayConstructor;
     valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
@@ -17486,10 +16566,10 @@ declare const _default_75: DefineComponent<{
     onFocus?: ((...args: any[]) => any) | undefined;
     onBlur?: ((...args: any[]) => any) | undefined;
     onClear?: ((...args: any[]) => any) | undefined;
-    "onVisible-change"?: ((...args: any[]) => any) | undefined;
     "onSelect-all"?: ((...args: any[]) => any) | undefined;
     "onOption-select"?: ((...args: any[]) => any) | undefined;
     "onRemove-tag"?: ((...args: any[]) => any) | undefined;
+    "onVisible-change"?: ((...args: any[]) => any) | undefined;
     "onPopup-scroll"?: ((...args: any[]) => any) | undefined;
     "onAdd-item"?: ((...args: any[]) => any) | undefined;
 }, {
@@ -17518,19 +16598,19 @@ declare const _default_75: DefineComponent<{
     valueKey: string;
     debounce: number;
     fitInputWidth: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    automaticDropdown: boolean;
     filterable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    collapseTags: boolean;
     maxCollapseTags: number;
-    collapseTagsTooltip: boolean;
-    tagType: EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
-    tagEffect: EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>;
     showOptionTooltip: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     multipleLimit: number;
     selectAllExcludedValues: EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>[];
     showSelectAll: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     reserveKeyword: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    tagType: EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
+    tagEffect: EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>;
     allowCreate: boolean;
+    automaticDropdown: boolean;
+    collapseTags: boolean;
+    collapseTagsTooltip: boolean;
     defaultFirstOption: boolean;
     remote: boolean;
     addItem: boolean;
@@ -17538,7 +16618,2001 @@ declare const _default_75: DefineComponent<{
     optionWidth: EpPropMergeType<(NumberConstructor | StringConstructor)[], unknown, unknown>;
     remoteShowSuffix: boolean;
 }>;
+declare const _default_18: __VLS_WithTemplateSlots_17<typeof __VLS_component_17, ReturnType<typeof __VLS_template_16>>;
+declare const _default_19: __VLS_WithTemplateSlots_18<typeof __VLS_component_18, ReturnType<typeof __VLS_template_18>>;
+declare const _default_2: __VLS_WithTemplateSlots<typeof __VLS_component, ReturnType<typeof __VLS_template>>;
+declare const _default_20: __VLS_WithTemplateSlots_19<typeof __VLS_component_19, ReturnType<typeof __VLS_template_19>>;
+declare const _default_21: __VLS_WithTemplateSlots_20<typeof __VLS_component_20, ReturnType<typeof __VLS_template_20>>;
+declare const _default_22: __VLS_WithTemplateSlots_21<typeof __VLS_component_21, ReturnType<typeof __VLS_template_21>>;
+declare const _default_23: __VLS_WithTemplateSlots_22<typeof __VLS_component_22, ReturnType<typeof __VLS_template_22>>;
+declare const _default_24: __VLS_WithTemplateSlots_23<typeof __VLS_component_23, ReturnType<typeof __VLS_template_25>>;
+declare const _default_25: __VLS_WithTemplateSlots_24<typeof __VLS_component_24, ReturnType<typeof __VLS_template_24>>;
+declare const _default_26: __VLS_WithTemplateSlots_25<typeof __VLS_component_25, ReturnType<typeof __VLS_template_23>>;
+declare const _default_27: __VLS_WithTemplateSlots_26<typeof __VLS_component_26, ReturnType<typeof __VLS_template_26>>;
+declare const _default_28: __VLS_WithTemplateSlots_27<typeof __VLS_component_27, ReturnType<typeof __VLS_template_27>>;
+declare const _default_29: __VLS_WithTemplateSlots_28<typeof __VLS_component_28, ReturnType<typeof __VLS_template_28>>;
+declare const _default_3: __VLS_WithTemplateSlots_2<typeof __VLS_component_2, ReturnType<typeof __VLS_template_2>>;
+declare const _default_30: __VLS_WithTemplateSlots_29<typeof __VLS_component_29, ReturnType<typeof __VLS_template_29>>;
+declare const _default_31: __VLS_WithTemplateSlots_30<typeof __VLS_component_30, ReturnType<typeof __VLS_template_30>>;
+declare const _default_32: __VLS_WithTemplateSlots_31<typeof __VLS_component_31, ReturnType<typeof __VLS_template_31>>;
+declare const _default_33: __VLS_WithTemplateSlots_32<typeof __VLS_component_32, ReturnType<typeof __VLS_template_32>>;
+declare const _default_34: __VLS_WithTemplateSlots_33<typeof __VLS_component_33, ReturnType<typeof __VLS_template_33>>;
+declare const _default_35: DefineComponent<{
+    readonly ariaLabel: StringConstructor;
+    readonly emptyValues: ArrayConstructor;
+    readonly valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
+    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string) | (() => string | null) | ((new (...args: any[]) => string) | (() => string | null))[], unknown, unknown, undefined, boolean>;
+    readonly id: StringConstructor;
+    readonly showAlpha: BooleanConstructor;
+    readonly colorFormat: StringConstructor;
+    readonly disabled: BooleanConstructor;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly popperClass: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly tabindex: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, 0, boolean>;
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly appendTo: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly predefine: {
+        readonly type: PropType<string[]>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+}, {
+    /**
+    * @description current color object
+    */
+    color: Color;
+    /**
+    * @description manually show ColorPicker
+    */
+    show: typeof show;
+    /**
+    * @description manually hide ColorPicker
+    */
+    hide: typeof hide;
+    /**
+    * @description focus the input element
+    */
+    focus: typeof focus_2;
+    /**
+    * @description blur the input element
+    */
+    blur: typeof blur_2;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    focus: (evt: FocusEvent) => void;
+    "update:modelValue": (val: string | null) => void;
+    change: (val: string | null) => void;
+    blur: (evt: FocusEvent) => void;
+    activeChange: (val: string | null) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly ariaLabel: StringConstructor;
+    readonly emptyValues: ArrayConstructor;
+    readonly valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
+    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string) | (() => string | null) | ((new (...args: any[]) => string) | (() => string | null))[], unknown, unknown, undefined, boolean>;
+    readonly id: StringConstructor;
+    readonly showAlpha: BooleanConstructor;
+    readonly colorFormat: StringConstructor;
+    readonly disabled: BooleanConstructor;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly popperClass: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly tabindex: EpPropFinalized<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, 0, boolean>;
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly appendTo: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly predefine: {
+        readonly type: PropType<string[]>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+}>> & {
+    "onUpdate:modelValue"?: ((val: string | null) => any) | undefined;
+    onChange?: ((val: string | null) => any) | undefined;
+    onFocus?: ((evt: FocusEvent) => any) | undefined;
+    onBlur?: ((evt: FocusEvent) => any) | undefined;
+    onActiveChange?: ((val: string | null) => any) | undefined;
+}, {
+    readonly disabled: boolean;
+    readonly tabindex: EpPropMergeType<readonly [
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown>;
+    readonly modelValue: EpPropMergeType<(new (...args: any[]) => string) | (() => string | null) | ((new (...args: any[]) => string) | (() => string | null))[], unknown, unknown>;
+    readonly valueOnClear: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown>;
+    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly persistent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly showAlpha: boolean;
+}>;
+declare const _default_36: {
+    name: string;
+    el: {
+        breadcrumb: {
+            label: string;
+        };
+        colorpicker: {
+            confirm: string;
+            clear: string;
+            defaultLabel: string;
+            description: string;
+            alphaLabel: string;
+            alphaDescription: string;
+            hueLabel: string;
+            hueDescription: string;
+            svLabel: string;
+            svDescription: string;
+            predefineDescription: string;
+        };
+        datepicker: {
+            now: string;
+            today: string;
+            cancel: string;
+            clear: string;
+            confirm: string;
+            dateTablePrompt: string;
+            monthTablePrompt: string;
+            yearTablePrompt: string;
+            selectedDate: string;
+            selectDate: string;
+            selectTime: string;
+            startDate: string;
+            startTime: string;
+            endDate: string;
+            endTime: string;
+            prevYear: string;
+            nextYear: string;
+            prevMonth: string;
+            nextMonth: string;
+            year: string;
+            month1: string;
+            month2: string;
+            month3: string;
+            month4: string;
+            month5: string;
+            month6: string;
+            month7: string;
+            month8: string;
+            month9: string;
+            month10: string;
+            month11: string;
+            month12: string;
+            weeks: {
+                sun: string;
+                mon: string;
+                tue: string;
+                wed: string;
+                thu: string;
+                fri: string;
+                sat: string;
+            };
+            weeksFull: {
+                sun: string;
+                mon: string;
+                tue: string;
+                wed: string;
+                thu: string;
+                fri: string;
+                sat: string;
+            };
+            months: {
+                jan: string;
+                feb: string;
+                mar: string;
+                apr: string;
+                may: string;
+                jun: string;
+                jul: string;
+                aug: string;
+                sep: string;
+                oct: string;
+                nov: string;
+                dec: string;
+            };
+        };
+        inputNumber: {
+            decrease: string;
+            increase: string;
+        };
+        select: {
+            loading: string;
+            noMatch: string;
+            noData: string;
+            placeholder: string;
+        };
+        mention: {
+            loading: string;
+        };
+        dropdown: {
+            toggleDropdown: string;
+        };
+        cascader: {
+            noMatch: string;
+            loading: string;
+            placeholder: string;
+            noData: string;
+        };
+        pagination: {
+            goto: string;
+            pagesize: string;
+            total: string;
+            pageClassifier: string;
+            page: string;
+            prev: string;
+            next: string;
+            currentPage: string;
+            prevPages: string;
+            nextPages: string;
+            deprecationWarning: string;
+        };
+        dialog: {
+            close: string;
+        };
+        drawer: {
+            close: string;
+        };
+        messagebox: {
+            title: string;
+            confirm: string;
+            cancel: string;
+            error: string;
+            close: string;
+        };
+        upload: {
+            deleteTip: string;
+            delete: string;
+            preview: string;
+            continue: string;
+        };
+        slider: {
+            defaultLabel: string;
+            defaultRangeStartLabel: string;
+            defaultRangeEndLabel: string;
+        };
+        table: {
+            emptyText: string;
+            confirmFilter: string;
+            resetFilter: string;
+            clearFilter: string;
+            sumText: string;
+        };
+        tour: {
+            next: string;
+            previous: string;
+            finish: string;
+            close: string;
+        };
+        tree: {
+            emptyText: string;
+        };
+        transfer: {
+            noMatch: string;
+            noData: string;
+            titles: string[];
+            filterPlaceholder: string;
+            noCheckedFormat: string;
+            hasCheckedFormat: string;
+        };
+        image: {
+            error: string;
+        };
+        pageHeader: {
+            title: string;
+        };
+        popconfirm: {
+            confirmButtonText: string;
+            cancelButtonText: string;
+        };
+        carousel: {
+            leftArrow: string;
+            rightArrow: string;
+            indicator: string;
+        };
+    };
+};
+declare const _default_37: __VLS_WithTemplateSlots_34<typeof __VLS_component_34, ReturnType<typeof __VLS_template_34>>;
+declare const _default_38: __VLS_WithTemplateSlots_35<typeof __VLS_component_35, ReturnType<typeof __VLS_template_35>>;
+declare const _default_39: __VLS_WithTemplateSlots_36<typeof __VLS_component_36, ReturnType<typeof __VLS_template_36>>;
+declare const _default_4: __VLS_WithTemplateSlots_3<typeof __VLS_component_3, ReturnType<typeof __VLS_template_8>>;
+declare const _default_40: __VLS_WithTemplateSlots_37<typeof __VLS_component_37, ReturnType<typeof __VLS_template_37>>;
+declare const _default_41: __VLS_WithTemplateSlots_38<typeof __VLS_component_38, ReturnType<typeof __VLS_template_38>>;
+declare const _default_42: __VLS_WithTemplateSlots_39<typeof __VLS_component_39, ReturnType<typeof __VLS_template_39>>;
+declare const _default_43: DefineComponent<{
+    readonly rangePickType: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "end" | "start") | (() => "end" | "start") | ((new (...args: any[]) => "end" | "start") | (() => "end" | "start"))[], "end" | "start", unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly type: EpPropFinalized<(new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType) | ((new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType))[], unknown, unknown, "date", boolean>;
+    readonly typeList: EpPropFinalized<{
+        (arrayLength: number): SelectType[];
+        (...items: SelectType[]): SelectType[];
+        new (arrayLength: number): SelectType[];
+        new (...items: SelectType[]): SelectType[];
+        isArray(arg: any): arg is any[];
+        readonly prototype: any[];
+        from<T>(arrayLike: ArrayLike<T>): T[];
+        from<T, U>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => U, thisArg?: any): U[];
+        from<T>(iterable: Iterable<T> | ArrayLike<T>): T[];
+        from<T, U>(iterable: Iterable<T> | ArrayLike<T>, mapfn: (v: T, k: number) => U, thisArg?: any): U[];
+        of<T>(...items: T[]): T[];
+        readonly [Symbol.species]: ArrayConstructor;
+    }, unknown, unknown, () => never[], boolean>;
+    readonly showNow: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly showFooter: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly showWeekNumber: BooleanConstructor;
+    readonly ariaLabel: StringConstructor;
+    readonly emptyValues: ArrayConstructor;
+    readonly valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
+    readonly disabledDate: {
+        readonly type: PropType<Function>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly cellClassName: {
+        readonly type: PropType<Function>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly shortcuts: EpPropFinalized<ArrayConstructor, unknown, unknown, () => never[], boolean>;
+    readonly arrowControl: BooleanConstructor;
+    readonly tabindex: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, 0, boolean>;
+    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly unlinkPanels: BooleanConstructor;
+    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], Placement, unknown, "bottom", boolean>;
+    readonly fallbackPlacements: EpPropFinalized<(new (...args: any[]) => Placement[]) | (() => Placement[]) | ((new (...args: any[]) => Placement[]) | (() => Placement[]))[], unknown, unknown, readonly [
+        "bottom",
+        "top",
+        "right",
+        "left"
+    ], boolean>;
+    readonly disabledHours: {
+        readonly type: PropType<GetDisabledHours>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly disabledMinutes: {
+        readonly type: PropType<GetDisabledMinutes>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly disabledSeconds: {
+        readonly type: PropType<GetDisabledSeconds>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly automaticDropdown: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly id: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | [
+            string,
+            string
+        ]) | (() => SingleOrRange<string>) | ((new (...args: any[]) => string | [
+            string,
+            string
+        ]) | (() => SingleOrRange<string>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly name: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | [
+            string,
+            string
+        ]) | (() => SingleOrRange<string>) | ((new (...args: any[]) => string | [
+            string,
+            string
+        ]) | (() => SingleOrRange<string>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly cycle: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly settDefaultDate: StringConstructor;
+    readonly floatLabel: StringConstructor;
+    readonly cycleType: StringConstructor;
+    readonly isOk: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly popperClass: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly format: StringConstructor;
+    readonly valueFormat: StringConstructor;
+    readonly dateFormat: StringConstructor;
+    readonly timeFormat: StringConstructor;
+    readonly clearable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly clearIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly editable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly prefixIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, "", boolean>;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly readonly: BooleanConstructor;
+    readonly disabled: BooleanConstructor;
+    readonly placeholder: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly popperOptions: EpPropFinalized<(new (...args: any[]) => Partial<Options>) | (() => Partial<Options>) | ((new (...args: any[]) => Partial<Options>) | (() => Partial<Options>))[], unknown, unknown, () => {}, boolean>;
+    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType) | ((new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType))[], unknown, unknown, "", boolean>;
+    readonly rangeSeparator: EpPropFinalized<StringConstructor, unknown, unknown, "-", boolean>;
+    readonly startPlaceholder: StringConstructor;
+    readonly endPlaceholder: StringConstructor;
+    readonly defaultValue: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Date | [
+            Date,
+            Date
+        ]) | (() => SingleOrRange<Date>) | ((new (...args: any[]) => Date | [
+            Date,
+            Date
+        ]) | (() => SingleOrRange<Date>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly defaultTime: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Date | [
+            Date,
+            Date
+        ]) | (() => SingleOrRange<Date>) | ((new (...args: any[]) => Date | [
+            Date,
+            Date
+        ]) | (() => SingleOrRange<Date>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly isRange: BooleanConstructor;
+}, () => JSX.Element, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, "update:modelValue"[], "update:modelValue", VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly rangePickType: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "end" | "start") | (() => "end" | "start") | ((new (...args: any[]) => "end" | "start") | (() => "end" | "start"))[], "end" | "start", unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly type: EpPropFinalized<(new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType) | ((new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType))[], unknown, unknown, "date", boolean>;
+    readonly typeList: EpPropFinalized<{
+        (arrayLength: number): SelectType[];
+        (...items: SelectType[]): SelectType[];
+        new (arrayLength: number): SelectType[];
+        new (...items: SelectType[]): SelectType[];
+        isArray(arg: any): arg is any[];
+        readonly prototype: any[];
+        from<T>(arrayLike: ArrayLike<T>): T[];
+        from<T, U>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => U, thisArg?: any): U[];
+        from<T>(iterable: Iterable<T> | ArrayLike<T>): T[];
+        from<T, U>(iterable: Iterable<T> | ArrayLike<T>, mapfn: (v: T, k: number) => U, thisArg?: any): U[];
+        of<T>(...items: T[]): T[];
+        readonly [Symbol.species]: ArrayConstructor;
+    }, unknown, unknown, () => never[], boolean>;
+    readonly showNow: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly showFooter: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly showWeekNumber: BooleanConstructor;
+    readonly ariaLabel: StringConstructor;
+    readonly emptyValues: ArrayConstructor;
+    readonly valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
+    readonly disabledDate: {
+        readonly type: PropType<Function>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly cellClassName: {
+        readonly type: PropType<Function>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly shortcuts: EpPropFinalized<ArrayConstructor, unknown, unknown, () => never[], boolean>;
+    readonly arrowControl: BooleanConstructor;
+    readonly tabindex: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, 0, boolean>;
+    readonly validateEvent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly unlinkPanels: BooleanConstructor;
+    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], Placement, unknown, "bottom", boolean>;
+    readonly fallbackPlacements: EpPropFinalized<(new (...args: any[]) => Placement[]) | (() => Placement[]) | ((new (...args: any[]) => Placement[]) | (() => Placement[]))[], unknown, unknown, readonly [
+        "bottom",
+        "top",
+        "right",
+        "left"
+    ], boolean>;
+    readonly disabledHours: {
+        readonly type: PropType<GetDisabledHours>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly disabledMinutes: {
+        readonly type: PropType<GetDisabledMinutes>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly disabledSeconds: {
+        readonly type: PropType<GetDisabledSeconds>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly automaticDropdown: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly id: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | [
+            string,
+            string
+        ]) | (() => SingleOrRange<string>) | ((new (...args: any[]) => string | [
+            string,
+            string
+        ]) | (() => SingleOrRange<string>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly name: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | [
+            string,
+            string
+        ]) | (() => SingleOrRange<string>) | ((new (...args: any[]) => string | [
+            string,
+            string
+        ]) | (() => SingleOrRange<string>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly cycle: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly settDefaultDate: StringConstructor;
+    readonly floatLabel: StringConstructor;
+    readonly cycleType: StringConstructor;
+    readonly isOk: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly popperClass: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly format: StringConstructor;
+    readonly valueFormat: StringConstructor;
+    readonly dateFormat: StringConstructor;
+    readonly timeFormat: StringConstructor;
+    readonly clearable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly clearIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly editable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly prefixIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, "", boolean>;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly readonly: BooleanConstructor;
+    readonly disabled: BooleanConstructor;
+    readonly placeholder: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly popperOptions: EpPropFinalized<(new (...args: any[]) => Partial<Options>) | (() => Partial<Options>) | ((new (...args: any[]) => Partial<Options>) | (() => Partial<Options>))[], unknown, unknown, () => {}, boolean>;
+    readonly modelValue: EpPropFinalized<(new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType) | ((new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType))[], unknown, unknown, "", boolean>;
+    readonly rangeSeparator: EpPropFinalized<StringConstructor, unknown, unknown, "-", boolean>;
+    readonly startPlaceholder: StringConstructor;
+    readonly endPlaceholder: StringConstructor;
+    readonly defaultValue: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Date | [
+            Date,
+            Date
+        ]) | (() => SingleOrRange<Date>) | ((new (...args: any[]) => Date | [
+            Date,
+            Date
+        ]) | (() => SingleOrRange<Date>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly defaultTime: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => Date | [
+            Date,
+            Date
+        ]) | (() => SingleOrRange<Date>) | ((new (...args: any[]) => Date | [
+            Date,
+            Date
+        ]) | (() => SingleOrRange<Date>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly isRange: BooleanConstructor;
+}>> & {
+    "onUpdate:modelValue"?: ((...args: any[]) => any) | undefined;
+}, {
+    readonly disabled: boolean;
+    readonly tabindex: EpPropMergeType<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown>;
+    readonly type: EpPropMergeType<(new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType) | ((new (...args: any[]) => "year" | "years" | "month" | "months" | "date" | "dates" | "week" | "datetime" | "datetimerange" | "daterange" | "datestartrange" | "dateendrange" | "monthrange" | "yearrange") | (() => IDatePickerType))[], unknown, unknown>;
+    readonly placeholder: string;
+    readonly modelValue: EpPropMergeType<(new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType) | ((new (...args: any[]) => string | number | Date | string[] | number[] | Date[]) | (() => ModelValueType))[], unknown, unknown>;
+    readonly placement: EpPropMergeType<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], Placement, unknown>;
+    readonly valueOnClear: EpPropMergeType<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown>;
+    readonly readonly: boolean;
+    readonly fallbackPlacements: Placement[];
+    readonly popperOptions: Partial<Options>;
+    readonly popperClass: string;
+    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly clearable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly prefixIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
+    readonly validateEvent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly automaticDropdown: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly cycle: number;
+    readonly isOk: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly editable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly rangeSeparator: string;
+    readonly shortcuts: unknown[];
+    readonly showNow: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly showFooter: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly showWeekNumber: boolean;
+    readonly arrowControl: boolean;
+    readonly unlinkPanels: boolean;
+    readonly isRange: boolean;
+    readonly typeList: SelectType[];
+}>;
+declare const _default_44: __VLS_WithTemplateSlots_40<typeof __VLS_component_40, ReturnType<typeof __VLS_template_40>>;
+declare const _default_45: __VLS_WithTemplateSlots_41<typeof __VLS_component_41, ReturnType<typeof __VLS_template_41>>;
+declare const _default_46: __VLS_WithTemplateSlots_42<typeof __VLS_component_42, ReturnType<typeof __VLS_template_42>>;
+declare const _default_47: __VLS_WithTemplateSlots_43<typeof __VLS_component_43, ReturnType<typeof __VLS_template_43>>;
+declare const _default_48: DefineComponent<{
+    readonly trigger: EpPropFinalized<(new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>) | ((new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>))[], unknown, unknown, "hover", boolean>;
+    readonly triggerKeys: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => string[], boolean>;
+    readonly virtualTriggering: BooleanConstructor;
+    readonly virtualRef: {
+        readonly type: PropType<Measurable>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly effect: {
+        readonly default: "light";
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        readonly __epPropKey: true;
+    };
+    readonly type: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger") | (() => EpPropMergeType<StringConstructor, "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger", unknown>) | ((new (...args: any[]) => "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger") | (() => EpPropMergeType<StringConstructor, "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger", unknown>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], unknown, unknown, "bottom", boolean>;
+    readonly popperOptions: EpPropFinalized<(new (...args: any[]) => Partial<Options>) | (() => Partial<Options>) | ((new (...args: any[]) => Partial<Options>) | (() => Partial<Options>))[], unknown, unknown, () => {}, boolean>;
+    readonly id: StringConstructor;
+    readonly size: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly splitButton: BooleanConstructor;
+    readonly hideOnClick: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly loop: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly showArrow: {
+        readonly type: PropType<EpPropMergeType<BooleanConstructor, unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly showTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 150, boolean>;
+    readonly hideTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 150, boolean>;
+    readonly tabindex: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, 0, boolean>;
+    readonly maxHeight: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, "", boolean>;
+    readonly popperClass: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly disabled: BooleanConstructor;
+    readonly role: EpPropFinalized<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown, "menu", boolean>;
+    readonly buttonProps: {
+        readonly type: PropType<Partial<ButtonProps>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly appendTo: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+}, {
+    t: Translator;
+    ns: {
+        namespace: ComputedRef<string>;
+        b: (blockSuffix?: string) => string;
+        e: (element?: string) => string;
+        m: (modifier?: string) => string;
+        be: (blockSuffix?: string, element?: string) => string;
+        em: (element?: string, modifier?: string) => string;
+        bm: (blockSuffix?: string, modifier?: string) => string;
+        bem: (blockSuffix?: string, element?: string, modifier?: string) => string;
+        is: {
+            (name: string, state: boolean | undefined): string;
+            (name: string): string;
+        };
+        cssVar: (object: Record<string, string>) => Record<string, string>;
+        cssVarName: (name: string) => string;
+        cssVarBlock: (object: Record<string, string>) => Record<string, string>;
+        cssVarBlockName: (name: string) => string;
+    };
+    scrollbar: Ref<null>;
+    wrapStyle: ComputedRef<CSSProperties>;
+    dropdownTriggerKls: ComputedRef<string[]>;
+    dropdownSize: ComputedRef<"" | "small" | "default" | "large">;
+    triggerId: ComputedRef<string>;
+    currentTabId: Ref<string | null>;
+    handleCurrentTabIdChange: (id: string) => void;
+    handlerMainButtonClick: (event: MouseEvent) => void;
+    handleClose: () => void;
+    handleOpen: () => void;
+    handleBeforeShowTooltip: () => void;
+    handleShowTooltip: (event?: Event) => void;
+    handleBeforeHideTooltip: () => void;
+    popperRef: Ref<TooltipInstance | undefined>;
+    contentRef: Ref<HTMLElement | undefined>;
+    triggeringElementRef: Ref<any>;
+    referenceElementRef: Ref<any>;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, ("click" | "visible-change" | "command")[], "click" | "visible-change" | "command", VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly trigger: EpPropFinalized<(new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>) | ((new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>))[], unknown, unknown, "hover", boolean>;
+    readonly triggerKeys: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => string[], boolean>;
+    readonly virtualTriggering: BooleanConstructor;
+    readonly virtualRef: {
+        readonly type: PropType<Measurable>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly effect: {
+        readonly default: "light";
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        readonly __epPropKey: true;
+    };
+    readonly type: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger") | (() => EpPropMergeType<StringConstructor, "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger", unknown>) | ((new (...args: any[]) => "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger") | (() => EpPropMergeType<StringConstructor, "" | "text" | "default" | "filled" | "error" | "primary" | "success" | "warning" | "info" | "danger", unknown>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly placement: EpPropFinalized<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], unknown, unknown, "bottom", boolean>;
+    readonly popperOptions: EpPropFinalized<(new (...args: any[]) => Partial<Options>) | (() => Partial<Options>) | ((new (...args: any[]) => Partial<Options>) | (() => Partial<Options>))[], unknown, unknown, () => {}, boolean>;
+    readonly id: StringConstructor;
+    readonly size: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly splitButton: BooleanConstructor;
+    readonly hideOnClick: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly loop: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly showArrow: {
+        readonly type: PropType<EpPropMergeType<BooleanConstructor, unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly showTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 150, boolean>;
+    readonly hideTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 150, boolean>;
+    readonly tabindex: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, 0, boolean>;
+    readonly maxHeight: EpPropFinalized<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown, "", boolean>;
+    readonly popperClass: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | ((new (...args: any[]) => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]) | (() => string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | (string | {
+            [x: string]: boolean;
+        } | any)[])[])[])[])[])[])[])[])[])[])[]))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue) | ((new (...args: any[]) => string | CSSProperties | StyleValue[]) | (() => StyleValue))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly disabled: BooleanConstructor;
+    readonly role: EpPropFinalized<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown, "menu", boolean>;
+    readonly buttonProps: {
+        readonly type: PropType<Partial<ButtonProps>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly appendTo: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>) | ((new (...args: any[]) => string | HTMLElement) | (() => EpPropMergeType<(new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement) | ((new (...args: any[]) => string | HTMLElement) | (() => string | HTMLElement))[], unknown, unknown>))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+}>> & {
+    onClick?: ((...args: any[]) => any) | undefined;
+    "onVisible-change"?: ((...args: any[]) => any) | undefined;
+    onCommand?: ((...args: any[]) => any) | undefined;
+}, {
+    readonly disabled: boolean;
+    readonly tabindex: EpPropMergeType<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown>;
+    readonly maxHeight: EpPropMergeType<(new (...args: any[]) => string | number) | (() => string | number) | ((new (...args: any[]) => string | number) | (() => string | number))[], unknown, unknown>;
+    readonly size: string;
+    readonly placement: EpPropMergeType<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], unknown, unknown>;
+    readonly effect: EpPropMergeType<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown>;
+    readonly role: EpPropMergeType<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown>;
+    readonly trigger: EpPropMergeType<(new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>) | ((new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>))[], unknown, unknown>;
+    readonly virtualTriggering: boolean;
+    readonly loop: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly popperOptions: Partial<Options>;
+    readonly triggerKeys: string[];
+    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly persistent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly hideOnClick: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly showTimeout: number;
+    readonly hideTimeout: number;
+    readonly splitButton: boolean;
+}>;
+declare const _default_49: DefineComponent<{
+    readonly command: EpPropFinalized<readonly [
+        ObjectConstructor,
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, () => {}, boolean>;
+    readonly disabled: BooleanConstructor;
+    readonly divided: BooleanConstructor;
+    readonly textValue: StringConstructor;
+    readonly icon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+}, {
+    handleClick: (event: PointerEvent) => void;
+    handlePointerMove: (event: PointerEvent) => void;
+    handlePointerLeave: (event: PointerEvent) => void;
+    propsAndAttrs: ComputedRef<{
+        disabled: boolean;
+        icon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown> | undefined;
+        onClick: ((...args: any[]) => any) | undefined;
+        onPointermove: ((...args: any[]) => any) | undefined;
+        onPointerleave: ((...args: any[]) => any) | undefined;
+        command: EpPropMergeType<readonly [
+            ObjectConstructor,
+            StringConstructor,
+            NumberConstructor
+        ], unknown, unknown>;
+        divided: boolean;
+        textValue: string | undefined;
+    }>;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, ("click" | "pointerleave" | "pointermove")[], "click" | "pointerleave" | "pointermove", VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly command: EpPropFinalized<readonly [
+        ObjectConstructor,
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown, () => {}, boolean>;
+    readonly disabled: BooleanConstructor;
+    readonly divided: BooleanConstructor;
+    readonly textValue: StringConstructor;
+    readonly icon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+}>> & {
+    onClick?: ((...args: any[]) => any) | undefined;
+    onPointermove?: ((...args: any[]) => any) | undefined;
+    onPointerleave?: ((...args: any[]) => any) | undefined;
+}, {
+    readonly disabled: boolean;
+    readonly command: EpPropMergeType<readonly [
+        ObjectConstructor,
+        StringConstructor,
+        NumberConstructor
+    ], unknown, unknown>;
+    readonly divided: boolean;
+}>;
+declare const _default_5: __VLS_WithTemplateSlots_4<typeof __VLS_component_4, ReturnType<typeof __VLS_template_3>>;
+declare const _default_50: DefineComponent<{
+    onKeydown: {
+        readonly type: PropType<(e: KeyboardEvent) => void>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+}, {
+    size: ComputedRef<string> | undefined;
+    rovingFocusGroupRootStyle: Ref<StyleValue>;
+    dropdownKls: ComputedRef<string[]>;
+    role: ComputedRef<EpPropMergeType<StringConstructor, "dialog" | "menu" | "grid" | "listbox" | "tooltip" | "tree" | "group" | "navigation", unknown>>;
+    triggerId: ComputedRef<string>;
+    dropdownListWrapperRef: (el: Element | ComponentPublicInstance | null) => void;
+    handleKeydown: (event: KeyboardEvent) => void;
+    onBlur: (e: Event) => void;
+    handleFocus: (e: FocusEvent) => void;
+    onMousedown: (e: Event) => void;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    onKeydown: {
+        readonly type: PropType<(e: KeyboardEvent) => void>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+}>>, {}>;
+declare const _default_51: __VLS_WithTemplateSlots_44<typeof __VLS_component_44, ReturnType<typeof __VLS_template_44>>;
+declare const _default_52: __VLS_WithTemplateSlots_45<typeof __VLS_component_45, ReturnType<typeof __VLS_template_45>>;
+declare const _default_53: __VLS_WithTemplateSlots_46<typeof __VLS_component_46, ReturnType<typeof __VLS_template_46>>;
+declare const _default_54: __VLS_WithTemplateSlots_47<typeof __VLS_component_47, ReturnType<typeof __VLS_template_47>>;
+declare const _default_55: __VLS_WithTemplateSlots_48<typeof __VLS_component_48, ReturnType<typeof __VLS_template_48>>;
+declare const _default_56: __VLS_WithTemplateSlots_49<typeof __VLS_component_49, ReturnType<typeof __VLS_template_49>>;
+declare const _default_57: __VLS_WithTemplateSlots_50<typeof __VLS_component_50, ReturnType<typeof __VLS_template_50>>;
+declare const _default_58: DefineComponent<{
+    readonly layout: EpPropFinalized<(new (...args: any[]) => [
+        "input",
+        "select"
+    ] | [
+        "select",
+        "select"
+    ] | [
+        "select",
+        "input"
+    ] | [
+        "input",
+        "input"
+    ]) | (() => InputSelectLayout) | ((new (...args: any[]) => [
+        "input",
+        "select"
+    ] | [
+        "select",
+        "select"
+    ] | [
+        "select",
+        "input"
+    ] | [
+        "input",
+        "input"
+    ]) | (() => InputSelectLayout))[], unknown, InputSelectLayout, () => InputSelectLayout, boolean>;
+    readonly leftValue: EpPropFinalized<(new (...args: any[]) => any) | (() => any) | {
+        (): any;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => any) | (() => any) | {
+        (): any;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, undefined, boolean>;
+    readonly rightValue: EpPropFinalized<(new (...args: any[]) => any) | (() => any) | {
+        (): any;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => any) | (() => any) | {
+        (): any;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, undefined, boolean>;
+    readonly leftProps: EpPropFinalized<(new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps) | ((new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps))[], unknown, unknown, () => {}, boolean>;
+    readonly rightProps: EpPropFinalized<(new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps) | ((new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps))[], unknown, unknown, () => {}, boolean>;
+    readonly leftFormItemProps: {
+        readonly type: PropType<Partial<Pick<FormItemProps, "prop" | "required" | "error" | "alwaysShowError" | "rules" | "validateStatus" | "showMessage">>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly rightFormItemProps: {
+        readonly type: PropType<Partial<Pick<FormItemProps, "prop" | "required" | "error" | "alwaysShowError" | "rules" | "validateStatus" | "showMessage">>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly leftDirectives: EpPropFinalized<(new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments) | ((new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments))[], unknown, unknown, () => never[], boolean>;
+    readonly rightDirectives: EpPropFinalized<(new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments) | ((new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments))[], unknown, unknown, () => never[], boolean>;
+}, () => VNode<RendererNode, RendererElement, {
+    [key: string]: any;
+}>, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    "update:leftValue": (_value: InputSelectValue) => boolean;
+    "update:rightValue": (_value: InputSelectValue) => boolean;
+    "left-change": (_value: InputSelectValue) => boolean;
+    "right-change": (_value: InputSelectValue) => boolean;
+    "left-focus": (event: FocusEvent) => boolean;
+    "right-focus": (event: FocusEvent) => boolean;
+    "left-blur": (event: FocusEvent) => boolean;
+    "right-blur": (event: FocusEvent) => boolean;
+    "left-clear": () => boolean;
+    "right-clear": () => boolean;
+    "left-visible-change": (visible: boolean) => boolean;
+    "right-visible-change": (visible: boolean) => boolean;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly layout: EpPropFinalized<(new (...args: any[]) => [
+        "input",
+        "select"
+    ] | [
+        "select",
+        "select"
+    ] | [
+        "select",
+        "input"
+    ] | [
+        "input",
+        "input"
+    ]) | (() => InputSelectLayout) | ((new (...args: any[]) => [
+        "input",
+        "select"
+    ] | [
+        "select",
+        "select"
+    ] | [
+        "select",
+        "input"
+    ] | [
+        "input",
+        "input"
+    ]) | (() => InputSelectLayout))[], unknown, InputSelectLayout, () => InputSelectLayout, boolean>;
+    readonly leftValue: EpPropFinalized<(new (...args: any[]) => any) | (() => any) | {
+        (): any;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => any) | (() => any) | {
+        (): any;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, undefined, boolean>;
+    readonly rightValue: EpPropFinalized<(new (...args: any[]) => any) | (() => any) | {
+        (): any;
+        new (): any;
+        readonly prototype: any;
+    } | ((new (...args: any[]) => any) | (() => any) | {
+        (): any;
+        new (): any;
+        readonly prototype: any;
+    })[], unknown, unknown, undefined, boolean>;
+    readonly leftProps: EpPropFinalized<(new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps) | ((new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps))[], unknown, unknown, () => {}, boolean>;
+    readonly rightProps: EpPropFinalized<(new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps) | ((new (...args: any[]) => InputSelectControlProps & {}) | (() => InputSelectControlProps))[], unknown, unknown, () => {}, boolean>;
+    readonly leftFormItemProps: {
+        readonly type: PropType<Partial<Pick<FormItemProps, "prop" | "required" | "error" | "alwaysShowError" | "rules" | "validateStatus" | "showMessage">>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly rightFormItemProps: {
+        readonly type: PropType<Partial<Pick<FormItemProps, "prop" | "required" | "error" | "alwaysShowError" | "rules" | "validateStatus" | "showMessage">>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly leftDirectives: EpPropFinalized<(new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments) | ((new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments))[], unknown, unknown, () => never[], boolean>;
+    readonly rightDirectives: EpPropFinalized<(new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments) | ((new (...args: any[]) => DirectiveArguments) | (() => DirectiveArguments))[], unknown, unknown, () => never[], boolean>;
+}>> & {
+    "onUpdate:leftValue"?: ((_value: any) => any) | undefined;
+    "onUpdate:rightValue"?: ((_value: any) => any) | undefined;
+    "onLeft-change"?: ((_value: any) => any) | undefined;
+    "onRight-change"?: ((_value: any) => any) | undefined;
+    "onLeft-focus"?: ((event: FocusEvent) => any) | undefined;
+    "onRight-focus"?: ((event: FocusEvent) => any) | undefined;
+    "onLeft-blur"?: ((event: FocusEvent) => any) | undefined;
+    "onRight-blur"?: ((event: FocusEvent) => any) | undefined;
+    "onLeft-clear"?: (() => any) | undefined;
+    "onRight-clear"?: (() => any) | undefined;
+    "onLeft-visible-change"?: ((visible: boolean) => any) | undefined;
+    "onRight-visible-change"?: ((visible: boolean) => any) | undefined;
+}, {
+    readonly layout: EpPropMergeType<(new (...args: any[]) => [
+        "input",
+        "select"
+    ] | [
+        "select",
+        "select"
+    ] | [
+        "select",
+        "input"
+    ] | [
+        "input",
+        "input"
+    ]) | (() => InputSelectLayout) | ((new (...args: any[]) => [
+        "input",
+        "select"
+    ] | [
+        "select",
+        "select"
+    ] | [
+        "select",
+        "input"
+    ] | [
+        "input",
+        "input"
+    ]) | (() => InputSelectLayout))[], unknown, InputSelectLayout>;
+    readonly leftValue: any;
+    readonly rightValue: any;
+    readonly leftProps: InputSelectControlProps;
+    readonly rightProps: InputSelectControlProps;
+    readonly leftDirectives: DirectiveArguments;
+    readonly rightDirectives: DirectiveArguments;
+}>;
+declare const _default_59: __VLS_WithTemplateSlots_51<typeof __VLS_component_51, ReturnType<typeof __VLS_template_51>>;
+declare const _default_6: __VLS_WithTemplateSlots_5<typeof __VLS_component_5, ReturnType<typeof __VLS_template_7>>;
+declare const _default_60: __VLS_WithTemplateSlots_52<typeof __VLS_component_52, ReturnType<typeof __VLS_template_52>>;
+declare const _default_61: __VLS_WithTemplateSlots_53<typeof __VLS_component_53, ReturnType<typeof __VLS_template_53>>;
+declare const _default_62: DefineComponent<{
+    readonly mode: EpPropFinalized<StringConstructor, "horizontal" | "vertical", unknown, "vertical", boolean>;
+    readonly defaultActive: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly defaultOpeneds: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => [
+    ], boolean>;
+    readonly uniqueOpened: BooleanConstructor;
+    readonly router: BooleanConstructor;
+    readonly menuTrigger: EpPropFinalized<StringConstructor, "click" | "hover", unknown, "hover", boolean>;
+    readonly collapse: BooleanConstructor;
+    readonly backgroundColor: StringConstructor;
+    readonly textColor: StringConstructor;
+    readonly activeTextColor: StringConstructor;
+    readonly closeOnClickOutside: BooleanConstructor;
+    readonly collapseTransition: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly ellipsis: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly popperOffset: EpPropFinalized<NumberConstructor, unknown, unknown, 6, boolean>;
+    readonly ellipsisIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
+    readonly popperEffect: EpPropFinalized<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown, "dark", boolean>;
+    readonly popperClass: StringConstructor;
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly showTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 300, boolean>;
+    readonly hideTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 300, boolean>;
+    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+}, () => VNode<RendererNode, RendererElement, {
+    [key: string]: any;
+}>, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    close: (index: string, indexPath: string[]) => boolean;
+    open: (index: string, indexPath: string[]) => boolean;
+    select: (index: string, indexPath: string[], item: MenuItemClicked, routerResult?: Promise<void | NavigationFailure>) => boolean;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly mode: EpPropFinalized<StringConstructor, "horizontal" | "vertical", unknown, "vertical", boolean>;
+    readonly defaultActive: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly defaultOpeneds: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => [
+    ], boolean>;
+    readonly uniqueOpened: BooleanConstructor;
+    readonly router: BooleanConstructor;
+    readonly menuTrigger: EpPropFinalized<StringConstructor, "click" | "hover", unknown, "hover", boolean>;
+    readonly collapse: BooleanConstructor;
+    readonly backgroundColor: StringConstructor;
+    readonly textColor: StringConstructor;
+    readonly activeTextColor: StringConstructor;
+    readonly closeOnClickOutside: BooleanConstructor;
+    readonly collapseTransition: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly ellipsis: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly popperOffset: EpPropFinalized<NumberConstructor, unknown, unknown, 6, boolean>;
+    readonly ellipsisIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
+    readonly popperEffect: EpPropFinalized<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown, "dark", boolean>;
+    readonly popperClass: StringConstructor;
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly showTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 300, boolean>;
+    readonly hideTimeout: EpPropFinalized<NumberConstructor, unknown, unknown, 300, boolean>;
+    readonly persistent: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+}>> & {
+    onSelect?: ((index: string, indexPath: string[], item: MenuItemClicked, routerResult?: Promise<void | NavigationFailure> | undefined) => any) | undefined;
+    onOpen?: ((index: string, indexPath: string[]) => any) | undefined;
+    onClose?: ((index: string, indexPath: string[]) => any) | undefined;
+}, {
+    readonly ellipsis: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly collapse: boolean;
+    readonly mode: EpPropMergeType<StringConstructor, "horizontal" | "vertical", unknown>;
+    readonly persistent: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly showTimeout: number;
+    readonly hideTimeout: number;
+    readonly defaultActive: string;
+    readonly defaultOpeneds: string[];
+    readonly menuTrigger: EpPropMergeType<StringConstructor, "click" | "hover", unknown>;
+    readonly collapseTransition: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly popperOffset: number;
+    readonly ellipsisIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
+    readonly popperEffect: EpPropMergeType<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown>;
+    readonly uniqueOpened: boolean;
+    readonly router: boolean;
+    readonly closeOnClickOutside: boolean;
+}>;
+declare const _default_63: __VLS_WithTemplateSlots_54<typeof __VLS_component_54, ReturnType<typeof __VLS_template_54>>;
+declare const _default_64: __VLS_WithTemplateSlots_55<typeof __VLS_component_55, ReturnType<typeof __VLS_template_55>>;
+declare const _default_65: DefineComponent<{
+    readonly index: {
+        readonly type: PropType<string>;
+        readonly required: true;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly showTimeout: NumberConstructor;
+    readonly hideTimeout: NumberConstructor;
+    readonly popperClass: StringConstructor;
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly disabled: BooleanConstructor;
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
+    readonly popperOffset: NumberConstructor;
+    readonly expandCloseIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly expandOpenIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly collapseCloseIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly collapseOpenIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+}, () => VNode<RendererNode, RendererElement, {
+    [key: string]: any;
+}>, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly index: {
+        readonly type: PropType<string>;
+        readonly required: true;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly showTimeout: NumberConstructor;
+    readonly hideTimeout: NumberConstructor;
+    readonly popperClass: StringConstructor;
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly disabled: BooleanConstructor;
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, undefined, boolean>;
+    readonly popperOffset: NumberConstructor;
+    readonly expandCloseIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly expandOpenIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly collapseCloseIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly collapseOpenIcon: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+}>>, {
+    readonly disabled: boolean;
+    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+}>;
+declare const _default_66: __VLS_WithTemplateSlots_56<typeof __VLS_component_56, ReturnType<typeof __VLS_template_56>>;
+declare const _default_67: DefineComponent<{
+    readonly pageSize: NumberConstructor;
+    readonly defaultPageSize: NumberConstructor;
+    readonly total: NumberConstructor;
+    readonly pageCount: NumberConstructor;
+    readonly pagerCount: EpPropFinalized<NumberConstructor, unknown, unknown, 7, boolean>;
+    readonly currentPage: NumberConstructor;
+    readonly defaultCurrentPage: NumberConstructor;
+    readonly layout: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    readonly pageSizes: EpPropFinalized<(new (...args: any[]) => number[]) | (() => number[]) | ((new (...args: any[]) => number[]) | (() => number[]))[], unknown, unknown, () => [
+        10,
+        20,
+        30,
+        40,
+        50,
+        100
+    ], boolean>;
+    readonly popperClass: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly prevText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly prevIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
+    readonly nextText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly nextIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly small: BooleanConstructor;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly background: BooleanConstructor;
+    readonly disabled: BooleanConstructor;
+    readonly hideOnSinglePage: BooleanConstructor;
+    readonly appendSizeTo: StringConstructor;
+}, () => VNode<RendererNode, RendererElement, {
+    [key: string]: any;
+}> | null, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    "update:current-page": (val: number) => boolean;
+    "update:page-size": (val: number) => boolean;
+    "size-change": (val: number) => boolean;
+    change: (currentPage: number, pageSize: number) => boolean;
+    "current-change": (val: number) => boolean;
+    "prev-click": (val: number) => boolean;
+    "next-click": (val: number) => boolean;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly pageSize: NumberConstructor;
+    readonly defaultPageSize: NumberConstructor;
+    readonly total: NumberConstructor;
+    readonly pageCount: NumberConstructor;
+    readonly pagerCount: EpPropFinalized<NumberConstructor, unknown, unknown, 7, boolean>;
+    readonly currentPage: NumberConstructor;
+    readonly defaultCurrentPage: NumberConstructor;
+    readonly layout: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
+    readonly pageSizes: EpPropFinalized<(new (...args: any[]) => number[]) | (() => number[]) | ((new (...args: any[]) => number[]) | (() => number[]))[], unknown, unknown, () => [
+        10,
+        20,
+        30,
+        40,
+        50,
+        100
+    ], boolean>;
+    readonly popperClass: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly popperStyle: {
+        readonly type: PropType<EpPropMergeType<(new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties) | ((new (...args: any[]) => string | CSSProperties) | (() => string | CSSProperties))[], unknown, unknown>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly prevText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly prevIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
+    readonly nextText: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly nextIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
+    readonly teleported: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
+    readonly small: BooleanConstructor;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly background: BooleanConstructor;
+    readonly disabled: BooleanConstructor;
+    readonly hideOnSinglePage: BooleanConstructor;
+    readonly appendSizeTo: StringConstructor;
+}>> & {
+    onChange?: ((currentPage: number, pageSize: number) => any) | undefined;
+    "onCurrent-change"?: ((val: number) => any) | undefined;
+    "onUpdate:current-page"?: ((val: number) => any) | undefined;
+    "onUpdate:page-size"?: ((val: number) => any) | undefined;
+    "onSize-change"?: ((val: number) => any) | undefined;
+    "onPrev-click"?: ((val: number) => any) | undefined;
+    "onNext-click"?: ((val: number) => any) | undefined;
+}, {
+    readonly small: boolean;
+    readonly disabled: boolean;
+    readonly background: boolean;
+    readonly layout: string;
+    readonly popperClass: string;
+    readonly teleported: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly prevText: string;
+    readonly prevIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
+    readonly nextText: string;
+    readonly nextIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
+    readonly pageSizes: number[];
+    readonly pagerCount: number;
+    readonly hideOnSinglePage: boolean;
+}>;
+declare const _default_68: __VLS_WithTemplateSlots_57<typeof __VLS_component_57, ReturnType<typeof __VLS_template_57>>;
+declare const _default_69: __VLS_WithTemplateSlots_59<typeof __VLS_component_59, ReturnType<typeof __VLS_template_59>>;
+declare const _default_7: __VLS_WithTemplateSlots_6<typeof __VLS_component_6, ReturnType<typeof __VLS_template_4>>;
+declare const _default_70: __VLS_WithTemplateSlots_60<typeof __VLS_component_60, ReturnType<typeof __VLS_template_60>>;
+declare const _default_71: __VLS_WithTemplateSlots_61<typeof __VLS_component_61, ReturnType<typeof __VLS_template_61>>;
+declare const _default_72: __VLS_WithTemplateSlots_62<typeof __VLS_component_62, ReturnType<typeof __VLS_template_62>>;
+declare const _default_73: DefineComponent<{
+    readonly ariaLabel: StringConstructor;
+    readonly modelValue: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
+    readonly lowThreshold: EpPropFinalized<NumberConstructor, unknown, unknown, 2, boolean>;
+    readonly highThreshold: EpPropFinalized<NumberConstructor, unknown, unknown, 4, boolean>;
+    readonly max: EpPropFinalized<NumberConstructor, unknown, unknown, 5, boolean>;
+    readonly colors: EpPropFinalized<(new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>) | ((new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>))[], unknown, unknown, () => [
+        "",
+        "",
+        ""
+    ], boolean>;
+    readonly voidColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly disabledVoidColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly icons: EpPropFinalized<(new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>) | ((new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>))[], unknown, unknown, () => [
+        Component,
+        Component,
+        Component
+    ], boolean>;
+    readonly voidIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => Component, boolean>;
+    readonly disabledVoidIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => Component, boolean>;
+    readonly disabled: BooleanConstructor;
+    readonly allowHalf: BooleanConstructor;
+    readonly showText: BooleanConstructor;
+    readonly showScore: BooleanConstructor;
+    readonly textColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly texts: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => [
+        "Extremely bad",
+        "Disappointed",
+        "Fair",
+        "Satisfied",
+        "Surprise"
+    ], boolean>;
+    readonly scoreTemplate: EpPropFinalized<StringConstructor, unknown, unknown, "{value}", boolean>;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly clearable: BooleanConstructor;
+}, {
+    /** @description set current value */
+    setCurrentValue: typeof setCurrentValue;
+    /** @description reset current value */
+    resetCurrentValue: typeof resetCurrentValue;
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    "update:modelValue": (value: number) => void;
+    change: (value: number) => void;
+}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly ariaLabel: StringConstructor;
+    readonly modelValue: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
+    readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
+    readonly lowThreshold: EpPropFinalized<NumberConstructor, unknown, unknown, 2, boolean>;
+    readonly highThreshold: EpPropFinalized<NumberConstructor, unknown, unknown, 4, boolean>;
+    readonly max: EpPropFinalized<NumberConstructor, unknown, unknown, 5, boolean>;
+    readonly colors: EpPropFinalized<(new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>) | ((new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>))[], unknown, unknown, () => [
+        "",
+        "",
+        ""
+    ], boolean>;
+    readonly voidColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly disabledVoidColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly icons: EpPropFinalized<(new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>) | ((new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>))[], unknown, unknown, () => [
+        Component,
+        Component,
+        Component
+    ], boolean>;
+    readonly voidIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => Component, boolean>;
+    readonly disabledVoidIcon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => Component, boolean>;
+    readonly disabled: BooleanConstructor;
+    readonly allowHalf: BooleanConstructor;
+    readonly showText: BooleanConstructor;
+    readonly showScore: BooleanConstructor;
+    readonly textColor: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
+    readonly texts: EpPropFinalized<(new (...args: any[]) => string[]) | (() => string[]) | ((new (...args: any[]) => string[]) | (() => string[]))[], unknown, unknown, () => [
+        "Extremely bad",
+        "Disappointed",
+        "Fair",
+        "Satisfied",
+        "Surprise"
+    ], boolean>;
+    readonly scoreTemplate: EpPropFinalized<StringConstructor, unknown, unknown, "{value}", boolean>;
+    readonly size: {
+        readonly type: PropType<EpPropMergeType<StringConstructor, "" | "small" | "default" | "large", never>>;
+        readonly required: false;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly clearable: BooleanConstructor;
+}>> & {
+    "onUpdate:modelValue"?: ((value: number) => any) | undefined;
+    onChange?: ((value: number) => any) | undefined;
+}, {
+    readonly disabled: boolean;
+    readonly id: string;
+    readonly modelValue: number;
+    readonly max: number;
+    readonly clearable: boolean;
+    readonly textColor: string;
+    readonly colors: EpPropMergeType<(new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>) | ((new (...args: any[]) => string[] | Record<number, string>) | (() => string[] | Record<number, string>))[], unknown, unknown>;
+    readonly showText: boolean;
+    readonly lowThreshold: number;
+    readonly highThreshold: number;
+    readonly voidColor: string;
+    readonly disabledVoidColor: string;
+    readonly icons: EpPropMergeType<(new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>) | ((new (...args: any[]) => (string | Component)[] | Record<number, string | Component>) | (() => (string | Component)[] | Record<number, string | Component>))[], unknown, unknown>;
+    readonly voidIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
+    readonly disabledVoidIcon: EpPropMergeType<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown>;
+    readonly texts: string[];
+    readonly scoreTemplate: string;
+    readonly allowHalf: boolean;
+    readonly showScore: boolean;
+}>;
+declare const _default_74: __VLS_WithTemplateSlots_63<typeof __VLS_component_63, ReturnType<typeof __VLS_template_63>>;
+declare const _default_75: __VLS_WithTemplateSlots_64<typeof __VLS_component_64, ReturnType<typeof __VLS_template_64>>;
 declare const _default_76: DefineComponent<{
+    readonly vertical: BooleanConstructor;
+    readonly size: StringConstructor;
+    readonly move: NumberConstructor;
+    readonly ratio: {
+        readonly type: PropType<number>;
+        readonly required: true;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly always: BooleanConstructor;
+}, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+    readonly vertical: BooleanConstructor;
+    readonly size: StringConstructor;
+    readonly move: NumberConstructor;
+    readonly ratio: {
+        readonly type: PropType<number>;
+        readonly required: true;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
+    readonly always: BooleanConstructor;
+}>>, {
+    readonly always: boolean;
+    readonly vertical: boolean;
+}>;
+declare const _default_77: DefineComponent<{
     value: {
         readonly type: PropType<EpPropMergeType<(ObjectConstructor | BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown>>;
         readonly required: true;
@@ -17641,7 +18715,7 @@ declare const _default_76: DefineComponent<{
     placement: EpPropMergeType<(new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement) | ((new (...args: any[]) => "left" | "right" | "top" | "bottom" | "auto" | "auto-start" | "auto-end" | "top-start" | "top-end" | "bottom-start" | "bottom-end" | "right-start" | "right-end" | "left-start" | "left-end") | (() => Placement))[], Placement, unknown>;
     showTip: EpPropMergeType<BooleanConstructor, unknown, unknown>;
 }>;
-declare const _default_77: DefineComponent<{
+declare const _default_78: DefineComponent<{
     /**
     * @description name of the group
     */
@@ -17686,7 +18760,7 @@ declare const _default_77: DefineComponent<{
 }>>, {
     disabled: boolean;
 }>;
-declare const _default_78: DefineComponent<{
+declare const _default_79: DefineComponent<{
     readonly ariaLabel: StringConstructor;
     readonly emptyValues: ArrayConstructor;
     readonly valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
@@ -18442,10 +19516,10 @@ declare const _default_78: DefineComponent<{
     onFocus?: ((evt: FocusEvent) => any) | undefined;
     onBlur?: ((evt: FocusEvent) => any) | undefined;
     onClear?: (() => any) | undefined;
-    "onVisible-change"?: ((visible: boolean) => any) | undefined;
     "onSelect-all"?: ((val: any) => any) | undefined;
     "onOption-select"?: ((option: Option_2, val: any) => any) | undefined;
     "onRemove-tag"?: ((val: unknown) => any) | undefined;
+    "onVisible-change"?: ((visible: boolean) => any) | undefined;
 }, {
     readonly disabled: boolean;
     readonly tabindex: EpPropMergeType<readonly [
@@ -18477,14 +19551,9 @@ declare const _default_78: DefineComponent<{
         BooleanConstructor,
         NumberConstructor
     ], unknown, number | boolean>;
-    readonly automaticDropdown: boolean;
-    readonly filterable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly collapseTags: boolean;
-    readonly maxCollapseTags: number;
-    readonly collapseTagsTooltip: boolean;
-    readonly tagType: EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
-    readonly tagEffect: EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>;
     readonly scrollbarAlwaysOn: boolean;
+    readonly filterable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly maxCollapseTags: number;
     readonly estimatedOptionHeight: number;
     readonly showOptionTooltip: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly itemHeight: number;
@@ -18492,20 +19561,25 @@ declare const _default_78: DefineComponent<{
     readonly selectAllExcludedValues: any[];
     readonly showSelectAll: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly reserveKeyword: EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly tagType: EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
+    readonly tagEffect: EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>;
     readonly allowCreate: boolean;
+    readonly automaticDropdown: boolean;
+    readonly collapseTags: boolean;
+    readonly collapseTagsTooltip: boolean;
     readonly defaultFirstOption: boolean;
     readonly remote: boolean;
 }>;
-declare const _default_79: __VLS_WithTemplateSlots_64<typeof __VLS_component_64, ReturnType<typeof __VLS_template_64>>;
 declare const _default_8: __VLS_WithTemplateSlots_7<typeof __VLS_component_7, ReturnType<typeof __VLS_template_6>>;
-declare const _default_80: DefineComponent<{
+declare const _default_80: __VLS_WithTemplateSlots_65<typeof __VLS_component_65, ReturnType<typeof __VLS_template_65>>;
+declare const _default_81: DefineComponent<{
     readonly variant: EpPropFinalized<StringConstructor, "button" | "caption" | "h1" | "h3" | "p" | "circle" | "image" | "rect" | "text", unknown, "text", boolean>;
 }, {}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, Record<string, any>, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
     readonly variant: EpPropFinalized<StringConstructor, "button" | "caption" | "h1" | "h3" | "p" | "circle" | "image" | "rect" | "text", unknown, "text", boolean>;
 }>>, {
     readonly variant: EpPropMergeType<StringConstructor, "button" | "caption" | "h1" | "h3" | "p" | "circle" | "image" | "rect" | "text", unknown>;
 }>;
-declare const _default_81: DefineComponent<{
+declare const _default_82: DefineComponent<{
     readonly ariaLabel: StringConstructor;
     readonly modelValue: EpPropFinalized<(new (...args: any[]) => number | number[]) | (() => Arrayable<number>) | ((new (...args: any[]) => number | number[]) | (() => Arrayable<number>))[], unknown, unknown, 0, boolean>;
     readonly id: EpPropFinalized<StringConstructor, unknown, unknown, undefined, boolean>;
@@ -18679,11 +19753,11 @@ declare const _default_81: DefineComponent<{
     readonly showInput: boolean;
     readonly showStops: boolean;
 }>;
-declare const _default_82: __VLS_WithTemplateSlots_65<typeof __VLS_component_65, ReturnType<typeof __VLS_template_65>>;
 declare const _default_83: __VLS_WithTemplateSlots_66<typeof __VLS_component_66, ReturnType<typeof __VLS_template_66>>;
 declare const _default_84: __VLS_WithTemplateSlots_67<typeof __VLS_component_67, ReturnType<typeof __VLS_template_67>>;
 declare const _default_85: __VLS_WithTemplateSlots_68<typeof __VLS_component_68, ReturnType<typeof __VLS_template_68>>;
-declare const _default_86: DefineComponent<{
+declare const _default_86: __VLS_WithTemplateSlots_69<typeof __VLS_component_69, ReturnType<typeof __VLS_template_69>>;
+declare const _default_87: DefineComponent<{
     data: {
         type: PropType<any[]>;
         default: () => never[];
@@ -19704,8 +20778,8 @@ declare const _default_86: DefineComponent<{
 }>> & {
     onScroll?: ((...args: any[]) => any) | undefined;
     onSelect?: ((...args: any[]) => any) | undefined;
-    "onExpand-change"?: ((...args: any[]) => any) | undefined;
     "onSelect-all"?: ((...args: any[]) => any) | undefined;
+    "onExpand-change"?: ((...args: any[]) => any) | undefined;
     "onCurrent-change"?: ((...args: any[]) => any) | undefined;
     "onSelection-change"?: ((...args: any[]) => any) | undefined;
     "onSort-change"?: ((...args: any[]) => any) | undefined;
@@ -19735,7 +20809,6 @@ declare const _default_86: DefineComponent<{
     onDragstart: any;
     lazy: boolean;
     fit: boolean;
-    editable: boolean;
     scrollbarAlwaysOn: boolean;
     allowDragLastColumn: boolean;
     showAddColumnTrigger: boolean;
@@ -19743,6 +20816,7 @@ declare const _default_86: DefineComponent<{
     editTable: boolean;
     tooltipOptions: Partial<Pick<ElTooltipProps, "offset" | "transition" | "placement" | "effect" | "showAfter" | "hideAfter" | "popperOptions" | "enterable" | "popperClass" | "appendTo" | "showArrow">> | undefined;
     treeProps: TreeProps | undefined;
+    editable: boolean;
     updateTime: string;
     defaultExpandAll: boolean;
     selectOnIndeterminate: boolean;
@@ -19764,7 +20838,7 @@ declare const _default_86: DefineComponent<{
     showAddRowTrigger: boolean;
     preserveExpandedContent: boolean;
 }>;
-declare const _default_87: DefineComponent<{
+declare const _default_88: DefineComponent<{
     type: {
         type: StringConstructor;
         default: string;
@@ -19899,20 +20973,20 @@ declare const _default_87: DefineComponent<{
     minWidth: string | number;
     type: string;
     required: boolean;
-    resizable: boolean;
     showOverflowTooltip: boolean | Partial<Pick<ElTooltipProps, "offset" | "transition" | "placement" | "effect" | "showAfter" | "hideAfter" | "popperOptions" | "enterable" | "popperClass" | "appendTo" | "showArrow">> | undefined;
     sortOrders: (TableSortOrder | null)[];
     sortable: string | boolean;
+    resizable: boolean;
     reserveSelection: boolean;
     showSelectionTooltip: boolean;
     filterMultiple: boolean;
     allowInsertBeforeFirstColumn: boolean;
 }>;
-declare const _default_88: __VLS_WithTemplateSlots_69<typeof __VLS_component_69, ReturnType<typeof __VLS_template_69>>;
 declare const _default_89: __VLS_WithTemplateSlots_70<typeof __VLS_component_70, ReturnType<typeof __VLS_template_70>>;
 declare const _default_9: __VLS_WithTemplateSlots_9<typeof __VLS_component_9, ReturnType<typeof __VLS_template_9>>;
 declare const _default_90: __VLS_WithTemplateSlots_71<typeof __VLS_component_71, ReturnType<typeof __VLS_template_71>>;
-declare const _default_91: DefineComponent<{
+declare const _default_91: __VLS_WithTemplateSlots_72<typeof __VLS_component_72, ReturnType<typeof __VLS_template_72>>;
+declare const _default_92: DefineComponent<{
     readonly tabs: EpPropFinalized<(new (...args: any[]) => {
         uid: number;
         getVnode: () => VNode;
@@ -20136,9 +21210,9 @@ declare const _default_91: DefineComponent<{
         [key: number]: HTMLDivElement;
     };
 }>;
-declare const _default_92: __VLS_WithTemplateSlots_72<typeof __VLS_component_72, ReturnType<typeof __VLS_template_72>>;
 declare const _default_93: __VLS_WithTemplateSlots_73<typeof __VLS_component_73, ReturnType<typeof __VLS_template_73>>;
-declare const _default_94: DefineComponent<{
+declare const _default_94: __VLS_WithTemplateSlots_74<typeof __VLS_component_74, ReturnType<typeof __VLS_template_74>>;
+declare const _default_95: DefineComponent<{
     /**
     * @description whether to pick a time range
     */
@@ -20443,7 +21517,7 @@ declare const _default_94: DefineComponent<{
     unlinkPanels: boolean;
     isRange: boolean;
 }>;
-declare const _default_95: DefineComponent<{
+declare const _default_96: DefineComponent<{
     readonly emptyValues: ArrayConstructor;
     readonly valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
     readonly format: EpPropFinalized<StringConstructor, unknown, unknown, "HH:mm", boolean>;
@@ -20573,554 +21647,9 @@ declare const _default_95: DefineComponent<{
     readonly step: string;
     readonly includeEndTime: boolean;
 }>;
-declare const _default_96: __VLS_WithTemplateSlots_75<typeof __VLS_component_75, ReturnType<typeof __VLS_template_75>>;
-declare const _default_97: __VLS_WithTemplateSlots_76<typeof __VLS_component_76, ReturnType<typeof __VLS_template_77>>;
-declare const _default_98: __VLS_WithTemplateSlots_77<typeof __VLS_component_77, ReturnType<typeof __VLS_template_76>>;
-declare const _default_99: DefineComponent<{
-    data: {
-        type: PropType<TreeData>;
-        default: () => never[];
-    };
-    emptyText: {
-        type: StringConstructor;
-    };
-    renderAfterExpand: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-    nodeKey: StringConstructor;
-    checkStrictly: BooleanConstructor;
-    defaultExpandAll: BooleanConstructor;
-    expandOnClickNode: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-    checkOnClickNode: BooleanConstructor;
-    checkOnClickLeaf: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-    checkDescendants: BooleanConstructor;
-    autoExpandParent: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-    defaultCheckedKeys: PropType<TreeComponentProps["defaultCheckedKeys"]>;
-    defaultExpandedKeys: PropType<TreeComponentProps["defaultExpandedKeys"]>;
-    currentNodeKey: PropType<string | number>;
-    renderContent: {
-        type: PropType<RenderContentFunction>;
-    };
-    showCheckbox: BooleanConstructor;
-    draggable: BooleanConstructor;
-    allowDrag: {
-        type: PropType<AllowDragFunction>;
-    };
-    allowDrop: {
-        type: PropType<AllowDropFunction>;
-    };
-    props: {
-        type: PropType<TreeComponentProps["props"]>;
-        default: () => {
-            children: string;
-            label: string;
-            disabled: string;
-        };
-    };
-    lazy: BooleanConstructor;
-    highlightCurrent: BooleanConstructor;
-    load: PropType<TreeComponentProps["load"]>;
-    filterNodeMethod: PropType<TreeComponentProps["filterNodeMethod"]>;
-    accordion: BooleanConstructor;
-    indent: {
-        type: NumberConstructor;
-        default: number;
-    };
-    icon: {
-        type: PropType<string | Component>;
-    };
-}, {
-    ns: {
-        namespace: ComputedRef<string>;
-        b: (blockSuffix?: string) => string;
-        e: (element?: string) => string;
-        m: (modifier?: string) => string;
-        be: (blockSuffix?: string, element?: string) => string;
-        em: (element?: string, modifier?: string) => string;
-        bm: (blockSuffix?: string, modifier?: string) => string;
-        bem: (blockSuffix?: string, element?: string, modifier?: string) => string;
-        is: {
-            (name: string, state: boolean | undefined): string;
-            (name: string): string;
-        };
-        cssVar: (object: Record<string, string>) => Record<string, string>;
-        cssVarName: (name: string) => string;
-        cssVarBlock: (object: Record<string, string>) => Record<string, string>;
-        cssVarBlockName: (name: string) => string;
-    };
-    store: Ref<{
-        currentNode: {
-            id: number;
-            text: string | null;
-            checked: boolean;
-            indeterminate: boolean;
-            data: TreeNodeData;
-            expanded: boolean;
-            parent: any | null;
-            visible: boolean;
-            isCurrent: boolean;
-            store: any;
-            isLeafByUser: boolean | undefined;
-            isLeaf: boolean | undefined;
-            canFocus: boolean;
-            level: number;
-            loaded: boolean;
-            childNodes: any[];
-            loading: boolean;
-            initialize: () => void;
-            setData: (data: TreeNodeData) => void;
-            readonly label: string;
-            readonly key: TreeKey | null | undefined;
-            readonly disabled: boolean;
-            readonly nextSibling: any | null;
-            readonly previousSibling: any | null;
-            contains: (target: Node_2, deep?: boolean) => boolean;
-            remove: () => void;
-            insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
-            insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
-            insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
-            removeChild: (child: Node_2) => void;
-            removeChildByData: (data: TreeNodeData | null) => void;
-            expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
-            doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
-            collapse: () => void;
-            shouldLoadData: () => boolean;
-            updateLeafState: () => void;
-            setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
-            getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
-            updateChildren: () => void;
-            loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
-            eachNode: (callback: (node: Node_2) => void) => void;
-            reInitChecked: () => void;
-        } | null;
-        currentNodeKey: TreeKey | null;
-        nodesMap: TreeStoreNodesMap;
-        root: {
-            id: number;
-            text: string | null;
-            checked: boolean;
-            indeterminate: boolean;
-            data: TreeNodeData;
-            expanded: boolean;
-            parent: any | null;
-            visible: boolean;
-            isCurrent: boolean;
-            store: any;
-            isLeafByUser: boolean | undefined;
-            isLeaf: boolean | undefined;
-            canFocus: boolean;
-            level: number;
-            loaded: boolean;
-            childNodes: any[];
-            loading: boolean;
-            initialize: () => void;
-            setData: (data: TreeNodeData) => void;
-            readonly label: string;
-            readonly key: TreeKey | null | undefined;
-            readonly disabled: boolean;
-            readonly nextSibling: any | null;
-            readonly previousSibling: any | null;
-            contains: (target: Node_2, deep?: boolean) => boolean;
-            remove: () => void;
-            insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
-            insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
-            insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
-            removeChild: (child: Node_2) => void;
-            removeChildByData: (data: TreeNodeData | null) => void;
-            expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
-            doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
-            collapse: () => void;
-            shouldLoadData: () => boolean;
-            updateLeafState: () => void;
-            setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
-            getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
-            updateChildren: () => void;
-            loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
-            eachNode: (callback: (node: Node_2) => void) => void;
-            reInitChecked: () => void;
-        };
-        data: TreeNodeData[];
-        lazy: boolean;
-        load?: LoadFunction | undefined;
-        filterNodeMethod?: FilterNodeMethodFunction | undefined;
-        key: TreeKey;
-        defaultCheckedKeys?: TreeKey[] | undefined;
-        checkStrictly: boolean;
-        defaultExpandedKeys?: TreeKey[] | undefined;
-        autoExpandParent: boolean;
-        defaultExpandAll: boolean;
-        checkDescendants: boolean;
-        props: {
-            children?: string | undefined;
-            label?: (string | ((data: TreeNodeData, node: Node_2) => string)) | undefined;
-            disabled?: (string | ((data: TreeNodeData, node: Node_2) => boolean)) | undefined;
-            isLeaf?: (string | ((data: TreeNodeData, node: Node_2) => boolean)) | undefined;
-            class?: ((data: TreeNodeData, node: Node_2) => string | {
-                [key: string]: boolean;
-            }) | undefined;
-        };
-        initialize: () => void;
-        filter: (value: FilterValue) => void;
-        setData: (newVal: TreeData) => void;
-        getNode: (data: TreeKey | TreeNodeData | Node_2) => Node_2;
-        insertBefore: (data: TreeNodeData, refData: TreeKey | TreeNodeData | Node_2) => void;
-        insertAfter: (data: TreeNodeData, refData: TreeKey | TreeNodeData | Node_2) => void;
-        remove: (data: TreeNodeData | Node_2) => void;
-        append: (data: TreeNodeData, parentData: TreeNodeData | TreeKey | Node_2) => void;
-        _initDefaultCheckedNodes: () => void;
-        _initDefaultCheckedNode: (node: Node_2) => void;
-        setDefaultCheckedKey: (newVal: TreeKey[]) => void;
-        registerNode: (node: Node_2) => void;
-        deregisterNode: (node: Node_2) => void;
-        getCheckedNodes: (leafOnly?: boolean, includeHalfChecked?: boolean) => TreeNodeData[];
-        getCheckedKeys: (leafOnly?: boolean) => TreeKey[];
-        getHalfCheckedNodes: () => TreeNodeData[];
-        getHalfCheckedKeys: () => TreeKey[];
-        _getAllNodes: () => Node_2[];
-        updateChildren: (key: TreeKey, data: TreeData) => void;
-        _setCheckedKeys: (key: TreeKey, leafOnly: boolean | undefined, checkedKeys: {
-            [key: string]: boolean;
-        }) => void;
-        setCheckedNodes: (array: Node_2[], leafOnly?: boolean) => void;
-        setCheckedKeys: (keys: TreeKey[], leafOnly?: boolean) => void;
-        setDefaultExpandedKeys: (keys: TreeKey[]) => void;
-        setChecked: (data: TreeKey | TreeNodeData, checked: boolean, deep: boolean) => void;
-        getCurrentNode: () => Node_2 | null;
-        setCurrentNode: (currentNode: Node_2) => void;
-        setUserCurrentNode: (node: Node_2, shouldAutoExpandParent?: boolean) => void;
-        setCurrentNodeKey: (key: TreeKey | null, shouldAutoExpandParent?: boolean) => void;
-    }>;
-    root: Ref<{
-        id: number;
-        text: string | null;
-        checked: boolean;
-        indeterminate: boolean;
-        data: TreeNodeData;
-        expanded: boolean;
-        parent: any | null;
-        visible: boolean;
-        isCurrent: boolean;
-        store: any;
-        isLeafByUser: boolean | undefined;
-        isLeaf: boolean | undefined;
-        canFocus: boolean;
-        level: number;
-        loaded: boolean;
-        childNodes: any[];
-        loading: boolean;
-        initialize: () => void;
-        setData: (data: TreeNodeData) => void;
-        readonly label: string;
-        readonly key: TreeKey | null | undefined;
-        readonly disabled: boolean;
-        readonly nextSibling: any | null;
-        readonly previousSibling: any | null;
-        contains: (target: Node_2, deep?: boolean) => boolean;
-        remove: () => void;
-        insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
-        insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
-        insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
-        removeChild: (child: Node_2) => void;
-        removeChildByData: (data: TreeNodeData | null) => void;
-        expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
-        doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
-        collapse: () => void;
-        shouldLoadData: () => boolean;
-        updateLeafState: () => void;
-        setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
-        getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
-        updateChildren: () => void;
-        loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
-        eachNode: (callback: (node: Node_2) => void) => void;
-        reInitChecked: () => void;
-    }>;
-    currentNode: Ref<{
-        id: number;
-        text: string | null;
-        checked: boolean;
-        indeterminate: boolean;
-        data: TreeNodeData;
-        expanded: boolean;
-        parent: any | null;
-        visible: boolean;
-        isCurrent: boolean;
-        store: any;
-        isLeafByUser: boolean | undefined;
-        isLeaf: boolean | undefined;
-        canFocus: boolean;
-        level: number;
-        loaded: boolean;
-        childNodes: any[];
-        loading: boolean;
-        initialize: () => void;
-        setData: (data: TreeNodeData) => void;
-        readonly label: string;
-        readonly key: TreeKey | null | undefined;
-        readonly disabled: boolean;
-        readonly nextSibling: any | null;
-        readonly previousSibling: any | null;
-        contains: (target: Node_2, deep?: boolean) => boolean;
-        remove: () => void;
-        insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
-        insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
-        insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
-        removeChild: (child: Node_2) => void;
-        removeChildByData: (data: TreeNodeData | null) => void;
-        expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
-        doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
-        collapse: () => void;
-        shouldLoadData: () => boolean;
-        updateLeafState: () => void;
-        setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
-        getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
-        updateChildren: () => void;
-        loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
-        eachNode: (callback: (node: Node_2) => void) => void;
-        reInitChecked: () => void;
-    } | null>;
-    dragState: Ref<{
-        allowDrop: boolean;
-        dropType: NodeDropType | null;
-        draggingNode: {
-            node: {
-                id: number;
-                text: string | null;
-                checked: boolean;
-                indeterminate: boolean;
-                data: TreeNodeData;
-                expanded: boolean;
-                parent: any | null;
-                visible: boolean;
-                isCurrent: boolean;
-                store: any;
-                isLeafByUser: boolean | undefined;
-                isLeaf: boolean | undefined;
-                canFocus: boolean;
-                level: number;
-                loaded: boolean;
-                childNodes: any[];
-                loading: boolean;
-                initialize: () => void;
-                setData: (data: TreeNodeData) => void;
-                readonly label: string;
-                readonly key: TreeKey | null | undefined;
-                readonly disabled: boolean;
-                readonly nextSibling: any | null;
-                readonly previousSibling: any | null;
-                contains: (target: Node_2, deep?: boolean) => boolean;
-                remove: () => void;
-                insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
-                insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
-                insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
-                removeChild: (child: Node_2) => void;
-                removeChildByData: (data: TreeNodeData | null) => void;
-                expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
-                doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
-                collapse: () => void;
-                shouldLoadData: () => boolean;
-                updateLeafState: () => void;
-                setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
-                getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
-                updateChildren: () => void;
-                loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
-                eachNode: (callback: (node: Node_2) => void) => void;
-                reInitChecked: () => void;
-            };
-            $el?: HTMLElement | undefined;
-        } | null;
-        showDropIndicator: boolean;
-        dropNode: {
-            node: {
-                id: number;
-                text: string | null;
-                checked: boolean;
-                indeterminate: boolean;
-                data: TreeNodeData;
-                expanded: boolean;
-                parent: any | null;
-                visible: boolean;
-                isCurrent: boolean;
-                store: any;
-                isLeafByUser: boolean | undefined;
-                isLeaf: boolean | undefined;
-                canFocus: boolean;
-                level: number;
-                loaded: boolean;
-                childNodes: any[];
-                loading: boolean;
-                initialize: () => void;
-                setData: (data: TreeNodeData) => void;
-                readonly label: string;
-                readonly key: TreeKey | null | undefined;
-                readonly disabled: boolean;
-                readonly nextSibling: any | null;
-                readonly previousSibling: any | null;
-                contains: (target: Node_2, deep?: boolean) => boolean;
-                remove: () => void;
-                insertChild: (child?: FakeNode | Node_2, index?: number, batch?: boolean) => void;
-                insertBefore: (child: FakeNode | Node_2, ref: Node_2) => void;
-                insertAfter: (child: FakeNode | Node_2, ref: Node_2) => void;
-                removeChild: (child: Node_2) => void;
-                removeChildByData: (data: TreeNodeData | null) => void;
-                expand: (callback?: (() => void) | null, expandParent?: boolean) => void;
-                doCreateChildren: (array: TreeNodeData[], defaultProps?: TreeNodeLoadedDefaultProps) => void;
-                collapse: () => void;
-                shouldLoadData: () => boolean;
-                updateLeafState: () => void;
-                setChecked: (value?: boolean | string, deep?: boolean, recursion?: boolean, passValue?: boolean) => void;
-                getChildren: (forceInit?: boolean) => TreeNodeData | TreeNodeData[] | null;
-                updateChildren: () => void;
-                loadData: (callback: (data?: TreeNodeData[]) => void, defaultProps?: TreeNodeLoadedDefaultProps) => void;
-                eachNode: (callback: (node: Node_2) => void) => void;
-                reInitChecked: () => void;
-            };
-            $el?: HTMLElement | undefined;
-        } | null;
-    }>;
-    el$: Ref<Nullable<HTMLElement>>;
-    dropIndicator$: Ref<Nullable<HTMLElement>>;
-    isEmpty: ComputedRef<boolean>;
-    filter: (value: FilterValue) => void;
-    getNodeKey: (node: Node_2) => any;
-    getNodePath: (data: TreeKey | TreeNodeData) => TreeNodeData[];
-    getCheckedNodes: (leafOnly?: boolean, includeHalfChecked?: boolean) => TreeNodeData[];
-    getCheckedKeys: (leafOnly?: boolean) => TreeKey[];
-    getCurrentNode: () => TreeNodeData | null;
-    getCurrentKey: () => TreeKey | null;
-    setCheckedNodes: (nodes: Node_2[], leafOnly?: boolean) => void;
-    setCheckedKeys: (keys: TreeKey[], leafOnly?: boolean) => void;
-    setChecked: (data: TreeKey | TreeNodeData, checked: boolean, deep: boolean) => void;
-    getHalfCheckedNodes: () => TreeNodeData[];
-    getHalfCheckedKeys: () => TreeKey[];
-    setCurrentNode: (node: Node_2, shouldAutoExpandParent?: boolean) => void;
-    setCurrentKey: (key?: TreeKey | null, shouldAutoExpandParent?: boolean) => void;
-    t: Translator;
-    getNode: (data: TreeKey | TreeNodeData) => Node_2;
-    remove: (data: TreeNodeData | Node_2) => void;
-    append: (data: TreeNodeData, parentNode: TreeNodeData | TreeKey | Node_2) => void;
-    insertBefore: (data: TreeNodeData, refNode: TreeKey | TreeNodeData | Node_2) => void;
-    insertAfter: (data: TreeNodeData, refNode: TreeKey | TreeNodeData | Node_2) => void;
-    handleNodeExpand: (nodeData: TreeNodeData, node: Node_2, instance: ComponentInternalInstance) => void;
-    updateKeyChildren: (key: TreeKey, data: TreeData) => void;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
-    "check-change": (data: any, checked: boolean, indeterminate: boolean) => any;
-    "current-change": (data: any | null, node: Node_2 | null) => boolean;
-    "node-click": (data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null, evt: MouseEvent) => any;
-    "node-contextmenu": (evt: Event, data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any;
-    "node-collapse": (data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any;
-    "node-expand": (data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any;
-    check: (data: any, checkedInfo: CheckedInfo) => any;
-    "node-drag-start": (node: Node_2, evt: DragEvent) => DragEvent;
-    "node-drag-end": (draggingNode: Node_2, dropNode: Node_2 | null, dropType: NodeDropType, evt: DragEvent) => DragEvent;
-    "node-drop": (draggingNode: Node_2, dropNode: Node_2, dropType: Exclude<NodeDropType, "none">, evt: DragEvent) => DragEvent;
-    "node-drag-leave": (draggingNode: Node_2, oldDropNode: Node_2, evt: DragEvent) => DragEvent;
-    "node-drag-enter": (draggingNode: Node_2, dropNode: Node_2, evt: DragEvent) => DragEvent;
-    "node-drag-over": (draggingNode: Node_2, dropNode: Node_2, evt: DragEvent) => DragEvent;
-}, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
-    data: {
-        type: PropType<TreeData>;
-        default: () => never[];
-    };
-    emptyText: {
-        type: StringConstructor;
-    };
-    renderAfterExpand: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-    nodeKey: StringConstructor;
-    checkStrictly: BooleanConstructor;
-    defaultExpandAll: BooleanConstructor;
-    expandOnClickNode: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-    checkOnClickNode: BooleanConstructor;
-    checkOnClickLeaf: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-    checkDescendants: BooleanConstructor;
-    autoExpandParent: {
-        type: BooleanConstructor;
-        default: boolean;
-    };
-    defaultCheckedKeys: PropType<TreeComponentProps["defaultCheckedKeys"]>;
-    defaultExpandedKeys: PropType<TreeComponentProps["defaultExpandedKeys"]>;
-    currentNodeKey: PropType<string | number>;
-    renderContent: {
-        type: PropType<RenderContentFunction>;
-    };
-    showCheckbox: BooleanConstructor;
-    draggable: BooleanConstructor;
-    allowDrag: {
-        type: PropType<AllowDragFunction>;
-    };
-    allowDrop: {
-        type: PropType<AllowDropFunction>;
-    };
-    props: {
-        type: PropType<TreeComponentProps["props"]>;
-        default: () => {
-            children: string;
-            label: string;
-            disabled: string;
-        };
-    };
-    lazy: BooleanConstructor;
-    highlightCurrent: BooleanConstructor;
-    load: PropType<TreeComponentProps["load"]>;
-    filterNodeMethod: PropType<TreeComponentProps["filterNodeMethod"]>;
-    accordion: BooleanConstructor;
-    indent: {
-        type: NumberConstructor;
-        default: number;
-    };
-    icon: {
-        type: PropType<string | Component>;
-    };
-}>> & {
-    "onCurrent-change"?: ((data: any, node: Node_2 | null) => any) | undefined;
-    "onNode-expand"?: ((data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any) | undefined;
-    onCheck?: ((data: any, checkedInfo: CheckedInfo) => any) | undefined;
-    "onCheck-change"?: ((data: any, checked: boolean, indeterminate: boolean) => any) | undefined;
-    "onNode-click"?: ((data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null, evt: MouseEvent) => any) | undefined;
-    "onNode-contextmenu"?: ((evt: Event, data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any) | undefined;
-    "onNode-collapse"?: ((data: any, node: Node_2, nodeInstance: ComponentInternalInstance | null) => any) | undefined;
-    "onNode-drag-start"?: ((node: Node_2, evt: DragEvent) => any) | undefined;
-    "onNode-drag-end"?: ((draggingNode: Node_2, dropNode: Node_2 | null, dropType: NodeDropType, evt: DragEvent) => any) | undefined;
-    "onNode-drop"?: ((draggingNode: Node_2, dropNode: Node_2, dropType: "after" | "before" | "inner", evt: DragEvent) => any) | undefined;
-    "onNode-drag-leave"?: ((draggingNode: Node_2, oldDropNode: Node_2, evt: DragEvent) => any) | undefined;
-    "onNode-drag-enter"?: ((draggingNode: Node_2, dropNode: Node_2, evt: DragEvent) => any) | undefined;
-    "onNode-drag-over"?: ((draggingNode: Node_2, dropNode: Node_2, evt: DragEvent) => any) | undefined;
-}, {
-    data: TreeData;
-    props: TreeOptionProps;
-    lazy: boolean;
-    draggable: boolean;
-    checkStrictly: boolean;
-    checkOnClickNode: boolean;
-    checkOnClickLeaf: boolean;
-    accordion: boolean;
-    defaultExpandAll: boolean;
-    indent: number;
-    autoExpandParent: boolean;
-    checkDescendants: boolean;
-    renderAfterExpand: boolean;
-    showCheckbox: boolean;
-    expandOnClickNode: boolean;
-    highlightCurrent: boolean;
-}>;
+declare const _default_97: __VLS_WithTemplateSlots_76<typeof __VLS_component_76, ReturnType<typeof __VLS_template_76>>;
+declare const _default_98: __VLS_WithTemplateSlots_77<typeof __VLS_component_77, ReturnType<typeof __VLS_template_78>>;
+declare const _default_99: __VLS_WithTemplateSlots_78<typeof __VLS_component_78, ReturnType<typeof __VLS_template_77>>;
 export declare const DEFAULT_DIALOG_TRANSITION = "dialog-fade";
 export declare const DEFAULT_EMPTY_VALUES: (string | null | undefined)[];
 export declare const DEFAULT_FORMATS_DATE = "YYYY-MM-DD";
@@ -21155,7 +21684,7 @@ declare type DeprecationParam = {
     ref: string;
     type?: "API" | "Attribute" | "Event" | "Slot";
 };
-export declare type DescriptionInstance = InstanceType<typeof _default_41> & unknown;
+export declare type DescriptionInstance = InstanceType<typeof _default_44> & unknown;
 declare const DescriptionItem: DefineComponent<{
     label: EpPropFinalized<StringConstructor, unknown, unknown, string, boolean>;
     span: EpPropFinalized<NumberConstructor, unknown, unknown, number, boolean>;
@@ -21195,9 +21724,9 @@ declare const DescriptionItem: DefineComponent<{
     minWidth: EpPropMergeType<(NumberConstructor | StringConstructor)[], unknown, unknown>;
     className: string;
     labelWidth: EpPropMergeType<(NumberConstructor | StringConstructor)[], unknown, unknown>;
+    labelClassName: string;
     align: EpPropMergeType<StringConstructor, "center" | "left" | "right", unknown>;
     rowspan: number;
-    labelClassName: string;
 }>;
 export declare type DescriptionItemProps = ExtractPropTypes<typeof descriptionItemProps>;
 export declare const descriptionItemProps: {
@@ -21278,7 +21807,7 @@ export declare const dialogEmits: {
     closeAutoFocus: () => boolean;
 };
 export declare const dialogInjectionKey: InjectionKey<DialogContext>;
-export declare type DialogInstance = InstanceType<typeof _default_42> & unknown;
+export declare type DialogInstance = InstanceType<typeof _default_45> & unknown;
 export declare type DialogProps = ExtractPropTypes<typeof dialogProps>;
 export declare const dialogProps: {
     readonly loading: BooleanConstructor;
@@ -21348,7 +21877,7 @@ export declare type DialogPropsPublic = __ExtractPublicPropTypes<typeof dialogPr
 export declare type DialogTransition = string | TransitionProps;
 declare type Dir = typeof FORWARD | typeof BACKWARD;
 export declare type Direction = "ltr" | "rtl";
-export declare type DividerInstance = InstanceType<typeof _default_43> & unknown;
+export declare type DividerInstance = InstanceType<typeof _default_46> & unknown;
 export declare type DividerProps = ExtractPropTypes<typeof dividerProps>;
 export declare const dividerProps: {
     readonly direction: EpPropFinalized<StringConstructor, "horizontal" | "vertical", unknown, "horizontal", boolean>;
@@ -21452,7 +21981,7 @@ export declare const drawerProps: {
 export declare type DrawerPropsPublic = __ExtractPublicPropTypes<typeof drawerProps>;
 export declare const DROPDOWN_INJECTION_KEY: InjectionKey<ElDropdownInjectionContext>;
 export declare const DROPDOWN_INSTANCE_INJECTION_KEY = "elDropdown";
-export declare type DropdownInstance = InstanceType<typeof _default_45> & unknown;
+export declare type DropdownInstance = InstanceType<typeof _default_48> & unknown;
 export declare const dropdownItemProps: {
     readonly command: EpPropFinalized<readonly [
         ObjectConstructor,
@@ -22072,11 +22601,11 @@ declare const effects: readonly [
 ];
 export declare const ElAffix: SFCWithInstall<typeof _default_2>;
 export declare const ElAlert: SFCWithInstall<typeof _default_3>;
-export declare const ElAnchor: SFCWithInstall<typeof _default_109> & {
-    AnchorLink: typeof _default_110;
+export declare const ElAnchor: SFCWithInstall<typeof _default_110> & {
+    AnchorLink: typeof _default_111;
 };
-export declare const ElAnchorLink: SFCWithInstall<typeof _default_110>;
-export declare const ElAside: SFCWithInstall<typeof _default_35>;
+export declare const ElAnchorLink: SFCWithInstall<typeof _default_111>;
+export declare const ElAside: SFCWithInstall<typeof _default_38>;
 export declare const ElAutocomplete: SFCWithInstall<typeof _default_4>;
 export declare const ElAutoResizer: SFCWithInstall<typeof AutoResizer>;
 export declare const ElAvatar: SFCWithInstall<typeof _default_9>;
@@ -22090,14 +22619,15 @@ export declare const ElButton: SFCWithInstall<typeof _default_14> & {
     ButtonGroup: typeof _default_15;
 };
 export declare const ElButtonGroup: SFCWithInstall<typeof _default_15>;
-export declare const ElCalendar: SFCWithInstall<typeof _default_16>;
-export declare const ElCard: SFCWithInstall<typeof _default_18>;
-export declare const ElCarousel: SFCWithInstall<typeof _default_19> & {
-    CarouselItem: typeof _default_20;
+export declare const ElButtonSelect: SFCWithInstall<typeof _default_16>;
+export declare const ElCalendar: SFCWithInstall<typeof _default_19>;
+export declare const ElCard: SFCWithInstall<typeof _default_21>;
+export declare const ElCarousel: SFCWithInstall<typeof _default_22> & {
+    CarouselItem: typeof _default_23;
 };
-export declare const ElCarouselItem: SFCWithInstall<typeof _default_20>;
-export declare const ElCascader: SFCWithInstall<typeof _default_21>;
-export declare const ElCascaderPanel: SFCWithInstall<typeof _default_22>;
+export declare const ElCarouselItem: SFCWithInstall<typeof _default_23>;
+export declare const ElCascader: SFCWithInstall<typeof _default_24>;
+export declare const ElCascaderPanel: SFCWithInstall<typeof _default_25>;
 export declare interface ElCascaderPanelContext {
     config: CascaderConfig;
     expandingNode: CascaderNode | undefined;
@@ -22109,39 +22639,39 @@ export declare interface ElCascaderPanelContext {
     expandNode: (node: CascaderNode, silent?: boolean) => void;
     handleCheckChange: (node: CascaderNode, checked: boolean, emitClose?: boolean) => void;
 }
-export declare const ElCheckbox: SFCWithInstall<typeof _default_25> & {
-    CheckboxButton: typeof _default_26;
-    CheckboxGroup: typeof _default_27;
+export declare const ElCheckbox: SFCWithInstall<typeof _default_28> & {
+    CheckboxButton: typeof _default_29;
+    CheckboxGroup: typeof _default_30;
 };
-export declare const ElCheckboxButton: SFCWithInstall<typeof _default_26>;
-export declare const ElCheckboxGroup: SFCWithInstall<typeof _default_27>;
-export declare const ElCheckTag: SFCWithInstall<typeof _default_24>;
-export declare const ElCol: SFCWithInstall<typeof _default_28>;
-export declare const ElCollapse: SFCWithInstall<typeof _default_29> & {
-    CollapseItem: typeof _default_30;
+export declare const ElCheckboxButton: SFCWithInstall<typeof _default_29>;
+export declare const ElCheckboxGroup: SFCWithInstall<typeof _default_30>;
+export declare const ElCheckTag: SFCWithInstall<typeof _default_27>;
+export declare const ElCol: SFCWithInstall<typeof _default_31>;
+export declare const ElCollapse: SFCWithInstall<typeof _default_32> & {
+    CollapseItem: typeof _default_33;
 };
-export declare const ElCollapseItem: SFCWithInstall<typeof _default_30>;
-export declare const ElCollapseTransition: SFCWithInstall<typeof _default_31>;
-export declare const ElColorPicker: SFCWithInstall<typeof _default_32>;
+export declare const ElCollapseItem: SFCWithInstall<typeof _default_33>;
+export declare const ElCollapseTransition: SFCWithInstall<typeof _default_34>;
+export declare const ElColorPicker: SFCWithInstall<typeof _default_35>;
 export declare const ElConfigProvider: SFCWithInstall<typeof ConfigProvider>;
-export declare const ElContainer: SFCWithInstall<typeof _default_34> & {
-    Aside: typeof _default_35;
-    Footer: typeof _default_36;
-    Header: typeof _default_37;
-    Main: typeof _default_38;
+export declare const ElContainer: SFCWithInstall<typeof _default_37> & {
+    Aside: typeof _default_38;
+    Footer: typeof _default_39;
+    Header: typeof _default_40;
+    Main: typeof _default_41;
 };
-export declare const ElCountdown: SFCWithInstall<typeof _default_39>;
-export declare const ElDatePicker: SFCWithInstall<typeof _default_40>;
-export declare const ElDescriptions: SFCWithInstall<typeof _default_41> & {
+export declare const ElCountdown: SFCWithInstall<typeof _default_42>;
+export declare const ElDatePicker: SFCWithInstall<typeof _default_43>;
+export declare const ElDescriptions: SFCWithInstall<typeof _default_44> & {
     DescriptionsItem: typeof DescriptionItem;
 };
 export declare const ElDescriptionsItem: SFCWithInstall<typeof DescriptionItem>;
-export declare const ElDialog: SFCWithInstall<typeof _default_42>;
-export declare const ElDivider: SFCWithInstall<typeof _default_43>;
-export declare const ElDrawer: SFCWithInstall<typeof _default_44>;
-export declare const ElDropdown: SFCWithInstall<typeof _default_45> & {
-    DropdownItem: typeof _default_46;
-    DropdownMenu: typeof _default_47;
+export declare const ElDialog: SFCWithInstall<typeof _default_45>;
+export declare const ElDivider: SFCWithInstall<typeof _default_46>;
+export declare const ElDrawer: SFCWithInstall<typeof _default_47>;
+export declare const ElDropdown: SFCWithInstall<typeof _default_48> & {
+    DropdownItem: typeof _default_49;
+    DropdownMenu: typeof _default_50;
 };
 export declare type ElDropdownInjectionContext = {
     contentRef: Ref<HTMLElement | undefined>;
@@ -22152,8 +22682,8 @@ export declare type ElDropdownInjectionContext = {
     onItemEnter: (e: PointerEvent) => void;
     handleClose: () => void;
 };
-export declare const ElDropdownItem: SFCWithInstall<typeof _default_46>;
-export declare const ElDropdownMenu: SFCWithInstall<typeof _default_47>;
+export declare const ElDropdownItem: SFCWithInstall<typeof _default_49>;
+export declare const ElDropdownMenu: SFCWithInstall<typeof _default_50>;
 declare interface ElementLoading extends HTMLElement {
     [INSTANCE_KEY]?: {
         instance: LoadingInstance;
@@ -22161,20 +22691,20 @@ declare interface ElementLoading extends HTMLElement {
     };
 }
 declare type ElementType = HTMLElement | undefined;
-export declare const ElEmpty: SFCWithInstall<typeof _default_48>;
-export declare const ElFooter: SFCWithInstall<typeof _default_36>;
-export declare const ElForm: SFCWithInstall<typeof _default_49> & {
-    FormItem: typeof _default_50;
+export declare const ElEmpty: SFCWithInstall<typeof _default_51>;
+export declare const ElFooter: SFCWithInstall<typeof _default_39>;
+export declare const ElForm: SFCWithInstall<typeof _default_52> & {
+    FormItem: typeof _default_53;
 };
-export declare const ElFormItem: SFCWithInstall<typeof _default_50>;
-export declare const ElHeader: SFCWithInstall<typeof _default_37>;
-export declare const ElIcon: SFCWithInstall<typeof _default_51>;
+export declare const ElFormItem: SFCWithInstall<typeof _default_53>;
+export declare const ElHeader: SFCWithInstall<typeof _default_40>;
+export declare const ElIcon: SFCWithInstall<typeof _default_54>;
 export declare type ElIdInjectionContext = {
     prefix: number;
     current: number;
 };
-export declare const ElImage: SFCWithInstall<typeof _default_52>;
-export declare const ElImageViewer: SFCWithInstall<typeof _default_53>;
+export declare const ElImage: SFCWithInstall<typeof _default_55>;
+export declare const ElImageViewer: SFCWithInstall<typeof _default_56>;
 export declare const ElInfiniteScroll: SFCWithInstall<ObjectDirective<HTMLElement & {
     ElInfiniteScroll: {
         container: HTMLElement | Window;
@@ -22188,11 +22718,11 @@ export declare const ElInfiniteScroll: SFCWithInstall<ObjectDirective<HTMLElemen
     };
 }, () => void>>;
 export declare const ElInput: SFCWithInstall<typeof _default_5>;
-export declare const ElInputDown: SFCWithInstall<typeof _default_54>;
-export declare const ElInputNumber: SFCWithInstall<typeof _default_56>;
-export declare const ElInputSelect: SFCWithInstall<typeof _default_55>;
-export declare const ElInputTag: SFCWithInstall<typeof _default_57>;
-export declare const ElLink: SFCWithInstall<typeof _default_58>;
+export declare const ElInputDown: SFCWithInstall<typeof _default_57>;
+export declare const ElInputNumber: SFCWithInstall<typeof _default_59>;
+export declare const ElInputSelect: SFCWithInstall<typeof _default_58>;
+export declare const ElInputTag: SFCWithInstall<typeof _default_60>;
+export declare const ElLink: SFCWithInstall<typeof _default_61>;
 export declare const ElLoading: {
     install(app: App): void;
     directive: Directive<ElementLoading, LoadingBinding>;
@@ -22205,15 +22735,15 @@ export declare const ElLoadingService: {
     (options?: LoadingOptions, context?: AppContext | null): LoadingInstance;
     _context: AppContext | null;
 };
-export declare const ElMain: SFCWithInstall<typeof _default_38>;
-export declare const ElMention: SFCWithInstall<typeof _default_112>;
-export declare const ElMenu: SFCWithInstall<typeof _default_59> & {
-    MenuItem: typeof _default_60;
-    MenuItemGroup: typeof _default_61;
-    SubMenu: typeof _default_62;
+export declare const ElMain: SFCWithInstall<typeof _default_41>;
+export declare const ElMention: SFCWithInstall<typeof _default_113>;
+export declare const ElMenu: SFCWithInstall<typeof _default_62> & {
+    MenuItem: typeof _default_63;
+    MenuItemGroup: typeof _default_64;
+    SubMenu: typeof _default_65;
 };
-export declare const ElMenuItem: SFCWithInstall<typeof _default_60>;
-export declare const ElMenuItemGroup: SFCWithInstall<typeof _default_61>;
+export declare const ElMenuItem: SFCWithInstall<typeof _default_63>;
+export declare const ElMenuItemGroup: SFCWithInstall<typeof _default_64>;
 export declare const ElMessage: SFCInstallWithContext<Message>;
 export declare const ElMessageBox: SFCWithInstall<IElMessageBox>;
 /** Options used in MessageBox */
@@ -22311,8 +22841,8 @@ export declare interface ElMessageBoxOptions {
 }
 export declare type ElMessageBoxShortcutMethod = ((message: ElMessageBoxOptions["message"], options?: ElMessageBoxOptions, appContext?: AppContext | null) => Promise<MessageBoxData>) & ((message: ElMessageBoxOptions["message"], title: ElMessageBoxOptions["title"], options?: ElMessageBoxOptions, appContext?: AppContext | null) => Promise<MessageBoxData>);
 export declare const ElNotification: SFCInstallWithContext<Notify>;
-export declare const ElOption: SFCWithInstall<typeof _default_76>;
-export declare const ElOptionGroup: SFCWithInstall<typeof _default_77>;
+export declare const ElOption: SFCWithInstall<typeof _default_77>;
+export declare const ElOptionGroup: SFCWithInstall<typeof _default_78>;
 export declare const ElOverlay: DefineComponent<{
     readonly mask: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
     readonly customMaskEvent: BooleanConstructor;
@@ -22353,8 +22883,8 @@ export declare const ElOverlay: DefineComponent<{
     readonly mask: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly customMaskEvent: boolean;
 }>;
-export declare const ElPageHeader: SFCWithInstall<typeof _default_63>;
-export declare const ElPagination: SFCWithInstall<typeof _default_64>;
+export declare const ElPageHeader: SFCWithInstall<typeof _default_66>;
+export declare const ElPagination: SFCWithInstall<typeof _default_67>;
 export declare interface ElPaginationContext {
     currentPage?: WritableComputedRef<number>;
     pageCount?: ComputedRef<number>;
@@ -22363,11 +22893,11 @@ export declare interface ElPaginationContext {
     handleSizeChange?: (val: number) => void;
 }
 export declare const elPaginationKey: InjectionKey<ElPaginationContext>;
-export declare const ElPopconfirm: SFCWithInstall<typeof _default_65>;
-export declare const ElPopover: SFCWithInstall<typeof _default_118> & {
+export declare const ElPopconfirm: SFCWithInstall<typeof _default_68>;
+export declare const ElPopover: SFCWithInstall<typeof _default_119> & {
     directive: typeof ElPopoverDirective;
 };
-export declare const ElPopoverDirective: SFCWithInstall<typeof _default_117>;
+export declare const ElPopoverDirective: SFCWithInstall<typeof _default_118>;
 export declare const ElPopper: SFCWithInstall<typeof _default_7>;
 export declare const ElPopperArrow: DefineComponent<{}, {
     /**
@@ -22398,18 +22928,18 @@ export declare type ElPopperInjectionContext = {
     referenceRef: Ref<Measurable | undefined>;
     role: ComputedRef<string>;
 };
-export declare const ElPopperTrigger: __VLS_WithTemplateSlots_56<typeof __VLS_component_56, ReturnType<typeof __VLS_template_56>>;
-export declare const ElProgress: SFCWithInstall<typeof _default_66>;
-export declare const ElRadio: SFCWithInstall<typeof _default_67> & {
-    RadioButton: typeof _default_68;
-    RadioGroup: typeof _default_69;
+export declare const ElPopperTrigger: __VLS_WithTemplateSlots_58<typeof __VLS_component_58, ReturnType<typeof __VLS_template_58>>;
+export declare const ElProgress: SFCWithInstall<typeof _default_69>;
+export declare const ElRadio: SFCWithInstall<typeof _default_70> & {
+    RadioButton: typeof _default_71;
+    RadioGroup: typeof _default_72;
 };
-export declare const ElRadioButton: SFCWithInstall<typeof _default_68>;
-export declare const ElRadioGroup: SFCWithInstall<typeof _default_69>;
-export declare const ElRate: SFCWithInstall<typeof _default_70>;
-export declare const ElResult: SFCWithInstall<typeof _default_71>;
-export declare const ElRow: SFCWithInstall<typeof _default_72>;
-export declare const ElScrollbar: SFCWithInstall<typeof _default_73>;
+export declare const ElRadioButton: SFCWithInstall<typeof _default_71>;
+export declare const ElRadioGroup: SFCWithInstall<typeof _default_72>;
+export declare const ElRate: SFCWithInstall<typeof _default_73>;
+export declare const ElResult: SFCWithInstall<typeof _default_74>;
+export declare const ElRow: SFCWithInstall<typeof _default_75>;
+export declare const ElScrollbar: SFCWithInstall<typeof _default_18>;
 export declare const ElSegmented: SFCWithInstall<{
     new (...args: any[]): {
         $: ComponentInternalInstance;
@@ -22567,49 +23097,49 @@ export declare const ElSegmented: SFCWithInstall<{
         }): any;
     };
 })> & Record<string, any>;
-export declare const ElSelect: SFCWithInstall<typeof _default_75> & {
-    Option: typeof _default_76;
-    OptionGroup: typeof _default_77;
+export declare const ElSelect: SFCWithInstall<typeof _default_17> & {
+    Option: typeof _default_77;
+    OptionGroup: typeof _default_78;
 };
-export declare const ElSelectV2: SFCWithInstall<typeof _default_78>;
-export declare const ElSkeleton: SFCWithInstall<typeof _default_79> & {
-    SkeletonItem: typeof _default_80;
+export declare const ElSelectV2: SFCWithInstall<typeof _default_79>;
+export declare const ElSkeleton: SFCWithInstall<typeof _default_80> & {
+    SkeletonItem: typeof _default_81;
 };
-export declare const ElSkeletonItem: SFCWithInstall<typeof _default_80>;
-export declare const ElSlider: SFCWithInstall<typeof _default_81>;
+export declare const ElSkeletonItem: SFCWithInstall<typeof _default_81>;
+export declare const ElSlider: SFCWithInstall<typeof _default_82>;
 export declare const ElSpace: SFCWithInstall<typeof Space>;
-export declare const ElSplitter: SFCWithInstall<typeof _default_113> & {
-    SplitPanel: typeof _default_114;
+export declare const ElSplitter: SFCWithInstall<typeof _default_114> & {
+    SplitPanel: typeof _default_115;
 };
-export declare const ElSplitterPanel: SFCWithInstall<typeof _default_114>;
-export declare const ElStatistic: SFCWithInstall<typeof _default_82>;
-export declare const ElStep: SFCWithInstall<typeof _default_84>;
-export declare const ElSteps: SFCWithInstall<typeof _default_83> & {
-    Step: typeof _default_84;
+export declare const ElSplitterPanel: SFCWithInstall<typeof _default_115>;
+export declare const ElStatistic: SFCWithInstall<typeof _default_83>;
+export declare const ElStep: SFCWithInstall<typeof _default_85>;
+export declare const ElSteps: SFCWithInstall<typeof _default_84> & {
+    Step: typeof _default_85;
 };
-export declare const ElSubMenu: SFCWithInstall<typeof _default_62>;
-export declare const ElSwitch: SFCWithInstall<typeof _default_85>;
-export declare const ElTable: SFCWithInstall<typeof _default_86> & {
-    TableColumn: typeof _default_87;
-    TableEditableCell: typeof _default_88;
-    TableEditableRowActions: typeof _default_89;
+export declare const ElSubMenu: SFCWithInstall<typeof _default_65>;
+export declare const ElSwitch: SFCWithInstall<typeof _default_86>;
+export declare const ElTable: SFCWithInstall<typeof _default_87> & {
+    TableColumn: typeof _default_88;
+    TableEditableCell: typeof _default_89;
+    TableEditableRowActions: typeof _default_90;
 };
-export declare const ElTableColumn: SFCWithInstall<typeof _default_87>;
-export declare const ElTableEditableCell: SFCWithInstall<typeof _default_88>;
-export declare const ElTableEditableRowActions: SFCWithInstall<typeof _default_89>;
+export declare const ElTableColumn: SFCWithInstall<typeof _default_88>;
+export declare const ElTableEditableCell: SFCWithInstall<typeof _default_89>;
+export declare const ElTableEditableRowActions: SFCWithInstall<typeof _default_90>;
 export declare const ElTableV2: SFCWithInstall<typeof TableV2>;
-export declare const ElTabPane: SFCWithInstall<typeof _default_90>;
+export declare const ElTabPane: SFCWithInstall<typeof _default_91>;
 export declare const ElTabs: SFCWithInstall<typeof Tabs> & {
-    TabPane: typeof _default_90;
+    TabPane: typeof _default_91;
 };
-export declare const ElTag: SFCWithInstall<typeof _default_92>;
-export declare const ElText: SFCWithInstall<typeof _default_93>;
+export declare const ElTag: SFCWithInstall<typeof _default_93>;
+export declare const ElText: SFCWithInstall<typeof _default_94>;
 export declare const ElTimeline: SFCWithInstall<typeof Timeline> & {
-    TimelineItem: typeof _default_96;
+    TimelineItem: typeof _default_97;
 };
-export declare const ElTimelineItem: SFCWithInstall<typeof _default_96>;
-export declare const ElTimePicker: SFCWithInstall<typeof _default_94>;
-export declare const ElTimeSelect: SFCWithInstall<typeof _default_95>;
+export declare const ElTimelineItem: SFCWithInstall<typeof _default_97>;
+export declare const ElTimePicker: SFCWithInstall<typeof _default_95>;
+export declare const ElTimeSelect: SFCWithInstall<typeof _default_96>;
 export declare const ElTooltip: SFCWithInstall<typeof _default_6>;
 export declare type ElTooltipContentProps = ExtractPropTypes<typeof useTooltipContentProps>;
 export declare type ElTooltipContentPropsPublic = __ExtractPublicPropTypes<typeof useTooltipContentProps>;
@@ -22631,22 +23161,22 @@ export declare type ElTooltipProps = ExtractPropTypes<typeof useTooltipProps>;
 export declare type ElTooltipPropsPublic = __ExtractPublicPropTypes<typeof useTooltipProps>;
 export declare type ElTooltipTriggerProps = ExtractPropTypes<typeof useTooltipTriggerProps>;
 export declare type ElTooltipTriggerPropsPublic = __ExtractPublicPropTypes<typeof useTooltipTriggerProps>;
-export declare const ElTour: SFCWithInstall<typeof _default_107> & {
-    TourStep: typeof _default_108;
+export declare const ElTour: SFCWithInstall<typeof _default_108> & {
+    TourStep: typeof _default_109;
 };
-export declare const ElTourStep: SFCWithInstall<typeof _default_108>;
-export declare const ElTransfer: SFCWithInstall<typeof _default_97>;
-export declare const ElTree: SFCWithInstall<typeof _default_99>;
-export declare const ElTreeSelect: SFCWithInstall<typeof _default_100>;
-export declare const ElTreeV2: SFCWithInstall<typeof _default_101>;
-export declare const ElUpload: SFCWithInstall<typeof _default_102>;
-export declare const ElWatermark: SFCWithInstall<typeof _default_106>;
+export declare const ElTourStep: SFCWithInstall<typeof _default_109>;
+export declare const ElTransfer: SFCWithInstall<typeof _default_98>;
+export declare const ElTree: SFCWithInstall<typeof _default_100>;
+export declare const ElTreeSelect: SFCWithInstall<typeof _default_101>;
+export declare const ElTreeV2: SFCWithInstall<typeof _default_102>;
+export declare const ElUpload: SFCWithInstall<typeof _default_103>;
+export declare const ElWatermark: SFCWithInstall<typeof _default_107>;
 export declare interface ElZIndexInjectionContext {
     current: number;
 }
 export declare const emitChangeFn: (value: CollapseModelValue) => value is string | number | CollapseActiveName[];
 declare type EmitFn<E extends EmitsOptions> = SetupContext<E>["emit"];
-export declare type EmptyInstance = InstanceType<typeof _default_48> & unknown;
+export declare type EmptyInstance = InstanceType<typeof _default_51> & unknown;
 export declare type EmptyProps = ExtractPropTypes<typeof emptyProps>;
 export declare const emptyProps: {
     readonly image: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
@@ -23199,7 +23729,7 @@ export declare const FixedSizeList: DefineComponent<{
 }>;
 export declare type FixedSizeListInstance = InstanceType<typeof FixedSizeList> & unknown;
 declare function focus_2(): void;
-export declare type FooterInstance = InstanceType<typeof _default_36> & unknown;
+export declare type FooterInstance = InstanceType<typeof _default_39> & unknown;
 export declare const formatter: (date: string | number | Date | Dayjs, format: string | undefined, lang: string) => string | number | Date | dayjs_2.Dayjs;
 export declare type FormContext = FormProps & UnwrapRef<FormLabelWidthContext> & {
     emit: SetupContext<FormEmits>["emit"];
@@ -23215,7 +23745,7 @@ export declare type FormEmits = typeof formEmits;
 export declare const formEmits: {
     validate: (prop: FormItemProp, isValid: boolean, message: string) => boolean;
 };
-export declare type FormInstance = InstanceType<typeof _default_49> & unknown;
+export declare type FormInstance = InstanceType<typeof _default_52> & unknown;
 export declare interface FormItemContext extends FormItemProps {
     $el: HTMLDivElement | undefined;
     size: ComponentSize;
@@ -23235,7 +23765,7 @@ export declare interface FormItemContext extends FormItemProps {
     clearValidate(): void;
 }
 export declare const formItemContextKey: InjectionKey<FormItemContext>;
-export declare type FormItemInstance = InstanceType<typeof _default_50> & unknown;
+export declare type FormItemInstance = InstanceType<typeof _default_53> & unknown;
 export declare type FormItemProp = Arrayable<string>;
 export declare type FormItemProps = ExtractPropTypes<typeof formItemProps>;
 export declare const formItemProps: {
@@ -23475,7 +24005,7 @@ export declare type HeaderClassNameGetter<T> = (params: {
     columns: Column<T>[];
     headerIndex: number;
 }) => string;
-export declare type HeaderInstance = InstanceType<typeof _default_37> & unknown;
+export declare type HeaderInstance = InstanceType<typeof _default_40> & unknown;
 declare enum HeaderType {
     Error = "error",
     Warning = "warning"
@@ -24050,7 +24580,7 @@ declare type HoverState<T extends DefaultRow> = Nullable<{
 }>;
 export declare type hType = typeof h;
 export declare const IconComponentMap: Record<(typeof IconMap)[keyof typeof IconMap], Component>;
-export declare type IconInstance = InstanceType<typeof _default_51> & unknown;
+export declare type IconInstance = InstanceType<typeof _default_54> & unknown;
 export declare const IconMap: {
     readonly primary: "icon-primary";
     readonly success: "icon-success";
@@ -24119,7 +24649,7 @@ export declare const imageEmits: {
     close: () => boolean;
     show: () => boolean;
 };
-export declare type ImageInstance = InstanceType<typeof _default_52> & unknown;
+export declare type ImageInstance = InstanceType<typeof _default_55> & unknown;
 export declare type ImageProps = ExtractPropTypes<typeof imageProps>;
 export declare const imageProps: {
     readonly hideOnClickModal: BooleanConstructor;
@@ -24171,7 +24701,7 @@ export declare const imageViewerEmits: {
     switch: (index: number) => boolean;
     rotate: (deg: number) => boolean;
 };
-export declare type ImageViewerInstance = InstanceType<typeof _default_53> & unknown;
+export declare type ImageViewerInstance = InstanceType<typeof _default_56> & unknown;
 export declare interface ImageViewerMode {
     name: string;
     icon: Component;
@@ -24226,7 +24756,7 @@ export declare const inputDownEmits: {
     blur: (event: FocusEvent) => boolean;
     clear: () => boolean;
 };
-export declare type InputDownInstance = InstanceType<typeof _default_54> & unknown;
+export declare type InputDownInstance = InstanceType<typeof _default_57> & unknown;
 export declare type InputDownOption = Record<string, unknown>;
 export declare type InputDownProps = ExtractPropTypes<typeof inputDownProps>;
 export declare const inputDownProps: {
@@ -24500,7 +25030,7 @@ export declare const inputNumberEmits: {
     input: (val: number | null | undefined) => boolean;
     "update:modelValue": (val: number | undefined) => boolean;
 };
-export declare type InputNumberInstance = InstanceType<typeof _default_56> & unknown;
+export declare type InputNumberInstance = InstanceType<typeof _default_59> & unknown;
 export declare type InputNumberProps = ExtractPropTypes<typeof inputNumberProps>;
 export declare const inputNumberProps: {
     readonly inputmode: EpPropFinalized<(new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined) | ((new (...args: any[]) => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal") | (() => "search" | "text" | "none" | "url" | "email" | "tel" | "numeric" | "decimal" | undefined))[], unknown, unknown, undefined, boolean>;
@@ -24692,7 +25222,7 @@ export declare const inputSelectEmits: {
     "right-visible-change": (visible: boolean) => boolean;
 };
 export declare type InputSelectFormItemProps = Partial<Pick<FormItemProps, "prop" | "rules" | "required" | "error" | "validateStatus" | "showMessage" | "alwaysShowError">>;
-export declare type InputSelectInstance = InstanceType<typeof _default_55> & unknown;
+export declare type InputSelectInstance = InstanceType<typeof _default_58> & unknown;
 export declare type InputSelectLayout = [
     "input",
     "select"
@@ -24782,7 +25312,7 @@ export declare const inputTagEmits: {
     blur: (evt: FocusEvent) => boolean;
     clear: () => boolean;
 };
-export declare type InputTagInstance = InstanceType<typeof _default_57> & unknown;
+export declare type InputTagInstance = InstanceType<typeof _default_60> & unknown;
 export declare type InputTagProps = ExtractPropTypes<typeof inputTagProps>;
 export declare const inputTagProps: {
     readonly modelValue: {
@@ -24901,7 +25431,7 @@ export declare type LinkEmits = typeof linkEmits;
 export declare const linkEmits: {
     click: (evt: MouseEvent) => boolean;
 };
-export declare type LinkInstance = InstanceType<typeof _default_58> & unknown;
+export declare type LinkInstance = InstanceType<typeof _default_61> & unknown;
 export declare type LinkProps = ExtractPropTypes<typeof linkProps>;
 export declare const linkProps: {
     readonly type: EpPropFinalized<StringConstructor, "default" | "primary" | "success" | "warning" | "info" | "danger", unknown, undefined, boolean>;
@@ -25006,8 +25536,8 @@ export declare type LocaleContext = {
     t: Translator;
 };
 export declare const localeContextKey: InjectionKey<Ref<Language | undefined>>;
-export declare type LocaleKeys = Exclude<FieldPath<typeof _default_33>, "name" | "el"> | (string & NonNullable<unknown>);
-export declare type MainInstance = InstanceType<typeof _default_38> & unknown;
+export declare type LocaleKeys = Exclude<FieldPath<typeof _default_36>, "name" | "el"> | (string & NonNullable<unknown>);
+export declare type MainInstance = InstanceType<typeof _default_41> & unknown;
 export declare const makeInstaller: (components?: Plugin_2[]) => {
     version: string;
     install: (app: App, options?: ConfigProviderContext) => void;
@@ -25028,7 +25558,7 @@ export declare const mentionEmits: {
     focus: (evt: FocusEvent) => boolean;
     blur: (evt: FocusEvent) => boolean;
 };
-export declare type MentionInstance = InstanceType<typeof _default_112> & unknown;
+export declare type MentionInstance = InstanceType<typeof _default_113> & unknown;
 export declare type MentionOption = {
     value?: string;
     label?: string;
@@ -25296,7 +25826,7 @@ export declare const menuEmits: {
     open: (index: string, indexPath: string[]) => boolean;
     select: (index: string, indexPath: string[], item: MenuItemClicked, routerResult?: Promise<void | NavigationFailure>) => boolean;
 };
-export declare type MenuInstance = InstanceType<typeof _default_59> & {
+export declare type MenuInstance = InstanceType<typeof _default_62> & {
     open: (index: string) => void;
     close: (index: string) => void;
     handleResize: () => void;
@@ -25311,7 +25841,7 @@ export declare type MenuItemEmits = typeof menuItemEmits;
 export declare const menuItemEmits: {
     click: (item: MenuItemRegistered) => boolean;
 };
-export declare type MenuItemGroupInstance = InstanceType<typeof _default_61> & unknown;
+export declare type MenuItemGroupInstance = InstanceType<typeof _default_64> & unknown;
 export declare type MenuItemGroupProps = ExtractPropTypes<typeof menuItemGroupProps>;
 export declare const menuItemGroupProps: {
     /**
@@ -25320,7 +25850,7 @@ export declare const menuItemGroupProps: {
     readonly title: StringConstructor;
 };
 export declare type MenuItemGroupPropsPublic = __ExtractPublicPropTypes<typeof menuItemGroupProps>;
-export declare type MenuItemInstance = InstanceType<typeof _default_60> & unknown;
+export declare type MenuItemInstance = InstanceType<typeof _default_63> & unknown;
 export declare type MenuItemProps = ExtractPropTypes<typeof menuItemProps>;
 export declare const menuItemProps: {
     readonly index: EpPropFinalized<(new (...args: any[]) => string) | (() => string | null) | ((new (...args: any[]) => string) | (() => string | null))[], unknown, unknown, null, boolean>;
@@ -25485,7 +26015,7 @@ export declare interface MessageHandler {
      */
     close: () => void;
 }
-export declare type MessageInstance = InstanceType<typeof _default_115> & unknown;
+export declare type MessageInstance = InstanceType<typeof _default_116> & unknown;
 export declare type MessageOptions = Partial<Mutable<Omit<MessageProps, "id"> & {
     appendTo?: HTMLElement | string;
 }>>;
@@ -25633,7 +26163,7 @@ export declare const notificationEmits: {
 export declare interface NotificationHandle {
     close: () => void;
 }
-export declare type NotificationInstance = InstanceType<typeof _default_116> & unknown;
+export declare type NotificationInstance = InstanceType<typeof _default_117> & unknown;
 declare type NotificationOptions_2 = Omit<NotificationProps, "id" | "onClose"> & {
     /**
      * @description set the root element for the notification, default to `document.body`
@@ -25845,7 +26375,7 @@ export declare type PageHeaderEmits = typeof pageHeaderEmits;
 export declare const pageHeaderEmits: {
     back: () => boolean;
 };
-export declare type PageHeaderInstance = InstanceType<typeof _default_63> & unknown;
+export declare type PageHeaderInstance = InstanceType<typeof _default_66> & unknown;
 export declare type PageHeaderProps = ExtractPropTypes<typeof pageHeaderProps>;
 export declare const pageHeaderProps: {
     readonly icon: EpPropFinalized<(new (...args: any[]) => (string | Component) & {}) | (() => string | Component) | ((new (...args: any[]) => (string | Component) & {}) | (() => string | Component))[], unknown, unknown, () => any, boolean>;
@@ -25955,7 +26485,7 @@ export declare const popconfirmEmits: {
      */
     cancel: (e: MouseEvent) => boolean;
 };
-export declare type PopconfirmInstance = InstanceType<typeof _default_65> & unknown;
+export declare type PopconfirmInstance = InstanceType<typeof _default_68> & unknown;
 export declare type PopconfirmProps = ExtractPropTypes<typeof popconfirmProps>;
 export declare const popconfirmProps: {
     readonly title: StringConstructor;
@@ -25997,7 +26527,7 @@ export declare const popoverEmits: {
     "after-enter": () => boolean;
     "after-leave": () => boolean;
 };
-export declare type PopoverInstance = InstanceType<typeof _default_118> & unknown;
+export declare type PopoverInstance = InstanceType<typeof _default_119> & unknown;
 export declare type PopoverProps = ExtractPropTypes<typeof popoverProps>;
 export declare const popoverProps: {
     readonly trigger: EpPropFinalized<(new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>) | ((new (...args: any[]) => "click" | "focus" | "contextmenu" | "hover" | TooltipTriggerType[]) | (() => Arrayable<TooltipTriggerType>))[], unknown, unknown, "hover", boolean>;
@@ -26324,7 +26854,7 @@ export declare type ProgressColor = {
     percentage: number;
 };
 export declare type ProgressFn = (percentage: number) => string;
-export declare type ProgressInstance = InstanceType<typeof _default_66> & unknown;
+export declare type ProgressInstance = InstanceType<typeof _default_69> & unknown;
 export declare type ProgressProps = ExtractPropTypes<typeof progressProps>;
 export declare const progressProps: {
     readonly type: EpPropFinalized<StringConstructor, "circle" | "line" | "dashboard", unknown, "line", boolean>;
@@ -26377,7 +26907,7 @@ declare interface Props_2 {
 }
 export declare type PropValidator<T> = (props: T) => void;
 export declare const provideGlobalConfig: (config: MaybeRef<ConfigProviderContext>, app?: App, global?: boolean) => ComputedRef<Partial<ConfigProviderProps>> | undefined;
-export declare type RadioButtonInstance = InstanceType<typeof _default_68> & unknown;
+export declare type RadioButtonInstance = InstanceType<typeof _default_71> & unknown;
 export declare type RadioButtonProps = ExtractPropTypes<typeof radioButtonProps>;
 export declare const radioButtonProps: {
     readonly modelValue: EpPropFinalized<(BooleanConstructor | NumberConstructor | StringConstructor)[], unknown, unknown, undefined, boolean>;
@@ -26407,7 +26937,7 @@ export declare const radioGroupEmits: {
     "update:modelValue": (val: string | number | boolean | undefined) => val is string | number | boolean;
     change: (val: string | number | boolean | undefined) => val is string | number | boolean;
 };
-export declare type RadioGroupInstance = InstanceType<typeof _default_69> & unknown;
+export declare type RadioGroupInstance = InstanceType<typeof _default_72> & unknown;
 export declare const radioGroupKey: InjectionKey<RadioGroupContext>;
 export declare type RadioGroupProps = ExtractPropTypes<typeof radioGroupProps>;
 export declare const radioGroupProps: {
@@ -26440,7 +26970,7 @@ export declare const radioGroupProps: {
     readonly type: EpPropFinalized<StringConstructor, "button" | "radio", unknown, "radio", boolean>;
 };
 export declare type RadioGroupPropsPublic = __ExtractPublicPropTypes<typeof radioGroupProps>;
-export declare type RadioInstance = InstanceType<typeof _default_67> & unknown;
+export declare type RadioInstance = InstanceType<typeof _default_70> & unknown;
 export declare type radioOption = RadioPropsPublic & Record<string, any>;
 export declare type radioOptionProp = {
     value?: string;
@@ -26483,7 +27013,7 @@ export declare const rateEmits: {
     change: (value: number) => boolean;
     "update:modelValue": (value: number) => boolean;
 };
-export declare type RateInstance = InstanceType<typeof _default_70> & unknown;
+export declare type RateInstance = InstanceType<typeof _default_73> & unknown;
 export declare type RateProps = ExtractPropTypes<typeof rateProps>;
 export declare const rateProps: {
     readonly ariaLabel: StringConstructor;
@@ -26584,7 +27114,7 @@ declare type ResolvePropType<T> = IfNever<T, never, ExtractPropType<{
     type: WritableArray<T>;
     required: true;
 }>>;
-export declare type ResultInstance = InstanceType<typeof _default_71> & unknown;
+export declare type ResultInstance = InstanceType<typeof _default_74> & unknown;
 export declare type ResultProps = ExtractPropTypes<typeof resultProps>;
 export declare const resultProps: {
     readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
@@ -26682,7 +27212,7 @@ export declare type RowInsertParams<T> = {
     insertIndex: number;
     event: MouseEvent;
 };
-export declare type RowInstance = InstanceType<typeof _default_72> & unknown;
+export declare type RowInstance = InstanceType<typeof _default_75> & unknown;
 export declare const RowJustify: readonly [
     "start",
     "center",
@@ -26724,7 +27254,7 @@ export declare const scrollbarEmits: {
 export declare type ScrollbarExpose = {
     onMouseUp: () => void;
 };
-export declare type ScrollbarInstance = InstanceType<typeof _default_73> & unknown;
+export declare type ScrollbarInstance = InstanceType<typeof _default_18> & unknown;
 export declare type ScrollbarProps = ExtractPropTypes<typeof scrollbarProps>;
 export declare const scrollbarProps: {
     readonly ariaLabel: StringConstructor;
@@ -26782,7 +27312,7 @@ export declare const segmentedEmits: {
     "update:modelValue": (val: any) => val is string | number | boolean;
     change: (val: any) => val is string | number | boolean;
 };
-export declare type SegmentedInstance = InstanceType<typeof _default_111> & unknown;
+export declare type SegmentedInstance = InstanceType<typeof _default_112> & unknown;
 export declare type SegmentedProps = ExtractPropTypes<typeof segmentedProps>;
 export declare const segmentedProps: {
     ariaLabel: StringConstructor;
@@ -26843,7 +27373,7 @@ declare interface SelectGroupContext {
     disabled: boolean;
 }
 export declare const selectGroupKey: InjectionKey<SelectGroupContext>;
-export declare type SelectInstance = InstanceType<typeof _default_75> & unknown;
+export declare type SelectInstance = InstanceType<typeof _default_17> & unknown;
 export declare const selectKey: InjectionKey<SelectContext>;
 export declare type SelectOptionProps = Props_2;
 export declare type SelectOptionProxy = ComponentPublicInstance<OptionProps, OptionExposed>;
@@ -27032,7 +27562,7 @@ export declare interface SelectV2Context {
     onKeyboardSelect: () => void;
 }
 export declare const selectV2InjectionKey: InjectionKey<SelectV2Context>;
-export declare type SelectV2Instance = InstanceType<typeof _default_78> & unknown;
+export declare type SelectV2Instance = InstanceType<typeof _default_79> & unknown;
 declare type SelectV2ModelValue = any[] | string | number | boolean | Record<string, any> | any;
 export declare type SelectV2Props = ExtractPropTypes<typeof selectV2Props>;
 declare const selectV2Props: {
@@ -27312,8 +27842,8 @@ export declare const SIZE_INJECTION_KEY: InjectionKey<SizeContext>;
 export declare interface SizeContext {
     size: Ref<ComponentSize>;
 }
-export declare type SkeletonInstance = InstanceType<typeof _default_79> & unknown;
-export declare type SkeletonItemInstance = InstanceType<typeof _default_80> & unknown;
+export declare type SkeletonInstance = InstanceType<typeof _default_80> & unknown;
+export declare type SkeletonItemInstance = InstanceType<typeof _default_81> & unknown;
 export declare type SkeletonItemProps = ExtractPropTypes<typeof skeletonItemProps>;
 export declare const skeletonItemProps: {
     readonly variant: EpPropFinalized<StringConstructor, "button" | "caption" | "h1" | "h3" | "p" | "circle" | "image" | "rect" | "text", unknown, "text", boolean>;
@@ -27362,7 +27892,7 @@ export declare interface SliderInitData {
     dragging: boolean;
     sliderSize: number;
 }
-export declare type SliderInstance = InstanceType<typeof _default_81> & unknown;
+export declare type SliderInstance = InstanceType<typeof _default_82> & unknown;
 declare type SliderMarkerProps = ExtractPropTypes<typeof sliderMarkerProps>;
 declare const sliderMarkerProps: {
     readonly mark: EpPropFinalized<(new (...args: any[]) => string | {
@@ -27592,8 +28122,8 @@ export declare const spaceProps: {
     };
 };
 export declare type SpacePropsPublic = __ExtractPublicPropTypes<typeof spaceProps>;
-export declare type SplitterInstance = InstanceType<typeof _default_113> & unknown;
-export declare type SplitterPanelInstance = InstanceType<typeof _default_114> & unknown;
+export declare type SplitterInstance = InstanceType<typeof _default_114> & unknown;
+export declare type SplitterPanelInstance = InstanceType<typeof _default_115> & unknown;
 export declare type SplitterPanelProps = ExtractPropTypes<typeof splitterPanelProps>;
 export declare const splitterPanelProps: {
     readonly min: {
@@ -27633,7 +28163,7 @@ export declare const splitterProps: {
     readonly lazy: BooleanConstructor;
 };
 export declare type SplitterPropsPublic = __ExtractPublicPropTypes<typeof splitterProps>;
-export declare type StatisticInstance = InstanceType<typeof _default_82> & unknown;
+export declare type StatisticInstance = InstanceType<typeof _default_83> & unknown;
 export declare type StatisticProps = ExtractPropTypes<typeof statisticProps>;
 export declare const statisticProps: {
     readonly decimalSeparator: EpPropFinalized<StringConstructor, unknown, unknown, ".", boolean>;
@@ -27652,7 +28182,7 @@ export declare const statisticProps: {
     };
 };
 export declare type StatisticPropsPublic = __ExtractPublicPropTypes<typeof statisticProps>;
-export declare type StepInstance = InstanceType<typeof _default_84> & unknown;
+export declare type StepInstance = InstanceType<typeof _default_85> & unknown;
 export declare type StepProps = ExtractPropTypes<typeof stepProps>;
 export declare const stepProps: {
     readonly title: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
@@ -27671,7 +28201,7 @@ export declare type StepsEmits = typeof stepsEmits;
 export declare const stepsEmits: {
     change: (newVal: number, oldVal: number) => boolean;
 };
-export declare type StepsInstance = InstanceType<typeof _default_83> & unknown;
+export declare type StepsInstance = InstanceType<typeof _default_84> & unknown;
 export declare type StepsProps = ExtractPropTypes<typeof stepsProps>;
 export declare const stepsProps: {
     readonly space: EpPropFinalized<readonly [
@@ -27699,7 +28229,7 @@ export declare type StepsPropsPublic = __ExtractPublicPropTypes<typeof stepsProp
 declare type Store<T extends DefaultRow> = HelperStore<T>["Return"];
 declare type StoreFilter = Record<string, string[]>;
 export declare const SUB_MENU_INJECTION_KEY = "subMenu:";
-export declare type SubMenuInstance = InstanceType<typeof _default_62> & unknown;
+export declare type SubMenuInstance = InstanceType<typeof _default_65> & unknown;
 export declare type SubMenuProps = ExtractPropTypes<typeof subMenuProps>;
 export declare const subMenuProps: {
     readonly index: {
@@ -27763,7 +28293,7 @@ export declare const switchEmits: {
     change: (val: boolean | string | number) => boolean;
     input: (val: boolean | string | number) => boolean;
 };
-export declare type SwitchInstance = InstanceType<typeof _default_85> & unknown;
+export declare type SwitchInstance = InstanceType<typeof _default_86> & unknown;
 export declare type SwitchProps = ExtractPropTypes<typeof switchProps>;
 export declare const switchProps: {
     readonly ariaLabel: StringConstructor;
@@ -27841,7 +28371,7 @@ export declare const switchProps: {
     };
 };
 export declare type SwitchPropsPublic = __ExtractPublicPropTypes<typeof switchProps>;
-export declare type TabBarInstance = InstanceType<typeof _default_91> & unknown;
+export declare type TabBarInstance = InstanceType<typeof _default_92> & unknown;
 export declare type TabBarProps = ExtractPropTypes<typeof tabBarProps>;
 export declare const tabBarProps: {
     readonly tabs: EpPropFinalized<(new (...args: any[]) => {
@@ -28015,7 +28545,7 @@ export declare type TableColumnCtx<T extends DefaultRow = DefaultRow> = {
     allowInsertBeforeFirstColumn: boolean;
     renderEditCell?: (data: any) => VNode | VNode[];
 };
-export declare type TableColumnInstance = InstanceType<typeof _default_87> & unknown;
+export declare type TableColumnInstance = InstanceType<typeof _default_88> & unknown;
 declare const TableGrid: DefineComponent<{
     readonly columns: {
         readonly type: PropType<AnyColumn[]>;
@@ -28205,13 +28735,13 @@ declare const TableGrid: DefineComponent<{
         __epPropKey: true;
     };
 }>>, {
-    readonly rowKey: EpPropMergeType<(new (...args: any[]) => string | number | symbol) | (() => KeyType_2) | ((new (...args: any[]) => string | number | symbol) | (() => KeyType_2))[], unknown, unknown>;
     readonly useIsScrolling: boolean;
     readonly scrollbarAlwaysOn: boolean;
     readonly cache: number;
     readonly estimatedRowHeight: number;
     readonly scrollbarStartGap: number;
     readonly scrollbarEndGap: number;
+    readonly rowKey: EpPropMergeType<(new (...args: any[]) => string | number | symbol) | (() => KeyType_2) | ((new (...args: any[]) => string | number | symbol) | (() => KeyType_2))[], unknown, unknown>;
     readonly headerHeight: EpPropMergeType<(new (...args: any[]) => number | number[]) | (() => number | number[]) | ((new (...args: any[]) => number | number[]) | (() => number | number[]))[], unknown, unknown>;
 }>;
 declare type TableGridInstance = InstanceType<typeof TableGrid> & UnwrapRef<{
@@ -28250,7 +28780,7 @@ declare interface TableHeader extends ComponentInternalInstance {
     };
     filterPanels: Ref<DefaultRow>;
 }
-export declare type TableInstance = InstanceType<typeof _default_86> & unknown;
+export declare type TableInstance = InstanceType<typeof _default_87> & unknown;
 declare class TableLayout<T extends DefaultRow> {
     observers: TableHeader[];
     table: Table<T>;
@@ -28726,8 +29256,6 @@ export declare const TableV2: DefineComponent<{
 }, {
     readonly fixed: boolean;
     readonly total: number;
-    readonly editable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly rowKey: EpPropMergeType<(new (...args: any[]) => string | number | symbol) | (() => KeyType_2) | ((new (...args: any[]) => string | number | symbol) | (() => KeyType_2))[], unknown, unknown>;
     readonly useIsScrolling: boolean;
     readonly scrollbarAlwaysOn: boolean;
     readonly cache: number;
@@ -28735,10 +29263,12 @@ export declare const TableV2: DefineComponent<{
     readonly rowHeight: number;
     readonly hScrollbarSize: number;
     readonly vScrollbarSize: number;
+    readonly rowKey: EpPropMergeType<(new (...args: any[]) => string | number | symbol) | (() => KeyType_2) | ((new (...args: any[]) => string | number | symbol) | (() => KeyType_2))[], unknown, unknown>;
     readonly sortBy: SortBy;
     readonly showAddColumnTrigger: boolean;
     readonly addColumnButton: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly editTable: boolean;
+    readonly editable: EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly updateTime: string;
     readonly ghostTable: boolean;
     readonly showGhostRow: EpPropMergeType<BooleanConstructor, unknown, unknown>;
@@ -29449,7 +29979,7 @@ export declare const tabNavProps: {
     readonly stretch: BooleanConstructor;
 };
 export declare type TabNavPropsPublic = __ExtractPublicPropTypes<typeof tabNavProps>;
-export declare type TabPaneInstance = InstanceType<typeof _default_90> & unknown;
+export declare type TabPaneInstance = InstanceType<typeof _default_91> & unknown;
 export declare type TabPaneName = string | number;
 export declare type TabPaneProps = ExtractPropTypes<typeof tabPaneProps>;
 export declare const tabPaneProps: {
@@ -29644,7 +30174,7 @@ export declare const tagEmits: {
     close: (evt: MouseEvent) => boolean;
     click: (evt: MouseEvent) => boolean;
 };
-export declare type TagInstance = InstanceType<typeof _default_92> & unknown;
+export declare type TagInstance = InstanceType<typeof _default_93> & unknown;
 export declare type TagProps = ExtractPropTypes<typeof tagProps>;
 export declare const tagProps: {
     readonly type: EpPropFinalized<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown, "primary", boolean>;
@@ -29684,7 +30214,7 @@ export declare type ThrottleType = {
     trailing?: number;
     initVal?: boolean;
 } | number;
-export declare type ThumbInstance = InstanceType<typeof _default_74> & unknown;
+export declare type ThumbInstance = InstanceType<typeof _default_76> & unknown;
 export declare type ThumbProps = ExtractPropTypes<typeof thumbProps>;
 export declare const thumbProps: {
     readonly vertical: BooleanConstructor;
@@ -29704,7 +30234,7 @@ declare const Timeline: DefineComponent<{}, () => VNode<RendererNode, RendererEl
 }>, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, EmitsOptions, string, VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{}>>, {}>;
 export declare const TIMELINE_INJECTION_KEY = "timeline";
 export declare type TimelineInstance = InstanceType<typeof Timeline> & unknown;
-export declare type TimelineItemInstance = InstanceType<typeof _default_96> & unknown;
+export declare type TimelineItemInstance = InstanceType<typeof _default_97> & unknown;
 export declare type TimelineItemProps = ExtractPropTypes<typeof timelineItemProps>;
 export declare const timelineItemProps: {
     readonly timestamp: EpPropFinalized<StringConstructor, unknown, unknown, "", boolean>;
@@ -29965,7 +30495,7 @@ export declare const TimePickPanel: DefineComponent<{
     readonly format: string;
     readonly actualVisible: EpPropMergeType<BooleanConstructor, unknown, unknown>;
 }>;
-export declare type TimeSelectInstance = InstanceType<typeof _default_95> & unknown;
+export declare type TimeSelectInstance = InstanceType<typeof _default_96> & unknown;
 export declare type TimeSelectProps = ExtractPropTypes<typeof timeSelectProps>;
 export declare const timeSelectProps: {
     readonly emptyValues: ArrayConstructor;
@@ -30061,7 +30591,7 @@ export declare interface TourGap {
     ];
     radius?: number;
 }
-export declare type TourInstance = InstanceType<typeof _default_107> & unknown;
+export declare type TourInstance = InstanceType<typeof _default_108> & unknown;
 export declare type TourMask = boolean | {
     style?: CSSProperties;
     color?: string;
@@ -30209,9 +30739,9 @@ export declare interface TransferFormat {
     noChecked?: string;
     hasChecked?: string;
 }
-export declare type TransferInstance = InstanceType<typeof _default_97> & unknown;
+export declare type TransferInstance = InstanceType<typeof _default_98> & unknown;
 export declare type TransferKey = string | number;
-declare type TransferPanelInstance = InstanceType<typeof _default_98> & unknown;
+declare type TransferPanelInstance = InstanceType<typeof _default_99> & unknown;
 export declare type TransferProps = ExtractPropTypes<typeof transferProps>;
 export declare const transferProps: {
     readonly data: EpPropFinalized<(new (...args: any[]) => TransferDataItem[]) | (() => TransferDataItem[]) | ((new (...args: any[]) => TransferDataItem[]) | (() => TransferDataItem[]))[], unknown, unknown, () => never[], boolean>;
@@ -30333,7 +30863,7 @@ export declare const treeEmits: {
     "node-drag-enter": (draggingNode: Node_2, dropNode: Node_2, evt: DragEvent) => DragEvent;
     "node-drag-over": (draggingNode: Node_2, dropNode: Node_2, evt: DragEvent) => DragEvent;
 };
-export declare type TreeInstance = InstanceType<typeof _default_99> & unknown;
+export declare type TreeInstance = InstanceType<typeof _default_100> & unknown;
 export declare type TreeKey = string | number;
 declare type TreeKey_2 = string | number;
 export declare interface TreeNode {
@@ -30465,7 +30995,7 @@ export declare interface TreeStoreOptions {
     defaultExpandAll: boolean;
     filterNodeMethod?: FilterNodeMethodFunction;
 }
-export declare type TreeV2Instance = InstanceType<typeof _default_101> & unknown;
+export declare type TreeV2Instance = InstanceType<typeof _default_102> & unknown;
 declare const triggers: readonly [
     "click",
     "contextmenu",
@@ -30523,7 +31053,7 @@ export declare const uploadBaseProps: {
     readonly disabled: BooleanConstructor;
     readonly limit: NumberConstructor;
 };
-export declare type UploadContentInstance = InstanceType<typeof _default_103> & unknown;
+export declare type UploadContentInstance = InstanceType<typeof _default_104> & unknown;
 export declare type UploadContentProps = ExtractPropTypes<typeof uploadContentProps>;
 export declare const uploadContentProps: {
     readonly beforeUpload: EpPropFinalized<(new (...args: any[]) => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | (() => (rawFile: UploadRawFile) => Awaitable<void | undefined | null | boolean | File | Blob>) | {
@@ -30631,7 +31161,7 @@ export declare type UploadDraggerEmits = typeof uploadDraggerEmits;
 export declare const uploadDraggerEmits: {
     file: (file: File[]) => boolean;
 };
-export declare type UploadDraggerInstance = InstanceType<typeof _default_105> & unknown;
+export declare type UploadDraggerInstance = InstanceType<typeof _default_106> & unknown;
 export declare type UploadDraggerProps = ExtractPropTypes<typeof uploadDraggerProps>;
 export declare const uploadDraggerProps: {
     readonly disabled: BooleanConstructor;
@@ -30659,12 +31189,12 @@ export declare interface UploadHooks {
     onError: (error: Error, uploadFile: UploadFile, uploadFiles: UploadFiles) => void;
     onExceed: (files: File[], uploadFiles: UploadUserFile[]) => void;
 }
-export declare type UploadInstance = InstanceType<typeof _default_102> & unknown;
+export declare type UploadInstance = InstanceType<typeof _default_103> & unknown;
 export declare type UploadListEmits = typeof uploadListEmits;
 export declare const uploadListEmits: {
     remove: (file: UploadFile) => boolean;
 };
-export declare type UploadListInstance = InstanceType<typeof _default_104> & unknown;
+export declare type UploadListInstance = InstanceType<typeof _default_105> & unknown;
 export declare type UploadListProps = ExtractPropTypes<typeof uploadListProps>;
 export declare const uploadListProps: {
     readonly files: EpPropFinalized<(new (...args: any[]) => UploadFiles) | (() => UploadFiles) | ((new (...args: any[]) => UploadFiles) | (() => UploadFiles))[], unknown, unknown, () => never[], boolean>;
@@ -32487,7 +33017,7 @@ export declare interface WatermarkFontType {
     textAlign?: "start" | "end" | "left" | "right" | "center";
     textBaseline?: "top" | "hanging" | "middle" | "alphabetic" | "ideographic" | "bottom";
 }
-export declare type WatermarkInstance = InstanceType<typeof _default_106> & unknown;
+export declare type WatermarkInstance = InstanceType<typeof _default_107> & unknown;
 export declare type WatermarkProps = ExtractPropTypes<typeof watermarkProps>;
 export declare const watermarkProps: {
     readonly zIndex: EpPropFinalized<NumberConstructor, unknown, unknown, 9, boolean>;

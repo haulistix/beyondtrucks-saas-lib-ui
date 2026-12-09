@@ -1,0 +1,84 @@
+@use 'mixins/mixins' as *;
+@use 'mixins/var' as *;
+
+@include b(button-select) {
+  &.#{$namespace}-select {
+    width: auto;
+    max-width: 100%;
+    vertical-align: middle;
+
+    .#{$namespace}-select__container {
+      height: 32px;
+    }
+
+    .#{$namespace}-select__wrapper {
+      min-width: 77px;
+      min-height: 32px;
+      height: 32px;
+      padding: 5px 11px;
+      gap: 4px;
+      border-radius: getCssVar('border-radius-custom');
+      color: getCssVar('text-color-primary');
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 20px;
+      transition: none;
+
+      &.is-disabled {
+        color: getCssVar('text-color-placeholder');
+
+        .#{$namespace}-button-select__arrow {
+          opacity: 0.4;
+        }
+      }
+    }
+
+    .#{$namespace}-select__selection {
+      flex-wrap: nowrap;
+    }
+
+    .#{$namespace}-select__placeholder {
+      position: static;
+      z-index: auto;
+      width: auto;
+      max-width: 100%;
+      transform: none;
+      font-size: inherit;
+      line-height: inherit;
+      color: inherit;
+
+      &.is-transparent {
+        color: inherit;
+      }
+    }
+  }
+
+  @include e(content) {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    gap: 4px;
+  }
+
+  @include e(prefix) {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 4px;
+  }
+
+  @include e(label) {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  @include e(arrow) {
+    flex-shrink: 0;
+
+    @include when(expanded) {
+      transform: rotate(180deg);
+    }
+  }
+}

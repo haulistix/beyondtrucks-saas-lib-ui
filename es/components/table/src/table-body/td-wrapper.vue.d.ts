@@ -45,8 +45,8 @@ declare const __VLS_component: import("vue").DefineComponent<{
     };
 }>>, {
     rowIndex: number;
-    rowspan: number;
     colspan: number;
+    rowspan: number;
     cellIndex: number;
     fullWidth: boolean;
 }>;

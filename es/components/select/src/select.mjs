@@ -17,9 +17,9 @@ import { selectProps } from './select2.mjs';
 import OptionGroup from './option-group.mjs';
 import _export_sfc from '../../../_virtual/plugin-vue_export-helper.mjs';
 import ClickOutside from '../../../directives/click-outside/index.mjs';
+import { useCalcInputWidth } from '../../../hooks/use-calc-input-width/index.mjs';
 import { UPDATE_MODEL_EVENT, CHANGE_EVENT } from '../../../constants/event.mjs';
 import { isArray, isObject } from '@vue/shared';
-import { useCalcInputWidth } from '../../../hooks/use-calc-input-width/index.mjs';
 import { isEmpty } from '../../../utils/types.mjs';
 import { flattedChildren } from '../../../utils/vue/vnode.mjs';
 

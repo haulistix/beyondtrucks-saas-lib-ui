@@ -158,11 +158,11 @@ declare const __VLS_component: import("vue").DefineComponent<{
     readonly validateEvent: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly autofocus: boolean;
     readonly draggable: boolean;
-    readonly collapseTags: boolean;
     readonly maxCollapseTags: number;
-    readonly collapseTagsTooltip: boolean;
     readonly tagType: import("element-plus/es/utils").EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
     readonly tagEffect: import("element-plus/es/utils").EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>;
+    readonly collapseTags: boolean;
+    readonly collapseTagsTooltip: boolean;
     readonly delimiter: import("element-plus/es/utils").EpPropMergeType<readonly [StringConstructor, RegExpConstructor], unknown, unknown>;
     readonly saveOnBlur: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
 }>;

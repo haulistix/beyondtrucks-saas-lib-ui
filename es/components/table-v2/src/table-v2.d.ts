@@ -349,8 +349,6 @@ declare const TableV2: import("vue").DefineComponent<{
 }, {
     readonly fixed: boolean;
     readonly total: number;
-    readonly editable: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly rowKey: import("element-plus/es/utils").EpPropMergeType<(new (...args: any[]) => string | number | symbol) | (() => KeyType) | ((new (...args: any[]) => string | number | symbol) | (() => KeyType))[], unknown, unknown>;
     readonly useIsScrolling: boolean;
     readonly scrollbarAlwaysOn: boolean;
     readonly cache: number;
@@ -358,10 +356,12 @@ declare const TableV2: import("vue").DefineComponent<{
     readonly rowHeight: number;
     readonly hScrollbarSize: number;
     readonly vScrollbarSize: number;
+    readonly rowKey: import("element-plus/es/utils").EpPropMergeType<(new (...args: any[]) => string | number | symbol) | (() => KeyType) | ((new (...args: any[]) => string | number | symbol) | (() => KeyType))[], unknown, unknown>;
     readonly sortBy: import("./types").SortBy;
     readonly showAddColumnTrigger: boolean;
     readonly addColumnButton: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly editTable: boolean;
+    readonly editable: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly updateTime: string;
     readonly ghostTable: boolean;
     readonly showGhostRow: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;

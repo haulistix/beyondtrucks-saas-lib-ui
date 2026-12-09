@@ -1023,8 +1023,8 @@ declare const _default: import("vue").DefineComponent<{
 }>> & {
     onScroll?: ((...args: any[]) => any) | undefined;
     onSelect?: ((...args: any[]) => any) | undefined;
-    "onExpand-change"?: ((...args: any[]) => any) | undefined;
     "onSelect-all"?: ((...args: any[]) => any) | undefined;
+    "onExpand-change"?: ((...args: any[]) => any) | undefined;
     "onCurrent-change"?: ((...args: any[]) => any) | undefined;
     "onSelection-change"?: ((...args: any[]) => any) | undefined;
     "onSort-change"?: ((...args: any[]) => any) | undefined;
@@ -1054,7 +1054,6 @@ declare const _default: import("vue").DefineComponent<{
     onDragstart: any;
     lazy: boolean;
     fit: boolean;
-    editable: boolean;
     scrollbarAlwaysOn: boolean;
     allowDragLastColumn: boolean;
     showAddColumnTrigger: boolean;
@@ -1062,6 +1061,7 @@ declare const _default: import("vue").DefineComponent<{
     editTable: boolean;
     tooltipOptions: Partial<Pick<import("element-plus").ElTooltipProps, "offset" | "transition" | "placement" | "effect" | "showAfter" | "hideAfter" | "popperOptions" | "enterable" | "popperClass" | "appendTo" | "showArrow">> | undefined;
     treeProps: import("./table/defaults").TreeProps | undefined;
+    editable: boolean;
     updateTime: string;
     defaultExpandAll: boolean;
     selectOnIndeterminate: boolean;

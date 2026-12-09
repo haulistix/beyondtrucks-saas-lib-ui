@@ -733,10 +733,10 @@ declare const _default: import("vue").DefineComponent<{
     onFocus?: ((evt: FocusEvent) => any) | undefined;
     onBlur?: ((evt: FocusEvent) => any) | undefined;
     onClear?: (() => any) | undefined;
-    "onVisible-change"?: ((visible: boolean) => any) | undefined;
     "onSelect-all"?: ((val: any) => any) | undefined;
     "onOption-select"?: ((option: import("./select.types").Option, val: any) => any) | undefined;
     "onRemove-tag"?: ((val: unknown) => any) | undefined;
+    "onVisible-change"?: ((visible: boolean) => any) | undefined;
 }, {
     readonly disabled: boolean;
     readonly tabindex: import("element-plus/es/utils").EpPropMergeType<readonly [StringConstructor, NumberConstructor], unknown, unknown>;
@@ -762,14 +762,9 @@ declare const _default: import("vue").DefineComponent<{
     readonly valueKey: string;
     readonly debounce: number;
     readonly fitInputWidth: import("element-plus/es/utils").EpPropMergeType<readonly [BooleanConstructor, NumberConstructor], unknown, number | boolean>;
-    readonly automaticDropdown: boolean;
-    readonly filterable: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
-    readonly collapseTags: boolean;
-    readonly maxCollapseTags: number;
-    readonly collapseTagsTooltip: boolean;
-    readonly tagType: import("element-plus/es/utils").EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
-    readonly tagEffect: import("element-plus/es/utils").EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>;
     readonly scrollbarAlwaysOn: boolean;
+    readonly filterable: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly maxCollapseTags: number;
     readonly estimatedOptionHeight: number;
     readonly showOptionTooltip: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly itemHeight: number;
@@ -777,7 +772,12 @@ declare const _default: import("vue").DefineComponent<{
     readonly selectAllExcludedValues: any[];
     readonly showSelectAll: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
     readonly reserveKeyword: import("element-plus/es/utils").EpPropMergeType<BooleanConstructor, unknown, unknown>;
+    readonly tagType: import("element-plus/es/utils").EpPropMergeType<StringConstructor, "blue" | "cyan" | "gray" | "green" | "orange" | "red" | "primary" | "success" | "warning" | "info" | "danger", unknown>;
+    readonly tagEffect: import("element-plus/es/utils").EpPropMergeType<StringConstructor, "dark" | "light" | "plain", unknown>;
     readonly allowCreate: boolean;
+    readonly automaticDropdown: boolean;
+    readonly collapseTags: boolean;
+    readonly collapseTagsTooltip: boolean;
     readonly defaultFirstOption: boolean;
     readonly remote: boolean;
 }>;

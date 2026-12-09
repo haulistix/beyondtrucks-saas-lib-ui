@@ -8,12 +8,12 @@ import { sortByOriginalOrder, checkNode, getMenuIndex } from './utils.mjs';
 import { CASCADER_PANEL_INJECTION_KEY } from './types.mjs';
 import _export_sfc from '../../../_virtual/plugin-vue_export-helper.mjs';
 import { unique, castArray } from '../../../utils/arrays.mjs';
-import { scrollIntoView } from '../../../utils/dom/scroll.mjs';
 import { focusNode, getSibling } from '../../../utils/dom/aria.mjs';
 import { useNamespace } from '../../../hooks/use-namespace/index.mjs';
 import { UPDATE_MODEL_EVENT, CHANGE_EVENT } from '../../../constants/event.mjs';
 import { isEmpty } from '../../../utils/types.mjs';
 import { isClient } from '@vueuse/core';
+import { scrollIntoView } from '../../../utils/dom/scroll.mjs';
 import { getEventCode } from '../../../utils/dom/event.mjs';
 import { EVENT_CODE } from '../../../constants/aria.mjs';
 

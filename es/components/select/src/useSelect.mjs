@@ -1,11 +1,12 @@
 import { reactive, ref, computed, unref, watch, watchEffect, nextTick, onMounted } from 'vue';
 import { castArray, isEqual, findLastIndex, get, isNil } from 'lodash-unified';
 import { isIOS, isClient, useDebounceFn, useResizeObserver } from '@vueuse/core';
+import { useEmptyValues } from '../../../hooks/use-empty-values/index.mjs';
+import { scrollIntoView } from '../../../utils/dom/scroll.mjs';
 import { useLocale } from '../../../hooks/use-locale/index.mjs';
 import { useId } from '../../../hooks/use-id/index.mjs';
 import { useNamespace } from '../../../hooks/use-namespace/index.mjs';
 import { useFormItem, useFormItemInputId } from '../../form/src/hooks/use-form-item.mjs';
-import { useEmptyValues } from '../../../hooks/use-empty-values/index.mjs';
 import { useComposition } from '../../../hooks/use-composition/index.mjs';
 import { useFocusController } from '../../../hooks/use-focus-controller/index.mjs';
 import { debugWarn, throwError } from '../../../utils/error.mjs';
@@ -16,7 +17,6 @@ import { isEmpty, isUndefined, isNumber, isBoolean } from '../../../utils/types.
 import { getEventCode } from '../../../utils/dom/event.mjs';
 import { EVENT_CODE } from '../../../constants/aria.mjs';
 import { UPDATE_MODEL_EVENT, CHANGE_EVENT } from '../../../constants/event.mjs';
-import { scrollIntoView } from '../../../utils/dom/scroll.mjs';
 import { MINIMUM_INPUT_WIDTH } from '../../../constants/form.mjs';
 
 const useSelect = (props, emit) => {

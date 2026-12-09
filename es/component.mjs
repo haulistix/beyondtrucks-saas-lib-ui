@@ -6,6 +6,7 @@ import { ElBacktop } from './components/backtop/index.mjs';
 import { ElBadge } from './components/badge/index.mjs';
 import { ElBreadcrumb, ElBreadcrumbItem } from './components/breadcrumb/index.mjs';
 import { ElButton, ElButtonGroup } from './components/button/index.mjs';
+import { ElButtonSelect } from './components/button-select/index.mjs';
 import { ElCalendar } from './components/calendar/index.mjs';
 import { ElCard } from './components/card/index.mjs';
 import { ElCarousel, ElCarouselItem } from './components/carousel/index.mjs';
@@ -91,6 +92,7 @@ var Components = [
   ElBreadcrumbItem,
   ElButton,
   ElButtonGroup,
+  ElButtonSelect,
   ElCalendar,
   ElCard,
   ElCarousel,

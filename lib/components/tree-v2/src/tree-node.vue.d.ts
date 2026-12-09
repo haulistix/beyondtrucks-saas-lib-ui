@@ -41,11 +41,11 @@ declare const _default: import("vue").DefineComponent<{
 }, {
     readonly disabled: boolean;
     readonly expanded: boolean;
-    readonly current: boolean;
     readonly indeterminate: boolean;
     readonly checked: boolean;
-    readonly node: TreeNode;
     readonly itemSize: number;
+    readonly current: boolean;
+    readonly node: TreeNode;
     readonly showCheckbox: boolean;
     readonly hiddenExpandIcon: boolean;
 }>;

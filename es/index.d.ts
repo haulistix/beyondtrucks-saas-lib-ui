@@ -532,6 +532,7 @@ declare const __VLS_component_16: DefineComponent<{
     collapseTags: BooleanConstructor;
     collapseTagsTooltip: BooleanConstructor;
     defaultFirstOption: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     loadingText: StringConstructor;
     noDataText: StringConstructor;
     noMatchText: StringConstructor;
@@ -686,6 +687,7 @@ declare const __VLS_component_16: DefineComponent<{
     collapseTags: BooleanConstructor;
     collapseTagsTooltip: BooleanConstructor;
     defaultFirstOption: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     loadingText: StringConstructor;
     noDataText: StringConstructor;
     noMatchText: StringConstructor;
@@ -747,6 +749,7 @@ declare const __VLS_component_16: DefineComponent<{
     collapseTags: boolean;
     collapseTagsTooltip: boolean;
     defaultFirstOption: boolean;
+    showValidatedTooltip: boolean;
     remote: boolean;
     addItem: boolean;
     filterMaxLength: number;
@@ -13462,6 +13465,7 @@ export declare const buttonProps: {
 export declare type ButtonPropsPublic = __ExtractPublicPropTypes<typeof buttonProps>;
 export declare type ButtonSelectEmits = typeof buttonSelectEmits;
 export declare const buttonSelectEmits: Pick<{
+    "validated-tooltip-click": (item: Record<string, any>) => boolean;
     "update:modelValue": (val: SelectProps["modelValue"]) => boolean;
     change: (val: SelectProps["modelValue"]) => boolean;
     "option-select": (option: SelectOptionProxy, val: SelectProps["modelValue"]) => boolean;
@@ -13607,6 +13611,7 @@ export declare const buttonSelectProps: {
     collapseTags: BooleanConstructor;
     collapseTagsTooltip: BooleanConstructor;
     defaultFirstOption: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     loadingText: StringConstructor;
     noDataText: StringConstructor;
     noMatchText: StringConstructor;
@@ -16026,6 +16031,7 @@ declare const _default_17: DefineComponent<{
     expand: BooleanConstructor;
     effect: EpPropFinalized<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown, string, boolean>;
     disabled: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     addItem: BooleanConstructor;
     inputType: {
         readonly type: PropType<string>;
@@ -16152,7 +16158,11 @@ declare const _default_17: DefineComponent<{
         visible: boolean;
         content: string;
         reference: HTMLElement | undefined;
+        index: number;
     };
+    isValidatedTooltip: ComputedRef<boolean>;
+    handleSelectionMouseLeave: (event: MouseEvent) => void;
+    handleValidatedTooltipClick: () => void;
     floatLabelRef: Ref<({
         $: ComponentInternalInstance;
         $data: {};
@@ -16423,7 +16433,7 @@ declare const _default_17: DefineComponent<{
     menuRef: Ref<HTMLElement | undefined>;
     tagMenuRef: Ref<HTMLElement | undefined>;
     collapseItemRef: Ref<HTMLElement | undefined>;
-}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, ("focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "option-select" | "remove-tag" | "visible-change" | "popup-scroll" | "add-item")[], "focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "option-select" | "remove-tag" | "visible-change" | "popup-scroll" | "add-item", VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
+}, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, ("focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "validated-tooltip-click" | "option-select" | "remove-tag" | "visible-change" | "popup-scroll" | "add-item")[], "focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "validated-tooltip-click" | "option-select" | "remove-tag" | "visible-change" | "popup-scroll" | "add-item", VNodeProps & AllowedComponentProps & ComponentCustomProps, Readonly<ExtractPropTypes<{
     ariaLabel: StringConstructor;
     emptyValues: ArrayConstructor;
     valueOnClear: EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
@@ -16441,6 +16451,7 @@ declare const _default_17: DefineComponent<{
     expand: BooleanConstructor;
     effect: EpPropFinalized<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown, string, boolean>;
     disabled: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     addItem: BooleanConstructor;
     inputType: {
         readonly type: PropType<string>;
@@ -16567,6 +16578,7 @@ declare const _default_17: DefineComponent<{
     onBlur?: ((...args: any[]) => any) | undefined;
     onClear?: ((...args: any[]) => any) | undefined;
     "onSelect-all"?: ((...args: any[]) => any) | undefined;
+    "onValidated-tooltip-click"?: ((...args: any[]) => any) | undefined;
     "onOption-select"?: ((...args: any[]) => any) | undefined;
     "onRemove-tag"?: ((...args: any[]) => any) | undefined;
     "onVisible-change"?: ((...args: any[]) => any) | undefined;
@@ -16612,6 +16624,7 @@ declare const _default_17: DefineComponent<{
     collapseTags: boolean;
     collapseTagsTooltip: boolean;
     defaultFirstOption: boolean;
+    showValidatedTooltip: boolean;
     remote: boolean;
     addItem: boolean;
     filterMaxLength: number;
@@ -18793,6 +18806,7 @@ declare const _default_79: DefineComponent<{
     readonly maxCollapseTags: EpPropFinalized<NumberConstructor, unknown, unknown, 1, boolean>;
     readonly defaultFirstOption: BooleanConstructor;
     readonly disabled: BooleanConstructor;
+    readonly showValidatedTooltip: BooleanConstructor;
     readonly estimatedOptionHeight: EpPropFinalized<NumberConstructor, unknown, unknown, undefined, boolean>;
     readonly filterable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
     readonly showOptionTooltip: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
@@ -19022,7 +19036,11 @@ declare const _default_79: DefineComponent<{
         visible: boolean;
         content: string;
         reference: HTMLElement | undefined;
+        index: number;
     };
+    isValidatedTooltip: ComputedRef<boolean>;
+    handleSelectionMouseLeave: (event: MouseEvent) => void;
+    handleValidatedTooltipClick: () => void;
     floatLabelRef: Ref<({
         $: ComponentInternalInstance;
         $data: {};
@@ -19217,6 +19235,7 @@ declare const _default_79: DefineComponent<{
     collapseTagList: ComputedRef<Option_2[]>;
     debouncedOnInputChange: PromisifyFn<() => void>;
     deleteTag: (event: MouseEvent, option: Option_2) => void;
+    getOption: (value: unknown, cachedOptions?: Option_2[]) => any;
     getLabel: (option: Option_2) => any;
     getValue: (option: Option_2) => any;
     getDisabled: (option: Option_2) => any;
@@ -19246,6 +19265,7 @@ declare const _default_79: DefineComponent<{
     handleCompositionEnd: (event: CompositionEvent) => void;
     handleCompositionUpdate: (event: CompositionEvent) => void;
 }, unknown, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {
+    "validated-tooltip-click": (item: Option_2) => boolean;
     "update:modelValue": (val: SelectV2ModelValue) => boolean;
     change: (val: SelectV2ModelValue) => boolean;
     "option-select": (option: Option_2, val: SelectV2ModelValue) => boolean;
@@ -19288,6 +19308,7 @@ declare const _default_79: DefineComponent<{
     readonly maxCollapseTags: EpPropFinalized<NumberConstructor, unknown, unknown, 1, boolean>;
     readonly defaultFirstOption: BooleanConstructor;
     readonly disabled: BooleanConstructor;
+    readonly showValidatedTooltip: BooleanConstructor;
     readonly estimatedOptionHeight: EpPropFinalized<NumberConstructor, unknown, unknown, undefined, boolean>;
     readonly filterable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
     readonly showOptionTooltip: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
@@ -19517,6 +19538,7 @@ declare const _default_79: DefineComponent<{
     onBlur?: ((evt: FocusEvent) => any) | undefined;
     onClear?: (() => any) | undefined;
     "onSelect-all"?: ((val: any) => any) | undefined;
+    "onValidated-tooltip-click"?: ((item: Option_2) => any) | undefined;
     "onOption-select"?: ((option: Option_2, val: any) => any) | undefined;
     "onRemove-tag"?: ((val: unknown) => any) | undefined;
     "onVisible-change"?: ((visible: boolean) => any) | undefined;
@@ -19568,6 +19590,7 @@ declare const _default_79: DefineComponent<{
     readonly collapseTags: boolean;
     readonly collapseTagsTooltip: boolean;
     readonly defaultFirstOption: boolean;
+    readonly showValidatedTooltip: boolean;
     readonly remote: boolean;
 }>;
 declare const _default_8: __VLS_WithTemplateSlots_7<typeof __VLS_component_7, ReturnType<typeof __VLS_template_6>>;
@@ -27355,6 +27378,7 @@ declare interface SelectDropdownExposed {
 declare type SelectDropdownInstance = ComponentPublicInstance<ExtractPropTypes<typeof props>, SelectDropdownExposed>;
 export declare type SelectEmits = EmitFn<typeof selectEmits>;
 export declare const selectEmits: {
+    "validated-tooltip-click": (item: Record<string, any>) => boolean;
     "update:modelValue": (val: SelectProps["modelValue"]) => boolean;
     change: (val: SelectProps["modelValue"]) => boolean;
     "option-select": (option: SelectOptionProxy, val: SelectProps["modelValue"]) => boolean;
@@ -27396,6 +27420,7 @@ export declare const selectProps: {
     expand: BooleanConstructor;
     effect: EpPropFinalized<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown, string, boolean>;
     disabled: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     addItem: BooleanConstructor;
     inputType: {
         readonly type: PropType<string>;
@@ -27598,6 +27623,7 @@ declare const selectV2Props: {
     readonly maxCollapseTags: EpPropFinalized<NumberConstructor, unknown, unknown, 1, boolean>;
     readonly defaultFirstOption: BooleanConstructor;
     readonly disabled: BooleanConstructor;
+    readonly showValidatedTooltip: BooleanConstructor;
     readonly estimatedOptionHeight: EpPropFinalized<NumberConstructor, unknown, unknown, undefined, boolean>;
     readonly filterable: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
     readonly showOptionTooltip: EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;

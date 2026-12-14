@@ -45,14 +45,21 @@ const _sfc_main = defineComponent({
     }), emit);
     const { floating, floatingMinHeight } = useFloatingSelection(props, API);
     const floatLabelRef = ref();
+    const validateError = computed(() => API.validateState.value === "error");
+    const isValidatedTooltip = computed(() => props.showValidatedTooltip && !validateError.value);
     const {
       tooltip: selectionTooltip,
       handleMouseMove: handleSelectionMouseMove,
+      handleMouseLeave: handleSelectionMouseLeave,
       hide: hideSelectionTooltip
-    } = useSelectionTooltip(API.selectionRef, API.collapseItemRef, computed(() => props.multiple), API.hasModelValue);
+    } = useSelectionTooltip(API.selectionRef, API.collapseItemRef, computed(() => props.multiple), API.hasModelValue, isValidatedTooltip);
+    const handleValidatedTooltipClick = () => {
+      const item = props.multiple ? API.showTagList.value[selectionTooltip.index] : API.getOption(modelValue.value);
+      if (item)
+        emit("validated-tooltip-click", item);
+    };
     const { calculatorRef, inputStyle } = useCalcInputWidth();
     const contentId = useId();
-    const validateError = computed(() => (API == null ? void 0 : API.validateState.value) === "error");
     const validateMsg = computed(() => (API == null ? void 0 : API.validateMessage.value) || "");
     const showEmptyErrorTooltip = computed(() => props.inputType === "error" && !API.hasModelValue.value);
     const errorTooltipContent = computed(() => {
@@ -120,6 +127,9 @@ const _sfc_main = defineComponent({
       floating,
       floatingMinHeight,
       selectionTooltip,
+      isValidatedTooltip,
+      handleSelectionMouseLeave,
+      handleValidatedTooltipClick,
       floatLabelRef,
       handleSelectionMouseMove,
       hideSelectionTooltip,
@@ -226,7 +236,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
                   ]),
                   onClick: withModifiers(_ctx.handleSelectClick, ["prevent"]),
                   onMousemove: _ctx.handleSelectionMouseMove,
-                  onMouseleave: _ctx.hideSelectionTooltip
+                  onMouseleave: _ctx.handleSelectionMouseLeave
                 }, [
                   _ctx.floatLabel ? (openBlock(), createBlock(_component_el_float_label, {
                     key: 0,
@@ -626,15 +636,32 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
       transition: "none",
       teleported: _ctx.teleported,
       "append-to": _ctx.appendTo,
-      enterable: false,
+      enterable: _ctx.isValidatedTooltip,
+      "popper-class": _ctx.isValidatedTooltip ? _ctx.nsSelect.e("validated-tooltip") : "",
       "virtual-triggering": "",
       effect: "light",
-      placement: "top",
+      placement: _ctx.isValidatedTooltip ? "top-start" : "top",
       onBeforeShow: ($event) => {
         var _a;
         return (_a = _ctx.floatLabelRef) == null ? void 0 : _a.hide();
       }
-    }, null, 8, ["visible", "virtual-ref", "content", "teleported", "append-to", "onBeforeShow"])) : createCommentVNode("v-if", true)
+    }, createSlots({
+      _: 2
+    }, [
+      _ctx.isValidatedTooltip ? {
+        name: "content",
+        fn: withCtx(() => [
+          createElementVNode("button", {
+            type: "button",
+            class: normalizeClass(_ctx.nsSelect.e("validated-tooltip-link")),
+            onMouseleave: _ctx.hideSelectionTooltip,
+            onBlur: _ctx.hideSelectionTooltip,
+            onKeydown: withKeys(_ctx.hideSelectionTooltip, ["esc"]),
+            onClick: withModifiers(_ctx.handleValidatedTooltipClick, ["stop"])
+          }, toDisplayString(_ctx.selectionTooltip.content), 43, ["onMouseleave", "onBlur", "onKeydown", "onClick"])
+        ])
+      } : void 0
+    ]), 1032, ["visible", "virtual-ref", "content", "teleported", "append-to", "enterable", "popper-class", "placement", "onBeforeShow"])) : createCommentVNode("v-if", true)
   ], 46, ["onMouseenter", "onMouseleave"])), [
     [_directive_click_outside, _ctx.handleSelectClickOutside, _ctx.popperRef]
   ]);

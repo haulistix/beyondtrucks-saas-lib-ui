@@ -908,6 +908,7 @@ const useSelect = (props, emit) => {
     collapseTagList,
     debouncedOnInputChange,
     deleteTag,
+    getOption,
     getLabel,
     getValue,
     getDisabled,

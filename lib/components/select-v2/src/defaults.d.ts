@@ -42,6 +42,7 @@ export declare const selectV2Props: {
     readonly maxCollapseTags: import("element-plus/es/utils").EpPropFinalized<NumberConstructor, unknown, unknown, 1, boolean>;
     readonly defaultFirstOption: BooleanConstructor;
     readonly disabled: BooleanConstructor;
+    readonly showValidatedTooltip: BooleanConstructor;
     readonly estimatedOptionHeight: import("element-plus/es/utils").EpPropFinalized<NumberConstructor, unknown, unknown, undefined, boolean>;
     readonly filterable: import("element-plus/es/utils").EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
     readonly showOptionTooltip: import("element-plus/es/utils").EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
@@ -271,6 +272,7 @@ export declare const optionV2Props: {
     readonly showSelectionSection: BooleanConstructor;
 };
 export declare const selectV2Emits: {
+    'validated-tooltip-click': (item: Option) => boolean;
     "update:modelValue": (val: SelectV2ModelValue) => boolean;
     change: (val: SelectV2ModelValue) => boolean;
     'option-select': (option: Option, val: SelectV2ModelValue) => boolean;

@@ -130,6 +130,7 @@ export declare const buttonSelectProps: {
     collapseTags: BooleanConstructor;
     collapseTagsTooltip: BooleanConstructor;
     defaultFirstOption: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     loadingText: StringConstructor;
     noDataText: StringConstructor;
     noMatchText: StringConstructor;
@@ -141,6 +142,7 @@ export declare const buttonSelectProps: {
     remoteShowSuffix: BooleanConstructor;
 };
 export declare const buttonSelectEmits: Pick<{
+    'validated-tooltip-click': (item: Record<string, any>) => boolean;
     "update:modelValue": (val: SelectProps["modelValue"]) => boolean;
     change: (val: SelectProps["modelValue"]) => boolean;
     'option-select': (option: import("element-plus/es/components/select").SelectOptionProxy, val: SelectProps["modelValue"]) => boolean;

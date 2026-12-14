@@ -22862,12 +22862,13 @@
     return { floating, floatingMinHeight };
   }
 
-  const useSelectionTooltip = (selectionRef, collapseItemRef, multiple, hasModelValue) => {
+  const useSelectionTooltip = (selectionRef, collapseItemRef, multiple, hasModelValue, actionable) => {
     const ns = useNamespace("select");
     const tooltip = vue.reactive({
       visible: false,
       content: "",
-      reference: void 0
+      reference: void 0,
+      index: 0
     });
     let hoveredTarget;
     const hide = () => {
@@ -22908,15 +22909,22 @@
       const clipped = selectionStyle.overflowX !== "visible" && (itemRect.left < selectionRect.left - 1 || itemRect.right > selectionRect.right + 1) || selectionStyle.overflowY !== "visible" && (itemRect.top < selectionRect.top - 1 || itemRect.bottom > selectionRect.bottom + 1);
       tooltip.content = (_b = (_a = item.textContent) == null ? void 0 : _a.trim()) != null ? _b : "";
       tooltip.reference = item;
-      tooltip.visible = !!tooltip.content && (overflowing || clipped);
+      tooltip.index = multiple.value ? [...selection.children].filter((child) => child.classList.contains(ns.e("selected-item"))).indexOf(item) : 0;
+      tooltip.visible = !!tooltip.content && ((actionable == null ? void 0 : actionable.value) || overflowing || clipped);
     };
     const handleMouseMove = (event) => {
       hoveredTarget = event.target;
       update();
     };
+    const handleMouseLeave = (event) => {
+      if ((actionable == null ? void 0 : actionable.value) && event.relatedTarget instanceof Element && event.relatedTarget.closest(`.${ns.e("validated-tooltip")}`)) {
+        return;
+      }
+      hide();
+    };
     useResizeObserver(selectionRef, update);
     vue.onUpdated(update);
-    return { tooltip, handleMouseMove, hide };
+    return { tooltip, handleMouseMove, handleMouseLeave, hide };
   };
 
   var ElOptions = vue.defineComponent({
@@ -22982,6 +22990,7 @@
       default: "light"
     },
     disabled: Boolean,
+    showValidatedTooltip: Boolean,
     addItem: Boolean,
     inputType: {
       type: String,
@@ -23131,6 +23140,7 @@
     ...useAriaProps(["ariaLabel"])
   });
   const selectEmits = {
+    "validated-tooltip-click": (item) => true,
     [UPDATE_MODEL_EVENT]: (val) => true,
     [CHANGE_EVENT]: (val) => true,
     "option-select": (option, val) => true,
@@ -23257,7 +23267,8 @@
       "visible-change",
       "focus",
       "blur",
-      "popup-scroll"
+      "popup-scroll",
+      "validated-tooltip-click"
     ],
     setup(props, { emit, slots }) {
       const instance = vue.getCurrentInstance();
@@ -23283,14 +23294,21 @@
       const API = useSelect$3(_props, emit);
       const { floating, floatingMinHeight } = useFloatingSelection(props, API);
       const floatLabelRef = vue.ref();
+      const validateError = vue.computed(() => API.validateState.value === "error");
+      const isValidatedTooltip = vue.computed(() => props.showValidatedTooltip && !validateError.value);
       const {
         tooltip: selectionTooltip,
         handleMouseMove: handleSelectionMouseMove,
+        handleMouseLeave: handleSelectionMouseLeave,
         hide: hideSelectionTooltip
-      } = useSelectionTooltip(API.selectionRef, API.collapseItemRef, vue.computed(() => props.multiple), API.hasModelValue);
+      } = useSelectionTooltip(API.selectionRef, API.collapseItemRef, vue.computed(() => props.multiple), API.hasModelValue, isValidatedTooltip);
+      const handleValidatedTooltipClick = () => {
+        const selected = API.states.selected[selectionTooltip.index];
+        if (selected)
+          emit("validated-tooltip-click", API.getLabelSlotItem(selected));
+      };
       const { calculatorRef, inputStyle } = useCalcInputWidth();
       const { getLabel, getValue, getOptions, getDisabled, getTip } = useProps(props);
-      const validateError = vue.computed(() => (API == null ? void 0 : API.validateState.value) === "error");
       const validateMsg = vue.computed(() => {
         var _a;
         return String((_a = API == null ? void 0 : API.validateMessage.value) != null ? _a : "");
@@ -23413,6 +23431,9 @@
         floating,
         floatingMinHeight,
         selectionTooltip,
+        isValidatedTooltip,
+        handleSelectionMouseLeave,
+        handleValidatedTooltipClick,
         floatLabelRef,
         handleSelectionMouseMove,
         hideSelectionTooltip,
@@ -23528,7 +23549,7 @@
                     ]),
                     onClick: vue.withModifiers(_ctx.handleSelectClick, ["prevent"]),
                     onMousemove: _ctx.handleSelectionMouseMove,
-                    onMouseleave: _ctx.hideSelectionTooltip
+                    onMouseleave: _ctx.handleSelectionMouseLeave
                   }, [
                     _ctx.floatLabel ? (vue.openBlock(), vue.createBlock(_component_el_float_label, {
                       key: 0,
@@ -24003,15 +24024,32 @@
         transition: "none",
         teleported: _ctx.teleported,
         "append-to": _ctx.appendTo,
-        enterable: false,
+        enterable: _ctx.isValidatedTooltip,
+        "popper-class": _ctx.isValidatedTooltip ? _ctx.nsSelect.e("validated-tooltip") : "",
         "virtual-triggering": "",
         effect: "light",
-        placement: "top",
+        placement: _ctx.isValidatedTooltip ? "top-start" : "top",
         onBeforeShow: ($event) => {
           var _a;
           return (_a = _ctx.floatLabelRef) == null ? void 0 : _a.hide();
         }
-      }, null, 8, ["visible", "virtual-ref", "content", "teleported", "append-to", "onBeforeShow"])) : vue.createCommentVNode("v-if", true)
+      }, vue.createSlots({
+        _: 2
+      }, [
+        _ctx.isValidatedTooltip ? {
+          name: "content",
+          fn: vue.withCtx(() => [
+            vue.createElementVNode("button", {
+              type: "button",
+              class: vue.normalizeClass(_ctx.nsSelect.e("validated-tooltip-link")),
+              onMouseleave: _ctx.hideSelectionTooltip,
+              onBlur: _ctx.hideSelectionTooltip,
+              onKeydown: vue.withKeys(_ctx.hideSelectionTooltip, ["esc"]),
+              onClick: vue.withModifiers(_ctx.handleValidatedTooltipClick, ["stop"])
+            }, vue.toDisplayString(_ctx.selectionTooltip.content), 43, ["onMouseleave", "onBlur", "onKeydown", "onClick"])
+          ])
+        } : void 0
+      ]), 1032, ["visible", "virtual-ref", "content", "teleported", "append-to", "enterable", "popper-class", "placement", "onBeforeShow"])) : vue.createCommentVNode("v-if", true)
     ], 16, ["onMouseleave"])), [
       [_directive_click_outside, _ctx.handleSelectClickOutside, _ctx.popperRef]
     ]);
@@ -43020,6 +43058,7 @@
     },
     defaultFirstOption: Boolean,
     disabled: Boolean,
+    showValidatedTooltip: Boolean,
     estimatedOptionHeight: {
       type: Number,
       default: void 0
@@ -43164,6 +43203,7 @@
     showSelectionSection: Boolean
   });
   const selectV2Emits = {
+    "validated-tooltip-click": (item) => true,
     [UPDATE_MODEL_EVENT]: (val) => true,
     [CHANGE_EVENT]: (val) => true,
     "option-select": (option, val) => true,
@@ -44577,6 +44617,7 @@
       collapseTagList,
       debouncedOnInputChange,
       deleteTag,
+      getOption,
       getLabel,
       getValue,
       getDisabled,
@@ -44637,14 +44678,21 @@
       }), emit);
       const { floating, floatingMinHeight } = useFloatingSelection(props, API);
       const floatLabelRef = vue.ref();
+      const validateError = vue.computed(() => API.validateState.value === "error");
+      const isValidatedTooltip = vue.computed(() => props.showValidatedTooltip && !validateError.value);
       const {
         tooltip: selectionTooltip,
         handleMouseMove: handleSelectionMouseMove,
+        handleMouseLeave: handleSelectionMouseLeave,
         hide: hideSelectionTooltip
-      } = useSelectionTooltip(API.selectionRef, API.collapseItemRef, vue.computed(() => props.multiple), API.hasModelValue);
+      } = useSelectionTooltip(API.selectionRef, API.collapseItemRef, vue.computed(() => props.multiple), API.hasModelValue, isValidatedTooltip);
+      const handleValidatedTooltipClick = () => {
+        const item = props.multiple ? API.showTagList.value[selectionTooltip.index] : API.getOption(modelValue.value);
+        if (item)
+          emit("validated-tooltip-click", item);
+      };
       const { calculatorRef, inputStyle } = useCalcInputWidth();
       const contentId = useId();
-      const validateError = vue.computed(() => (API == null ? void 0 : API.validateState.value) === "error");
       const validateMsg = vue.computed(() => (API == null ? void 0 : API.validateMessage.value) || "");
       const showEmptyErrorTooltip = vue.computed(() => props.inputType === "error" && !API.hasModelValue.value);
       const errorTooltipContent = vue.computed(() => {
@@ -44712,6 +44760,9 @@
         floating,
         floatingMinHeight,
         selectionTooltip,
+        isValidatedTooltip,
+        handleSelectionMouseLeave,
+        handleValidatedTooltipClick,
         floatLabelRef,
         handleSelectionMouseMove,
         hideSelectionTooltip,
@@ -44818,7 +44869,7 @@
                     ]),
                     onClick: vue.withModifiers(_ctx.handleSelectClick, ["prevent"]),
                     onMousemove: _ctx.handleSelectionMouseMove,
-                    onMouseleave: _ctx.hideSelectionTooltip
+                    onMouseleave: _ctx.handleSelectionMouseLeave
                   }, [
                     _ctx.floatLabel ? (vue.openBlock(), vue.createBlock(_component_el_float_label, {
                       key: 0,
@@ -45218,15 +45269,32 @@
         transition: "none",
         teleported: _ctx.teleported,
         "append-to": _ctx.appendTo,
-        enterable: false,
+        enterable: _ctx.isValidatedTooltip,
+        "popper-class": _ctx.isValidatedTooltip ? _ctx.nsSelect.e("validated-tooltip") : "",
         "virtual-triggering": "",
         effect: "light",
-        placement: "top",
+        placement: _ctx.isValidatedTooltip ? "top-start" : "top",
         onBeforeShow: ($event) => {
           var _a;
           return (_a = _ctx.floatLabelRef) == null ? void 0 : _a.hide();
         }
-      }, null, 8, ["visible", "virtual-ref", "content", "teleported", "append-to", "onBeforeShow"])) : vue.createCommentVNode("v-if", true)
+      }, vue.createSlots({
+        _: 2
+      }, [
+        _ctx.isValidatedTooltip ? {
+          name: "content",
+          fn: vue.withCtx(() => [
+            vue.createElementVNode("button", {
+              type: "button",
+              class: vue.normalizeClass(_ctx.nsSelect.e("validated-tooltip-link")),
+              onMouseleave: _ctx.hideSelectionTooltip,
+              onBlur: _ctx.hideSelectionTooltip,
+              onKeydown: vue.withKeys(_ctx.hideSelectionTooltip, ["esc"]),
+              onClick: vue.withModifiers(_ctx.handleValidatedTooltipClick, ["stop"])
+            }, vue.toDisplayString(_ctx.selectionTooltip.content), 43, ["onMouseleave", "onBlur", "onKeydown", "onClick"])
+          ])
+        } : void 0
+      ]), 1032, ["visible", "virtual-ref", "content", "teleported", "append-to", "enterable", "popper-class", "placement", "onBeforeShow"])) : vue.createCommentVNode("v-if", true)
     ], 46, ["onMouseenter", "onMouseleave"])), [
       [_directive_click_outside, _ctx.handleSelectClickOutside, _ctx.popperRef]
     ]);

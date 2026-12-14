@@ -2,12 +2,13 @@ import { reactive, onUpdated } from 'vue';
 import { useResizeObserver } from '@vueuse/core';
 import { useNamespace } from '../../../hooks/use-namespace/index.mjs';
 
-const useSelectionTooltip = (selectionRef, collapseItemRef, multiple, hasModelValue) => {
+const useSelectionTooltip = (selectionRef, collapseItemRef, multiple, hasModelValue, actionable) => {
   const ns = useNamespace("select");
   const tooltip = reactive({
     visible: false,
     content: "",
-    reference: void 0
+    reference: void 0,
+    index: 0
   });
   let hoveredTarget;
   const hide = () => {
@@ -48,15 +49,22 @@ const useSelectionTooltip = (selectionRef, collapseItemRef, multiple, hasModelVa
     const clipped = selectionStyle.overflowX !== "visible" && (itemRect.left < selectionRect.left - 1 || itemRect.right > selectionRect.right + 1) || selectionStyle.overflowY !== "visible" && (itemRect.top < selectionRect.top - 1 || itemRect.bottom > selectionRect.bottom + 1);
     tooltip.content = (_b = (_a = item.textContent) == null ? void 0 : _a.trim()) != null ? _b : "";
     tooltip.reference = item;
-    tooltip.visible = !!tooltip.content && (overflowing || clipped);
+    tooltip.index = multiple.value ? [...selection.children].filter((child) => child.classList.contains(ns.e("selected-item"))).indexOf(item) : 0;
+    tooltip.visible = !!tooltip.content && ((actionable == null ? void 0 : actionable.value) || overflowing || clipped);
   };
   const handleMouseMove = (event) => {
     hoveredTarget = event.target;
     update();
   };
+  const handleMouseLeave = (event) => {
+    if ((actionable == null ? void 0 : actionable.value) && event.relatedTarget instanceof Element && event.relatedTarget.closest(`.${ns.e("validated-tooltip")}`)) {
+      return;
+    }
+    hide();
+  };
   useResizeObserver(selectionRef, update);
   onUpdated(update);
-  return { tooltip, handleMouseMove, hide };
+  return { tooltip, handleMouseMove, handleMouseLeave, hide };
 };
 
 export { useSelectionTooltip };

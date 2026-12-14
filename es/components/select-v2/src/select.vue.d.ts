@@ -32,6 +32,7 @@ declare const _default: import("vue").DefineComponent<{
     readonly maxCollapseTags: import("element-plus/es/utils").EpPropFinalized<NumberConstructor, unknown, unknown, 1, boolean>;
     readonly defaultFirstOption: BooleanConstructor;
     readonly disabled: BooleanConstructor;
+    readonly showValidatedTooltip: BooleanConstructor;
     readonly estimatedOptionHeight: import("element-plus/es/utils").EpPropFinalized<NumberConstructor, unknown, unknown, undefined, boolean>;
     readonly filterable: import("element-plus/es/utils").EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
     readonly showOptionTooltip: import("element-plus/es/utils").EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
@@ -250,7 +251,11 @@ declare const _default: import("vue").DefineComponent<{
         visible: boolean;
         content: string;
         reference: HTMLElement | undefined;
+        index: number;
     };
+    isValidatedTooltip: import("vue").ComputedRef<boolean>;
+    handleSelectionMouseLeave: (event: MouseEvent) => void;
+    handleValidatedTooltipClick: () => void;
     floatLabelRef: import("vue").Ref<({
         $: import("vue").ComponentInternalInstance;
         $data: {};
@@ -445,6 +450,7 @@ declare const _default: import("vue").DefineComponent<{
     collapseTagList: import("vue").ComputedRef<import("./select.types").Option[]>;
     debouncedOnInputChange: import("@vueuse/shared").PromisifyFn<() => void>;
     deleteTag: (event: MouseEvent, option: import("./select.types").Option) => void;
+    getOption: (value: unknown, cachedOptions?: import("./select.types").Option[]) => any;
     getLabel: (option: import("./select.types").Option) => any;
     getValue: (option: import("./select.types").Option) => any;
     getDisabled: (option: import("./select.types").Option) => any;
@@ -474,6 +480,7 @@ declare const _default: import("vue").DefineComponent<{
     handleCompositionEnd: (event: CompositionEvent) => void;
     handleCompositionUpdate: (event: CompositionEvent) => void;
 }, unknown, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, {
+    'validated-tooltip-click': (item: import("./select.types").Option) => boolean;
     "update:modelValue": (val: import("./defaults").SelectV2ModelValue) => boolean;
     change: (val: import("./defaults").SelectV2ModelValue) => boolean;
     'option-select': (option: import("./select.types").Option, val: import("./defaults").SelectV2ModelValue) => boolean;
@@ -516,6 +523,7 @@ declare const _default: import("vue").DefineComponent<{
     readonly maxCollapseTags: import("element-plus/es/utils").EpPropFinalized<NumberConstructor, unknown, unknown, 1, boolean>;
     readonly defaultFirstOption: BooleanConstructor;
     readonly disabled: BooleanConstructor;
+    readonly showValidatedTooltip: BooleanConstructor;
     readonly estimatedOptionHeight: import("element-plus/es/utils").EpPropFinalized<NumberConstructor, unknown, unknown, undefined, boolean>;
     readonly filterable: import("element-plus/es/utils").EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
     readonly showOptionTooltip: import("element-plus/es/utils").EpPropFinalized<BooleanConstructor, unknown, unknown, true, boolean>;
@@ -734,6 +742,7 @@ declare const _default: import("vue").DefineComponent<{
     onBlur?: ((evt: FocusEvent) => any) | undefined;
     onClear?: (() => any) | undefined;
     "onSelect-all"?: ((val: any) => any) | undefined;
+    "onValidated-tooltip-click"?: ((item: import("./select.types").Option) => any) | undefined;
     "onOption-select"?: ((option: import("./select.types").Option, val: any) => any) | undefined;
     "onRemove-tag"?: ((val: unknown) => any) | undefined;
     "onVisible-change"?: ((visible: boolean) => any) | undefined;
@@ -779,6 +788,7 @@ declare const _default: import("vue").DefineComponent<{
     readonly collapseTags: boolean;
     readonly collapseTagsTooltip: boolean;
     readonly defaultFirstOption: boolean;
+    readonly showValidatedTooltip: boolean;
     readonly remote: boolean;
 }>;
 export default _default;

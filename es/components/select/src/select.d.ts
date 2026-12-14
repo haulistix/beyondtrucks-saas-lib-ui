@@ -22,6 +22,7 @@ export declare const selectProps: {
     expand: BooleanConstructor;
     effect: import("element-plus/es/utils").EpPropFinalized<(new (...args: any[]) => string) | (() => PopperEffect) | ((new (...args: any[]) => string) | (() => PopperEffect))[], unknown, unknown, string, boolean>;
     disabled: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     addItem: BooleanConstructor;
     inputType: {
         readonly type: import("vue").PropType<string>;
@@ -143,6 +144,7 @@ export declare const selectProps: {
     props: import("element-plus/es/utils").EpPropFinalized<(new (...args: any[]) => Props) | (() => Props) | ((new (...args: any[]) => Props) | (() => Props))[], unknown, unknown, () => Required<Props>, boolean>;
 };
 export declare const selectEmits: {
+    'validated-tooltip-click': (item: Record<string, any>) => boolean;
     "update:modelValue": (val: SelectProps["modelValue"]) => boolean;
     change: (val: SelectProps["modelValue"]) => boolean;
     'option-select': (option: OptionPublicInstance, val: SelectProps["modelValue"]) => boolean;

@@ -17,6 +17,7 @@ declare const _default: import("vue").DefineComponent<{
     expand: BooleanConstructor;
     effect: import("element-plus/es/utils").EpPropFinalized<(new (...args: any[]) => string) | (() => import("element-plus").PopperEffect) | ((new (...args: any[]) => string) | (() => import("element-plus").PopperEffect))[], unknown, unknown, string, boolean>;
     disabled: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     addItem: BooleanConstructor;
     inputType: {
         readonly type: import("vue").PropType<string>;
@@ -143,7 +144,11 @@ declare const _default: import("vue").DefineComponent<{
         visible: boolean;
         content: string;
         reference: HTMLElement | undefined;
+        index: number;
     };
+    isValidatedTooltip: import("vue").ComputedRef<boolean>;
+    handleSelectionMouseLeave: (event: MouseEvent) => void;
+    handleValidatedTooltipClick: () => void;
     floatLabelRef: import("vue").Ref<({
         $: import("vue").ComponentInternalInstance;
         $data: {};
@@ -414,7 +419,7 @@ declare const _default: import("vue").DefineComponent<{
     menuRef: import("vue").Ref<HTMLElement | undefined>;
     tagMenuRef: import("vue").Ref<HTMLElement | undefined>;
     collapseItemRef: import("vue").Ref<HTMLElement | undefined>;
-}, unknown, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, ("focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "option-select" | "remove-tag" | "visible-change" | "popup-scroll" | "add-item")[], "focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "option-select" | "remove-tag" | "visible-change" | "popup-scroll" | "add-item", import("vue").VNodeProps & import("vue").AllowedComponentProps & import("vue").ComponentCustomProps, Readonly<import("vue").ExtractPropTypes<{
+}, unknown, {}, {}, import("vue").ComponentOptionsMixin, import("vue").ComponentOptionsMixin, ("focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "validated-tooltip-click" | "option-select" | "remove-tag" | "visible-change" | "popup-scroll" | "add-item")[], "focus" | "update:modelValue" | "change" | "clear" | "select-all" | "blur" | "validated-tooltip-click" | "option-select" | "remove-tag" | "visible-change" | "popup-scroll" | "add-item", import("vue").VNodeProps & import("vue").AllowedComponentProps & import("vue").ComponentCustomProps, Readonly<import("vue").ExtractPropTypes<{
     ariaLabel: StringConstructor;
     emptyValues: ArrayConstructor;
     valueOnClear: import("element-plus/es/utils").EpPropFinalized<(new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null) | ((new (...args: any[]) => string | number | boolean | Function) | (() => string | number | boolean | Function | null))[], unknown, unknown, undefined, boolean>;
@@ -432,6 +437,7 @@ declare const _default: import("vue").DefineComponent<{
     expand: BooleanConstructor;
     effect: import("element-plus/es/utils").EpPropFinalized<(new (...args: any[]) => string) | (() => import("element-plus").PopperEffect) | ((new (...args: any[]) => string) | (() => import("element-plus").PopperEffect))[], unknown, unknown, string, boolean>;
     disabled: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     addItem: BooleanConstructor;
     inputType: {
         readonly type: import("vue").PropType<string>;
@@ -558,6 +564,7 @@ declare const _default: import("vue").DefineComponent<{
     onBlur?: ((...args: any[]) => any) | undefined;
     onClear?: ((...args: any[]) => any) | undefined;
     "onSelect-all"?: ((...args: any[]) => any) | undefined;
+    "onValidated-tooltip-click"?: ((...args: any[]) => any) | undefined;
     "onOption-select"?: ((...args: any[]) => any) | undefined;
     "onRemove-tag"?: ((...args: any[]) => any) | undefined;
     "onVisible-change"?: ((...args: any[]) => any) | undefined;
@@ -603,6 +610,7 @@ declare const _default: import("vue").DefineComponent<{
     collapseTags: boolean;
     collapseTagsTooltip: boolean;
     defaultFirstOption: boolean;
+    showValidatedTooltip: boolean;
     remote: boolean;
     addItem: boolean;
     filterMaxLength: number;

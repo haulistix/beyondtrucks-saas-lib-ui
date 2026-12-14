@@ -16,6 +16,37 @@
   @include set-component-css-var('select', $select);
 }
 
+.#{$namespace}-select__validated-tooltip-link {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline solid currentColor 1px;
+  text-underline-offset: 2px;
+  text-decoration-skip-ink: none;
+  overflow-wrap: inherit;
+  cursor: pointer;
+
+  // Keep the link reachable across the tooltip padding and the trigger gap.
+  &::after {
+    position: absolute;
+    inset: 0;
+    content: '';
+  }
+
+  [data-popper-placement^='top'] > &::after {
+    bottom: -4px;
+  }
+
+  [data-popper-placement^='bottom'] > &::after {
+    top: -4px;
+  }
+}
+
 @include b(select) {
   display: inline-block;
   position: relative;

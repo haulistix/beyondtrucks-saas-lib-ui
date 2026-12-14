@@ -101,6 +101,7 @@ declare const useSelect: (props: SelectV2Props, emit: SelectV2EmitFn) => {
     collapseTagList: import("vue").ComputedRef<Option[]>;
     debouncedOnInputChange: import("@vueuse/shared").PromisifyFn<() => void>;
     deleteTag: (event: MouseEvent, option: Option) => void;
+    getOption: (value: unknown, cachedOptions?: Option[]) => any;
     getLabel: (option: Option) => any;
     getValue: (option: Option) => any;
     getDisabled: (option: Option) => any;

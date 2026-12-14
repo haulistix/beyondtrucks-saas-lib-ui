@@ -142,6 +142,7 @@ declare const __VLS_component: import("vue").DefineComponent<{
     collapseTags: BooleanConstructor;
     collapseTagsTooltip: BooleanConstructor;
     defaultFirstOption: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     loadingText: StringConstructor;
     noDataText: StringConstructor;
     noMatchText: StringConstructor;
@@ -296,6 +297,7 @@ declare const __VLS_component: import("vue").DefineComponent<{
     collapseTags: BooleanConstructor;
     collapseTagsTooltip: BooleanConstructor;
     defaultFirstOption: BooleanConstructor;
+    showValidatedTooltip: BooleanConstructor;
     loadingText: StringConstructor;
     noDataText: StringConstructor;
     noMatchText: StringConstructor;
@@ -357,6 +359,7 @@ declare const __VLS_component: import("vue").DefineComponent<{
     collapseTags: boolean;
     collapseTagsTooltip: boolean;
     defaultFirstOption: boolean;
+    showValidatedTooltip: boolean;
     remote: boolean;
     addItem: boolean;
     filterMaxLength: number;

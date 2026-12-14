@@ -3,9 +3,9 @@ import { CircleClose, ArrowDown } from '@element-plus/icons-vue';
 import { defaultProps } from './useProps.mjs';
 import { buildProps, definePropType } from '../../../utils/vue/props/runtime.mjs';
 import { iconPropType } from '../../../utils/vue/icon.mjs';
-import { useTooltipContentProps } from '../../tooltip/src/content.mjs';
+import { useTooltipContentProps } from '../../tooltip/src/content2.mjs';
 import { useSizeProp } from '../../../hooks/use-size/index.mjs';
-import { tagProps } from '../../tag/src/tag.mjs';
+import { tagProps } from '../../tag/src/tag2.mjs';
 import { isBoolean, isNumber } from '../../../utils/types.mjs';
 import { useEmptyValuesProps } from '../../../hooks/use-empty-values/index.mjs';
 import { useAriaProps } from '../../../hooks/use-aria/index.mjs';
@@ -49,6 +49,7 @@ const selectV2Props = buildProps({
   },
   defaultFirstOption: Boolean,
   disabled: Boolean,
+  showValidatedTooltip: Boolean,
   estimatedOptionHeight: {
     type: Number,
     default: void 0
@@ -193,6 +194,7 @@ const optionV2Props = buildProps({
   showSelectionSection: Boolean
 });
 const selectV2Emits = {
+  "validated-tooltip-click": (item) => true,
   [UPDATE_MODEL_EVENT]: (val) => true,
   [CHANGE_EVENT]: (val) => true,
   "option-select": (option, val) => true,

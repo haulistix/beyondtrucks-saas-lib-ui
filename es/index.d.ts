@@ -28631,6 +28631,12 @@ declare const TableGrid: DefineComponent<{
     };
     readonly cache: EpPropFinalized<NumberConstructor, never, never, 2, false>;
     readonly useIsScrolling: BooleanConstructor;
+    readonly hScrollbarSize: {
+        readonly type: PropType<number>;
+        readonly required: true;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
     readonly scrollbarAlwaysOn: BooleanConstructor;
     readonly scrollbarStartGap: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
     readonly scrollbarEndGap: EpPropFinalized<NumberConstructor, unknown, unknown, 2, boolean>;
@@ -28725,6 +28731,12 @@ declare const TableGrid: DefineComponent<{
     };
     readonly cache: EpPropFinalized<NumberConstructor, never, never, 2, false>;
     readonly useIsScrolling: BooleanConstructor;
+    readonly hScrollbarSize: {
+        readonly type: PropType<number>;
+        readonly required: true;
+        readonly validator: ((val: unknown) => boolean) | undefined;
+        __epPropKey: true;
+    };
     readonly scrollbarAlwaysOn: BooleanConstructor;
     readonly scrollbarStartGap: EpPropFinalized<NumberConstructor, unknown, unknown, 0, boolean>;
     readonly scrollbarEndGap: EpPropFinalized<NumberConstructor, unknown, unknown, 2, boolean>;

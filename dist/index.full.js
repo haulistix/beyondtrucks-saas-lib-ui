@@ -16525,9 +16525,21 @@
       const textRef = vue.ref();
       const visible = vue.ref(false);
       let hovering = false;
+      const isTruncated = (label) => {
+        if (label.scrollWidth > label.clientWidth)
+          return true;
+        const { width } = label.getBoundingClientRect();
+        if (!width)
+          return false;
+        const range = document.createRange();
+        range.selectNodeContents(label);
+        const { paddingLeft, paddingRight } = getComputedStyle(label);
+        const available = width - Number.parseFloat(paddingLeft) - Number.parseFloat(paddingRight);
+        return range.getBoundingClientRect().width > available;
+      };
       const updateOverflow = () => {
         const label = textRef.value || labelRef.value;
-        const nextVisible = Boolean(hovering && label && label.scrollWidth > label.clientWidth);
+        const nextVisible = Boolean(hovering && label && isTruncated(label));
         if (nextVisible && !visible.value)
           emit("before-show");
         visible.value = nextVisible;
@@ -42065,6 +42077,7 @@
           const { scrollLeft, scrollTop } = vue.unref(states);
           const horizontalScrollbar = vue.h(Scrollbar, {
             ref: hScrollbar,
+            scrollbarSize: props.hScrollbarSize,
             alwaysOn: scrollbarAlwaysOn,
             startGap: scrollbarStartGap,
             endGap: scrollbarEndGap,
@@ -58093,7 +58106,7 @@
     });
     const fixedTableHeight = vue.computed(() => {
       const { maxHeight } = props;
-      const tableHeight = vue.unref(mainTableHeight);
+      const tableHeight = Math.max(vue.unref(mainTableHeight) - vue.unref(effectiveHScrollbarSize), 0);
       if (isNumber(maxHeight) && maxHeight > 0)
         return tableHeight;
       const totalHeight = vue.unref(rowsHeight) + vue.unref(headerHeight) + vue.unref(fixedRowsHeight);
@@ -58278,8 +58291,7 @@
       footerHeight,
       effectiveFooterHeight,
       emptyStyle,
-      rootStyle,
-      headerHeight
+      rootStyle
     } = useStyles(props, {
       columnsTotalWidth,
       fixedColumnsOnLeft,
@@ -58304,7 +58316,7 @@
       const _totalHeight = vue.unref(rowsHeight);
       const clientHeight = vue.unref(windowHeight);
       const remainDistance = _totalHeight - (scrollTop + clientHeight) + vue.unref(effectiveHScrollbarSize);
-      if (!isEndReached.value && vue.unref(lastRenderedRowIndex) >= 0 && _totalHeight <= scrollTop + vue.unref(mainTableHeight) - vue.unref(headerHeight)) {
+      if (!isEndReached.value && vue.unref(lastRenderedRowIndex) >= 0 && remainDistance <= 0) {
         isEndReached.value = true;
         onEndReached(remainDistance);
       } else {
@@ -58550,6 +58562,7 @@
     rowHeight: requiredNumber,
     cache: virtualizedListProps.cache,
     useIsScrolling: Boolean,
+    hScrollbarSize: requiredNumber,
     scrollbarAlwaysOn: virtualizedGridProps.scrollbarAlwaysOn,
     scrollbarStartGap: virtualizedGridProps.scrollbarStartGap,
     scrollbarEndGap: virtualizedGridProps.scrollbarEndGap,
@@ -59276,9 +59289,10 @@
     const headerHeight = vue.computed(() => sum(props.headerHeight));
     const gridHeight = vue.computed(() => {
       const {
-        height
+        height,
+        hScrollbarSize
       } = props;
-      return Math.max(0, height - vue.unref(headerHeight) - vue.unref(fixedRowHeight));
+      return Math.max(0, height - hScrollbarSize - vue.unref(headerHeight) - vue.unref(fixedRowHeight));
     });
     const hasHeader = vue.computed(() => {
       return vue.unref(headerHeight) + vue.unref(fixedRowHeight) > 0;
@@ -59444,6 +59458,7 @@
           "rowHeight": isDynamicRowEnabled ? getRowHeight : rowHeight,
           "width": width,
           "height": vue.unref(gridHeight),
+          "hScrollbarSize": props.hScrollbarSize,
           "class": ns.e("body"),
           "role": "rowgroup",
           "scrollbarStartGap": scrollbarStartGap,
@@ -59472,7 +59487,7 @@
           "rowWidth": headerWidth,
           "rowHeight": rowHeight,
           "width": width,
-          "height": Math.min(_headerHeight + vue.unref(fixedRowHeight), height)
+          "height": Math.min(_headerHeight + vue.unref(fixedRowHeight), Math.max(0, height - props.hScrollbarSize))
         }, {
           dynamic: slots.header,
           fixed: slots.row
@@ -60493,6 +60508,7 @@
           vScrollbarSize
         } = props;
         const _data = vue.unref(data);
+        const hScrollbarSize = vue.unref(effectiveHScrollbarSize);
         const mainTableProps = {
           cache,
           class: ns.e("main"),
@@ -60504,6 +60520,10 @@
           headerHeight,
           headerWidth: vue.unref(bodyWidth),
           height: vue.unref(mainTableHeight),
+          hScrollbarSize,
+          style: {
+            paddingBottom: `${hScrollbarSize}px`
+          },
           mainTableRef,
           rowKey,
           rowHeight,
@@ -60532,6 +60552,7 @@
           headerWidth: leftColumnsWidth,
           headerHeight,
           height: _fixedTableHeight,
+          hScrollbarSize: 0,
           rowKey,
           scrollbarAlwaysOn,
           scrollbarStartGap: 2,
@@ -60555,6 +60576,7 @@
           headerWidth: rightColumnsWidth,
           headerHeight,
           height: _fixedTableHeight,
+          hScrollbarSize: 0,
           rowKey,
           scrollbarAlwaysOn,
           scrollbarStartGap: 2,
@@ -60691,7 +60713,7 @@
           height: vue.unref(addRowHeight)
         };
         const addRowWrapperStyle = {
-          bottom: `${vue.unref(effectiveFooterHeight) + vue.unref(effectiveHScrollbarSize)}px`
+          bottom: `${vue.unref(effectiveFooterHeight) + hScrollbarSize}px`
         };
         const tableRootStyle = {
           ...vue.unref(rootStyle),

@@ -118,6 +118,8 @@
     }
     .float-label {
       position: absolute;
+      // Keep the label reachable above the filter input.
+      z-index: 1;
       color: getCssVarWithDefault(
           'input-placeholder-color',
           map.get($input, 'placeholder-color')
@@ -167,12 +169,6 @@
 
       &.is-focus {
         @include mixed-input-border(#{getCssVar('input-focus-border-color')});
-      }
-
-      @include e(selected-item) {
-        &:not(.is-transparent) {
-          color: getCssVar('select-disabled-color');
-        }
       }
 
       @include e(caret) {

@@ -30,7 +30,8 @@
     height: 100%;
   }
 
-  &.#{$namespace}-table--fluid-height.has-footer-text {
+  &.#{$namespace}-table--fluid-height.has-footer-text,
+  &.#{$namespace}-table--scrollable-x {
     display: flex;
     flex-direction: column;
 
@@ -42,6 +43,32 @@
 
     > .footer-text {
       flex-shrink: 0;
+    }
+  }
+
+  @include m(scrollable-x) {
+    > .#{$namespace}-table__inner-wrapper > .#{$namespace}-table__body-wrapper {
+      display: flex;
+
+      > .#{$namespace}-scrollbar {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+
+        // Only the custom horizontal track takes up space below the viewport.
+        > .#{$namespace}-scrollbar__bar.is-horizontal {
+          position: relative;
+          flex-shrink: 0;
+          bottom: auto;
+          width: calc(100% - 4px);
+          margin-bottom: 2px;
+        }
+
+        > .#{$namespace}-scrollbar__bar.is-vertical {
+          bottom: 10px;
+        }
+      }
     }
   }
 

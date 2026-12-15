@@ -34,9 +34,10 @@ const useTableGrid = (props) => {
   const headerHeight = computed(() => sum(props.headerHeight));
   const gridHeight = computed(() => {
     const {
-      height
+      height,
+      hScrollbarSize
     } = props;
-    return Math.max(0, height - unref(headerHeight) - unref(fixedRowHeight));
+    return Math.max(0, height - hScrollbarSize - unref(headerHeight) - unref(fixedRowHeight));
   });
   const hasHeader = computed(() => {
     return unref(headerHeight) + unref(fixedRowHeight) > 0;
@@ -202,6 +203,7 @@ const TableGrid = defineComponent({
         "rowHeight": isDynamicRowEnabled ? getRowHeight : rowHeight,
         "width": width,
         "height": unref(gridHeight),
+        "hScrollbarSize": props.hScrollbarSize,
         "class": ns.e("body"),
         "role": "rowgroup",
         "scrollbarStartGap": scrollbarStartGap,
@@ -230,7 +232,7 @@ const TableGrid = defineComponent({
         "rowWidth": headerWidth,
         "rowHeight": rowHeight,
         "width": width,
-        "height": Math.min(_headerHeight + unref(fixedRowHeight), height)
+        "height": Math.min(_headerHeight + unref(fixedRowHeight), Math.max(0, height - props.hScrollbarSize))
       }, {
         dynamic: slots.header,
         fixed: slots.row

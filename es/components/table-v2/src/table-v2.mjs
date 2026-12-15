@@ -280,6 +280,7 @@ const TableV2 = defineComponent({
         vScrollbarSize
       } = props;
       const _data = unref(data);
+      const hScrollbarSize = unref(effectiveHScrollbarSize);
       const mainTableProps = {
         cache,
         class: ns.e("main"),
@@ -291,6 +292,10 @@ const TableV2 = defineComponent({
         headerHeight,
         headerWidth: unref(bodyWidth),
         height: unref(mainTableHeight),
+        hScrollbarSize,
+        style: {
+          paddingBottom: `${hScrollbarSize}px`
+        },
         mainTableRef,
         rowKey,
         rowHeight,
@@ -319,6 +324,7 @@ const TableV2 = defineComponent({
         headerWidth: leftColumnsWidth,
         headerHeight,
         height: _fixedTableHeight,
+        hScrollbarSize: 0,
         rowKey,
         scrollbarAlwaysOn,
         scrollbarStartGap: 2,
@@ -342,6 +348,7 @@ const TableV2 = defineComponent({
         headerWidth: rightColumnsWidth,
         headerHeight,
         height: _fixedTableHeight,
+        hScrollbarSize: 0,
         rowKey,
         scrollbarAlwaysOn,
         scrollbarStartGap: 2,
@@ -478,7 +485,7 @@ const TableV2 = defineComponent({
         height: unref(addRowHeight)
       };
       const addRowWrapperStyle = {
-        bottom: `${unref(effectiveFooterHeight) + unref(effectiveHScrollbarSize)}px`
+        bottom: `${unref(effectiveFooterHeight) + hScrollbarSize}px`
       };
       const tableRootStyle = {
         ...unref(rootStyle),

@@ -1,5 +1,5 @@
 import { pick } from 'lodash-unified';
-import { selectProps, selectEmits } from '../../select/src/select.mjs';
+import { selectProps, selectEmits } from '../../select/src/select2.mjs';
 import { buildProps, definePropType } from '../../../utils/vue/props/runtime.mjs';
 
 const buttonSelectProps = buildProps({

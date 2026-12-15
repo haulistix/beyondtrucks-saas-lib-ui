@@ -236,10 +236,10 @@
       height: calc(100% - 41px);
       padding: 8px 16px;
       box-sizing: border-box;
+    }
 
-      &:hover {
-        background-color: var(--color-gray-50);
-      }
+    &:not(.is-disabled) > .option-wrap:hover {
+      background-color: var(--color-gray-50);
     }
   }
 
@@ -344,7 +344,7 @@
   font-weight: var(--p-font-weight-regular);
 
   .el-select-dropdown__item {
-    &:hover {
+    &:not(.is-disabled):hover {
       background-color: var(--color-gray-50);
     }
 

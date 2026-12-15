@@ -46,15 +46,25 @@ $checked-icon: "data:image/svg+xml;utf8,%3Csvg class='icon' width='200' height='
     }
 
     @include when(selected) {
-      &:not(.is-multiple) {
+      &:not(.is-multiple):not(.is-disabled) {
         background-color: map.get($select-option, 'hover-background');
       }
     }
 
     @include when(disabled) {
-      color: var(--color-gray-300);
       cursor: not-allowed;
       background-color: unset;
+
+      > .option-wrap > .#{$namespace}-checkbox {
+        @include set-css-var-value(
+          'checkbox-disabled-input-fill',
+          var(--color-gray-50)
+        );
+        @include set-css-var-value(
+          'checkbox-disabled-checked-input-fill',
+          var(--color-gray-50)
+        );
+      }
     }
 
     .option-wrap > .#{$namespace}-radio {

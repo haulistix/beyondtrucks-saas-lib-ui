@@ -17,6 +17,7 @@ const tableV2GridProps = buildProps({
   rowHeight: requiredNumber,
   cache: virtualizedListProps.cache,
   useIsScrolling: Boolean,
+  hScrollbarSize: requiredNumber,
   scrollbarAlwaysOn: virtualizedGridProps.scrollbarAlwaysOn,
   scrollbarStartGap: virtualizedGridProps.scrollbarStartGap,
   scrollbarEndGap: virtualizedGridProps.scrollbarEndGap,

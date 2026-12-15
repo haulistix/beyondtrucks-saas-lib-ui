@@ -44,7 +44,7 @@ const useStyles = (props, {
   });
   const fixedTableHeight = computed(() => {
     const { maxHeight } = props;
-    const tableHeight = unref(mainTableHeight);
+    const tableHeight = Math.max(unref(mainTableHeight) - unref(effectiveHScrollbarSize), 0);
     if (isNumber(maxHeight) && maxHeight > 0)
       return tableHeight;
     const totalHeight = unref(rowsHeight) + unref(headerHeight) + unref(fixedRowsHeight);

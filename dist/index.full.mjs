@@ -16521,9 +16521,21 @@ const _sfc_main$2t = /* @__PURE__ */ defineComponent({
     const textRef = ref();
     const visible = ref(false);
     let hovering = false;
+    const isTruncated = (label) => {
+      if (label.scrollWidth > label.clientWidth)
+        return true;
+      const { width } = label.getBoundingClientRect();
+      if (!width)
+        return false;
+      const range = document.createRange();
+      range.selectNodeContents(label);
+      const { paddingLeft, paddingRight } = getComputedStyle(label);
+      const available = width - Number.parseFloat(paddingLeft) - Number.parseFloat(paddingRight);
+      return range.getBoundingClientRect().width > available;
+    };
     const updateOverflow = () => {
       const label = textRef.value || labelRef.value;
-      const nextVisible = Boolean(hovering && label && label.scrollWidth > label.clientWidth);
+      const nextVisible = Boolean(hovering && label && isTruncated(label));
       if (nextVisible && !visible.value)
         emit("before-show");
       visible.value = nextVisible;
@@ -42061,6 +42073,7 @@ const createGrid = ({
         const { scrollLeft, scrollTop } = unref(states);
         const horizontalScrollbar = h$1(Scrollbar, {
           ref: hScrollbar,
+          scrollbarSize: props.hScrollbarSize,
           alwaysOn: scrollbarAlwaysOn,
           startGap: scrollbarStartGap,
           endGap: scrollbarEndGap,
@@ -58089,7 +58102,7 @@ const useStyles = (props, {
   });
   const fixedTableHeight = computed(() => {
     const { maxHeight } = props;
-    const tableHeight = unref(mainTableHeight);
+    const tableHeight = Math.max(unref(mainTableHeight) - unref(effectiveHScrollbarSize), 0);
     if (isNumber(maxHeight) && maxHeight > 0)
       return tableHeight;
     const totalHeight = unref(rowsHeight) + unref(headerHeight) + unref(fixedRowsHeight);
@@ -58274,8 +58287,7 @@ function useTable(props) {
     footerHeight,
     effectiveFooterHeight,
     emptyStyle,
-    rootStyle,
-    headerHeight
+    rootStyle
   } = useStyles(props, {
     columnsTotalWidth,
     fixedColumnsOnLeft,
@@ -58300,7 +58312,7 @@ function useTable(props) {
     const _totalHeight = unref(rowsHeight);
     const clientHeight = unref(windowHeight);
     const remainDistance = _totalHeight - (scrollTop + clientHeight) + unref(effectiveHScrollbarSize);
-    if (!isEndReached.value && unref(lastRenderedRowIndex) >= 0 && _totalHeight <= scrollTop + unref(mainTableHeight) - unref(headerHeight)) {
+    if (!isEndReached.value && unref(lastRenderedRowIndex) >= 0 && remainDistance <= 0) {
       isEndReached.value = true;
       onEndReached(remainDistance);
     } else {
@@ -58546,6 +58558,7 @@ const tableV2GridProps = buildProps({
   rowHeight: requiredNumber,
   cache: virtualizedListProps.cache,
   useIsScrolling: Boolean,
+  hScrollbarSize: requiredNumber,
   scrollbarAlwaysOn: virtualizedGridProps.scrollbarAlwaysOn,
   scrollbarStartGap: virtualizedGridProps.scrollbarStartGap,
   scrollbarEndGap: virtualizedGridProps.scrollbarEndGap,
@@ -59272,9 +59285,10 @@ const useTableGrid = (props) => {
   const headerHeight = computed(() => sum(props.headerHeight));
   const gridHeight = computed(() => {
     const {
-      height
+      height,
+      hScrollbarSize
     } = props;
-    return Math.max(0, height - unref(headerHeight) - unref(fixedRowHeight));
+    return Math.max(0, height - hScrollbarSize - unref(headerHeight) - unref(fixedRowHeight));
   });
   const hasHeader = computed(() => {
     return unref(headerHeight) + unref(fixedRowHeight) > 0;
@@ -59440,6 +59454,7 @@ const TableGrid = defineComponent({
         "rowHeight": isDynamicRowEnabled ? getRowHeight : rowHeight,
         "width": width,
         "height": unref(gridHeight),
+        "hScrollbarSize": props.hScrollbarSize,
         "class": ns.e("body"),
         "role": "rowgroup",
         "scrollbarStartGap": scrollbarStartGap,
@@ -59468,7 +59483,7 @@ const TableGrid = defineComponent({
         "rowWidth": headerWidth,
         "rowHeight": rowHeight,
         "width": width,
-        "height": Math.min(_headerHeight + unref(fixedRowHeight), height)
+        "height": Math.min(_headerHeight + unref(fixedRowHeight), Math.max(0, height - props.hScrollbarSize))
       }, {
         dynamic: slots.header,
         fixed: slots.row
@@ -60489,6 +60504,7 @@ const TableV2 = defineComponent({
         vScrollbarSize
       } = props;
       const _data = unref(data);
+      const hScrollbarSize = unref(effectiveHScrollbarSize);
       const mainTableProps = {
         cache,
         class: ns.e("main"),
@@ -60500,6 +60516,10 @@ const TableV2 = defineComponent({
         headerHeight,
         headerWidth: unref(bodyWidth),
         height: unref(mainTableHeight),
+        hScrollbarSize,
+        style: {
+          paddingBottom: `${hScrollbarSize}px`
+        },
         mainTableRef,
         rowKey,
         rowHeight,
@@ -60528,6 +60548,7 @@ const TableV2 = defineComponent({
         headerWidth: leftColumnsWidth,
         headerHeight,
         height: _fixedTableHeight,
+        hScrollbarSize: 0,
         rowKey,
         scrollbarAlwaysOn,
         scrollbarStartGap: 2,
@@ -60551,6 +60572,7 @@ const TableV2 = defineComponent({
         headerWidth: rightColumnsWidth,
         headerHeight,
         height: _fixedTableHeight,
+        hScrollbarSize: 0,
         rowKey,
         scrollbarAlwaysOn,
         scrollbarStartGap: 2,
@@ -60687,7 +60709,7 @@ const TableV2 = defineComponent({
         height: unref(addRowHeight)
       };
       const addRowWrapperStyle = {
-        bottom: `${unref(effectiveFooterHeight) + unref(effectiveHScrollbarSize)}px`
+        bottom: `${unref(effectiveFooterHeight) + hScrollbarSize}px`
       };
       const tableRootStyle = {
         ...unref(rootStyle),

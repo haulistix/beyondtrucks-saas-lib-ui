@@ -365,6 +365,7 @@ const createGrid = ({
         const { scrollLeft, scrollTop } = unref(states);
         const horizontalScrollbar = h(ScrollBar, {
           ref: hScrollbar,
+          scrollbarSize: props.hScrollbarSize,
           alwaysOn: scrollbarAlwaysOn,
           startGap: scrollbarStartGap,
           endGap: scrollbarEndGap,

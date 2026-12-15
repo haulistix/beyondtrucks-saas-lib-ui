@@ -82,12 +82,6 @@
   @include m('with-ghost-row') {
     @include e('main') {
       overflow: visible;
-
-      .#{$namespace}-vl__horizontal {
-        transform: translateY(
-            calc(#{getCssVar('table-v2', 'ghost-row-height')} + 2px)
-        );
-      }
     }
   }
 
@@ -130,6 +124,10 @@
   @include e('main') {
     @include table-root;
     left: 0;
+
+    > .#{$namespace}-table-v2__body > .#{$namespace}-vl__horizontal {
+      top: calc(100% + #{getCssVar('table-v2', 'ghost-row-height')});
+    }
 
     .#{$namespace}-vl__horizontal,
     .#{$namespace}-vl__vertical {

@@ -104,8 +104,7 @@ function useTable(props) {
     footerHeight,
     effectiveFooterHeight,
     emptyStyle,
-    rootStyle,
-    headerHeight
+    rootStyle
   } = useStyles(props, {
     columnsTotalWidth,
     fixedColumnsOnLeft,
@@ -130,7 +129,7 @@ function useTable(props) {
     const _totalHeight = unref(rowsHeight);
     const clientHeight = unref(windowHeight);
     const remainDistance = _totalHeight - (scrollTop + clientHeight) + unref(effectiveHScrollbarSize);
-    if (!isEndReached.value && unref(lastRenderedRowIndex) >= 0 && _totalHeight <= scrollTop + unref(mainTableHeight) - unref(headerHeight)) {
+    if (!isEndReached.value && unref(lastRenderedRowIndex) >= 0 && remainDistance <= 0) {
       isEndReached.value = true;
       onEndReached(remainDistance);
     } else {
